@@ -1,0 +1,67 @@
+{
+  "topic": "diplomacy",
+  "title": {
+    "target": "{1|Kim} {2|Jong-un}, {2|líder de Corea} del {3|Norte}, {4|acepta} la {5|invitación} de {2|Xi} Jinping {6|para una visita de estado a China}.",
+    "native": "{3|North} {2|Korea’s} {1|Kim} {4|accepts} {2|Xi’s} {5|invitation} {6|for China state visit}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "El {1|líder norcoreano Kim Jong Un} {2|realizará} {3|una visita de estado} {4|a China} {5|a invitación del presidente Xi Jinping}, {6|según} {7|anunciaron} {6|los} {8|gobiernos} el {9|lunes}, {10|sin especificar fechas ni una agenda}.",
+          "native": "{1|North Korean leader Kim Jong Un} {2|will make} {3|a state visit} {4|to China} {5|at President Xi Jinping’s invitation}, {6|the} {8|governments} {7|announced} {9|Monday}, {10|without specifying dates or an agenda}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se espera} que {2|el viaje} {3|se centre} {4|en ampliar la cooperación}, {5|y} {6|sería} la {7|segunda} {8|reunión} {9|entre} {10|Kim} {9|y} {11|Xi} {12|este} {13|año}.",
+          "native": "{2|The trip} {1|is expected} {3|to focus} {4|on expanding cooperation} {5|and} {6|would be} {10|Kim’s} {7|second} {8|meeting} {9|with} {11|Xi} {12|this} {13|year}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los analistas} {2|señalan} que {3|Kim} {4|podría abordar} {5|las recientes} {6|conversaciones} {7|entre el} gobierno de {5|Pekín} {8|y} el {9|presidente} {10|estadounidense} {11|Donald Trump}, {8|así} como con el {12|presidente ruso} {13|Vladimir} {14|Putin}.",
+          "native": "{1|Analysts} {2|say} {3|Kim} {4|could discuss} {5|Beijing’s recent} {6|talks} {7|with U}.{10|S}. {9|President} {11|Donald Trump} {8|and} {12|Russian President} {13|Vladimir} {14|Putin}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La visita se} {2|produce} {3|tras el} {4|acercamiento militar} {5|entre} {3|Pyongyang} y {6|Moscú}, {7|así} como tras los {8|nuevos esfuerzos} {9|para fortalecer} las {10|relaciones} {11|con Pekín}, {11|el principal socio comercial de Corea del Norte}.",
+          "native": "{1|The visit} {2|follows} {3|Pyongyang’s} {4|closer military relationship} {5|with} {6|Moscow} {7|and} {8|renewed efforts} {9|to strengthen} {10|ties} {11|with Beijing}, {11|North Korea’s largest trading partner}.",
+          "notes": []
+        },
+        {
+          "target": "La {1|diplomacia entre Estados Unidos y Corea del Norte} {2|se ha} {3|estancado} {4|desde que} las {5|negociaciones} {6|se interrumpieron} {7|en 2019} {8|debido a las sanciones y al desarme}.",
+          "native": "{1|U}.{1|S}.-{1|North Korea diplomacy} {2|has remained} {3|stalled} {4|since} {5|negotiations} {6|broke down} {7|in 2019} {8|over sanctions relief and disarmament}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-es-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi",
+  "date": "2026-11-30",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "North Korea’s Kim accepts Xi’s invitation for China state visit",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "thehindu.com",
+      "japantoday.com",
+      "france24.com",
+      "nytimes.com",
+      "abc.net.au",
+      "bbc.co.uk"
+    ],
+    "kagi_story_id": "82aca9b6-f9d6-479a-a5d4-d4d16217ebae"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

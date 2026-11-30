@@ -4,8 +4,8 @@ const LANGS = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', i
   hr: 'Hrvatski', nl: 'Nederlands', pt: 'Português', pl: 'Polski' };
 const VOICE = { de: 'de-DE', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', sl: 'sl-SI', hr: 'hr-HR',
   nl: 'nl-NL', pt: 'pt-PT', pl: 'pl-PL' };
-const EDITION_ORDER = ['fr', 'de', 'it'];
-const CLOTH = { fr: '#2f3e73', de: '#b5800f', it: '#55652a' };
+const EDITION_ORDER = ['fr', 'de', 'it', 'es'];
+const CLOTH = { fr: '#2f3e73', de: '#b5800f', it: '#55652a', es: '#8c1c3a' };
 const HUES = 4;
 const DAY = 86400000;
 const GROUP_RE = /\{(\d+)\|([^{}|]*)\}/g;

@@ -1,0 +1,77 @@
+{
+  "topic": "gaza ceasefire",
+  "title": {
+    "target": "{1|Israel} {2|aprueba} el envío de una {3|fuerza multinacional limitada a Gaza}, {4|con el objetivo} {5|de desarmar a Hamas}.",
+    "native": "{1|Israel} {2|approves} {3|limited multinational Gaza force} {4|focused} {5|on disarming Hamas}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "El {1|gobierno interino de Israel} {2|aprobó} {3|el 29 de noviembre} {4|el despliegue inicial} {5|de la} {6|Fuerza} {7|Internacional} de {8|Estabilización} ({9|ISF}), {10|liderada} por {11|Estados} {12|Unidos}, {13|en Gaza}, {14|definiendo} {15|su única misión} {16|como la desarmada de Hamas}.",
+          "native": "{1|Israel’s caretaker cabinet} {2|approved} {4|an initial deployment} {5|of the} {11|U}.{12|S}.-{10|led} {7|International} {8|Stabilization} {6|Force} ({9|ISF}) {13|into Gaza} {3|on Nov}. {3|29}, {14|defining} {15|its sole mission} {16|as disarming Hamas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La misión} {2|es} {3|más limitada} {4|que} {5|la} {6|establecida} {7|en la} {8|resolución} del {9|Consejo} de {10|Seguridad} de la {11|ONU} de {12|noviembre} de {13|2025}, {14|que} {15|también} {16|asigna a} {17|la fuerza funciones} {18|de protección} de {19|civiles} {20|y} {21|operaciones de ayuda}, {22|control de} {23|zonas fronterizas} {24|y} {25|formación de} {26|una fuerza policial civil palestina}.",
+          "native": "{1|The mandate} {2|is} {3|narrower} {4|than} {5|the one} {6|set out} {7|in a} {12|November} {13|2025} United {11|Nations} {10|Security} {9|Council} {8|resolution}, {14|which} {15|also} {16|assigns} {17|the force roles} {18|in protecting} {19|civilians} {20|and} {21|aid operations}, {22|securing} {23|border areas} {24|and} {25|training} {26|a Palestinian civilian police force}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El enviado de Gaza}, {1|Nickolay Mladenov}, {2|afirmó que} {3|Israel} {4|había firmado} {5|un acuerdo sobre el estatus de fuerzas} {6|para permitir} {7|el despliegue}, {8|pero} {9|los funcionarios} {10|no han especificado} {11|cuándo} {12|comenzará} {13|ni} {14|cuántos soldados} {15|incluirá} {16|la primera unidad}.",
+          "native": "{1|Gaza envoy Nickolay Mladenov} {2|said} {3|Israel} {4|had signed} {5|a status-of-forces agreement} {6|to enable} {7|deployment}, {8|but} {9|officials} {10|have not said} {11|when} {12|it will begin} {13|or} {14|how many troops} {16|the initial contingent} {15|will include}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La aprobación} {2|se produce tras} la {3|presión} ejercida {4|por} el {5|Consejo} {6|de Paz} {7|del} {8|presidente} {7|estadounidense} {9|Donald} {10|Trump}, {11|que} {12|supervisa} {13|su plan para Gaza}.",
+          "native": "{1|The approval} {2|follows} {3|pressure} {4|from} {7|U}.{7|S}. {8|President} {9|Donald} {10|Trump’s} {5|Board} {6|of Peace}, {11|which} {12|oversees} {13|his Gaza plan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El plan} {2|implica} {3|que} {4|Hamas} {5|se desarme}, que las {6|fuerzas israelíes} {7|se retiren} {8|y} {9|que comiencen} las labores de {10|reconstrucción}.",
+          "native": "{1|The plan} {2|calls} {3|for} {4|Hamas} {5|to disarm}, {6|Israeli forces} {7|to withdraw} {8|and} {10|reconstruction} {9|to begin}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Israel} {2|afirma} {3|que} {4|no se retirará} {5|hasta que} {6|Hamas} {7|haya sido desmantelado}, {8|y} {9|que} la {10|reconstrucción} {11|debe esperar} {12|hasta que} {13|Hamas} {14|haya sido desarmado} {15|y} {16|Gaza} {17|haya sido} {18|completamente} {19|desmilitarizada}.",
+          "native": "{1|Israel} {2|says} {3|it} {4|will not withdraw} {5|until} {6|Hamas} {7|is dismantled} {8|and} {9|that} {10|reconstruction} {11|must wait} {12|until} {13|Hamas} {14|is disarmed} {15|and} {16|Gaza} {17|is} {18|fully} {19|demilitarized}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hamas} {2|afirma} {3|haber} {4|aceptado} {5|un plan que} incluye la {6|entrega} {7|de} {8|armas} {9|y} la {10|transferencia} del {11|gobierno} {12|a una autoridad civil de transición}, {13|mientras que} {14|Israel} lo ha {15|rechazado}.",
+          "native": "{1|Hamas} {2|says} {3|it} {4|accepted} {5|a roadmap} for {6|handing} {7|over} {8|weapons} {9|and} {10|transferring} {11|governance} {12|to a civilian transitional authority}, {13|while} {14|Israel} {15|rejected it}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-es-c1-israel-approves-limited-multinational-gaza-force-focused-on-",
+  "date": "2026-11-30",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Israel approves limited multinational Gaza force focused on disarming Hamas",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "france24.com",
+      "aljazeera.com",
+      "newarab.com",
+      "scmp.com",
+      "al-monitor.com",
+      "ndtv.com"
+    ],
+    "kagi_story_id": "00c01342-d461-4e69-aaa0-56631ee65ade"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

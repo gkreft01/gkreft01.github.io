@@ -43,6 +43,7 @@
 [data-ed="fr"] { --cloth: #2f3e73; }
 [data-ed="de"] { --cloth: #b5800f; --cloth-ink: #1c1b19; }
 [data-ed="it"] { --cloth: #55652a; }
+[data-ed="es"] { --cloth: #8c1c3a; }
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #18171b; --paper-2: #222026; --ink: #ece6da; --ink-2: #b9b1a3; --ink-3: #9a9285; --rule: #34313a;
@@ -52,6 +53,7 @@
   [data-ed="fr"] { --cloth: #3b4b8f; --cloth-ink: #ffffff; --cloth-lit: #8a9ad8; }
   [data-ed="de"] { --cloth: #9a6c0c; --cloth-ink: #ffffff; --cloth-lit: #e0b04a; }
   [data-ed="it"] { --cloth: #4d5c25; --cloth-ink: #ffffff; --cloth-lit: #a4b86a; }
+  [data-ed="es"] { --cloth: #7a1a33; --cloth-ink: #ffffff; --cloth-lit: #d98aa0; }
 }
 
 * { box-sizing: border-box; }

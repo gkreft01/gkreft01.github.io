@@ -1,0 +1,87 @@
+{
+  "topic": "local elections",
+  "title": {
+    "target": "{1|Suite à une victoire étroite}, {2|Luka Mesec} {3|met} fin au {4|mandat de 20 ans de Janković}.",
+    "native": "{1|After a narrow victory}, {2|Luka Mesec} {3|ends} {4|Janković's 20-year mayoralty}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Luka Mesec}, {1|co-coordinateur de Levica}, a {2|battu} {3|le maire sortant}, {3|Zoran Janković}, {3|au} {4|second tour} {5|de l'élection municipale de Ljubljana}, {6|et} est {7|devenu} le {8|nouveau maire de la capitale}.",
+          "native": "{1|Levica co-coordinator Luka Mesec} {2|defeated} {3|incumbent mayor Zoran Janković in} the {4|second round} {5|of the Ljubljana mayoral election} {6|and} {7|became} {8|the capital's new mayor}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Après} {2|avoir compté} {3|presque} {4|tous} {5|les} {6|votes}, {7|Mesec} {8|a obtenu} {9|51},{10|45} % {11|des} {12|voix}, {13|tandis que} {14|Janković} en a {15|obtenu} {16|48},{17|55} %.",
+          "native": "{1|After} {3|nearly} {4|all} {6|votes} {2|had been counted}, {7|Mesec} {8|received} {9|51}.{10|45} {8|percent} {13|and} {14|Janković} {16|48}.{17|55} {15|percent} {11|of} {5|the} {12|vote}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Janković} {2|était à la tête} de {3|Ljubljana} {4|depuis 2006}.",
+          "native": "{1|Janković} {2|had led} {3|Ljubljana} {4|since 2006}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le deuxième tour} {2|s'est} {3|déroulé} {4|dans 45 municipalités}, {4|dont six municipalités urbaines}.",
+          "native": "{1|The second round} {2|took} {3|place} {4|in 45 municipalities}, {4|including six urban municipalities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Outre} {2|Ljubljana}, {3|de nouveaux maires} {4|ont été élus} {5|à Maribor}, {5|Kranj et Nova Gorica}, {6|tandis} {7|que} {8|Koper} {9|et} {10|Ptuj} {11|ont conservé} {12|leurs anciens maires}.",
+          "native": "In {1|addition} {7|to} {2|Ljubljana}, {3|new mayors} {4|were elected} {5|in Maribor}, {5|Kranj and Nova Gorica}, {6|while} {8|Koper} {9|and} {10|Ptuj} {11|retained} {12|their incumbent mayors}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Janković} {2|a reconnu} sa {3|défaite} {4|et} {5|a annoncé} {6|qu'en tant} {7|que conseiller municipal}, {8|il} {9|soutiendrait} les {10|projets du nouveau maire}.",
+          "native": "{1|Janković} {2|conceded} {3|defeat} {4|and} {5|announced} {6|that}, {6|as} {7|a city councillor}, {8|he} {9|would support} {10|the new mayor's projects}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mesec} {2|a déclaré} {3|qu'il} {4|consulterait} {5|tous} les {6|groupes du} {7|conseil}, {8|et} {9|non seulement la liste du maire sortant}.",
+          "native": "{1|Mesec} {2|said} {3|he} {4|would consult} {5|all} {7|council} {6|groups in} his {8|work}, {9|not just the incumbent mayor's slate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le groupe de Janković} {2|compte} {3|13 sièges} {4|au sein du conseil municipal de 45 membres}, {5|tandis que} {6|Levica} en {7|compte} {8|10}. {9|Il} {10|sera donc nécessaire} de conclure des {11|accords} {12|avec d'autres groupes} {13|pour obtenir} {14|une majorité}.",
+          "native": "{1|Janković's slate} {2|has} {3|13 seats} {4|on the 45-member city council}, {5|while} {6|Levica} {7|has} {8|10}, {9|so} {11|agreements} {12|with other slates} {10|will be needed} {13|to secure} {14|a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les} {2|résultats} {3|officiels} {4|du second tour} {5|n'avaient pas encore été rendus publics} ; les {6|commissions électorales municipales} {7|étaient} {8|censées} {9|publier} {10|leurs rapports} {11|avant le 9 décembre}.",
+          "native": "{1|The} {3|official} {2|results} {3|of} {4|the second round} {5|had not yet been confirmed}; {6|municipal election commissions} {7|were} {8|expected to} {9|adopt} {10|their reports} {11|by December 9}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-fr-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may",
+  "date": "2026-11-30",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "After a narrow victory, Luka Mesec ends Janković's 20-year mayoralty",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "kosovo-online.com",
+      "vijesti.me",
+      "rtvslo.si",
+      "delo.si",
+      "nova24tv.si",
+      "reporter.si"
+    ],
+    "kagi_story_id": "42ce4bc6-dfdd-4f66-98a6-452345771b95"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

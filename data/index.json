@@ -4,6 +4,18 @@
       "date": "2026-11-30",
       "articles": [
         {
+          "id": "2026-11-30-de-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may",
+          "file": "articles/2026-11-30-de-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may.json",
+          "title_target": "Nach einem knappen Sieg beendet Luka Mesec das 20-jährige Bürgermeisteramt von Janković.",
+          "title_native": "After a narrow victory, Luka Mesec ends Janković's 20-year mayoralty",
+          "level": "B2",
+          "target_lang": "de",
+          "native_lang": "en",
+          "topic": "local elections",
+          "words": 174,
+          "sample": false
+        },
+        {
           "id": "2026-11-30-de-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi",
           "file": "articles/2026-11-30-de-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi.json",
           "title_target": "Kim Jong-un von Nordkorea nimmt die Einladung von Xi Jinping für eine Staatsbesuch in China an.",
@@ -76,6 +88,102 @@
           "sample": false
         },
         {
+          "id": "2026-11-30-es-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may",
+          "file": "articles/2026-11-30-es-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may.json",
+          "title_target": "Tras una estrecha victoria, Luka Mesec pone fin al mandato de 20 años de Janković como alcalde.",
+          "title_native": "After a narrow victory, Luka Mesec ends Janković's 20-year mayoralty",
+          "level": "B2",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "local elections",
+          "words": 192,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-es-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi",
+          "file": "articles/2026-11-30-es-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi.json",
+          "title_target": "Kim Jong-un, líder de Corea del Norte, acepta la invitación de Xi Jinping para una visita de estado a China.",
+          "title_native": "North Korea’s Kim accepts Xi’s invitation for China state visit",
+          "level": "B2",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "diplomacy",
+          "words": 141,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-es-b2-pakistan-sends-troops-to-saudi-arabia-as-houthi-attacks-inte",
+          "file": "articles/2026-11-30-es-b2-pakistan-sends-troops-to-saudi-arabia-as-houthi-attacks-inte.json",
+          "title_target": "Pakistán envía tropas a Arabia Saudita a medida que aumentan los ataques de los hutíes",
+          "title_native": "Pakistan sends troops to Saudi Arabia as Houthi attacks intensify",
+          "level": "B2",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "military alliance",
+          "words": 237,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-es-b2-spain-s-pp-and-vox-win-majority-ending-s-nchez-s-eight-year-",
+          "file": "articles/2026-11-30-es-b2-spain-s-pp-and-vox-win-majority-ending-s-nchez-s-eight-year-.json",
+          "title_target": "El PP y Vox, partidos de España, obtienen la mayoría, poniendo fin al gobierno de Sánchez, que duró ocho años.",
+          "title_native": "Spain’s PP and Vox win majority, ending Sánchez’s eight-year rule",
+          "level": "B2",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "elections",
+          "words": 221,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-es-b2-swiss-voters-approve-easing-arms-export-rules-for-36-partner",
+          "file": "articles/2026-11-30-es-b2-swiss-voters-approve-easing-arms-export-rules-for-36-partner.json",
+          "title_target": "Los votantes suizos aprueban la flexibilización de las normas de exportación de armas para 36 países socios.",
+          "title_native": "Swiss voters approve easing arms-export rules for 36 partner countries",
+          "level": "B2",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "arms exports",
+          "words": 163,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-es-c1-israel-approves-limited-multinational-gaza-force-focused-on-",
+          "file": "articles/2026-11-30-es-c1-israel-approves-limited-multinational-gaza-force-focused-on-.json",
+          "title_target": "Israel aprueba el envío de una fuerza multinacional limitada a Gaza, con el objetivo de desarmar a Hamas.",
+          "title_native": "Israel approves limited multinational Gaza force focused on disarming Hamas",
+          "level": "C1",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "gaza ceasefire",
+          "words": 224,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-es-c1-spacex-denies-report-of-iranian-starlink-use-trump-says-acce",
+          "file": "articles/2026-11-30-es-c1-spacex-denies-report-of-iranian-starlink-use-trump-says-acce.json",
+          "title_target": "SpaceX niega un informe sobre el uso de Starlink por parte de Irán; Trump afirma que el acceso podría ser posible.",
+          "title_native": "SpaceX denies report of Iranian Starlink use; Trump says access possible",
+          "level": "C1",
+          "target_lang": "es",
+          "native_lang": "en",
+          "topic": "satellite security",
+          "words": 152,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-fr-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may",
+          "file": "articles/2026-11-30-fr-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may.json",
+          "title_target": "Suite à une victoire étroite, Luka Mesec met fin au mandat de 20 ans de Janković.",
+          "title_native": "After a narrow victory, Luka Mesec ends Janković's 20-year mayoralty",
+          "level": "B2",
+          "target_lang": "fr",
+          "native_lang": "en",
+          "topic": "local elections",
+          "words": 196,
+          "sample": false
+        },
+        {
           "id": "2026-11-30-fr-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi",
           "file": "articles/2026-11-30-fr-b2-north-korea-s-kim-accepts-xi-s-invitation-for-china-state-vi.json",
           "title_target": "Kim Jong-un, de Corée du Nord, accepte l'invitation de Xi Jinping pour une visite d'État en Chine.",
@@ -145,6 +253,18 @@
           "native_lang": "en",
           "topic": "satellite security",
           "words": 154,
+          "sample": false
+        },
+        {
+          "id": "2026-11-30-it-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may",
+          "file": "articles/2026-11-30-it-b2-after-a-narrow-victory-luka-mesec-ends-jankovi-s-20-year-may.json",
+          "title_target": "Dopo una vittoria stretta, Luka Mesec mette fine al mandato di 20 anni di Janković come sindaco.",
+          "title_native": "After a narrow victory, Luka Mesec ends Janković's 20-year mayoralty",
+          "level": "B2",
+          "target_lang": "it",
+          "native_lang": "en",
+          "topic": "local elections",
+          "words": 199,
           "sample": false
         },
         {
