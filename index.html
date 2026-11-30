@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18171b" media="(prefers-color-scheme: dark)">
+<title>Parallel: today's news in the language you're learning</title>
+<link rel="preload" href="fonts/libre-caslon-text-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cloth" aria-hidden="true"></div>
+<header class="top">
+  <a href="#/" class="brand">Parallel</a>
+  <nav aria-label="Main">
+    <span id="streak" class="streak"></span>
+    <a href="#/glossary" id="glossary-link">Glossary<span id="due-count" class="due"></span></a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<div id="sheet" class="sheet" role="dialog" aria-modal="false" aria-label="Phrase" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

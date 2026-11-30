@@ -1,0 +1,489 @@
+'use strict';
+
+const LANGS = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', it: 'Italiano', sl: 'Slovenščina',
+  hr: 'Hrvatski', nl: 'Nederlands', pt: 'Português', pl: 'Polski' };
+const VOICE = { de: 'de-DE', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', sl: 'sl-SI', hr: 'hr-HR',
+  nl: 'nl-NL', pt: 'pt-PT', pl: 'pl-PL' };
+const EDITION_ORDER = ['fr', 'de', 'it'];
+const CLOTH = { fr: '#2f3e73', de: '#b5800f', it: '#55652a' };
+const HUES = 4;
+const DAY = 86400000;
+const GROUP_RE = /\{(\d+)\|([^{}|]*)\}/g;
+
+const app = document.getElementById('app');
+const sheet = document.getElementById('sheet');
+
+/* ---------- icons: one stroke family ---------- */
+const ICON = {
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  play: '<path d="M8 5.5v13l10.5-6.5z"/>',
+  stop: '<rect x="7" y="7" width="10" height="10" rx="1"/>',
+  speak: '<path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  mark: '<path d="M7 4.5h10v15l-5-3.5-5 3.5z"/>',
+  close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  facing: '<rect x="3.5" y="5" width="17" height="14" rx="1"/><path d="M12 5v14"/>',
+  lines: '<path d="M4 7h16M4 11h11M4 15h16M4 19h11"/>',
+};
+function icon(name) {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('class', 'icon'); s.setAttribute('aria-hidden', 'true');
+  s.innerHTML = ICON[name];
+  return s;
+}
+
+/* ---------- storage ---------- */
+const store = {
+  get(k, d) { try { const v = JSON.parse(localStorage.getItem('pn.' + k)); return v ?? d; } catch { return d; } },
+  set(k, v) { localStorage.setItem('pn.' + k, JSON.stringify(v)); },
+};
+const prefs = Object.assign({ mode: 'colour', layout: null, rate: 0.85, ed: null }, store.get('prefs', {}));
+const savePrefs = () => store.set('prefs', prefs);
+const layout = () => prefs.layout || (innerWidth >= 900 ? 'side' : 'inter');
+
+/* ---------- helpers ---------- */
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function parse(str) {
+  const out = []; let last = 0, m;
+  GROUP_RE.lastIndex = 0;
+  while ((m = GROUP_RE.exec(str))) {
+    if (m.index > last) out.push({ text: str.slice(last, m.index) });
+    out.push({ g: +m[1], text: m[2] });
+    last = GROUP_RE.lastIndex;
+  }
+  if (last < str.length) out.push({ text: str.slice(last) });
+  return out;
+}
+const plain = s => s.replace(GROUP_RE, '$2');
+const piecesOf = (s, g) => parse(s).filter(x => x.g === g).map(x => x.text);
+const today = () => new Date().toISOString().slice(0, 10);
+const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+const minutes = w => `${Math.max(1, Math.round(w / 90))} min`;
+function setEdition(lang) {
+  document.body.dataset.ed = lang || '';
+}
+
+let indexCache = null;
+async function loadIndex() {
+  if (!indexCache) indexCache = await (await fetch('data/index.json', { cache: 'no-store' })).json();
+  return indexCache;
+}
+
+/* ---------- header: streak + due count ---------- */
+function streak() {
+  const days = new Set(store.get('days', []));
+  let d = new Date(); let n = 0;
+  if (!days.has(today())) d = new Date(Date.now() - DAY);
+  while (days.has(d.toISOString().slice(0, 10))) { n++; d = new Date(d - DAY); }
+  return n;
+}
+function refreshHeader() {
+  const n = streak();
+  document.getElementById('streak').textContent = n ? `${n} ${n === 1 ? 'morning' : 'mornings'} in a row` : '';
+  const due = store.get('saved', []).filter(s => s.due <= Date.now()).length;
+  const dc = document.getElementById('due-count');
+  dc.textContent = due || '';
+  dc.title = due ? `${due} to review` : '';
+}
+
+/* ---------- edition: a contents page per language ---------- */
+async function showHome() {
+  const idx = await loadIndex();
+  const all = idx.editions.flatMap(e => e.articles);
+  const langs = EDITION_ORDER.filter(l => all.some(a => a.target_lang === l))
+    .concat([...new Set(all.map(a => a.target_lang))].filter(l => !EDITION_ORDER.includes(l)));
+  if (!langs.includes(prefs.ed)) { prefs.ed = langs[0] || null; savePrefs(); }
+  setEdition(prefs.ed);
+  const read = new Set(store.get('read', []));
+  app.replaceChildren();
+
+  const tp = el('section', 'title-page');
+  const latest = idx.editions[0]?.date;
+  tp.append(el('h1', null, latest === today() ? 'This morning’s edition' : (latest ? `The edition of ${fmtDate(latest)}` : 'No edition yet')),
+    el('p', null, latest ? `${fmtDate(latest)} · world news, read in the language you’re learning` : 'The first edition arrives at 3:00.'));
+  if (langs.length) {
+    const eds = el('div', 'editions'); eds.setAttribute('role', 'group'); eds.setAttribute('aria-label', 'Language edition');
+    for (const l of langs) {
+      const b = el('button', 'spine');
+      const sw = el('i'); sw.style.setProperty('--c', CLOTH[l] || 'var(--ink-3)');
+      b.append(sw, LANGS[l] || l);
+      b.setAttribute('aria-pressed', l === prefs.ed);
+      b.onclick = () => { prefs.ed = l; savePrefs(); showHome(); };
+      eds.append(b);
+    }
+    tp.append(eds);
+  }
+  app.append(tp);
+
+  let shown = 0;
+  for (const ed of idx.editions) {
+    const arts = ed.articles.filter(a => a.target_lang === prefs.ed);
+    if (!arts.length) continue;
+    const sec = el('section', 'contents');
+    sec.append(el('h2', 'sc', ed.date === today() ? 'Contents · today' : `Contents · ${fmtDate(ed.date)}`));
+    arts.forEach((a, i) => {
+      const c = el('a', 'entry' + (read.has(a.id) ? ' read' : ''));
+      c.href = '#/a/' + encodeURIComponent(a.id);
+      const mt = el('span', 'mt sc', `${a.level} · ${minutes(a.words)}`);
+      if (a.sample) mt.textContent += ' · demo';
+      if (read.has(a.id)) { const d = icon('check'); d.classList.add('done'); d.setAttribute('aria-label', 'read'); mt.append(d); }
+      c.append(el('span', 'no', `${i + 1}`), el('span', 'tt', a.title_target), mt, el('span', 'tn', a.title_native));
+      sec.append(c); shown++;
+    });
+    app.append(sec);
+  }
+  if (!shown) app.append(el('p', 'empty', 'Nothing in this edition yet. New stories are set every night at 3:00.'));
+}
+
+/* ---------- article ---------- */
+let current = null;   // { art, sentences: Map(sid -> sentence), order: [sid] }
+
+function renderSentence(s, sid, side) {
+  const span = el('span', 'sent'); span.dataset.s = sid;
+  const noted = new Set(s.notes.map(n => n.group));
+  const saved = new Set(store.get('saved', []).map(x => x.key));
+  for (const seg of parse(side === 't' ? s.target : s.native)) {
+    if (seg.g == null) { span.append(seg.text); continue; }
+    const p = el('span', `ph h${(seg.g - 1) % HUES}`, seg.text);
+    p.dataset.k = `${sid}:${seg.g}`;
+    p.tabIndex = side === 't' ? 0 : -1;
+    if (side === 't') p.setAttribute('role', 'button');
+    if (side === 't' && noted.has(seg.g)) p.classList.add('has-note');
+    if (saved.has(`${current.art.id}:${sid}:${seg.g}`)) p.classList.add('saved');
+    span.append(p);
+  }
+  return span;
+}
+
+async function showArticle(id) {
+  const find = idx => idx.editions.flatMap(e => e.articles).find(a => a.id === id);
+  let entry = find(await loadIndex());
+  if (!entry) { indexCache = null; entry = find(await loadIndex()); }   // built after this page loaded
+  if (!entry) { location.hash = '#/'; return; }
+  const art = await (await fetch('data/' + entry.file, { cache: 'no-store' })).json();
+  const idx = await loadIndex();
+  const edition = idx.editions.find(e => e.articles.some(a => a.id === art.id));
+  const siblings = (edition?.articles || []).filter(a => a.target_lang === art.target_lang);
+  const no = siblings.findIndex(a => a.id === art.id) + 1;
+  current = { art, sentences: new Map(), order: [] };
+  setEdition(art.target_lang);
+  stopSpeech(); closeSheet();
+  app.replaceChildren();
+
+  // running head
+  const rh = el('div', 'rh sc');
+  const back = el('a'); back.href = '#/'; back.append(icon('back'), `No. ${no || '–'} · ${art.topic || 'World'}`);
+  const layoutBtn = el('button', 'layout-btn sc');
+  const syncLayoutBtn = () => {
+    layoutBtn.replaceChildren(icon(layout() === 'side' ? 'lines' : 'facing'), el('span', 'wide-only', layout() === 'side' ? 'Line by line' : 'Facing pages'));
+    layoutBtn.setAttribute('aria-label', layout() === 'side' ? 'Show the English under each sentence' : 'Show the English on the facing page');
+  };
+  layoutBtn.style.display = 'inline-flex'; layoutBtn.style.alignItems = 'center'; layoutBtn.style.gap = '6px';
+  layoutBtn.onclick = () => { prefs.layout = layout() === 'side' ? 'inter' : 'side'; savePrefs(); renderBody(); syncLayoutBtn(); };
+  syncLayoutBtn();
+  const pairLbl = el('span', 'rh-pair', `${art.target_lang.toUpperCase()} / ${art.native_lang.toUpperCase()}`);
+  const rhr = el('span', 'rh-r'); rhr.append(pairLbl, layoutBtn);
+  rh.append(back, rhr);
+
+  // title
+  current.sentences.set('title', art.title); current.order.push('title');
+  const head = el('header', 'art-head');
+  const h1 = el('h1', 'art-title tg'); h1.append(renderSentence(art.title, 'title', 't'));
+  const hn = el('p', 'art-title-n nt'); hn.append(renderSentence(art.title, 'title', 'n'));
+  const meta = el('div', 'colophon-line sc', `${art.level} · ${fmtDate(art.date)}${art.sample ? ' · demo' : ''}`);
+  head.append(h1, hn, meta);
+
+  const body = el('article', 'text');
+  function renderBody() {
+    const mode = `mode-${prefs.mode}`;
+    body.className = `text ${mode}${layout() === 'side' ? ' facing' : ''}`;
+    head.className = `art-head ${mode}`;
+    body.replaceChildren();
+    let n = 0;
+    if (layout() === 'side') {
+      const fh = el('div', 'facing-head sc');
+      fh.append(el('span', null, LANGS[art.target_lang]), el('span', null, LANGS[art.native_lang]));
+      body.append(fh);
+    }
+    pairLbl.hidden = layout() === 'side';
+    art.paragraphs.forEach((p, pi) => {
+      const para = el('div', 'para');
+      if (layout() === 'side') {
+        // one grid row per sentence, so each numbered line starts level with its translation
+        p.sentences.forEach((s, si) => {
+          const sid = `${pi}-${si}`; n++; register(sid, s);
+          const a = el('div', 'pair side'), b = el('div', 'pair side verso');
+          const tg = el('p', 'tg'), nt = el('p', 'nt');
+          tg.append(renderSentence(s, sid, 't')); nt.append(renderSentence(s, sid, 'n'));
+          a.append(el('span', 'ln', n), tg); b.append(el('span', 'ln', n), nt);
+          para.append(a, b);
+        });
+      } else {
+        p.sentences.forEach((s, si) => {
+          const sid = `${pi}-${si}`; n++; register(sid, s);
+          const pr = el('div', 'pair');
+          const tg = el('p', 'tg'), nt = el('p', 'nt');
+          tg.append(renderSentence(s, sid, 't')); nt.append(renderSentence(s, sid, 'n'));
+          pr.append(el('span', 'ln', n), tg, nt);
+          para.append(pr);
+        });
+      }
+      body.append(para);
+    });
+  }
+  function register(sid, s) { if (!current.sentences.has(sid)) { current.sentences.set(sid, s); current.order.push(sid); } }
+  renderBody();
+
+  // end matter: words to keep, colophon, finish
+  const end = el('section', 'end');
+  if (art.vocabulary.length) {
+    const box = el('div'); box.append(el('h2', 'sc', 'Words to keep'));
+    const ul = el('ul', 'vocab');
+    for (const v of art.vocabulary) {
+      const li = el('li');
+      const key = `${art.id}:vocab:${v.target}`;
+      const btn = el('button', 'link-btn');
+      const sync = () => { const on = isSaved(key); btn.replaceChildren(icon(on ? 'check' : 'mark'), on ? 'In glossary' : 'Keep'); btn.classList.toggle('is-saved', on); };
+      btn.onclick = () => { toggleSave({ key, t: v.target, n: v.native, lemma: '', note: v.note, mt: '', mn: '', lang: art.target_lang, art: art.id }); sync(); };
+      sync();
+      li.append(el('span', 'vt', v.target), btn, el('span', 'vn', v.native));
+      if (v.note) li.append(el('span', 'vnote', v.note));
+      ul.append(li);
+    }
+    box.append(ul); end.append(box);
+  }
+  const about = el('div'); about.append(el('h2', 'sc', 'About this story'));
+  about.append(colophon(art));
+  const fin = el('button', 'finish');
+  const syncFin = () => {
+    const r = store.get('read', []).includes(art.id); fin.disabled = r;
+    fin.replaceChildren(icon('check'), r ? `Finished${streak() > 1 ? ` · ${streak()} mornings in a row` : ''}` : 'I’ve read this story');
+  };
+  fin.onclick = () => {
+    store.set('read', [...new Set([...store.get('read', []), art.id])]);
+    store.set('days', [...new Set([...store.get('days', []), today()])]);
+    syncFin(); refreshHeader();
+  };
+  syncFin();
+  end.append(about, fin);
+
+  // bottom bar: three support modes + listen
+  const bar = el('div', 'bar'); const bi = el('div', 'bar-in');
+  const modes = el('div', 'modes'); modes.setAttribute('role', 'group'); modes.setAttribute('aria-label', 'How much English to show');
+  for (const [v, label] of [['colour', 'Colours'], ['hover', 'On tap'], ['hidden', 'Hidden']]) {
+    const b = el('button', null, label); b.dataset.mode = v; b.setAttribute('aria-pressed', prefs.mode === v);
+    b.onclick = () => {
+      prefs.mode = v; savePrefs(); clearReveal();
+      modes.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      body.className = body.className.replace(/mode-\w+/, `mode-${v}`); head.className = `art-head mode-${v}`;
+    };
+    modes.append(b);
+  }
+  const listen = el('button', 'tool'); listen.id = 'listen'; listen.setAttribute('aria-label', 'Read the story aloud');
+  listen.append(icon('play'), 'Listen');
+  listen.onclick = () => speaking ? stopSpeech() : readAloud();
+  const rate = el('button', 'tool rate'); rate.setAttribute('aria-label', 'Reading speed');
+  const syncRate = () => { rate.textContent = `${prefs.rate}×`; };
+  rate.onclick = () => { const r = [0.7, 0.85, 1]; prefs.rate = r[(r.indexOf(prefs.rate) + 1) % r.length]; savePrefs(); syncRate(); };
+  syncRate();
+  bi.append(modes, listen, rate); bar.append(bi);
+
+  app.append(rh, head, body, end, bar);
+  scrollTo(0, 0);
+}
+
+function colophon(art) {
+  const src = el('p', 'colophon');
+  if (art.sample) { src.append('A demo story written for this prototype, with hand-made colour pairs and notes. It is not a news report.'); return src; }
+  if (art.source.kagi_story_id) {
+    const k = el('a', null, art.source.publisher); k.href = art.source.url; k.target = '_blank'; k.rel = 'noopener';
+    const l = el('a', null, art.source.license); l.href = art.source.license_url; l.target = '_blank'; l.rel = 'noopener';
+    src.append('Story summary from ', k, ' (', l, '), based on reporting by ',
+      (art.source.based_on || []).join(', ') || 'several outlets',
+      '. Translated and colour-matched by machine', ', so a phrase may be paired or translated wrongly.');
+    return src;
+  }
+  src.append(`Written for ${art.level} learners from facts in `);
+  const a = el(art.source.url ? 'a' : 'span', null, art.source.title);
+  if (art.source.url) { a.href = art.source.url; a.target = '_blank'; a.rel = 'noopener'; }
+  src.append(a, ` (${art.source.publisher}`);
+  if (art.source.license) { src.append(', '); const l = el('a', null, art.source.license); l.href = art.source.license_url; l.target = '_blank'; src.append(l); }
+  src.append('). Translated and colour-matched by machine, so a phrase may be paired or translated wrongly.');
+  return src;
+}
+
+/* ---------- phrase linking ---------- */
+function groupEls(k) { return app.querySelectorAll(`.ph[data-k="${k}"]`); }
+function clearReveal() { app.querySelectorAll('.ph.revealed').forEach(x => x.classList.remove('revealed')); }
+let pinned = null;   // the pair whose slip is open stays lit
+function light(k, on) { groupEls(k).forEach(x => x.classList.toggle('on', on || k === pinned)); }
+
+app.addEventListener('mouseover', e => { const ph = e.target.closest('.ph'); if (ph) light(ph.dataset.k, true); });
+app.addEventListener('mouseout', e => { const ph = e.target.closest('.ph'); if (ph) light(ph.dataset.k, false); });
+function activate(ph) {
+  if (!current) return;
+  if (prefs.mode === 'hidden') groupEls(ph.dataset.k).forEach(x => x.classList.add('revealed'));
+  openSheet(ph.dataset.k);
+}
+app.addEventListener('click', e => { const ph = e.target.closest('.ph'); if (ph) { e.stopPropagation(); activate(ph); } });
+app.addEventListener('keydown', e => { const ph = e.target.closest('.ph'); if (ph && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); activate(ph); } });
+document.addEventListener('click', e => { if (!sheet.contains(e.target) && !e.target.closest('.ph')) closeSheet(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+
+function openSheet(k) {
+  const prev = pinned; pinned = k;
+  if (prev && prev !== k) light(prev, false);
+  light(k, true);
+  const [sid, gs] = k.split(':'); const g = +gs;
+  const s = current.sentences.get(sid); const art = current.art;
+  const t = piecesOf(s.target, g).join(' … '), n = piecesOf(s.native, g).join(' … ');
+  const note = s.notes.find(x => x.group === g);
+  const key = `${art.id}:${sid}:${g}`;
+  const slip = el('div', 'slip');
+  const st = el('div', 'st', t); st.lang = art.target_lang;
+  slip.append(st, el('div', 'sn', n));
+  if (note) { const d = el('div', 'snote'); d.append(el('b', null, note.lemma), ' · ' + note.note); slip.append(d); }
+  const acts = el('div', 'acts');
+  const say = el('button', 'link-btn'); say.append(icon('speak'), 'Say it');
+  say.onclick = ev => { ev.stopPropagation(); speak(t.replace(/ … /g, ' '), art.target_lang); };
+  const sv = el('button', 'link-btn');
+  const sync = () => {
+    const on = isSaved(key);
+    sv.replaceChildren(icon(on ? 'check' : 'mark'), on ? 'In glossary' : 'Keep');
+    sv.classList.toggle('is-saved', on); groupEls(k).forEach(x => x.classList.toggle('saved', on));
+  };
+  sv.onclick = ev => { ev.stopPropagation(); toggleSave({ key, t, n, lemma: note?.lemma || '', note: note?.note || '', mt: s.target, mn: s.native, g, lang: art.target_lang, art: art.id }); sync(); };
+  sync();
+  const close = el('button', 'close'); close.append(icon('close')); close.setAttribute('aria-label', 'Close');
+  close.onclick = ev => { ev.stopPropagation(); closeSheet(); };
+  acts.append(say, sv, close); slip.append(acts);
+  sheet.replaceChildren(slip); sheet.hidden = false;
+}
+function closeSheet() {
+  if (pinned) { const k = pinned; pinned = null; light(k, false); }
+  sheet.hidden = true; sheet.replaceChildren();
+}
+
+/* ---------- glossary + review ---------- */
+function isSaved(key) { return store.get('saved', []).some(x => x.key === key); }
+function toggleSave(item) {
+  let saved = store.get('saved', []);
+  if (saved.some(x => x.key === item.key)) saved = saved.filter(x => x.key !== item.key);
+  else saved.push({ ...item, added: Date.now(), due: Date.now(), ivl: 0 });
+  store.set('saved', saved); refreshHeader();
+}
+function markGroup(marked, g, fallback, cls) {
+  const p = el('p', cls);
+  if (!marked) { p.append(el('mark', null, fallback)); return p; }
+  for (const seg of parse(marked)) { if (seg.g === g) p.append(el('mark', null, seg.text)); else p.append(seg.text); }
+  return p;
+}
+function showGlossary() {
+  stopSpeech(); closeSheet(); setEdition(prefs.ed);
+  const saved = store.get('saved', []);
+  const due = saved.filter(s => s.due <= Date.now()).sort((a, b) => a.due - b.due);
+  app.replaceChildren();
+  const head = el('header', 'gl-head');
+  head.append(el('h1', null, 'Your glossary'),
+    el('p', null, saved.length ? `${saved.length} kept · ${due.length ? `${due.length} to review now` : 'nothing to review now'}` : 'Phrases you keep while reading come back here for review.'));
+  app.append(head);
+  if (!saved.length) {
+    app.append(el('p', 'empty', 'Tap any phrase in a story and choose Keep. It returns here in its sentence, the next day and then at growing intervals.'));
+    return;
+  }
+  if (due.length) {
+    const it = due[0];
+    setEdition(it.lang);
+    const card = el('div', 'card');
+    card.append(el('div', 'q sc', `${LANGS[it.lang] || it.lang} · what does the marked part mean?`), markGroup(it.mt, it.g, it.t, 'tg'));
+    const reveal = el('button', 'finish reveal', 'Show the English');
+    reveal.onclick = () => {
+      reveal.remove();
+      const ans = el('div', 'ans');
+      ans.append(el('div', 'tg', `${it.t} = ${it.n}`));
+      if (it.mn) ans.append(markGroup(it.mn, it.g, it.n, 'nt'));
+      if (it.note) ans.append(el('p', 'colophon', (it.lemma ? it.lemma + ' · ' : '') + it.note));
+      const gr = el('div', 'grade');
+      const again = el('button', null, 'Again · in 10 min');
+      const good = el('button', 'good', `Knew it · in ${nextIvl(it.ivl)} ${nextIvl(it.ivl) === 1 ? 'day' : 'days'}`);
+      again.onclick = () => grade(it.key, 0); good.onclick = () => grade(it.key, nextIvl(it.ivl));
+      gr.append(again, good); ans.append(gr); card.append(ans);
+      speak(it.t, it.lang);
+    };
+    card.append(reveal); app.append(card);
+  }
+  const ul = el('ul', 'entries');
+  ul.append(el('h2', 'sc', 'All kept phrases'));
+  for (const s of [...saved].reverse()) {
+    const li = el('li'); const del = el('button', null, 'Remove');
+    del.onclick = () => { store.set('saved', store.get('saved', []).filter(x => x.key !== s.key)); refreshHeader(); showGlossary(); };
+    const et = el('span', 'et', s.t); et.lang = s.lang;
+    li.append(et, el('span', 'en', s.n), del); ul.append(li);
+  }
+  app.append(ul);
+}
+const nextIvl = ivl => ivl ? Math.round(ivl * 2.5) : 1;
+function grade(key, days) {
+  const saved = store.get('saved', []);
+  const it = saved.find(x => x.key === key);
+  it.ivl = days; it.due = Date.now() + (days ? days * DAY : 10 * 60000);
+  store.set('saved', saved); refreshHeader(); showGlossary();
+}
+
+/* ---------- speech ---------- */
+let speaking = false;
+function voiceFor(lang) {
+  const want = VOICE[lang] || lang;
+  const vs = speechSynthesis.getVoices();
+  return vs.find(v => v.lang === want) || vs.find(v => v.lang.startsWith(lang));
+}
+function utter(text, lang) {
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = VOICE[lang] || lang; u.rate = prefs.rate;
+  const v = voiceFor(lang); if (v) u.voice = v;
+  return u;
+}
+function speak(text, lang) { if (!('speechSynthesis' in window)) return; speechSynthesis.cancel(); speechSynthesis.speak(utter(text, lang)); }
+function readAloud() {
+  if (!('speechSynthesis' in window) || !current) return;
+  const btn = document.getElementById('listen');
+  speaking = true; btn.replaceChildren(icon('stop'), 'Stop'); btn.setAttribute('aria-pressed', 'true'); btn.setAttribute('aria-label', 'Stop reading aloud');
+  let i = 0;
+  const next = () => {
+    app.querySelectorAll('.speaking').forEach(x => x.classList.remove('speaking'));
+    if (!speaking || i >= current.order.length) { stopSpeech(); return; }
+    const sid = current.order[i++];
+    app.querySelectorAll(`.sent[data-s="${sid}"]`).forEach(x => x.classList.add('speaking'));
+    const u = utter(plain(current.sentences.get(sid).target), current.art.target_lang);
+    u.onend = next; u.onerror = () => stopSpeech();
+    speechSynthesis.speak(u);
+  };
+  speechSynthesis.cancel(); next();
+}
+function stopSpeech() {
+  speaking = false;
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  app.querySelectorAll('.speaking').forEach(x => x.classList.remove('speaking'));
+  const btn = document.getElementById('listen');
+  if (btn) { btn.replaceChildren(icon('play'), 'Listen'); btn.setAttribute('aria-pressed', 'false'); btn.setAttribute('aria-label', 'Read the story aloud'); }
+}
+
+/* ---------- routing ---------- */
+function route() {
+  closeSheet();
+  const h = location.hash.slice(1) || '/';
+  const go = h.startsWith('/a/') ? showArticle(decodeURIComponent(h.slice(3)))
+    : (h === '/glossary' || h === '/saved') ? showGlossary() : showHome();
+  Promise.resolve(go).catch(err => {
+    app.replaceChildren(el('p', 'empty', 'The edition couldn’t be loaded. Serve the web folder over HTTP (see README), then reload.'));
+    console.error(err);
+  });
+}
+addEventListener('hashchange', route);
+refreshHeader();
+route();

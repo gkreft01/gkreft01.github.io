@@ -1,0 +1,71 @@
+{
+  "id": "demo-de-a2-fahrrad",
+  "date": "2026-11-30",
+  "level": "A2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "topic": "society",
+  "sample": true,
+  "title": {
+    "target": "{1|Mit dem Fahrrad} {2|zur Arbeit}",
+    "native": "{1|By bike} {2|to work}",
+    "notes": []
+  },
+  "paragraphs": [
+    {"sentences": [
+      {
+        "target": "{1|In vielen Städten} {2|fahren} {3|mehr Menschen} {4|mit dem Fahrrad} {5|zur Arbeit}.",
+        "native": "{1|In many cities}, {3|more people} {2|go} {5|to work} {4|by bike}.",
+        "notes": [
+          {"group": 2, "lemma": "fahren", "note": "Used for any trip with a vehicle: go, ride, drive."},
+          {"group": 5, "lemma": "zur = zu der", "note": "Contraction of 'zu' and 'der'."}
+        ]
+      },
+      {
+        "target": "{1|Das} {2|ist} {3|gesund} {4|und} {5|kostet} {6|wenig Geld}.",
+        "native": "{1|It} {2|is} {3|healthy} {4|and} {5|costs} {6|very little}.",
+        "notes": []
+      },
+      {
+        "target": "{1|Viele Städte} {2|bauen} {3|jetzt} {4|neue Radwege}.",
+        "native": "{1|Many cities} {2|are} {3|now} {2|building} {4|new cycle paths}.",
+        "notes": [{"group": 4, "lemma": "der Radweg", "note": "Rad (= Fahrrad, bike) + Weg (path)."}]
+      }
+    ]},
+    {"sentences": [
+      {
+        "target": "{1|Anna} {2|wohnt} {3|in Graz}.",
+        "native": "{1|Anna} {2|lives} {3|in Graz}.",
+        "notes": [{"group": 2, "lemma": "wohnen", "note": "'wohnen' = live at a place; 'leben' = be alive, live a life."}]
+      },
+      {
+        "target": "{1|Sie} {2|fährt} {3|jeden Morgen} {4|zwanzig Minuten} {5|mit dem Rad}.",
+        "native": "{1|She} {2|rides} {5|her bike} {4|for twenty minutes} {3|every morning}.",
+        "notes": [{"group": 3, "lemma": "jeden Morgen", "note": "Time phrases with 'jeder' use the accusative: jeden Tag, jede Woche."}]
+      },
+      {
+        "target": "„{1|Am Anfang} {2|war} {3|es} {4|anstrengend}“, {5|sagt} {6|sie}.",
+        "native": "“{1|At first} {3|it} {2|was} {4|tiring},” {6|she} {5|says}.",
+        "notes": [{"group": 4, "lemma": "anstrengend", "note": "'tiring, hard work'. From 'sich anstrengen', to make an effort."}]
+      },
+      {
+        "target": "„{1|Aber} {2|jetzt} {3|fühle ich mich} {4|viel fitter}.“",
+        "native": "“{1|But} {2|now} {3|I feel} {4|much fitter}.”",
+        "notes": [{"group": 3, "lemma": "sich fühlen", "note": "Reflexive in German: literally 'I feel myself'."}]
+      },
+      {
+        "target": "{1|Nur} {2|im Winter} {3|nimmt} {4|sie} {5|lieber} {6|den Bus}.",
+        "native": "{1|Only} {2|in winter} {5|does} {4|she} {5|prefer} {3|to take} {6|the bus}.",
+        "notes": [{"group": 5, "lemma": "lieber", "note": "Comparative of 'gern': 'Ich nehme lieber den Bus' = I'd rather take the bus."}]
+      }
+    ]}
+  ],
+  "vocabulary": [
+    {"target": "das Fahrrad / das Rad", "native": "bicycle", "note": ""},
+    {"target": "der Radweg", "native": "cycle path", "note": ""},
+    {"target": "gesund", "native": "healthy", "note": ""},
+    {"target": "anstrengend", "native": "tiring", "note": ""},
+    {"target": "lieber", "native": "rather, preferably", "note": "gern → lieber → am liebsten"}
+  ],
+  "source": {"title": "Demo article", "url": null, "publisher": "Parallel", "license": null, "license_url": null}
+}

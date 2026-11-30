@@ -1,0 +1,86 @@
+{
+  "id": "demo-de-b1-nachtzuege",
+  "date": "2026-11-30",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "topic": "travel",
+  "sample": true,
+  "title": {
+    "target": "{1|Nachtzüge} {2|erleben ein Comeback} {3|in Europa}",
+    "native": "{1|Night trains} {2|are making a comeback} {3|in Europe}",
+    "notes": [{"group": 2, "lemma": "ein Comeback erleben", "note": "Literally 'to experience a comeback'."}]
+  },
+  "paragraphs": [
+    {"sentences": [
+      {
+        "target": "{1|Vor zwanzig Jahren} {2|schienen} {3|Nachtzüge} {4|fast verschwunden zu sein}.",
+        "native": "{1|Twenty years ago}, {3|night trains} {2|seemed} {4|to have almost disappeared}.",
+        "notes": [
+          {"group": 1, "lemma": "vor + Dativ", "note": "With a time span, 'vor' means 'ago' and comes before it."},
+          {"group": 2, "lemma": "scheinen", "note": "Past tense of 'scheinen', to seem (also: to shine)."}
+        ]
+      },
+      {
+        "target": "{1|Viele Bahngesellschaften} {2|hatten} {3|ihre Verbindungen} {2|eingestellt}, {4|weil} {5|Flüge} {6|billiger und schneller} {7|waren}.",
+        "native": "{1|Many railway companies} {2|had discontinued} {3|their routes} {4|because} {5|flights} {7|were} {6|cheaper and faster}.",
+        "notes": [
+          {"group": 2, "lemma": "einstellen", "note": "Here 'to discontinue'; it can also mean 'to hire' or 'to adjust'."},
+          {"group": 4, "lemma": "weil", "note": "'weil' sends the verb to the end of the clause: … schneller waren."}
+        ]
+      },
+      {
+        "target": "{1|Heute} {2|sieht} {3|die Situation} {4|ganz anders} {2|aus}.",
+        "native": "{1|Today}, {3|the situation} {2|looks} {4|very different}.",
+        "notes": [{"group": 2, "lemma": "aussehen", "note": "Separable verb: 'sieht … aus' = 'looks'."}]
+      }
+    ]},
+    {"sentences": [
+      {
+        "target": "{1|Immer mehr Reisende} {2|wollen} {3|das Flugzeug} {4|vermeiden}, {5|um} {6|das Klima} {7|zu schützen}.",
+        "native": "{1|More and more travellers} {2|want} {4|to avoid} {3|the plane} {5|in order} {7|to protect} {6|the climate}.",
+        "notes": [
+          {"group": 1, "lemma": "immer mehr", "note": "'immer' + comparative = 'more and more'."},
+          {"group": 5, "lemma": "um … zu", "note": "Expresses purpose: 'in order to'."}
+        ]
+      },
+      {
+        "target": "{1|Gleichzeitig} {2|spart} {3|man} {4|eine Hotelnacht}, {5|wenn} {6|man} {7|im Zug} {8|schläft}.",
+        "native": "{1|At the same time}, {3|you} {2|save} {4|a night in a hotel} {5|if} {6|you} {8|sleep} {7|on the train}.",
+        "notes": [{"group": 3, "lemma": "man", "note": "Impersonal 'one / you / people'. Not the same as 'der Mann'."}]
+      },
+      {
+        "target": "{1|Mehrere Länder} {2|investieren} {3|deshalb} {4|wieder} {5|in neue Strecken und moderne Schlafwagen}.",
+        "native": "{3|That is why} {1|several countries} {2|are} {4|once again} {2|investing} {5|in new routes and modern sleeper cars}.",
+        "notes": [{"group": 3, "lemma": "deshalb", "note": "'therefore, that's why'. It can also start the sentence: Deshalb investieren …"}]
+      }
+    ]},
+    {"sentences": [
+      {
+        "target": "{1|Trotzdem} {2|gibt es} {3|noch} {4|Probleme}.",
+        "native": "{1|Nevertheless}, {2|there are} {3|still} {4|problems}.",
+        "notes": [{"group": 2, "lemma": "es gibt", "note": "'there is / there are', always followed by the accusative."}]
+      },
+      {
+        "target": "{1|Die Tickets} {2|sind} {3|oft} {4|teurer als ein Flug}, {5|und} {6|an den Grenzen} {7|gibt es} {8|manchmal} {9|Verspätungen}.",
+        "native": "{1|The tickets} {2|are} {3|often} {4|more expensive than a flight}, {5|and} {6|at the borders} {7|there are} {8|sometimes} {9|delays}.",
+        "notes": [{"group": 9, "lemma": "die Verspätung", "note": "A delay of a train or plane; 'sich verspäten' = to be late."}]
+      },
+      {
+        "target": "{1|Experten} {2|sind sich} {3|aber} {2|einig}: {4|Die Nachfrage} {5|ist da}.",
+        "native": "{3|However}, {1|experts} {2|agree}: {4|the demand} {5|is there}.",
+        "notes": [{"group": 2, "lemma": "sich einig sein", "note": "'to agree, to be in agreement'."}]
+      }
+    ]}
+  ],
+  "vocabulary": [
+    {"target": "der Nachtzug", "native": "night train", "note": "Plural: die Nachtzüge."},
+    {"target": "einstellen", "native": "to discontinue", "note": "Separable: stellte … ein, eingestellt."},
+    {"target": "aussehen", "native": "to look (appearance)", "note": "Separable: sieht … aus."},
+    {"target": "vermeiden", "native": "to avoid", "note": ""},
+    {"target": "die Strecke", "native": "route, line", "note": "Also a distance or stretch."},
+    {"target": "die Verspätung", "native": "delay", "note": ""},
+    {"target": "die Nachfrage", "native": "demand", "note": "Angebot und Nachfrage = supply and demand."}
+  ],
+  "source": {"title": "Demo article", "url": null, "publisher": "Parallel", "license": null, "license_url": null}
+}
