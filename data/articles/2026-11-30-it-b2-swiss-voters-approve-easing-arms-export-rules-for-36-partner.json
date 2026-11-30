@@ -1,0 +1,77 @@
+{
+  "topic": "arms exports",
+  "title": {
+    "target": "Gli {1|elettori svizzeri} {2|approvano} la {3|modifica} delle {4|regole} {3|sull'esportazione di armi} {5|per 36 paesi partner}.",
+    "native": "{1|Swiss voters} {2|approve} {3|easing arms-export} {4|rules} {5|for 36 partner countries}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "I {1|cittadini svizzeri} hanno {2|approvato}, con {3|un margine} del {4|54},{5|3}% {6|contro il 45},{7|7}%, {7|la} {8|modifica} {9|delle} {8|restrizioni} {10|sull'esportazione di armi}, {11|confermando} le {8|modifiche alla} {12|legge} sulle {13|forniture} {14|militari}.",
+          "native": "{1|Swiss voters} {2|approved} {8|easing} {10|arms-export} restrictions {4|by 54}.{5|3}% {6|to 45}.{7|7}% {7|in} {3|a Nov}. {3|29 referendum}, {11|upholding} {8|amendments to} {9|the} {14|War} {13|Materiel} {12|Act}.",
+          "notes": []
+        },
+        {
+          "target": "Il {1|tasso di partecipazione} è {2|stato del} {3|48},{4|03}%.",
+          "native": "{1|Turnout} {2|was} {3|48}.{4|03}%.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le nuove regole} {2|consentono} alla {3|Svizzera} {4|di esportare} {5|attrezzature militari} {6|in 36 paesi partner designati} {7|durante i conflitti}, a {8|condizione} che le {9|forniture} {10|non conferiscano} {11|al destinatario} {12|un vantaggio militare}.",
+          "native": "{1|The revised rules} {2|allow} {3|Switzerland} {4|to export} {5|military equipment} {6|to 36 designated partner countries} {7|during conflicts} {8|if} {9|deliveries} {10|do not give} {11|the recipient} {12|a military advantage}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli acquirenti} {2|non} {3|dovranno più ottenere} {4|il consenso di Bern} {5|per ogni riesportazione}, {6|sebbene} {7|il governo} {8|possa comunque richiedere} {9|l'approvazione} {10|in determinate circostanze}.",
+          "native": "{1|Buyers} {3|will} {2|no} {3|longer need} {4|Bern’s consent} {5|for every re-export}, {6|although} {7|the government} {8|can still require} {9|approval} {10|in specific cases}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La modifica} {2|non consente} {3|vendite dirette di armi} {4|all'Ucraina}, {5|e} le {6|trasferimenti di} {7|armi} {8|prodotte} {9|in} {8|Svizzera} {9|all'Ucraina} {10|rimangono} soggetti a {11|restrizioni}.",
+          "native": "{1|The change} {2|does not allow} {3|direct arms sales} {4|to Ukraine}, {5|and} {6|transfers of} {8|Swiss-made} {7|arms} {9|to Ukraine} {10|remain} {11|restricted}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Russia} {2|rimane} {3|soggetta a un embargo sulle armi}.",
+          "native": "{1|Russia} {2|remains} {3|under an arms embargo}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le restrizioni precedenti} {2|avevano} {3|impedito} ai {4|governi europei} {5|di ri-esportare} {6|munizioni} {7|e} {8|veicoli prodotti} {9|in} {8|Svizzera} {9|a} {10|Kiev}, {11|una situazione} {12|che} {2|aveva} {13|messo} a dura prova i {14|rapporti con} {8|i} {15|partner} {8|di} {16|difesa} {15|svizzeri}.",
+          "native": "{1|Earlier restrictions} {2|had} {3|blocked} {4|European governments} {5|from re-exporting} {8|Swiss-made} {6|ammunition} {7|and} {8|vehicles} {9|to} {10|Kyiv}, {11|a dispute} {12|that} {13|strained} {14|relations with} {8|Switzerland’s} {16|defense} {15|partners}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-it-b2-swiss-voters-approve-easing-arms-export-rules-for-36-partner",
+  "date": "2026-11-30",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Swiss voters approve easing arms-export rules for 36 partner countries",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "scmp.com",
+      "japantoday.com",
+      "theglobeandmail.com",
+      "straitstimes.com",
+      "lemonde.fr",
+      "meduza.io"
+    ],
+    "kagi_story_id": "01efcee9-7b47-4c35-997a-b423d03511b1"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

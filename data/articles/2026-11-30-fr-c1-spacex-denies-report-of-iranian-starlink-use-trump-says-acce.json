@@ -1,7 +1,7 @@
 {
   "topic": "satellite security",
   "title": {
-    "target": "{1|SpaceX} {2|nie les} {3|informations} selon {4|lesquelles Starlink serait utilisé en Iran} ; {5|Trump} {6|affirme} {7|qu'un accès} est {8|possible}.",
+    "target": "{1|SpaceX} {2|nie les} {3|informations} selon {4|lesquelles Starlink serait utilisé par l'Iran} ; {5|Trump} {6|affirme} que {7|l'accès} {8|pourrait être possible}.",
     "native": "{1|SpaceX} {2|denies} {3|report} {4|of Iranian Starlink use}; {5|Trump} {6|says} {7|access} {8|possible}",
     "notes": []
   },
@@ -9,13 +9,13 @@
     {
       "sentences": [
         {
-          "target": "{1|Dimanche} {2|29} {3|novembre}, {4|SpaceX a} {5|qualifié} de \"{6|manifestement faux}\" {7|un article du Washington Post} {8|qui affirmait que} les {9|forces iraniennes} {10|avaient utilisé son} {11|service} {12|internet par} {13|satellite} {14|Starlink} {15|pour soutenir} {16|des attaques} {17|contre} les {18|forces} {19|américaines}, {20|et} a {21|exigé} une {22|rétractation} {23|et} des {24|excuses}.",
-          "native": "{4|SpaceX on} {1|Sunday}, {3|Nov}. {2|29}, {5|called} {7|a Washington Post report} {8|that} {9|Iranian forces} {10|used its} {14|Starlink} {13|satellite} {12|internet} {11|service} {15|to support} {16|attacks} {17|on} {19|U}.S. {18|forces} “{6|patently false}” {20|and} {21|demanded} {22|a retraction} {23|and} {24|apology}.",
+          "target": "{1|SpaceX} {2|a} {3|déclaré}, {2|le} {4|dimanche} {5|29} {6|novembre}, {7|que} le {8|rapport du Washington Post} selon {7|lequel} les {9|forces iraniennes} {10|utilisaient son} {11|service} {12|d'internet} {13|Starlink} {14|pour soutenir} des {15|attaques} {16|contre} les {17|forces} {18|américaines} était « {19|manifestement faux} », {20|et} a {21|exigé} une {22|correction} {23|et} des {22|excuses}.",
+          "native": "{1|SpaceX} {2|on} {4|Sunday}, {6|Nov}. {5|29}, {3|called} {8|a Washington Post report} {7|that} {9|Iranian forces} {10|used its} {13|Starlink} {12|satellite internet} {11|service} {14|to support} {15|attacks} {16|on} {18|U}.S. {17|forces} “{19|patently false}” {20|and} {21|demanded} a {22|retraction} {23|and} {22|apology}.",
           "notes": []
         },
         {
-          "target": "{1|Le rapport} {2|indiquait que} {3|l'Iran} {4|avait utilisé} {5|ce réseau} {6|pendant} la {7|guerre}, {8|qui} a {9|débuté avec} les {10|frappes} {11|américano-israéliennes} {12|du} {13|28} {14|février} {15|2026}, {16|pour soutenir} les {17|opérations militaires} {18|contre} {19|les} {20|forces} {19|américaines}.",
-          "native": "{1|The report} {2|said} {3|Iran} {4|had used} {5|the network} {6|during} {7|the war} {8|that} {9|began with} {11|U}.{11|S}.-{11|Israeli} {10|strikes} {12|on} {14|Feb}. {13|28}, {15|2026}, {16|to support} {17|military operations} {18|against} {19|U}.{19|S}. {20|forces}.",
+          "target": "{1|Le rapport} {2|indiquait que} {3|l'Iran} {4|avait utilisé} {5|ce réseau} {6|pendant} {7|la guerre} {8|qui} a {9|débuté} {10|le} {11|28} {12|février} {13|2026} {14|avec} des {15|frappes} {16|américano-israéliennes}, {17|pour soutenir} les {18|opérations militaires} {19|contre} {20|les} {21|forces} {20|américaines}.",
+          "native": "{1|The report} {2|said} {3|Iran} {4|had used} {5|the network} {6|during} {7|the war} {8|that} {9|began} {14|with} {16|U}.{16|S}.-{16|Israeli} {15|strikes} {10|on} {12|Feb}. {11|28}, {13|2026}, {17|to support} {18|military operations} {19|against} {20|U}.{20|S}. {21|forces}.",
           "notes": []
         }
       ]
@@ -23,17 +23,17 @@
     {
       "sentences": [
         {
-          "target": "{1|Le Pentagone} {2|a} {3|déclaré} ne {4|disposer} {5|d'aucun document} attestant {6|qu'un} {7|rapport} du {8|commandement} {9|central} {10|concernant l'utilisation présumée de ces} armes {11|avait été transmis au} {12|bureau du secrétaire à la Défense}, {12|Pete Hegseth}.",
-          "native": "{1|The Pentagon} {3|said} {4|it} {2|had} {5|no record} {6|that a} {9|Central} {8|Command} {7|report} {10|on the alleged use} {11|had reached} {12|Defense Secretary Pete Hegseth’s office}.",
+          "target": "Le {1|Pentagone} a {2|déclaré} {3|qu'il} {4|n'avait aucun} {5|document} prouvant {3|que} {6|le rapport de la Central Command} {7|sur l'utilisation alléguée} {8|avait été remis} au {9|bureau du secrétaire à la Défense}, {9|Pete Hegseth}.",
+          "native": "{1|The Pentagon} {2|said} {3|it} {4|had no} {5|record} that {6|a Central Command report} {7|on the alleged use} {8|had reached} {9|Defense Secretary Pete Hegseth’s office}.",
           "notes": []
         },
         {
-          "target": "{1|Cette déclaration} {2|concernait} {3|le compte} {4|rendu de réunion} mentionné, et {5|non} la question de savoir {6|si} {7|l'Iran} {8|avait} {9|utilisé} {10|Starlink}.",
-          "native": "{1|That statement} {2|addressed} {3|the reported} {4|briefing}, {5|not} {6|whether} {7|Iran} {8|had} {9|used} {10|Starlink}.",
+          "target": "{1|Cette déclaration} {2|portait} sur {3|la} {4|réunion} dont il {5|avait} {6|été} question, et {7|non} {8|sur} {9|l'utilisation} de {10|Starlink} par {11|l'Iran}.",
+          "native": "{1|That statement} {2|addressed} {3|the} {6|reported} {4|briefing}, {7|not} {8|whether} {11|Iran} {5|had} {9|used} {10|Starlink}.",
           "notes": []
         },
         {
-          "target": "{1|Le président Donald Trump} {2|a déclaré} {3|qu'il} {4|était} {5|possible} que {6|l'Iran} {7|ait accédé} {8|au réseau}, {9|ajoutant} {3|que} les {10|États-Unis} {11|avaient} {12|accès} {13|aux systèmes d'autres pays}.",
+          "target": "{1|Le président Donald Trump} {2|a déclaré} {3|qu'il} {4|était} {5|possible} que {6|l'Iran} {7|ait accédé} {8|au réseau}, {9|tout en soulignant} {3|que} les {10|États-Unis} {11|avaient} également {12|accès} {13|aux systèmes d'autres pays}.",
           "native": "{1|President Donald Trump} {2|said} {3|it} {4|was} {5|possible} {6|Iran} {7|had accessed} {8|the network}, {9|adding} that the {10|United States} {11|had} {12|access} {13|to other countries}’ {13|systems}.",
           "notes": []
         }
@@ -62,6 +62,6 @@
     ],
     "kagi_story_id": "006e8499-4a47-4325-a25a-decccdf36ad7"
   },
-  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
   "sample": false
 }

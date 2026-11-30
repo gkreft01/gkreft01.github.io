@@ -1,7 +1,7 @@
 {
   "topic": "gaza ceasefire",
   "title": {
-    "target": "{1|Israël} {2|approuve} le déploiement d'une {3|force multinationale limitée à Gaza}, {4|dont} le principal objectif sera {5|le désarmement du Hamas}.",
+    "target": "{1|Israël} {2|approuve} la mise en place d'une {3|force multinationale limitée à Gaza}, {4|axée} {5|sur la désarmement d'Hamas}.",
     "native": "{1|Israel} {2|approves} {3|limited multinational Gaza force} {4|focused} {5|on disarming Hamas}",
     "notes": []
   },
@@ -9,18 +9,18 @@
     {
       "sentences": [
         {
-          "target": "{1|Le gouvernement israélien par intérim} a {2|approuvé} {3|le 29 novembre} {4|le déploiement initial} de {5|la} {6|Force} {7|internationale} {8|de stabilisation} ({9|FIS}), {10|dirigée} par les {11|États-Unis}, {12|dans la bande de Gaza}, {13|définissant} {14|sa mission unique} {15|comme étant le désarmement du Hamas}.",
-          "native": "{1|Israel’s caretaker cabinet} {2|approved} {4|an initial deployment} of {5|the} {11|U}.{11|S}.-{10|led} {7|International} {8|Stabilization} {6|Force} ({9|ISF}) {12|into Gaza} {3|on Nov}. {3|29}, {13|defining} {14|its sole mission} {15|as disarming Hamas}.",
+          "target": "Le {1|gouvernement} {2|provisoire} {3|d'Israël a} {4|approuvé} {5|le déploiement initial de} la {6|Force} {7|internationale} {8|de stabilisation} ({9|FIS}), {10|dirigée} par les {11|États-Unis}, {12|à Gaza} {13|le 29 novembre}, en {14|définissant} {15|sa seule mission} {16|comme la désarmement d'Hamas}.",
+          "native": "{3|Israel’s} {2|caretaker} {1|cabinet} {4|approved} {5|an initial deployment of} the {11|U}.{11|S}.-{10|led} {7|International} {8|Stabilization} {6|Force} ({9|ISF}) {12|into Gaza} {13|on Nov}. {13|29}, {14|defining} {15|its sole mission} {16|as disarming Hamas}.",
           "notes": []
         },
         {
-          "target": "{1|Le mandat} {2|est} {3|plus limité} {4|que} {5|celui} {6|défini} {7|dans une} {8|résolution} du {9|Conseil} de {10|sécurité} {11|des} {12|Nations} Unies adoptée en {13|novembre} {14|2025}, {15|qui} {16|confère} {17|également} {16|à} {18|la force des missions} de {19|protection} des {20|civils} {21|et} des {22|opérations humanitaires}, {23|de} {24|sécurisation} des {25|zones frontalières} {26|et} de {27|formation} {28|d'une force de police civile palestinienne}.",
-          "native": "{1|The mandate} {2|is} {3|narrower} {4|than} {5|the one} {6|set out} {7|in a} {13|November} {14|2025} {11|United} {12|Nations} {10|Security} {9|Council} {8|resolution}, {15|which} {17|also} {16|assigns} {18|the force roles} {23|in} {19|protecting} {20|civilians} {21|and} {22|aid operations}, {24|securing} {25|border areas} {26|and} {27|training} {28|a Palestinian civilian police force}.",
+          "target": "{1|La mission} {2|est} {3|plus limitée} {4|que} {5|celle} {6|définie} {7|dans une} {8|résolution} du {9|Conseil} de {10|sécurité} {11|des} {12|Nations} Unies {6|adoptée} en {13|novembre} {14|2025}, {15|qui} {16|confère} {17|également} {16|à} {18|la force des rôles} {19|dans la} {20|protection} {21|des civils} {22|et les} {23|opérations d'aide}, la {24|sécurisation} des {25|zones frontalières} {26|et} la {27|formation} {28|d'une force de police civile palestinienne}.",
+          "native": "{1|The mandate} {2|is} {3|narrower} {4|than} {5|the} {6|one set out} {7|in a} {13|November} {14|2025} {11|United} {12|Nations} {10|Security} {9|Council} {8|resolution}, {15|which} {17|also} {16|assigns} {18|the force roles} {19|in} {20|protecting} {21|civilians} {22|and} {23|aid operations}, {24|securing} {25|border areas} {26|and} {27|training} {28|a Palestinian civilian police force}.",
           "notes": []
         },
         {
-          "target": "{1|L'envoyé} spécial pour {2|Gaza}, {3|Nickolay} {4|Mladenov}, a {5|déclaré qu'Israël} {6|avait signé} {7|un accord sur le statut des forces} {8|pour permettre le} {9|déploiement}, {10|mais} {11|les responsables} {12|n'ont pas précisé} {13|quand} {14|celui-ci} {15|débuterait} {16|ni} {17|quelle} {18|serait} {19|la} {20|taille du} {21|contingent} {22|initial}.",
-          "native": "{2|Gaza} {1|envoy} {3|Nickolay} {4|Mladenov} {5|said Israel} {6|had signed} {7|a status-of-forces agreement} {8|to enable} {9|deployment}, {10|but} {11|officials} {12|have not said} {13|when} {14|it} {15|will begin} {16|or} {17|how} {19|many} {20|troops the} {22|initial} {21|contingent} {18|will} {22|include}.",
+          "target": "{1|L'envoyé de} {2|Gaza}, {3|Nickolay} {4|Mladenov}, a {5|déclaré que} {6|Israël} {7|avait signé} {8|un accord sur le statut des forces} {9|afin de permettre} {10|le} {11|déploiement}, {12|mais} {13|les responsables} {14|n'ont pas précisé} {15|la} date de {16|début} {17|ni} {18|le nombre de soldats} qui {19|composeront} {20|la première escouade}.",
+          "native": "{2|Gaza} {1|envoy} {3|Nickolay} {4|Mladenov} {5|said} {6|Israel} {7|had signed} {8|a status-of-forces agreement} {9|to enable} {11|deployment}, {12|but} {13|officials} {14|have not said} {15|when} {10|it} {11|will} {16|begin} {17|or} {18|how many troops} {20|the initial contingent} {19|will include}.",
           "notes": []
         }
       ]
@@ -28,23 +28,23 @@
     {
       "sentences": [
         {
-          "target": "{1|Cette approbation} {2|fait suite} à des {3|pressions} {4|exercées} {5|par} {4|le} {6|Conseil} {7|pour la paix} {8|du} {9|président} {10|américain} {11|Donald} {4|Trump}, {12|qui} {13|supervise} {14|son plan pour la bande de Gaza}.",
-          "native": "{1|The approval} {2|follows} {3|pressure} {5|from} {8|U}.{10|S}. {9|President} {11|Donald} {4|Trump’s} {6|Board} {7|of Peace}, {12|which} {13|oversees} {14|his Gaza plan}.",
+          "target": "{1|Cette approbation} {2|fait suite} à {3|la pression} {4|exercée} par le {5|Conseil} {6|de paix} {7|de} {8|Donald} {9|Trump}, {10|qui} {11|supervise} {12|son plan pour Gaza}.",
+          "native": "{1|The approval} {2|follows} {3|pressure from U}.{4|S}. {7|President} {8|Donald} {9|Trump’s} {5|Board} {6|of Peace}, {10|which} {11|oversees} {12|his Gaza plan}.",
           "notes": []
         },
         {
-          "target": "{1|Le plan} {2|prévoit} {3|que} {4|le} {5|Hamas} {6|dépose} ses armes, que les {7|forces israéliennes} {8|se retirent} {9|et} que les {10|travaux} de {11|reconstruction} {12|commencent}.",
-          "native": "{1|The plan} {2|calls} {3|for} {5|Hamas} {4|to} {6|disarm}, {7|Israeli forces} {8|to withdraw} {9|and} {11|reconstruction} {10|to} {12|begin}.",
+          "target": "{1|Le plan} {2|prévoit} {3|que} le {4|Hamas} {5|se déarmée}, que les {6|forces israéliennes} {7|se retirent} {8|et} que les {9|travaux} de {10|reconstruction} {11|commencent}.",
+          "native": "{1|The plan} {2|calls} {3|for} {4|Hamas} {5|to disarm}, {6|Israeli forces} {7|to withdraw} {8|and} {10|reconstruction} {9|to} {11|begin}.",
           "notes": []
         },
         {
-          "target": "{1|Israël} {2|affirme qu'il} ne {3|se} {4|retirera pas} {5|tant} que le {6|Hamas} ne {7|sera} pas {3|dissous}, {8|et} {9|que} la {10|reconstruction} ne {11|pourra avoir lieu} qu'une {12|fois} le {13|Hamas} {14|désarmé} {15|et} {9|que} la bande de {16|Gaza} {17|sera} {18|entièrement} {19|démilitarisée}.",
-          "native": "{1|Israel} {2|says it} {4|will not withdraw} {5|until} {6|Hamas} {7|is} {3|dismantled} {8|and} {9|that} {10|reconstruction} {11|must wait} {12|until} {13|Hamas} {14|is disarmed} {15|and} {16|Gaza} {17|is} {18|fully} {19|demilitarized}.",
+          "target": "{1|Israël} {2|affirme qu'il} {3|ne se retirera pas} {4|avant} que le {5|Hamas} {6|n'ait été} {7|démantelé}, {8|et} {9|que} la {10|reconstruction} ne {11|pourra commencer} qu'une fois {12|que} le {13|Hamas} {14|aura été} {7|désarmé} {15|et} que la {16|bande de Gaza} {17|sera} {18|entièrement} {19|démilitarisée}.",
+          "native": "{1|Israel} {2|says it} {3|will not withdraw} {4|until} {5|Hamas} {6|is} {7|dismantled} {8|and} {9|that} {10|reconstruction} {11|must wait} {12|until} {13|Hamas} {14|is} {7|disarmed} {15|and} {16|Gaza} {17|is} {18|fully} {19|demilitarized}.",
           "notes": []
         },
         {
-          "target": "{1|Hamas} {2|affirme} {3|avoir} {4|accepté} {5|un plan} {6|de transfert} {7|des} {8|armes} {9|et} {6|de la} {10|gestion aux} {11|autorités} {12|civiles} {13|de transition}, {14|tandis} {15|qu'Israël} {16|l'a} {17|rejeté}.",
-          "native": "{1|Hamas} {2|says} {3|it} {4|accepted} {5|a roadmap} {6|for handing} {7|over} {8|weapons} {9|and} {6|transferring} {10|governance to} {16|a} {12|civilian} {13|transitional} {11|authority}, {14|while} {15|Israel} {17|rejected it}.",
+          "target": "{1|Hamas} {2|affirme} {3|avoir} {4|accepté} {5|un plan} {6|comprenant la} {7|remise} {8|des} {9|armes} {10|et} {11|le transfert} du {12|pouvoir} {13|à une autorité civile de transition}, {14|tandis qu'Israël} a {15|rejeté} ce {16|plan}.",
+          "native": "{1|Hamas} {2|says} {3|it} {4|accepted} {5|a roadmap} {6|for} {7|handing} {8|over} {9|weapons} {10|and} {11|transferring} {12|governance} {13|to a civilian transitional authority}, {14|while Israel} {15|rejected} {16|it}.",
           "notes": []
         }
       ]
@@ -72,6 +72,6 @@
     ],
     "kagi_story_id": "00c01342-d461-4e69-aaa0-56631ee65ade"
   },
-  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
   "sample": false
 }

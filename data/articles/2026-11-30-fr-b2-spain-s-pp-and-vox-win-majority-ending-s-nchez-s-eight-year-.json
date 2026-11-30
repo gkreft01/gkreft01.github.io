@@ -1,30 +1,30 @@
 {
   "topic": "elections",
   "title": {
-    "target": "{1|Le Parti Populaire} ({2|PP}) {3|et} {4|Vox} ont {5|remporté} la {6|majorité des sièges}, {7|mettant} fin au {8|mandat} {9|de huit ans} {10|de} {1|Pedro} {10|Sánchez}.",
-    "native": "{1|Spain’s} {2|PP} {3|and} {4|Vox} {5|win} {6|majority}, {7|ending} {10|Sánchez’s} {9|eight-year} {8|rule}",
+    "target": "Les {1|partis PP} {2|et} {3|Vox}, au pouvoir en {4|Espagne}, {5|remportent} la {6|majorité}, {7|mettant fin} au {8|mandat} {9|de huit ans} {10|d'Andrés Sánchez}.",
+    "native": "{4|Spain’s} {1|PP} {2|and} {3|Vox} {5|win} {6|majority}, {7|ending} {10|Sánchez’s} {9|eight-year} {8|rule}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Le parti} {2|conservateur} {3|du Peuple} ({4|PP}) {5|et} le parti {6|d'extrême droite Vox} {7|ont remporté} {8|une majorité parlementaire} {9|lors des élections anticipées de dimanche}, {10|battant} le {11|Premier ministre socialiste Pedro Sánchez} {12|et} {13|ouvrant} {14|la voie} {15|à un gouvernement} {16|qui} {17|pourrait inclure} {18|l'extrême droite} {19|pour la première fois} {20|depuis} le {21|retour} de {1|l'Espagne} {22|à la démocratie}.",
-          "native": "{1|Spain’s} {2|conservative} {3|People’s Party} ({4|PP}) {5|and} {6|far-right Vox} {7|won} {8|a parliamentary majority} {9|in Sunday’s snap election}, {10|defeating} {11|Socialist Prime Minister Pedro Sánchez} {12|and} {13|opening} {14|the way} {15|for a government} {16|that} {17|could include} {18|the far right} {19|for the first time} {20|since} {1|the country’s} {21|return} {22|to democracy}.",
+          "target": "Le {1|parti} {2|conservateur} {3|PP} ({4|Parti populaire}) {5|d'Espagne} {6|et} le {7|parti de} {4|droite} {7|extrême} {8|Vox} {9|ont remporté} {10|une majorité parlementaire} {11|lors des élections anticipées du dimanche}, {12|battant} le {13|Premier ministre socialiste Pedro Sánchez} {14|et} {15|ouvrant} {16|la voie} {17|à un gouvernement} {18|qui} {19|pourrait inclure} {20|la droite extrême} {21|pour la première fois} {22|depuis le retour de la démocratie dans le pays}.",
+          "native": "{5|Spain’s} {2|conservative} {4|People’s} {1|Party} ({3|PP}) {6|and} {7|far-right} {8|Vox} {9|won} {10|a parliamentary majority} {11|in Sunday’s snap election}, {12|defeating} {13|Socialist Prime Minister Pedro Sánchez} {14|and} {15|opening} {16|the way} {17|for a government} {18|that} {19|could include} {20|the far right} {21|for the first time} {22|since the country’s return to democracy}.",
           "notes": []
         },
         {
-          "target": "{1|Avec la quasi-totalité des votes} {2|dépouillés}, {3|le parti PP} ({3|Partido Popular}) {4|a obtenu} {5|132} {6|sièges}, {7|Vox} {8|52} {6|sièges}, {9|et} le {10|Parti} {11|socialiste ouvrier espagnol de Sánchez} en a récolté {12|116}.",
-          "native": "{1|With nearly all votes} {2|counted}, {3|the PP} {4|had} {5|132} {6|seats}, {7|Vox} {8|52} {9|and} {11|Sánchez’s Spanish Socialist Workers}’ {10|Party} {12|116}.",
+          "target": "{1|Avec près de tous les votes} {2|comptabilisés}, {3|le PP} (Parti Populaire) {4|avait} {5|132} {6|sièges}, {7|Vox} {8|52} {9|et} le {10|Parti} {11|Socialiste} {12|Espagnol} {13|dirigé par Sánchez}, {14|116} {6|sièges}.",
+          "native": "{1|With nearly all votes} {2|counted}, {3|the PP} {4|had} {5|132} {6|seats}, {7|Vox} {8|52} {9|and} {13|Sánchez’s} {12|Spanish} {11|Socialist Workers}’ {10|Party} {14|116}.",
           "notes": []
         },
         {
-          "target": "{1|Les deux partis de droite}, {2|réunis}, {3|occupaient} {4|184 sièges au} {5|Congrès}, qui compte {6|350 membres}, ce qui {7|dépassait} {8|le} seuil {9|des 176} {6|sièges} {10|nécessaires} {11|pour obtenir une majorité}.",
-          "native": "{1|The two right-wing parties} {2|together} {3|held} {4|184 seats in} {8|the} {6|350-seat} {5|Congress}, {7|above} {9|the 176} {10|required} {11|for a majority}.",
+          "target": "{1|Les deux partis de droite} {2|détenaient} {3|ensemble} {4|184} {5|sièges} {6|au Congrès}, {6|composé de 350 membres}, ce qui {7|dépassait} {8|les 176} {5|sièges} {9|nécessaires} {10|pour obtenir la majorité}.",
+          "native": "{1|The two right-wing parties} {3|together} {2|held} {4|184} {5|seats} {6|in the 350-seat Congress}, {7|above} {8|the 176} {9|required} {10|for a majority}.",
           "notes": []
         },
         {
-          "target": "Le taux de {1|participation} a {2|atteint} {3|environ} {4|79},{5|5} %, {6|son niveau le plus élevé} {7|depuis 1982}.",
+          "target": "Le taux de {1|participation} a {2|atteint} {3|environ} {4|79},{5|5} %, {6|ce} qui représente le {6|plus haut niveau} {7|depuis 1982}.",
           "native": "{1|Turnout} {2|reached} {3|about} {4|79}.{5|5}%, {6|its highest level} {7|since 1982}.",
           "notes": []
         }
@@ -33,23 +33,23 @@
     {
       "sentences": [
         {
-          "target": "{1|Après huit années au pouvoir}, {2|Sánchez} {3|a annoncé} sa démission, {4|suite} à {5|une campagne} électorale {6|marquée par} les {7|préoccupations} liées aux {8|coûts du logement}, à {9|l'immigration}, aux allégations de {10|corruption} {11|et} aux {12|deux accidents de train mortels}.",
-          "native": "{2|Sánchez} {3|conceded} {1|after eight years in office} {4|following} {5|a campaign} {6|dominated by} {8|housing costs}, {9|immigration}, {10|corruption} {7|allegations} {11|and} {12|two deadly train crashes}.",
+          "target": "{1|Sánchez} {2|a annoncé} sa {3|démission après huit années au pouvoir}, {4|suite} {5|à une campagne} {6|marquée par} les coûts du {7|logement}, {8|l'immigration}, les {9|allégations de corruption} {10|et} {11|deux accidents ferroviaires mortels}.",
+          "native": "{1|Sánchez} {2|conceded} {3|after eight years in office} {4|following} {5|a campaign} {6|dominated by} {7|housing costs}, {8|immigration}, {9|corruption allegations} {10|and} {11|two deadly train crashes}.",
           "notes": []
         },
         {
-          "target": "{1|Bien que} {2|le parti PP} ait {3|obtenu} la {4|première place}, {5|il} {6|a besoin} du {7|soutien de Vox} {8|pour former} {9|un gouvernement}.",
+          "target": "{1|Bien que} le {2|PP} ait {3|terminé en} {4|première position}, {5|il} {6|a besoin} du {7|soutien de Vox} {8|pour former} {9|un gouvernement}.",
           "native": "{1|Although} {2|the PP} {3|finished} {4|first}, {5|it} {6|needs} {7|Vox’s support} {8|to form} {9|a government}.",
           "notes": []
         },
         {
-          "target": "{1|Les différentes parties} {2|doivent} maintenant entamer des {3|discussions} {4|pour déterminer} {5|s'il} est possible {6|de former} {7|une coalition officielle}.",
-          "native": "{1|The parties} {2|face} {3|talks} {4|over} {5|whether} {6|to form} {7|a formal coalition}.",
+          "target": "{1|Les différentes parties} {2|sont en} {3|pourparlers} {4|concernant la possibilité de former une coalition formelle}.",
+          "native": "{1|The parties} {2|face} {3|talks} {4|over whether to form a formal coalition}.",
           "notes": []
         },
         {
-          "target": "Le {1|chef du Parti populaire}, {1|Alberto Núñez Feijóo}, a {2|manifesté sa préférence pour} {3|un accord de confiance et de soutien} {4|sans que Vox obtienne de postes au gouvernement}, {5|tandis que} le {6|chef de Vox}, {6|Santiago Abascal}, a {7|déclaré que} son {8|parti} {9|attendait} des {10|nominations ministérielles}.",
-          "native": "{1|PP leader Alberto Núñez Feijóo} {2|has favoured} {3|a confidence-and-supply arrangement} {4|without Vox cabinet posts}, {5|while} {6|Vox leader Santiago Abascal} {7|says} {8|his party} {9|expects} {10|ministerial positions}.",
+          "target": "Le {1|leader du PP}, {1|Alberto Núñez Feijóo}, {2|a privilégié} {3|un arrangement de confiance et de soutien} {4|sans pourvoir de postes au gouvernement à Vox}, {5|tandis que} le {6|leader} de {7|Vox}, {8|Santiago} {9|Abascal}, {10|affirme que} {11|son parti} {12|attend des} {13|postes ministériels}.",
+          "native": "{1|PP leader Alberto Núñez Feijóo} {2|has favoured} {3|a confidence-and-supply arrangement} {4|without Vox cabinet posts}, {5|while} {7|Vox} {6|leader} {8|Santiago} {9|Abascal} {10|says} {11|his party} {12|expects} {13|ministerial positions}.",
           "notes": []
         }
       ]
@@ -77,6 +77,6 @@
     ],
     "kagi_story_id": "3fc145ac-6218-4690-acf8-6e8cc8eb9945"
   },
-  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
   "sample": false
 }

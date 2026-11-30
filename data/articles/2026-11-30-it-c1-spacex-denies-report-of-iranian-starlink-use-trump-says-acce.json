@@ -1,0 +1,67 @@
+{
+  "topic": "satellite security",
+  "title": {
+    "target": "{1|SpaceX} {2|nega} le {3|accuse} secondo {4|cui Starlink sarebbe stato utilizzato dall'Iran}; {5|Trump} {6|afferma} che {7|l'accesso} potrebbe essere {8|possibile}.",
+    "native": "{1|SpaceX} {2|denies} {3|report} {4|of Iranian Starlink use}; {5|Trump} {6|says} {7|access} {8|possible}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|SpaceX} {2|ha} {3|dichiarato} {4|domenica} {5|29} {6|novembre} {7|che} {8|un articolo pubblicato dal Washington Post}, secondo {7|cui} le {9|forze iraniane} avrebbero {10|utilizzato il} {11|servizio} di {12|internet} {13|satellitare} {14|Starlink} {15|per supportare} {16|attacchi} {17|contro} {18|le} {19|forze} {18|statunitensi}, era \"{20|assolutamente falso}\" {21|e} ha {22|richiesto} la {23|pubblicazione di una rettifica} {24|e} di una {25|scusa}.",
+          "native": "{1|SpaceX} {2|on} {4|Sunday}, {6|Nov}. {5|29}, {3|called} {8|a Washington Post report} {7|that} {9|Iranian forces} {10|used its} {14|Starlink} {13|satellite} {12|internet} {11|service} {15|to support} {16|attacks} {17|on} {18|U}.{18|S}. {19|forces} “{20|patently false}” {21|and} {22|demanded} {23|a retraction} {24|and} {25|apology}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il rapporto} {2|afferma che} {3|l'Iran} {4|avrebbe utilizzato} {5|la rete} {6|durante} {7|la guerra}, {8|iniziata con} gli {9|attacchi} {10|statunitensi} e {11|israeliani} {12|del 28} {13|febbraio} {14|2026}, {15|per sostenere} le {16|operazioni militari} {17|contro} {18|le forze} {19|statunitensi}.",
+          "native": "{1|The report} {2|said} {3|Iran} {4|had used} {5|the network} {6|during} {7|the war} {8|that began with} {10|U}.{11|S}.-{11|Israeli} {9|strikes} {12|on Feb}. {13|28}, {14|2026}, {15|to support} {16|military operations} {17|against} {19|U}.{18|S}. {18|forces}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Pentagono} {2|ha dichiarato} {3|di} {4|non} {5|avere} {4|alcuna} {6|documentazione} {7|che dimostri che} {8|un rapporto della Central Command} {9|sull'uso presunto} {10|fosse stato ricevuto} {11|dall'ufficio del Segretario alla Difesa}, {11|Pete Hegseth}.",
+          "native": "{1|The Pentagon} {2|said} {3|it} {5|had} {4|no} {6|record} {7|that} {8|a Central Command report} {9|on the alleged use} {10|had reached} {11|Defense Secretary Pete Hegseth’s office}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Quella} {2|dichiarazione} {3|si riferiva alla} {4|riunione} di cui si parlava, e {5|non} a {6|se} {7|l'Iran} {8|avesse} {9|utilizzato} {10|Starlink}.",
+          "native": "{1|That} {2|statement} {3|addressed the} {2|reported} {4|briefing}, {5|not} {6|whether} {7|Iran} {8|had} {9|used} {10|Starlink}.",
+          "notes": []
+        },
+        {
+          "target": "Il {1|presidente Donald Trump} ha {2|affermato} {3|che} {4|fosse} {5|possibile} che {6|l'Iran} {7|avesse avuto accesso} {8|alla rete}, {9|aggiungendo} {10|che} gli {11|Stati Uniti} {12|avevano} {13|accesso} {14|anche ai sistemi di altri paesi}.",
+          "native": "{1|President Donald Trump} {2|said} {3|it} {4|was} {5|possible} {6|Iran} {7|had accessed} {8|the network}, {9|adding} {10|that} the {11|United States} {12|had} {13|access} {14|to other countries}’ {14|systems}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-it-c1-spacex-denies-report-of-iranian-starlink-use-trump-says-acce",
+  "date": "2026-11-30",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "SpaceX denies report of Iranian Starlink use; Trump says access possible",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "allsides.com",
+      "dw.com",
+      "ndtv.com",
+      "newarab.com",
+      "scmp.com",
+      "japantoday.com"
+    ],
+    "kagi_story_id": "006e8499-4a47-4325-a25a-decccdf36ad7"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

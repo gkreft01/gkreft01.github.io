@@ -1,30 +1,30 @@
 {
   "topic": "arms exports",
   "title": {
-    "target": "Les {1|électeurs suisses} ont {2|approuvé} une modification des {3|règles} {4|d'exportation d'armes}, qui prévoit un {4|assouplissement} {5|pour 36 pays partenaires}.",
-    "native": "{1|Swiss voters} {2|approve} {4|easing arms-export} {3|rules} {5|for 36 partner countries}",
+    "target": "Les {1|électeurs suisses} {2|approuvent} une {3|dérogation} aux {4|règles} {3|d'exportation d'armes} {5|pour 36 pays partenaires}.",
+    "native": "{1|Swiss voters} {2|approve} {3|easing arms-export} {4|rules} {5|for 36 partner countries}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "Les {1|électeurs suisses} ont {2|approuvé}, {3|lors d'un référendum du 29 novembre}, un {4|assouplissement} des {5|restrictions} sur {6|les exportations d'armes}, {7|avec 54},{8|3} % de votes favorables {9|contre 45},{10|7} % de votes défavorables. {2|Cette décision confirme} les {11|modifications apportées} {12|à la} {13|loi} sur le {6|matériel} de {14|guerre}.",
-          "native": "{1|Swiss voters} {2|approved} {4|easing} {6|arms-export} {5|restrictions} {7|by 54}.{8|3}% {9|to 45}.{10|7}% {3|in a Nov}. {3|29 referendum}, {2|upholding} {11|amendments} {12|to the} {14|War} {6|Materiel} {13|Act}.",
+          "target": "Les {1|électeurs suisses} ont {2|approuvé}, {3|lors d'un référendum du 29 novembre}, une {4|mesure} {5|permettant} de lever {4|certaines} {6|restrictions} sur {7|l'exportation d'armes}, {8|avec 54},{9|3} % de voix pour {10|et 45},{11|7} % contre, ce qui a {5|confirmé} les {12|modifications apportées} {13|à la} {14|loi} sur le {7|matériel} de {15|guerre}.",
+          "native": "{1|Swiss voters} {2|approved} {4|easing} {7|arms-export} {6|restrictions} {8|by 54}.{9|3}% {10|to 45}.{11|7}% {3|in a Nov}. {3|29 referendum}, {5|upholding} {12|amendments} {13|to the} {15|War} {7|Materiel} {14|Act}.",
           "notes": []
         },
         {
-          "target": "Le {1|taux de participation} s'est élevé {2|à} {3|48},{4|03} %.",
+          "target": "{1|Le taux} de participation {2|était de} {3|48},{4|03} %.",
           "native": "{1|Turnout} {2|was} {3|48}.{4|03}%.",
           "notes": []
         },
         {
-          "target": "{1|Les nouvelles règles} {2|autorisent} {3|la} {4|Suisse} {5|à exporter} du {6|matériel militaire} {7|vers 36 pays partenaires désignés}, même {8|en période de conflit}, à {9|condition} que les {10|livraisons} {11|n'accordent pas} à ces {12|pays} {13|un avantage militaire}.",
-          "native": "{1|The revised rules} {2|allow} {4|Switzerland} {5|to export} {6|military equipment} {7|to 36 designated partner countries} {8|during conflicts} {9|if} {10|deliveries} {11|do not give} {3|the} {12|recipient} {13|a military advantage}.",
+          "target": "{1|Les} {2|règles} {3|révisées} {4|permettent à} {5|la Suisse} {6|d'exporter} {7|des équipements militaires} {8|vers 36 pays partenaires désignés} {9|pendant les conflits}, à {10|condition} que les {11|livraisons} {12|ne confèrent pas} {13|à la destination} {14|un avantage militaire}.",
+          "native": "{1|The} {3|revised} {2|rules} {4|allow} {5|Switzerland} {6|to export} {7|military equipment} {8|to 36 designated partner countries} {9|during conflicts} {10|if} {11|deliveries} {12|do not give} {13|the recipient} {14|a military advantage}.",
           "notes": []
         },
         {
-          "target": "{1|Les acheteurs} {2|n'auront} {3|plus} {4|besoin} de {5|l'accord de Bern} {6|pour chaque réexportation}, {7|bien que} {8|le gouvernement} {9|puisse toujours exiger} une {10|autorisation} {11|dans des cas spécifiques}.",
+          "target": "{1|Les acheteurs} {2|n'auront} {3|plus} {4|besoin} de {5|l'autorisation de Bern} {6|pour chaque réexportation}, {7|bien} que {8|le gouvernement} {9|puisse toujours exiger} une {10|approbation} {11|dans des cas spécifiques}.",
           "native": "{1|Buyers} {2|will no} {3|longer} {4|need} {5|Bern’s consent} {6|for every re-export}, {7|although} {8|the government} {9|can still require} {10|approval} {11|in specific cases}.",
           "notes": []
         }
@@ -33,8 +33,8 @@
     {
       "sentences": [
         {
-          "target": "{1|Cette modification} {2|ne permet pas} la {3|vente} {4|directe} {5|d'armes} {6|à l'Ukraine}, {7|et} {8|les transferts} {5|d'armes} {9|fabriquées en Suisse} {10|vers l'Ukraine} {11|restent} {12|limités}.",
-          "native": "{1|The change} {2|does not allow} {4|direct} {5|arms} {3|sales} {6|to Ukraine}, {7|and} {8|transfers} {5|of} {9|Swiss-made} {5|arms} {10|to Ukraine} {11|remain} {12|restricted}.",
+          "target": "{1|Cette modification} {2|ne permet pas} de {3|ventes} {4|directes} {5|d'armes} {6|à l'Ukraine}, {7|et} {8|les transferts} {5|d'armes} {9|fabriquées en Suisse} {10|vers l'Ukraine} {11|restent restreints}.",
+          "native": "{1|The change} {2|does not allow} {4|direct} {5|arms} {3|sales} {6|to Ukraine}, {7|and} {8|transfers} {5|of} {9|Swiss-made} {5|arms} {10|to Ukraine} {11|remain restricted}.",
           "notes": []
         },
         {
@@ -43,8 +43,8 @@
           "notes": []
         },
         {
-          "target": "Des {1|restrictions antérieures} {2|avaient empêché} les {3|gouvernements européens} {4|de réexporter} des {5|munitions} {6|et} des {7|véhicules} {8|fabriqués en Suisse} {9|vers} {10|Kiev}, {11|une situation} {12|qui} a {13|tendu les} {14|relations} {15|avec les partenaires suisses en matière de défense}.",
-          "native": "{1|Earlier restrictions} {2|had blocked} {3|European governments} {4|from re-exporting} {8|Swiss-made} {5|ammunition} {6|and} {7|vehicles} {9|to} {10|Kyiv}, {11|a dispute} {12|that} {13|strained} {14|relations} {15|with Switzerland’s defense partners}.",
+          "target": "{1|Les restrictions précédentes} {2|avaient empêché} les {3|gouvernements européens} {4|de réexporter} des {5|munitions} {6|et} des {7|véhicules} {8|fabriqués en Suisse} {9|à Kiev}, {10|ce} {11|qui} {12|avait mis à rude} épreuve les {13|relations avec} les {14|partenaires} {15|militaires} {16|de la Suisse}.",
+          "native": "{1|Earlier restrictions} {2|had blocked} {3|European governments} {4|from re-exporting} {8|Swiss-made} {5|ammunition} {6|and} {7|vehicles} {9|to Kyiv}, {10|a} {14|dispute} {11|that} {12|strained} {13|relations with} {16|Switzerland’s} {15|defense} {14|partners}.",
           "notes": []
         }
       ]
@@ -72,6 +72,6 @@
     ],
     "kagi_story_id": "01efcee9-7b47-4c35-997a-b423d03511b1"
   },
-  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
   "sample": false
 }
