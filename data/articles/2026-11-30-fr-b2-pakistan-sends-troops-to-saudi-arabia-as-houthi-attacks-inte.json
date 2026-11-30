@@ -1,0 +1,82 @@
+{
+  "topic": "military alliance",
+  "title": {
+    "target": "Le {1|Pakistan} {2|envoie} {3|des troupes} {4|en Arabie saoudite} {5|alors que} {6|les attaques des rebelles Houthis} {7|s'intensifient}.",
+    "native": "{1|Pakistan} {2|sends} {3|troops} {4|to Saudi Arabia} {5|as} {6|Houthi attacks} {7|intensify}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le 29 novembre}, {2|l'armée pakistanaise} a {3|annoncé qu'elle} {4|avait déployé} {5|des troupes} {6|en Arabie saoudite} {7|pour aider à} {8|défendre} {9|le royaume} {10|contre les} {11|attaques} {12|du mouvement houthis yéménite}, {12|soutenu par l'Iran}.",
+          "native": "{2|Pakistan’s military} {3|said} {1|on Nov}. {1|29} {3|it} {4|had sent} {5|troops} {6|to Saudi Arabia} {7|to help} {8|defend} {9|the kingdom} {10|against} {11|attacks} {12|by Yemen’s Iran-backed Houthi movement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les troupes} {2|opéreront} {3|sur le territoire saoudien} {4|dans le cadre des accords de défense existants}.",
+          "native": "{1|The troops} {2|will operate} {3|inside Saudi territory} {4|under existing defense arrangements}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'annonce} {2|marque} {3|le premier} {4|déploiement} {5|connu} {6|publiquement} en {7|vertu de} {8|l'accord de défense conjoint de La Mecque}, {9|signé} {10|le} {11|7} {12|août} {13|par le} {14|Pakistan}, {15|l'Arabie saoudite} {16|et la} {17|Turquie}, {18|qui} {19|considère} {20|une attaque armée} {21|contre l'un des membres} {22|comme une attaque contre tous}.",
+          "native": "{1|The announcement} {2|marks} {3|the first} {6|publicly} {5|known} {4|deployment} {7|under} the {8|Mecca Joint Defense Agreement}, {9|signed} {13|by} {14|Pakistan}, {15|Saudi Arabia} {16|and} {17|Turkey} {10|on} {12|Aug}. {11|7}, {18|which} {19|treats} {20|an armed attack} {21|on one member} {22|as an attack on all}.",
+          "notes": []
+        },
+        {
+          "target": "Le {1|chef} du {2|bureau} {3|d'Al} {4|Jazeera} à {5|Islamabad} a {6|estimé} {7|le nombre} de {8|soldats} {7|présents} {9|à environ} {10|100}, {11|provenant du corps d'armée de Lahore}. {12|Cependant}, {13|l'armée pakistanaise} {14|n'a pas divulgué} {15|le nombre} {16|exact} {17|de troupes}, {17|leurs} {16|missions} {18|ni} {19|la durée} {20|de leur déploiement}.",
+          "native": "{3|Al} {4|Jazeera’s} {5|Islamabad} {2|bureau} {1|chief} {6|put} {7|the contingent} {9|at about} {10|100} {8|soldiers} {11|from the army’s Lahore Corps}, {12|though} {13|Pakistan’s military} {14|did not disclose} {15|the number} {17|of troops}, {17|their} {16|assignments} {18|or} {19|the length} {20|of the deployment}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le déploiement} {2|intervient après} {3|une intensification} {4|des attaques des Houthis} {5|contre les infrastructures et les navires saoudiens}.",
+          "native": "{1|The deployment} {2|follows} {3|a surge} {4|in Houthi attacks} {5|on Saudi infrastructure and shipping}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les rebelles} {2|ont pris le contrôle} de {3|certaines parties} de {4|la côte yéménite qui borde la mer Rouge}.",
+          "native": "{1|The rebels} {2|have captured} {3|parts} {4|of Yemen’s Red Sea coast}.",
+          "notes": []
+        },
+        {
+          "target": "Le {1|Pakistan} {2|et} la {3|Turquie} {4|ont déclaré} que {5|leur soutien} {6|est} de nature {7|défensive} {8|et} {9|que} {10|leurs forces} ne {11|franchiront pas} les frontières pour {11|entrer} {12|au Yémen}.",
+          "native": "{1|Pakistan} {2|and} {3|Turkey} {4|have said} {5|their support} {6|is} {7|defensive} {8|and} {9|that} {10|their forces} {11|will not cross} {12|into Yemen}.",
+          "notes": []
+        },
+        {
+          "target": "Les {1|forces} de {2|la} {3|coalition} {2|dirigée} par l'Arabie saoudite ont {4|déclaré} {5|avoir} {6|frappé} {7|des} {8|cibles} {7|liées aux Houthis} {9|dans} {10|le} {11|port} {10|de} {12|Ras} {13|Isa}, {14|au} {10|Yémen}, {15|dimanche}. {7|Les} {16|médias} {7|houthis} ont {17|également} {18|fait état} de {19|l'attaque}.",
+          "native": "{2|Saudi-led} {3|coalition} {1|forces} {4|said} {5|they} {6|struck} {7|Houthi-linked} {8|targets} {9|at} {10|Yemen’s} {12|Ras} {13|Isa} {11|port} {14|on} {15|Sunday}; {7|Houthi} {16|media} {17|also} {18|reported} {19|the attack}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-fr-b2-pakistan-sends-troops-to-saudi-arabia-as-houthi-attacks-inte",
+  "date": "2026-11-30",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks intensify",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "pbs.org",
+      "france24.com",
+      "rt-english.com",
+      "aljazeera.com",
+      "abcnews.com",
+      "dw.com"
+    ],
+    "kagi_story_id": "88cf1012-e8cd-4515-9bf0-49aa7f48bc2c"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

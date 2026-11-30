@@ -1,0 +1,82 @@
+{
+  "topic": "elections",
+  "title": {
+    "target": "Die konservative Partei {1|PP} {2|und} die rechte Partei {3|Vox} haben in {4|Spanien} die {5|Mehrheit} {6|gewonnen} und damit die {7|achtjährige Amtszeit von Ministerpräsident Sánchez} {8|beendet}.",
+    "native": "{4|Spain’s} {1|PP} {2|and} {3|Vox} {6|win} {5|majority}, {8|ending} {7|Sánchez’s eight-year rule}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Die {1|konservative} {2|Volkspartei} ({3|PP}) {4|und} die {5|rechtsextreme Partei Vox} {6|haben} {7|bei} den {8|gestrigen} {9|vorgezogenen} {10|Parlamentswahlen} {11|eine} {12|Mehrheit} errungen {13|und} {14|damit} {15|den} {16|sozialistischen Ministerpräsidenten Pedro Sánchez} geschlagen. Dies {17|ebnet} {18|den Weg} {19|für eine Regierung}, {20|die möglicherweise} {21|erstmals} {22|seit der} {23|Rückkehr} {24|Spaniens} {25|zur Demokratie} {26|die Rechtexpemten} {27|einschließen} könnte.",
+          "native": "{24|Spain’s} {1|conservative} {2|People’s Party} ({3|PP}) {4|and} {5|far-right Vox} {6|won} {11|a} {10|parliamentary} {12|majority} {7|in} {8|Sunday’s} {9|snap} {10|election}, {15|defeating} {16|Socialist Prime Minister Pedro Sánchez} {13|and} {14|opening} {18|the way} {19|for a government} {20|that could} {27|include} {26|the far right} {17|for} the {21|first time} {22|since the} {24|country’s} {23|return} {25|to democracy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nachdem} {2|fast} {3|alle} {4|Stimmen ausgezählt} {5|waren}, {6|hatte} {7|die Partei PP} {8|132} {9|Sitze}, {10|Vox} {11|52} {12|und} die {13|sozialistische} {14|Arbeiterpartei} {15|Spaniens} (PSOE) von Ministerpräsident {15|Sánchez} {16|116} {9|Sitze}.",
+          "native": "{1|With} {2|nearly} {3|all} {4|votes} {5|counted}, {7|the PP} {6|had} {8|132} {9|seats}, {10|Vox} {11|52} {12|and} {15|Sánchez’s Spanish} {13|Socialist} {14|Workers}’ {14|Party} {16|116}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die beiden rechtspopulistischen Parteien} {2|besaßen} {3|zusammen} {4|184 Sitze im} {5|350 Sitze} {6|umfassenden} {7|Kongress}, {8|was mehr war als} {9|die 176} {5|Sitze}, die {10|für eine Mehrheit} {11|erforderlich} sind.",
+          "native": "{1|The two right-wing parties} {3|together} {2|held} {4|184 seats in} {6|the} {5|350-seat} {7|Congress}, {8|above} {9|the 176} {11|required} {10|for a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Wahlbeteiligung} {2|erreichte} {3|etwa} {4|79},{5|5} %, {6|was der höchste Wert} {7|seit 1982} ist.",
+          "native": "{1|Turnout} {2|reached} {3|about} {4|79}.{5|5}%, {6|its highest level} {7|since 1982}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Nach acht Amtsjahren} {2|trat} {3|Sánchez} {2|zurück}, {4|nachdem} seine Regierung von {5|einer Kampagne} {6|geprägt} war, die {7|von} {8|steigenden} {9|Wohnkosten}, {9|Einwanderung}, {10|Korruptionsvorwürfen} {11|und} {12|zwei} {8|verheerenden} {13|Zugunglücken dominiert wurde}.",
+          "native": "{3|Sánchez} {2|conceded} {1|after eight years in office} {4|following} {5|a campaign} {6|dominated} {7|by} {9|housing costs}, {10|immigration}, {10|corruption allegations} {11|and} {12|two} {8|deadly} {13|train crashes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Obwohl} {2|die Partei PP} den {3|ersten} {4|Platz belegte}, {5|benötigt} {6|sie} {7|die Unterstützung von Vox}, {8|um} {9|eine Regierung} {10|zu bilden}.",
+          "native": "{1|Although} {2|the PP} {4|finished} {3|first}, {6|it} {5|needs} {7|Vox’s support} {8|to} {10|form} {9|a government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Parteien} {2|stehen vor} {3|Gesprächen} {4|darüber}, {4|ob eine formelle Koalition gebildet} werden soll.",
+          "native": "{1|The parties} {2|face} {3|talks} {4|over whether to form a formal coalition}.",
+          "notes": []
+        },
+        {
+          "target": "Der {1|Vorsitzende} der konservativen Partei {1|PP}, {1|Alberto Núñez Feijóo}, {2|befürwortet} {3|eine Koalitionsvereinbarung} {4|ohne Ministerposten} für die Partei {4|Vox}, {5|während} der {6|Vorsitzende von Vox}, {6|Santiago Abascal}, {7|erklärt}, dass {8|seine Partei} mit der Besetzung {9|von Ministerämtern} {10|rechnet}.",
+          "native": "{1|PP leader Alberto Núñez Feijóo} {2|has favoured} {3|a confidence-and-supply arrangement} {4|without Vox cabinet posts}, {5|while} {6|Vox leader Santiago Abascal} {7|says} {8|his party} {10|expects} {9|ministerial positions}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-11-30-de-b2-spain-s-pp-and-vox-win-majority-ending-s-nchez-s-eight-year-",
+  "date": "2026-11-30",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Spain’s PP and Vox win majority, ending Sánchez’s eight-year rule",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "france24.com",
+      "ft.com",
+      "theguardian.com",
+      "elpais.com",
+      "thehindu.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "3fc145ac-6218-4690-acf8-6e8cc8eb9945"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}
