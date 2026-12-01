@@ -1,0 +1,82 @@
+{
+  "topic": "border security",
+  "title": {
+    "target": "{1|L'Estonia} {2|chiude} {3|i porti} di confine con la {3|Russia} {4|per sei mesi} {5|a seguito} di accuse di {5|un tentativo di sabotaggio}.",
+    "native": "{1|Estonia} {2|closes} {3|Russia crossings} {4|for six months} {5|after alleged sabotage plot}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'Estonia} {2|ha chiuso} i {3|suoi valichi di confine terrestri e pedonali} {4|con la Russia} {5|il 30 novembre}, {6|lasciando} attivo {7|solo un} {8|collegamento} {9|ferroviario} {10|per} il {11|trasporto} merci {12|tra i due paesi}.",
+          "native": "{1|Estonia} {2|closed} {3|its road and pedestrian border crossings} {4|with Russia} {5|on Nov}. {5|30}, {6|leaving} {7|only a} {11|freight} {9|rail} {8|link} {10|operating} {12|between the countries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Queste restrizioni} {2|dureranno} {3|almeno sei mesi}, {4|quando} {5|il governo} {6|le} {7|riconsidererà}.",
+          "native": "{1|The restrictions} {2|will last} {3|at least six months}, {4|when} {5|the government} {7|will review} {6|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La premier Kristen Michal} ha {2|dichiarato che} {3|l'Estonia} {4|potrebbe anche sospendere} {5|il traffico ferroviario} {6|se} le {7|minacce alla sicurezza} dovessero {8|persistere}.",
+          "native": "{1|Prime Minister Kristen Michal} {2|said} {3|Estonia} {4|may also halt} {5|rail traffic} {6|if} {7|security threats} {8|continue}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il governo ha} {2|legato} {3|questa decisione} {4|a un} {5|tentativo} {6|di} {7|incendio avvenuto} {8|il 14 novembre} {9|presso} {10|Threod Systems}, {11|un'azienda produttrice di droni} situata {12|vicino a Tallinn}.",
+          "native": "{1|The government} {2|tied} {3|the decision} {4|to an} {5|attempted} {6|arson} {7|attack} {8|on Nov}. {8|14} {9|at} {10|Threod Systems}, {11|a drone maker} {12|near Tallinn}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le autorità estoni} {2|affermano} che {3|l'agenzia di intelligence militare russa} {4|ha organizzato} {5|l'attacco}.",
+          "native": "{1|Estonian authorities} {2|say} {3|Russia’s military intelligence agency} {4|organized} {5|the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sono stati} {2|arrestati} {3|otto residenti latvi}, {4|sospettati di essere coinvolti}.",
+          "native": "{1|They} {2|detained} {3|eight Latvian residents} {4|on suspicion of involvement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mosca} {2|nega} la {3|responsabilità} {4|per} quanto riguarda le {4|presunte azioni di sabotaggio} {5|e} {6|condanna} {7|la chiusura}.",
+          "native": "{1|Moscow} {2|denies} {3|responsibility} {4|for alleged sabotage} {5|and} {6|condemned} {7|the closure}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'Estonia} {2|afferma che} {3|tali restrizioni} {4|renderanno} {5|più difficile per} {6|i} {7|servizi di intelligence russi} {8|reclutare} {9|persone} {10|nei} {11|punti di confine} {12|e} per {13|eludere le sanzioni}.",
+          "native": "{1|Estonia} {2|says} {3|the restrictions} {4|will make} {6|it} {5|harder for} {7|Russian intelligence services} to {8|recruit} {9|people} {10|at} {11|border crossings} {12|and} {13|support sanctions evasion}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-it-b2-estonia-closes-russia-crossings-for-six-months-after-alleged",
+  "date": "2026-12-01",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Estonia closes Russia crossings for six months after alleged sabotage plot",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "rt-english.com",
+      "bbc.co.uk",
+      "aljazeera.com",
+      "dw.com",
+      "thehindu.com",
+      "meduza.io"
+    ],
+    "kagi_story_id": "430c51e0-cebd-419d-a3ed-cb4be28e5fbe"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

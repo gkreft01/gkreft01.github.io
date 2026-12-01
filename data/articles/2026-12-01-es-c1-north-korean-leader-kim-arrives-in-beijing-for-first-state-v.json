@@ -1,0 +1,67 @@
+{
+  "topic": "diplomacy",
+  "title": {
+    "target": "{1|El líder norcoreano Kim} {2|llega} {3|a Beijing} {4|para su primera visita oficial}.",
+    "native": "{1|North Korean leader Kim} {2|arrives} {3|in Beijing} {4|for first state visit}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El líder norcoreano Kim Jong Un} {2|llegó} {3|a Beijing} {4|el martes} {5|para una visita oficial} {6|al presidente chino Xi Jinping}, {7|la primera visita de este tipo} {8|realizada por un líder norcoreano} {9|desde 1982}.",
+          "native": "{1|North Korean leader Kim Jong Un} {2|arrived} {3|in Beijing} {4|on Tuesday} {5|for a state visit} {6|with Chinese President Xi Jinping}, {7|the first such visit} {8|by a North Korean leader} {9|since 1982}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kim} {2|busca} {3|fortalecer} {2|las} {4|relaciones} {5|con China}, {6|su principal socio comercial}, {7|después de} {8|años} {9|de una cooperación militar más estrecha con Rusia}.",
+          "native": "{1|Kim} {2|is seeking} {3|to strengthen} {4|ties} {5|with China}, {6|his country’s main trading partner}, {7|after} {8|years} {9|of closer military cooperation with Russia}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Se espera} {2|que} {3|Xi} {4|organice una} {5|ceremonia} de {6|bienvenida} {7|y} una {6|cena}, {8|y} {9|se espera} {10|que} {11|los líderes} {12|discutan} las {13|relaciones bilaterales} {14|y} {15|otros temas} {16|de interés mutuo}. {17|Ninguno de los gobiernos} {18|ha publicado} {19|una agenda detallada}.",
+          "native": "{3|Xi} {1|is expected} {2|to} {4|host a} {6|welcome} {5|ceremony} {7|and} {6|banquet}, {8|and} {11|the leaders} {9|are expected} {10|to} {12|discuss} {13|bilateral relations} {14|and} {15|other issues} {16|of mutual concern}; {17|neither government} {18|has published} {19|a detailed agenda}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los analistas} {2|señalan} que {3|Kim} {4|podría buscar} {5|una cooperación económica} {6|y} {7|pedir a} {8|Xi} {9|que transmita} la {10|posición} {11|de} {12|Pyongyang} {13|al} {14|presidente} {15|estadounidense} {16|Donald} {17|Trump}.",
+          "native": "{1|Analysts} {2|say} {3|Kim} {4|may seek} {5|economic cooperation} {6|and} {7|ask} {8|Xi} {9|to convey} {12|Pyongyang’s} {10|position} {13|to} {11|U}.{15|S}. {14|President} {16|Donald} {17|Trump}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se espera} {2|que} {3|Xi} Jinping {4|se} reúna {5|con} {6|Trump} {7|en la cumbre del G20} que tendrá lugar {8|en Miami} {9|a finales} de {10|este} {11|mes}.",
+          "native": "{3|Xi} {4|is} {1|due} {2|to} {5|meet} {6|Trump} {7|at the G20 summit} {8|in Miami} {9|later} {10|this} {11|month}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-es-c1-north-korean-leader-kim-arrives-in-beijing-for-first-state-v",
+  "date": "2026-12-01",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "North Korean leader Kim arrives in Beijing for first state visit",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "abs-cbn.com",
+      "france24.com",
+      "npr.org",
+      "tass.com",
+      "thehindu.com",
+      "rt-english.com"
+    ],
+    "kagi_story_id": "9f1cd6b0-6f73-4fec-a289-b2858529bf6e"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "war crimes",
+  "title": {
+    "target": "Le {1|Liban} a {2|arrêté un} {3|ancien général d'Assad}, {4|recherché} {5|par la France} {6|en} raison de son implication dans les {6|attaques au sarin}.",
+    "native": "{1|Lebanon} {2|arrests} {3|former Assad general} {4|sought} {5|by France} {6|over sarin attacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les autorités libanaises} ont {2|arrêté} {3|la} {4|semaine dernière} {5|le général syrien en poste}, {5|Bassam} {6|al-Hassan}, {7|sur} la base d'un {8|mandat d'arrêt français} {9|concernant} {10|les} {11|attaques} avec du {12|sarin} {13|près de Damas} en {14|août} {15|2013}, {16|et} {17|il} {18|est actuellement interrogé} {19|alors} que {20|la France} {21|demande} {22|sa remise en état}.",
+          "native": "{1|Lebanese authorities} {2|arrested} {5|former Syrian Major General Bassam} {6|al-Hassan} {3|last} {4|week} {7|on} a {8|French warrant} {9|related} to {10|the} {14|August} {15|2013} {12|sarin} {11|attacks} {13|near Damascus} {16|and} {18|are questioning} {17|him} {19|as} {20|France} {21|seeks} {22|his transfer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Al-Hassan} {2|était} {3|un conseiller senior du} {4|président} {5|syrien} {6|Bashar} {7|al-Assad}, récemment {5|renversé}, {8|et} {9|un contact} {10|avec le centre de recherche militaire} {11|impliqué} {12|dans le programme d'armes chimiques de Syrie}.",
+          "native": "{1|Al-Hassan} {2|was} {3|a senior adviser to} {5|ousted Syrian} {4|President} {6|Bashar} {7|al-Assad} {8|and} {9|a liaison} {10|to the military research centre} {11|involved} {12|in Syria’s chemical-weapons programme}.",
+          "notes": []
+        },
+        {
+          "target": "Les {1|juges français} {2|l'accusent} {3|de complicité} {4|dans des crimes de guerre et des crimes contre l'humanité} ; {5|il} {6|n'a pas été jugé} {7|pour ces accusations}.",
+          "native": "{1|French judges} {2|accuse him} {3|of complicity} {4|in war crimes and crimes against humanity}; {5|he} {6|has not been tried} {7|on those allegations}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le ministre libanais de la Justice}, {1|Adel Nassar}, a {2|déclaré que} {3|le pays} {4|avait l'intention} {5|d'appliquer} {6|sa loi sur l'extradition} {7|à la demande de la France}, {8|tandis qu'un} {9|haut} {10|fonctionnaire} {11|libanais} a {12|déclaré} à {13|Reuters que l'extradition} {14|serait} {15|l'étape suivante}.",
+          "native": "{1|Lebanon’s Justice Minister Adel Nassar} {2|said} {3|the country} {4|intends} {5|to apply} {6|its extradition law} {7|to France’s request}, {8|while a} {9|senior} {11|Lebanese} {10|official} {12|told} {13|Reuters extradition} {14|would be} {15|the next step}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette arrestation} {2|fait suite} aux {3|mandats} d'arrêt {4|émis} par la justice {5|française} {6|en 2023} {7|contre} {8|al-Hassan}, {9|Assad}, {10|le frère d'Assad}, {11|Maher}, {12|et le} {13|général Ghassan Abbas}.",
+          "native": "{1|The arrest} {2|follows} {5|French} {3|warrants} {4|issued} {6|in 2023} {7|against} {8|al-Hassan}, {9|Assad}, {10|Assad’s brother} {11|Maher} {12|and} {13|General Ghassan Abbas}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-fr-c1-lebanon-arrests-former-assad-general-sought-by-france-over-s",
+  "date": "2026-12-01",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Lebanon arrests former Assad general sought by France over sarin attacks",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "bbc.co.uk",
+      "newarab.com",
+      "nytimes.com",
+      "npr.org",
+      "tass.com",
+      "aljazeera.com"
+    ],
+    "kagi_story_id": "30d216f0-519a-4647-a4f8-0777e8599d58"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

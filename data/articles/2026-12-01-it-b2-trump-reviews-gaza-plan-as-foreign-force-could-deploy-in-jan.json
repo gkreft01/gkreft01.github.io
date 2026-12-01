@@ -1,0 +1,77 @@
+{
+  "topic": "gaza ceasefire",
+  "title": {
+    "target": "{1|Trump} {2|esamina} il {3|piano per Gaza}, {4|con} la possibilità che {5|una forza} straniera {6|possa intervenire} {7|a gennaio}.",
+    "native": "{1|Trump} {2|reviews} {3|Gaza plan} {4|as} {5|foreign force} {6|could deploy} {7|in January}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il} {2|presidente Donald Trump} ha {3|incontrato} {4|lunedì} {5|funzionari del} {6|Comitato} {7|per la Pace}, {8|sostenuto} dagli {9|Stati} {10|Uniti}, {11|che} {12|supervisiona} {13|il cessate il fuoco a Gaza} {14|e} il {15|piano post-bellico}, {16|dopo} che {17|Israele} aveva {18|approvato} {19|l'impiego} {20|di una forza internazionale}, {21|prevista} {22|per disarmare} {23|Hamas}.",
+          "native": "{2|President Donald Trump} {3|met} {4|Monday} {3|with} {5|officials from} {1|the} {9|U}.{10|S}.-{8|backed} {6|Board} {7|of Peace}, {11|which} {12|oversees} {13|the Gaza ceasefire} {14|and} {15|postwar plan}, {16|after} {17|Israel} {18|approved} {19|a} {18|pilot} {19|deployment} {20|of an international force} {21|expected} {22|to disarm} {23|Hamas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli} {2|funzionari statunitensi} hanno {3|affermato} {4|che} {5|la riunione} ha {6|esaminato} l'attuazione del {7|piano} {8|e} le {9|eventuali difficoltà ancora presenti}; {10|la Casa Bianca} ha {3|ribadito} {11|l'impegno di Trump nei} {12|confronti del piano}.",
+          "native": "{1|U}.{2|S}. {2|officials} {4|said} {5|the meeting} {6|reviewed} {7|implementation} {8|and} {9|remaining obstacles}; {10|the White House} {3|reiterated} {11|Trump’s commitment} {12|to the plan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo} {2|le informazioni} {3|disponibili}, {4|le forze} {5|potrebbero} {6|entrare a} {7|Gaza} {8|entro} {9|gennaio 2027}, {10|sebbene} le {3|discussioni} {11|non siano ancora} {12|concluse}.",
+          "native": "{1|People} {2|briefed} on {6|deployment} {3|preparations} {5|said} {4|the force} {5|could} {6|enter} {7|Gaza} {8|as} soon as {9|January 2027}, {10|though} {3|discussions} {11|are not} {12|final}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il} {2|ministro degli Esteri israeliano} {3|Gideon} {4|Saar} ha {5|dichiarato che} {6|il primo contingente} {7|sarebbe composto} da {8|truppe provenienti dal Marocco e dall'Uganda}.",
+          "native": "{1|Israeli} {2|Foreign Minister} {3|Gideon} {4|Saar} {5|said} {6|the first contingent} {7|would include} {8|Moroccan and Ugandan troops}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il Consiglio} {2|per la Pace} {3|afferma} {4|di} {5|avere} {6|accordi formali di collaborazione} {7|con il Marocco}, {7|il Kosovo e l'Albania}, {8|mentre} le {9|trattative} {10|con l'Uganda e altri paesi} {11|sono ancora in corso}.",
+          "native": "{1|The Board} {2|of Peace} {3|says} {4|it} {5|has} {6|formal participation agreements} {7|with Morocco}, {7|Kosovo and Albania}, {8|while} {9|negotiations} {10|with Uganda and other countries} {11|continue}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il consiglio} ha {2|comunicato} {3|che} {4|un'area logistica} {5|è} stata {6|completata} {7|e} {8|sono stati individuati} i {9|siti} {10|per la raccolta e la distruzione di armi}.",
+          "native": "{1|The board} {2|reported} {3|that} {4|a logistics area} {5|is} {6|complete} {7|and} {9|sites} {10|for collecting and destroying weapons} {8|have been identified}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È previsto} l'istituzione di {2|una base iniziale} {3|a Rafah}.",
+          "native": "{2|An initial base} {1|is planned} {3|for Rafah}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-it-b2-trump-reviews-gaza-plan-as-foreign-force-could-deploy-in-jan",
+  "date": "2026-12-01",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Trump reviews Gaza plan as foreign force could deploy in January",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "newarab.com",
+      "al-monitor.com",
+      "france24.com",
+      "theglobeandmail.com",
+      "scmp.com",
+      "straitstimes.com"
+    ],
+    "kagi_story_id": "ebc4479a-de69-447d-bf1d-41e5d56ee893"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

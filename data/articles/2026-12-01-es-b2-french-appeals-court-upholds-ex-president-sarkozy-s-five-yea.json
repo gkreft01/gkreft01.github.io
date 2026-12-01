@@ -1,0 +1,82 @@
+{
+  "topic": "political accountability",
+  "title": {
+    "target": "El {1|tribunal de apelaciones francés} {2|ratifica la sentencia} de {3|cinco años de} {4|prisión} impuesta {5|al ex presidente} {6|Sarkozy} {7|por} el caso de {7|financiación de su campaña en Libia}.",
+    "native": "{1|French appeals court} {2|upholds} {5|ex-president} {6|Sarkozy’s} {3|five-year} {4|sentence} {7|over Libyan campaign funding}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|Corte} {3|de Apelación} de {4|París}, {5|el 30 de noviembre}, {6|confirmó} la {7|sentencia} de {8|cinco años de} {9|prisión} impuesta al {10|ex} {11|presidente} {12|francés}, {13|Nicolás} {14|Sarkozy}, por {15|conspiración} {16|para obtener} {17|financiación} {15|ilegal} procedente {18|de Libia} {19|para su campaña electoral de 2007}.",
+          "native": "{1|The} {4|Paris} {2|Court} {3|of Appeal} {5|on Nov}. {5|30} {6|upheld} {10|former} {12|French} {11|President} {13|Nicolas} {14|Sarkozy’s} {8|five-year} {9|prison} {7|sentence} for {15|criminal conspiracy over efforts} {16|to obtain} {18|Libyan} {17|funding} {19|for his 2007 election campaign}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El tribunal} {2|no} {3|lo} {4|declaró culpable} de {5|financiar} {6|ilegalmente} {7|la campaña} {8|o} de {9|recibir} {10|fondos libianos desviados}.",
+          "native": "{1|The court} {2|did not} {4|convict} {3|him} of {6|illegally} {5|financing} {7|the campaign} {8|or} {9|receiving} {10|embezzled Libyan funds}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Afirmó} que la {2|inmunidad presidencial} {3|impidió} que se llegara {4|a una condena} {5|por corrupción pasiva}.",
+          "native": "{1|It said} {2|presidential immunity} {3|prevented} {4|a conviction} {5|for passive corruption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sarkozy}, {2|quien} {3|ha negado} {4|cualquier irregularidad}, {5|también fue multado} con {6|100}.{7|000 euros} {8|y} {9|se le prohibió} {10|votar} {11|y} {12|ocupar} {13|cargos públicos} {14|durante cinco años}.",
+          "native": "{1|Sarkozy}, {2|who} {3|has denied} {4|wrongdoing}, {5|was also fined} €{6|100},{7|000} {8|and} {9|barred from} {10|voting} {11|and} {12|holding} {13|public office} {14|for five years}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los jueces} {2|no ordenaron} {3|su regreso inmediato} {4|a la prisión}.",
+          "native": "{1|The judges} {2|did not order} {3|his immediate return} {4|to prison}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su abogado}, {2|Christophe Ingrain}, {3|declaró que} {4|Sarkozy} {5|apelaría} {6|ante} {7|el Tribunal} {8|de Casación}, {9|el máximo órgano judicial francés} {10|para casos penales}.",
+          "native": "{1|His lawyer}, {2|Christophe Ingrain}, {3|said} {4|Sarkozy} {5|would appeal} {6|to} {7|the Court} {8|of Cassation}, {9|France’s highest court} {10|for criminal cases}.",
+          "notes": []
+        },
+        {
+          "target": "Una {1|apelación de este} tipo {2|suspende} {3|la pena de prisión}, {4|y} {5|el tribunal} {6|analiza} los {7|aspectos legales} {8|en lugar} {9|de} {10|revisar nuevamente las} {11|pruebas}.",
+          "native": "{1|Such an appeal} {2|suspends} {3|the prison term}, {4|and} {5|the court} {6|reviews} {7|legal issues} {8|rather} {9|than} {10|re-examining} {11|evidence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sarkozy} {2|pasó} {3|20 días} {4|en prisión} {5|tras su} {4|condena} en {6|2025}, {7|antes de ser liberado mientras} se tramitaba la {7|apelación}.",
+          "native": "{1|Sarkozy} {2|spent} {3|20 days} {4|in prison} {5|after his} {6|2025} {4|conviction} {7|before being released pending appeal}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-es-b2-french-appeals-court-upholds-ex-president-sarkozy-s-five-yea",
+  "date": "2026-12-01",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "French appeals court upholds ex-president Sarkozy’s five-year sentence over Libyan campaign funding",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "dw.com",
+      "france24.com",
+      "straitstimes.com",
+      "newarab.com",
+      "aljazeera.com",
+      "youtube.com"
+    ],
+    "kagi_story_id": "afae959a-0656-4b55-b4b3-849947a9b3e7"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

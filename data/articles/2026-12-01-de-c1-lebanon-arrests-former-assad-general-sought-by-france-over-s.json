@@ -1,0 +1,67 @@
+{
+  "topic": "war crimes",
+  "title": {
+    "target": "{1|Libanon} {2|verhaftet} {3|ehemaligen Assad-General}, der {4|von Frankreich} {5|wegen Sarin-Angriffen} {6|gesucht} wird",
+    "native": "{1|Lebanon} {2|arrests} {3|former Assad general} {6|sought} {4|by France} {5|over sarin attacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Die {1|libanesischen Behörden} {2|haben} {3|letzte} {4|Woche} den {5|ehemaligen syrischen Brigadegeneral Bassam} {6|al-Hassan} {7|auf} der {8|Grundlage} {9|eines französischen Haftbefehls} {10|festgenommen}, der sich {11|auf die Sarin-Angriffe im August 2013} {12|in der Nähe von Damaskus} bezieht. {13|Sie} {14|befragen} {15|ihn}, {16|während} {17|Frankreich} {18|versucht}, {19|ihn} in Handschellen {20|zu nehmen}.",
+          "native": "{1|Lebanese authorities} {10|arrested} {5|former Syrian Major General Bassam} {6|al-Hassan} {3|last} {4|week} {7|on} {9|a French warrant} {8|related} {11|to the August 2013 sarin attacks} {12|near Damascus} {13|and} {2|are} {14|questioning} {15|him} {16|as} {17|France} {18|seeks} {19|his} {20|transfer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Al-Hassan} {2|war} {3|ein leitender} {4|Berater} {5|des gestürzten} {6|syrischen Präsidenten Bashar} {7|al-Assad} {8|und} fungierte {9|als} {4|Verbindungsperson zum} {10|militärischen} {11|Forschungszentrum}, {12|das an} {13|dem} {14|syrischen Programm zur Entwicklung von chemischen Waffen} beteiligt war.",
+          "native": "{1|Al-Hassan} {2|was} {3|a senior} {4|adviser} {5|to ousted} {6|Syrian President Bashar} {7|al-Assad} {8|and} {9|a} {4|liaison to} {13|the} {10|military} {11|research centre} {12|involved in} {14|Syria’s chemical-weapons programme}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Französische Richter} {2|werfen} {3|ihm} {4|die Beteiligung} {5|an Kriegsverbrechen} {6|und} {4|Verbrechen} {7|gegen die Menschlichkeit} {2|vor}; {8|er} {9|wurde} jedoch {10|nicht} {11|wegen dieser Vorwürfe} {12|angeklagt}.",
+          "native": "{1|French judges} {2|accuse} {3|him} {4|of complicity} {5|in war crimes} {6|and} {4|crimes} {7|against humanity}; {8|he} {9|has} {10|not} {9|been} {12|tried} {11|on those allegations}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Justizminister von Libanon}, {1|Adel Nassar}, {2|erklärte}, {2|dass} {3|sein Land} {4|beabsichtigt}, {5|das Auslieferungsgesetz} {6|auf die Anfrage Frankreichs} {7|anzuwenden}. {8|Ein} {9|hochrangiger libanesischer Beamter} {10|teilte} gegenüber {11|Reuters} {10|mit}, dass {12|die} {13|Auslieferung} {14|der nächsten Schritt} {15|wäre}.",
+          "native": "{1|Lebanon’s Justice Minister Adel Nassar} {2|said} {3|the country} {4|intends to} {7|apply} {5|its extradition law} {6|to France’s request}, {8|while} {9|a senior Lebanese official} {10|told} {11|Reuters} {13|extradition} {15|would} {12|be} {14|the next step}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Verhaftung} {2|erfolgt} im Rahmen von {3|französischen Haftbefehlen}, {4|die} {5|im Jahr 2023} {6|gegen} {7|al-Hassan}, {8|Assad}, {9|Assads} {10|Bruder} {11|Maher} {12|und} {13|General Ghassan Abbas} erlassen wurden.",
+          "native": "{1|The arrest} {2|follows} {3|French warrants} {4|issued} {5|in 2023} {6|against} {7|al-Hassan}, {8|Assad}, {9|Assad’s} {10|brother} {11|Maher} {12|and} {13|General Ghassan Abbas}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-de-c1-lebanon-arrests-former-assad-general-sought-by-france-over-s",
+  "date": "2026-12-01",
+  "level": "C1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Lebanon arrests former Assad general sought by France over sarin attacks",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "bbc.co.uk",
+      "newarab.com",
+      "nytimes.com",
+      "npr.org",
+      "tass.com",
+      "aljazeera.com"
+    ],
+    "kagi_story_id": "30d216f0-519a-4647-a4f8-0777e8599d58"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

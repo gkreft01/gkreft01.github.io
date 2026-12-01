@@ -1,0 +1,67 @@
+{
+  "topic": "elections",
+  "title": {
+    "target": "{1|Sánchez}, {1|premier espagnol}, {2|démissionne} de son {3|poste} au sein du {3|Parti socialiste}, {4|tandis} que le {5|PP} {6|et} {7|Vox} {8|négocient} une {9|formation gouvernementale}.",
+    "native": "{1|Spain’s Sánchez} {2|quits} {3|Socialist leadership} {4|as} {5|PP} {6|and} {7|Vox} {8|negotiate} {9|government}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le} {2|Premier ministre espagnol Pedro Sánchez} a {3|démissionné} de {4|son} poste de {5|chef du} {6|Parti} {7|socialiste} {8|ouvrier} {9|espagnol} ({10|PSOE}) {11|lundi}, {12|et} a {13|déclaré qu'il} {14|ne} {15|se} {16|présenterait} {14|pas} {17|aux} {18|élections} {19|anticipées}, {20|après} {21|que} {22|le} {23|Parti} {24|populaire} ({25|PP}) {26|conservateur} {27|et} le {26|parti} {28|de droite} {29|Vox} aient {30|obtenu suffisamment de} {31|sièges} {32|pour former} {33|une majorité}.",
+          "native": "{2|Spanish Prime Minister Pedro Sánchez} {3|resigned} {4|as} {5|leader of} {1|the} {9|Spanish} {7|Socialist} {8|Workers}’ {6|Party} ({10|PSOE}) {11|on Monday} {12|and} {13|said he} {16|would} {14|not} {16|take} {15|a} {16|seat} {17|in} {19|Parliament} {20|after} {21|a} {19|snap} {18|election} {30|gave} {22|the} {26|conservative} {24|People’s} {23|Party} ({25|PP}) {27|and} {28|far-right} {29|Vox} {30|enough} {31|seats} {32|to form} {33|a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sánchez} {2|restera} {3|premier intérimaire}, {4|avec des pouvoirs limités}, {5|jusqu'à ce} que {6|les législateurs} {7|instaurent} {8|un nouveau gouvernement}.",
+          "native": "{1|Sánchez} {2|will remain} {3|caretaker prime minister} {4|with restricted powers} {5|until} {6|lawmakers} {7|install} {8|a new government}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le PP} {2|a remporté} {3|132} {4|sièges} {5|et} {6|Vox} {7|52 au} sein {8|du Congrès de 350 sièges}, {9|ce} qui représente un {10|total} de {11|184} {4|sièges}, {12|soit plus que} {13|les 176} {14|nécessaires} {15|pour obtenir la majorité}.",
+          "native": "{1|The PP} {2|won} {3|132} {4|seats} {5|and} {6|Vox} {7|52 in} {8|the 350-seat Congress}, {9|a} {10|combined} {11|184}—{12|above} {13|the 176} {14|needed} {15|for a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le chef du PP}, {1|Alberto Núñez Feijóo}, {2|doit désormais négocier} {3|avec le chef de Vox}, {3|Santiago Abascal}, {4|pour} déterminer {5|si} {6|Vox} {7|rejoindra} {8|une coalition} {9|et} {10|quelles} seraient les {11|positions} {12|qu'il} {13|occuperait} ; {14|les deux partis} {15|n'ont pas annoncé} {16|d'accord}.",
+          "native": "{1|PP leader Alberto Núñez Feijóo} {2|must now negotiate} {3|with Vox leader Santiago Abascal} {4|over} {5|whether} {6|Vox} {7|joins} {8|a coalition} {9|and} {10|which} {11|posts} {12|it} {13|would hold}; {14|the parties} {15|have not announced} {16|an agreement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La nouvelle législature} {2|devrait} {3|se réunir} {4|le 23 décembre}, {5|et} {6|un gouvernement} {7|devrait} {8|être formé} {9|en janvier}.",
+          "native": "{1|The new Congress} {2|is due} {3|to convene} {4|on Dec}. {4|23}, {5|and} {6|a government} {7|is expected} to {8|be formed} {9|in January}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-fr-c1-spain-s-s-nchez-quits-socialist-leadership-as-pp-and-vox-neg",
+  "date": "2026-12-01",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Spain’s Sánchez quits Socialist leadership as PP and Vox negotiate government",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "nytimes.com",
+      "pbs.org",
+      "csmonitor.com",
+      "allsides.com",
+      "theglobeandmail.com",
+      "euronews.com"
+    ],
+    "kagi_story_id": "dc3b6da6-078b-49cd-88d8-aefe61dc0bc4"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

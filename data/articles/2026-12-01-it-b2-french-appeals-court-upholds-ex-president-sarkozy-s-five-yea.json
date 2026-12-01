@@ -1,0 +1,82 @@
+{
+  "topic": "political accountability",
+  "title": {
+    "target": "La {1|Corte} {2|d'appello} {3|francese} {2|conferma la condanna} di {4|Sarkozy a} {5|cinque anni di} reclusione {6|per} il {4|caso} del {7|finanziamento della campagna elettorale in Libia}.",
+    "native": "{3|French} {2|appeals} {1|court} {2|upholds ex-president} {4|Sarkozy’s} {5|five-year} {2|sentence} {6|over} {7|Libyan campaign funding}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "La {1|Corte} {2|d'Appello} di {3|Parigi}, {4|in data 30 novembre}, ha {5|confermato} la {6|condanna} di {7|cinque anni di} {8|reclusione} {9|inflitta} a {10|Nicolas} {9|Sarkozy}, {11|ex} {12|presidente} {13|francese}, {14|per} il reato di {15|associazione} a delinquere, in {16|relazione} ai {17|tentativi} {18|di ottenere} {19|finanziamenti libici} {20|per la sua campagna elettorale del 2007}.",
+          "native": "The {3|Paris} {1|Court} {2|of Appeal} {4|on Nov}. {4|30} {5|upheld} {11|former} {13|French} {12|President} {10|Nicolas} {9|Sarkozy’s} {7|five-year} {8|prison} {6|sentence} {14|for} {6|criminal} {15|conspiracy} {16|over} {17|efforts} {18|to obtain} {19|Libyan funding} {20|for his 2007 election campaign}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il tribunale} {2|non} {3|lo} {4|ha} {5|riconosciuto colpevole} {6|per aver} {7|finanziato} {6|illegalmente} {8|la campagna elettorale} {9|o} per {10|aver ricevuto} {11|fondi libici sottratti}.",
+          "native": "{1|The court} {4|did} {2|not} {5|convict} {3|him} {6|of illegally} {7|financing} {8|the campaign} {9|or} {10|receiving} {11|embezzled Libyan funds}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Affermò che} {2|l'immunità presidenziale} {3|impediva} {4|una condanna} {5|per corruzione passiva}.",
+          "native": "{1|It said} {2|presidential immunity} {3|prevented} {4|a conviction} {5|for passive corruption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sarkozy}, {2|che} {3|ha negato} {4|ogni responsabilità}, {5|è stato inoltre multato} di {6|100}.{7|000 euro} {8|e} {9|privato del} diritto di {10|voto} {11|e} di {12|ricoprire} cariche {13|pubbliche} {14|per cinque anni}.",
+          "native": "{1|Sarkozy}, {2|who} {3|has denied} {4|wrongdoing}, {5|was also fined} €{6|100},{7|000} {8|and} {9|barred from} {10|voting} {11|and} {12|holding} {13|public office} {14|for five years}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I giudici} {2|non hanno ordinato} il {3|suo immediato ritorno} {4|in prigione}.",
+          "native": "{1|The judges} {2|did not order} {3|his immediate return} {4|to prison}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|suo avvocato}, {3|Christophe Ingrain}, ha {4|dichiarato che} {5|Sarkozy} {6|si rivolgerà alla} {7|Corte} {8|di Cassazione}, il più {9|alto organo giudiziario francese} {10|per i casi penali}.",
+          "native": "{2|His lawyer}, {3|Christophe Ingrain}, {4|said} {5|Sarkozy} {6|would appeal to} {1|the} {7|Court} {8|of Cassation}, {9|France’s highest court} {10|for criminal cases}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una tale richiesta} {2|sospende} {3|la pena detentiva}, {4|e} {5|il tribunale} {6|si concentra sulla valutazione} degli {7|aspetti legali} {8|piuttosto} {9|che} sulla {6|riesame delle} {10|prove}.",
+          "native": "{1|Such an appeal} {2|suspends} {3|the prison term}, {4|and} {5|the court} {6|reviews} {7|legal issues} {8|rather} {9|than} {6|re-examining} {10|evidence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sarkozy} {2|trascorse} {3|20 giorni} {4|in prigione} {5|dopo la sua condanna nel 2025}, {6|per poi essere rilasciato in attesa dell'appello}.",
+          "native": "{1|Sarkozy} {2|spent} {3|20 days} {4|in prison} {5|after his 2025 conviction} {6|before being released pending appeal}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-it-b2-french-appeals-court-upholds-ex-president-sarkozy-s-five-yea",
+  "date": "2026-12-01",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "French appeals court upholds ex-president Sarkozy’s five-year sentence over Libyan campaign funding",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "dw.com",
+      "france24.com",
+      "straitstimes.com",
+      "newarab.com",
+      "aljazeera.com",
+      "youtube.com"
+    ],
+    "kagi_story_id": "afae959a-0656-4b55-b4b3-849947a9b3e7"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

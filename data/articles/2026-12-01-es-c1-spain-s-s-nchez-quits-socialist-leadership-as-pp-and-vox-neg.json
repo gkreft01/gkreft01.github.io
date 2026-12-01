@@ -1,0 +1,67 @@
+{
+  "topic": "elections",
+  "title": {
+    "target": "El presidente {1|del gobierno español}, {1|Sánchez}, {2|renuncia a} la {3|dirección del Partido Socialista} {4|mientras} {5|PP} {6|y} {7|Vox} {8|negocian la} formación del {9|gobierno}.",
+    "native": "{1|Spain’s Sánchez} {2|quits} {3|Socialist leadership} {4|as} {5|PP} {6|and} {7|Vox} {8|negotiate} {9|government}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "El {1|primer ministro español}, {1|Pedro Sánchez}, {2|dimitió} {3|el lunes} {4|como} {5|líder} del {6|Partido Socialista Obrero Español} ({6|PSOE}) {7|y} {8|anunció} {9|que} {10|no ocuparía} {11|un escaño} {12|en el Parlamento}, {13|tras} {14|unas elecciones anticipadas} que {15|otorgaron al} {16|Partido} Popular ({17|PP}) {18|y} al {19|partido} de {20|extrema derecha Vox suficientes escaños} {21|para formar} {22|una mayoría}.",
+          "native": "{1|Spanish Prime Minister Pedro Sánchez} {2|resigned} {4|as} {5|leader} {6|of the Spanish Socialist Workers}’ {6|Party} ({6|PSOE}) {3|on Monday} {7|and} {8|said} {9|he} {10|would not take} {11|a seat} {12|in Parliament} {13|after} {14|a snap election} {15|gave the} {19|conservative} People’s {16|Party} ({17|PP}) {18|and} {20|far-right Vox enough seats} {21|to form} {22|a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sánchez} {2|seguirá} {3|ejerciendo como} {4|primer} {5|ministro} interino, {6|con poderes limitados}, {7|hasta que} {8|el parlamento} {9|instale} {10|un nuevo gobierno}.",
+          "native": "{1|Sánchez} {2|will remain} {3|caretaker} {4|prime} {5|minister} {6|with restricted powers} {7|until} {8|lawmakers} {9|install} {10|a new government}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El PP} {2|obtuvo} {3|132 escaños} {4|y} {5|Vox} {6|52} {7|en el Congreso de 350 miembros}, lo que supone {8|un total} de {9|184}, {10|superando los 176 necesarios para obtener la mayoría}.",
+          "native": "{1|The PP} {2|won} {3|132 seats} {4|and} {5|Vox} {6|52} {7|in the 350-seat Congress}, {8|a combined} {9|184}—{10|above the 176 needed for a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El líder del PP}, {1|Alberto Núñez Feijóo}, {2|debe ahora negociar} {3|con el líder de Vox}, {3|Santiago Abascal}, {4|sobre} {5|si} {6|Vox} {7|se unirá} {8|a una coalición} {9|y} {10|qué} {11|escaños} {12|ocuparía}; {13|los partidos} {14|aún} {15|no han anunciado} {16|ningún acuerdo}.",
+          "native": "{1|PP leader Alberto Núñez Feijóo} {2|must now negotiate} {3|with Vox leader Santiago Abascal} {4|over} {5|whether} {6|Vox} {7|joins} {8|a coalition} {9|and} {10|which} {11|posts} {14|it} {12|would hold}; {13|the parties} {15|have not announced} {16|an agreement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se} {2|espera} que {3|la nueva legislatura} {4|se reúna} {5|el 23 de diciembre}, {6|y} {7|se} {8|prevé} {7|la} {9|formación} de {10|un gobierno} {11|a principios de enero}.",
+          "native": "{3|The new Congress} {1|is} due to {4|convene} {5|on Dec}. {5|23}, {6|and} {10|a government} {8|is} {2|expected} to {7|be} {9|formed} {11|in January}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-es-c1-spain-s-s-nchez-quits-socialist-leadership-as-pp-and-vox-neg",
+  "date": "2026-12-01",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Spain’s Sánchez quits Socialist leadership as PP and Vox negotiate government",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "nytimes.com",
+      "pbs.org",
+      "csmonitor.com",
+      "allsides.com",
+      "theglobeandmail.com",
+      "euronews.com"
+    ],
+    "kagi_story_id": "dc3b6da6-078b-49cd-88d8-aefe61dc0bc4"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

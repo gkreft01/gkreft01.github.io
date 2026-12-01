@@ -1,0 +1,62 @@
+{
+  "topic": "local elections",
+  "title": {
+    "target": "{1|Luka Mesec} {2|sconfigge} {3|Zoran Janković} {4|e} {5|assume la} carica di {6|sindaco} {7|di Lubiana}.",
+    "native": "{1|Luka Mesec} {2|defeats} {3|Zoran Janković} {4|and} {5|takes over} {6|leadership} {7|of Ljubljana}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Luka Mesec}, {2|co-coordinatore} {3|del partito Levica}, ha {4|sconfitto} {5|il} {6|sindaco} {7|uscente} {8|Zoran Janković} {9|nel} {10|secondo} {11|turno} {12|delle} {13|elezioni} {14|comunali} {15|a Lubiana}, {16|ponendo} fine al {17|suo} {18|mandato di 20 anni} {19|alla} {20|guida} {21|della città}.",
+          "native": "{1|Luka Mesec}, {2|co-coordinator} {3|of the Levica party}, {4|defeated} {5|incumbent} {6|mayor} {8|Zoran Janković} {9|in the} {10|second} {11|round} {12|of} {7|the} {14|mayoral} {13|election} {15|in Ljubljana}, {16|ending} {17|his} {18|20-year} {20|leadership} {19|of} {21|the capital}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mesec} {2|ha ottenuto} {3|46}.{4|875} {5|voti}, {6|ovvero} {5|il} {7|51},{8|45}%, {9|mentre} {10|Janković} {11|ha ottenuto} {12|44}.{12|229 voti}, {13|ovvero} {14|il} {15|48},{14|55}%.",
+          "native": "{1|Mesec} {2|received} {3|46},{4|875} {5|votes}, {6|or} {7|51}.{8|45} {5|percent}, {9|while} {10|Janković} {11|received} {12|44},{12|229 votes}, {13|or} {15|48}.{14|55 percent}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il nuovo sindaco} {2|afferma} {3|che} {4|non intende formare una} {5|coalizione} {6|stabile} {7|nel} {8|consiglio} {9|comunale}, {10|ma} {11|cercherà} un {12|consenso più ampio} {13|su singoli progetti}.",
+          "native": "{1|The new mayor} {2|says} {3|he} {4|will not form a} {6|permanent} {5|coalition} {7|in} {5|the} {9|city} {8|council}, {10|but} {11|will seek} {12|broader consensus} {13|on individual projects}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La sua priorità} assoluta {2|è} {3|il benessere dei quartieri della città}: {4|nel suo primo anno di mandato}, {5|intende} {6|destinare} il {7|cinque} {8|percento} {9|del} {10|bilancio} {11|comunale} {12|a questi} quartieri {13|e} {14|preparare} {15|un piano di sviluppo} {16|per ciascuno} di {12|essi}.",
+          "native": "{1|His first priority} {2|is} {3|the city's neighborhoods}: {4|in his first year in office}, {5|he plans} to {6|allocate} {7|five} {8|percent} {9|of} {8|the} {11|city} {10|budget} {12|to them} {13|and} {14|prepare} {15|a development plan} {16|for each}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-01-it-c1-luka-mesec-defeats-zoran-jankovi-and-takes-over-leadership-o",
+  "date": "2026-12-01",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Luka Mesec defeats Zoran Janković and takes over leadership of Ljubljana",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "nova24tv.si",
+      "tocnoto.si",
+      "n1info.si",
+      "delo.si",
+      "svet24.si",
+      "rtvslo.si"
+    ],
+    "kagi_story_id": "a8617951-b771-41af-8afe-4e6b73913bdd"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}
