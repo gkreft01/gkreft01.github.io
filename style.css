@@ -141,7 +141,8 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter) 120px; outlin
 .mode-colour .ph { text-decoration-color: color-mix(in srgb, var(--pc) 62%, transparent); text-decoration-thickness: 1.5px; }
 .mode-colour .nt .ph { text-decoration-color: color-mix(in srgb, var(--pc) 50%, transparent); }
 .mode-colour .art-title .ph:not(.on), .mode-colour .art-title-n .ph:not(.on) { text-decoration-color: transparent; }
-.ph.on, .ph.revealed { background: var(--wash); text-decoration-color: var(--pc); text-decoration-thickness: 3px; }
+/* wash trimmed to a band: a full inline box is taller than tight title lines and covers the line above */
+.ph.on, .ph.revealed { background: linear-gradient(transparent 16%, var(--wash) 16%, var(--wash) 94%, transparent 94%); text-decoration-color: var(--pc); text-decoration-thickness: 3px; }
 .ph.saved { text-decoration-style: double; text-decoration-color: var(--pc); text-decoration-thickness: 3px; }
 .mode-hidden .nt { color: transparent; text-shadow: 0 0 8px color-mix(in srgb, var(--ink-2) 55%, transparent); user-select: none; }
 .mode-hidden .nt .ph.revealed, .mode-hidden .nt .ph.on,
