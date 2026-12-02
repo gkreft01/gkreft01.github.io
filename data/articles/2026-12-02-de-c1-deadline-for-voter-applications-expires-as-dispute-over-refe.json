@@ -1,0 +1,61 @@
+{
+  "topic": "referendum",
+  "title": {
+    "target": "{1|Frist} {2|für} die Einreichung von {2|Wahlanträgen} {3|läuft ab}, {4|da die Auseinandersetzung über} die Organisation des {4|Referendums} {3|eskaliert}",
+    "native": "{1|Deadline} {2|for voter applications} {3|expires} {4|as dispute over referendum arrangements} {3|escalates}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Heute} {2|ist} {3|der letzte Tag}, {4|um} {5|sich} {6|für eine Wahl} {7|außerhalb} {8|des eigenen} {9|Wahlbezirks} {10|oder} {11|zu Hause} {12|aufgrund von Krankheit} {5|zu bewerben}, {13|sowie} {14|für Wähler} {15|ohne feste Wohnsitze in Slowenien}, {16|um sich anzumelden}. {17|Die Auseinandersetzung} {18|über die Organisation der Wahl} {19|verschärft sich} {20|im Vorfeld} {21|des Referendums am Sonntag} {22|zum Gesetz zur Entwicklungsintervention}.",
+          "native": "{1|Today} {2|is} {3|the deadline} {4|to} {5|apply} {6|to vote} {7|outside} {8|your home} {9|electoral district} {10|or} {11|at home} {12|due to illness}, {9|as} {13|well as} {14|for voters} {15|without permanent residence in Slovenia} {16|to register}; {17|the dispute} {18|over the organization of voting} {19|is intensifying} {20|ahead} {21|of Sunday's referendum} {22|on the Developmental Intervention Act}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Vorwahlunterlagen} {2|können} {3|bis Donnerstag} {4|um} 9:00 Uhr an {4|99 Wahllokalen} abgegeben {5|werden}. {6|In einigen Orten} {7|mussten} die {8|Wähler} {9|jedoch} {10|aufgrund von veränderten Standorten} {11|eine andere Wahllokal} {12|wählen}.",
+          "native": "{1|Early voting} {2|continues} {3|until Thursday} {4|at 99 polling stations}, {5|and} {6|in some places} {8|voters} {7|had} {9|to} {12|find} {11|another polling station} {10|because of changed locations}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Matjaž} {2|Han}, der {3|Präsident} der {4|Sozialdemokratischen Partei} ({5|SD}), {6|rief} {7|am 1}. {7|Dezember} {8|zu einer Ablehnung des} {9|Gesetzes} {7|auf} {10|und} {11|argumentierte}, {12|dass} {13|es} {14|Veränderungen} {15|in zehn Bereichen} {16|kombiniert}, {17|keine klaren finanziellen Auswirkungen} {18|hat} {10|und} {19|ohne soziale Beteiligung} {20|verabschiedet wurde}.",
+          "native": "{4|Social Democrats} ({5|SD}) {3|president} {1|Matjaž} {2|Han} {6|called} on {9|voters} {7|on December 1} {8|to reject the} {9|law}, {11|arguing} {12|that} {13|it} {16|combines} {14|changes} {15|in ten areas}, {18|has} {17|no clear financial impact}, {10|and} {20|was passed} {19|without social dialogue}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Heute} {2|wird} {3|die Nationalversammlung} {4|in einer außerordentlichen Sitzung} {5|Empfehlungen} {6|für eine ethische}, {6|präzise und transparente Kommunikation} {7|während} {8|Wahlkampagnen} {9|diskutieren}. {10|Die Verfasser} haben {11|sich} {12|auch} {13|auf Svobodas Kommunikationsplan} {11|konzentriert}.",
+          "native": "{1|Today}, {3|the National Assembly} {2|will} {9|discuss} {5|recommendations} {6|for ethical}, {6|accurate}, {6|and transparent communication} {7|during} {8|campaigns} {4|at an extraordinary session}; {10|the proposers} {12|also} {11|focused} {13|on Svoboda's communication plan}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-de-c1-deadline-for-voter-applications-expires-as-dispute-over-refe",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Deadline for voter applications expires as dispute over referendum arrangements escalates",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "rtvslo.si",
+      "n1info.si",
+      "delo.si",
+      "nova24tv.si",
+      "siol.net"
+    ],
+    "kagi_story_id": "a2757684-802b-48da-b1f1-41799d50e8c6"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

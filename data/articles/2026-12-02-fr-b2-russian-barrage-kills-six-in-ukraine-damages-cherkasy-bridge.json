@@ -1,0 +1,82 @@
+{
+  "topic": "ukraine war",
+  "title": {
+    "target": "Un {1|barrage russe} {2|provoque} la mort de {3|six} personnes {4|en Ukraine}, {5|détruit} un {6|pont à Cherkasy} {7|et} {5|endommage} {8|la résidence de l'ambassadeur britannique}.",
+    "native": "{1|Russian barrage} {2|kills} {3|six} {4|in Ukraine}, {5|damages} {6|Cherkasy bridge} {7|and} {8|British envoy’s residence}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les forces russes} ont {2|attaqué} {3|Kyiv} {4|et} {5|d'autres villes ukrainiennes avec} des {6|missiles} {7|et} {8|des drones} {9|le 1er décembre}, {10|tuant} {11|au moins cinq personnes à} {3|Kyiv} {12|et} {13|une} {14|à Zaporizhzhia}.",
+          "native": "{1|Russian forces} {2|struck} {3|Kyiv} {4|and} {5|other Ukrainian cities with} {6|missiles} {7|and} {8|drones} {9|on Dec}. {9|1}, {10|killing} {11|at least five people in} {3|the capital} {12|and} {13|one} {14|in Zaporizhzhia}.",
+          "notes": []
+        },
+        {
+          "target": "Les {1|autorités de Kiev} ont {2|signalé} {3|plus} {4|de} {5|60} {6|blessés}.",
+          "native": "{1|Kyiv officials} {2|reported} {3|more} {4|than} {5|60} {6|wounded}.",
+          "notes": []
+        },
+        {
+          "target": "Le {1|président ukrainien Volodymyr Zelensky} a {2|déclaré que} {3|l'attaque} {4|impliquait} {5|quatre} {6|missiles} {7|balistiques}, {8|36} {9|missiles} de croisière {10|et} {11|près de 100 drones}.",
+          "native": "{1|Ukrainian President Volodymyr Zelensky} {2|said} {3|the attack} {4|involved} {5|four} {7|ballistic missiles}, {8|36} {6|cruise} {9|missiles} {10|and} {11|nearly 100 drones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les bombardements} ont {2|endommagé} des {3|bâtiments résidentiels} {4|et} des {5|installations publiques} {6|à Kyiv}, {7|et} des {8|fragments} ont {9|également} {10|touché} {11|la résidence de l'ambassadeur britannique}, {12|où} {13|personne} {14|n'a été} {15|blessé}.",
+          "native": "{1|The strikes} {2|damaged} {3|residential buildings} {4|and} {5|public facilities} {6|in Kyiv}, {7|and} {8|fragments} {9|also} {10|struck} {11|the British ambassador’s residence}, {12|where} {14|no} {13|one} {14|was} {15|injured}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Un autre incident}, impliquant un véhicule, a {2|endommagé} {3|le passage ferroviaire et routier} {4|au barrage de Cherkasy}, situé {5|sur le fleuve Dniepr}.",
+          "native": "{1|A separate strike} {2|damaged} {3|the road-and-rail crossing} {4|at the Cherkasy dam} {5|over the Dnipro River}.",
+          "notes": []
+        },
+        {
+          "target": "Les {1|autorités ukrainiennes} ont {2|fermé} {3|la route} {4|et} {5|ont commencé} à {6|organiser des itinéraires} {7|alternatifs}, {8|tout} en {9|évaluant} {10|les dégâts} {11|et} {12|le temps} nécessaire {13|pour} effectuer les {14|réparations}.",
+          "native": "{1|Ukrainian authorities} {2|closed} {3|the route} {4|and} {5|began} {6|arranging} {7|detours} {8|while} {9|assessing} {10|the damage} {11|and} {12|how long} {14|repairs} {13|would} {14|take}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ce pont} {2|est} {3|le seul} pont {4|permanent} {5|situé} {6|près de Cherkasy}.",
+          "native": "{1|The crossing} {2|is} {3|the only} {4|permanent} {5|one} {6|near Cherkasy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement britannique} {2|a} {3|convoqué} {2|le} {4|chargé} {5|d'affaires} {2|russe} en {6|raison des dommages causés à la résidence de l'ambassadeur}, {7|mais} {8|il} a {9|déclaré} {10|ne pas croire que} {11|le bâtiment} {12|avait été la cible d'une attaque délibérée}.",
+          "native": "{1|The British government} {3|summoned} {2|Russia’s} {4|chargé} {5|d’affaires} {6|over the damage to the ambassador’s residence} {7|but} {9|said} {8|it} {10|did not believe} {11|the building} {12|had been deliberately targeted}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-fr-b2-russian-barrage-kills-six-in-ukraine-damages-cherkasy-bridge",
+  "date": "2026-12-02",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Russian barrage kills six in Ukraine, damages Cherkasy bridge and British envoy’s residence",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "allsides.com",
+      "rt-english.com",
+      "apnews.com",
+      "meduza.io",
+      "dawn.com",
+      "bbc.co.uk"
+    ],
+    "kagi_story_id": "f8674861-3a25-4cce-aa46-5f4001cd71c0"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

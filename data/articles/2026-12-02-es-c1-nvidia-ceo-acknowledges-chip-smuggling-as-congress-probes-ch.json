@@ -1,0 +1,77 @@
+{
+  "topic": "export controls",
+  "title": {
+    "target": "El director {1|ejecutivo de Nvidia} {2|reconoce el} {3|contrabando de chips} {4|mientras} el {5|Congreso} {2|investiga} las {6|ventas a China}",
+    "native": "{1|Nvidia CEO} {2|acknowledges} {3|chip smuggling} {4|as} {5|Congress} {2|probes} {6|China sales}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Jensen Huang}, {1|director ejecutivo de Nvidia}, {2|declaró ante} {3|los} {4|legisladores} {5|estadounidenses} {6|el 1 de diciembre} {7|que} {8|no} {9|creía} {10|haber} {11|compartido} {12|información confidencial de la empresa} {13|con Alice Huang}, {14|una ex ejecutiva} de la {15|empresa de clientes Megaspeed}, con sede en {15|Singapur}, de {16|la que} los servicios de {17|inteligencia} {18|estadounidenses} {19|sospechan} {20|que trabaja para China}.",
+          "native": "{1|Nvidia Chief Executive Jensen Huang} {2|told} {3|U}.{5|S}. {4|lawmakers} {6|on Dec}. {6|1} {7|that} {9|he} {11|did} {8|not} {9|believe he} {10|had} {11|shared} {12|confidential company information} {13|with Alice Huang}, {14|a former executive} at {15|Singapore-based customer Megaspeed} {16|whom} {18|U}.{18|S}. {17|intelligence} {19|suspects} {20|of working for China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tras casi 12 horas de interrogatorios privados}, los {2|líderes del comité republicano} {3|afirmaron que} {4|las respuestas de Huang} {5|eran} {6|evasivas} {7|y} {8|demostraban} {9|una} \"{10|negligencia deliberada}\" {11|ante los riesgos de seguridad}.",
+          "native": "{1|After nearly 12 hours of closed-door questioning}, {2|Republican committee leaders} {3|said} {4|Huang’s answers} {5|were} {6|evasive} {7|and} {8|showed} {9|what} {8|they} called “{10|willful blindness}” {11|to security risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Financial Times} {2|informó} {3|que} {4|Huang} {5|admitió} que {6|los chips de Nvidia} {7|habían sido contrabandeados} {8|a China}, {9|mientras que} el {10|representante demócrata} {11|Gregory Meeks} {12|afirmó} que {13|Huang} {14|había} {5|reconocido} {15|que} {16|los chips} {17|habían sido desviados}, {18|pero} {14|no} {19|especificó} {20|que} {21|se} {22|trataba de} {23|productos de Nvidia}.",
+          "native": "{1|The Financial Times} {2|reported} {3|that} {4|Huang} {5|acknowledged} {6|Nvidia chips} {7|had been smuggled} {8|into China}, {9|while} {10|Democratic Rep}. {11|Gregory Meeks} {12|said} {13|Huang} {5|conceded} {15|that} {16|chips} {17|had been diverted} {18|but} {14|did not} {19|specify} {20|that} {21|they} {22|were} {23|Nvidia products}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Huang} {2|afirmó} {3|que} {4|no creía que} {5|Alice Huang} {6|fuera} {7|una espía}, que no {8|había recibido} {9|ninguna} {10|advertencia} del {11|gobierno} de {12|Estados} {13|Unidos} {14|sobre ella}, {15|y}, {16|según su conocimiento}, {17|Megaspeed} {18|no había desviado} los {19|chips de Nvidia}.",
+          "native": "{1|Huang} {2|said} {3|he} {4|had not believed} {5|Alice Huang} {6|was} {7|a spy}, {8|had received} {9|no} {12|U}.{13|S}. {11|government} {10|warning} {14|about her} {15|and}, {16|to his knowledge}, {17|Megaspeed} {18|had not diverted} {19|Nvidia chips}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|afirmó que} {3|Nvidia} {4|cumplía} {5|con las leyes de control de exportaciones}.",
+          "native": "{1|He also} {2|said} {3|Nvidia} {4|complied} {5|with export-control laws}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las preguntas se} {2|centraron en} {3|posibles desviaciones de chips}, la {4|supervisión} {5|de} {6|Nvidia} {5|sobre} {7|Megaspeed} {8|y} {9|las relaciones de Huang} {10|con el presidente Donald Trump}.",
+          "native": "{1|The questioning} {2|covered} {3|possible chip diversions}, {6|Nvidia’s} {4|oversight} {5|of} {7|Megaspeed} {8|and} {9|Huang’s dealings} {10|with President Donald Trump}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los legisladores} {2|afirmaron} que {3|su testimonio} no había {4|aclarado} {5|las cuestiones} {4|clave}.",
+          "native": "{1|Lawmakers} {2|said} {3|his testimony} {4|left} {5|key questions} {4|unanswered}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-es-c1-nvidia-ceo-acknowledges-chip-smuggling-as-congress-probes-ch",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Nvidia CEO acknowledges chip smuggling as Congress probes China sales",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "cbsnews.com",
+      "dw.com",
+      "bbc.co.uk",
+      "mercopress.com",
+      "allsides.com",
+      "wsws.org"
+    ],
+    "kagi_story_id": "3d4732c8-9c64-4ff8-b374-970476435f23"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

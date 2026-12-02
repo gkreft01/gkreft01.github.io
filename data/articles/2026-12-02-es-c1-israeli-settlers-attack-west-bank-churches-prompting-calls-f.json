@@ -1,0 +1,67 @@
+{
+  "topic": "religious violence",
+  "title": {
+    "target": "{1|Colonos israelíes} {2|atacan} {3|iglesias en la Cisjordania}, lo que ha {4|provocado} {5|llamados} {6|a detenerlos} {7|y una} {4|advertencia} sobre {8|posibles sanciones}.",
+    "native": "{1|Israeli settlers} {2|attack} {3|West Bank churches}, {4|prompting} {5|calls} {6|for arrests} {7|and a} {8|sanctions warning}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Se sospecha que} {2|colonos} {1|israelíes} {3|atacaron} {4|dos iglesias} {5|y} {6|un monasterio} {7|en la Franja de Gaza} {8|el} {9|martes} {10|1} de {11|diciembre}, {12|incendiando} {13|la iglesia católica melquita griega} {14|en Taybeh} {15|y} {16|intentando} {17|incendiar} {18|la iglesia parroquial latina} en {19|Aboud}, además {20|de} {17|dañar} {21|el monasterio de Faran}.",
+          "native": "{1|Suspected Israeli} {2|settlers} {3|attacked} {4|two churches} {5|and} {6|a monastery} {7|in the occupied West Bank} {8|early} {9|Tuesday}, {11|Dec}. {10|1}, {12|setting fire} to {13|the Melkite Greek Catholic church} {14|in Taybeh}, {16|attempting} {20|to} {17|burn} {18|the Latin parish church} {19|in Aboud} {15|and} {17|vandalizing} {21|the Faran monastery}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los atacantes} {2|también} {3|prendieron} {4|fuego} {5|al coche del sacerdote Aboud} {6|y} {7|pintaron consignas en} {8|hebreo}, {9|incluyendo} \"{9|guerra religiosa}\", {10|sin} que {11|se reportaran heridos}.",
+          "native": "{1|Attackers} {2|also} {3|set} {4|fire} {5|to the Aboud priest’s car} {6|and} {7|spray-painted} {8|Hebrew} {7|slogans}, {9|including} “{9|religious war}”; {10|no} {11|injuries were reported}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El incendio} {2|dañó} {3|el interior de la iglesia de Taybeh} {4|y} {5|destruyó} {6|un modelo} de {7|la gruta de la Natividad} {8|y} {9|un árbol de Navidad}.",
+          "native": "{1|The fire} {2|damaged} {3|the Taybeh church’s interior} {4|and} {5|destroyed} {6|a model} of {7|the Nativity grotto} {8|and} {9|a Christmas tree}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los líderes religiosos} {2|describieron} {3|estos incidentes} {4|como} {5|parte} {6|de un patrón más amplio} {7|de violencia por parte de colonos contra las comunidades palestinas}.",
+          "native": "{1|Church leaders} {2|described} {3|the incidents} {4|as} {5|part} {6|of a broader pattern} {7|of settler violence against Palestinian communities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Oficina de las Naciones Unidas} para la {2|Coordinación de Asuntos Humanitarios} {3|registró} {4|4}.{5|157 ataques contra colonos}, que {6|causaron} {7|daños a la propiedad} {8|o} {9|pérdidas de vidas}, {10|entre enero de 2025} {11|y octubre de 2026}.",
+          "native": "{1|The UN Office} {2|for the Coordination of Humanitarian Affairs} {3|recorded} {4|4},{5|157 settler attacks} {6|causing} {7|property damage} {8|or} {9|casualties} {10|from January 2025} {11|through October 2026}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-es-c1-israeli-settlers-attack-west-bank-churches-prompting-calls-f",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli settlers attack West Bank churches, prompting calls for arrests and a sanctions warning",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "npr.org",
+      "dawn.com",
+      "rt-english.com",
+      "nytimes.com",
+      "pbs.org",
+      "al-monitor.com"
+    ],
+    "kagi_story_id": "210c127a-4ebc-4c39-a938-9a9d8ca72810"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,72 @@
+{
+  "topic": "diplomacy",
+  "title": {
+    "target": "{1|Kim} {2|e} {3|Xi} {4|annunciano} {5|nuovi accordi} {6|per rafforzare} i {7|rapporti tra la Corea del Nord e la Cina}",
+    "native": "{1|Kim} {2|and} {3|Xi} {4|announce} {5|new agreements} {6|to deepen} {7|North Korea-China ties}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Il {1|leader nordcoreano Kim Jong-un} {2|e} il {3|presidente cinese Xi Jinping} hanno {4|dichiarato} {5|di} {6|aver raggiunto} {7|nuovi accordi} {8|per ampliare} la {9|cooperazione} {10|durante la visita di stato di Kim a Pechino}.",
+          "native": "{1|North Korean leader Kim Jong Un} {2|and} {3|Chinese President Xi Jinping} {4|said} {5|they} {6|had reached} {7|new agreements} {8|to expand} {9|cooperation} {10|during Kim’s state visit to Beijing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kim} ha {2|definito} il rafforzamento dei {3|rapporti} {4|con la Cina} {5|come la} \"{5|prima priorità strategica}\" {5|del suo paese}.",
+          "native": "{1|Kim} {2|called} closer {3|ties} {4|with China} {5|his country’s} “{5|first strategic task}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Xi} {2|ha annunciato} {3|gli accordi} {4|mercoledì}, {5|dopo che} {6|i leader} avevano {7|tenuto} {8|colloqui formali} {9|martedì} {10|e} {11|si erano incontrati} {12|a Zhongnanhai}, {12|il complesso} dove si trova la {12|leadership centrale cinese}.",
+          "native": "{1|Xi} {2|announced} {3|the agreements} {4|on Wednesday} {5|after} {6|the leaders} {7|held} {8|formal talks} {9|Tuesday} {10|and} {11|met over} tea {12|at Zhongnanhai}, {12|China’s central leadership compound}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I leader} hanno {2|delineato} la necessità di una {3|collaborazione in} diversi ambiti, tra cui {4|scambi a livello politico}, {5|progetti} concreti {6|e} {5|iniziative} {7|di scambio culturale e interpersonale}.",
+          "native": "{1|The leaders} {2|outlined} {3|cooperation on} {4|high-level exchanges}, {5|practical projects}, {6|and} {7|cultural and people-to-people ties}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Xi} ha {2|inoltre} {3|sollecitato} lo {4|sviluppo di infrastrutture e collegamenti commerciali transfrontalieri}.",
+          "native": "{1|Xi} {2|also} {3|called for} {4|expanded cross-border infrastructure and trade links}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La visita} {2|offre a} {3|Kim} {4|l'opportunità} di {5|ottenere} {6|sostegno economico} {7|dalla} {8|Cina}, {9|principale partner commerciale della Corea del Nord}, {10|e} di incontrarsi {11|brevemente} con {12|Xi} {13|prima} che {14|il leader cinese} {15|incontri} il {16|presidente Donald Trump al} vertice {17|del G20} {18|a Miami}, {19|nei giorni 14-15} dicembre.",
+          "native": "{1|The visit} {2|gives} {3|Kim} {4|an opportunity} {5|to seek} {6|economic support} {7|from} {8|China}, {9|North Korea’s principal trading partner}, {10|and} {11|brief} {12|Xi} {13|before} {14|the Chinese leader} {15|meets} {16|President Donald Trump at} {17|the G20} summit {18|in Miami} {19|on Dec}. {19|14-15}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-it-b2-kim-and-xi-announce-new-agreements-to-deepen-north-korea-chi",
+  "date": "2026-12-02",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Kim and Xi announce new agreements to deepen North Korea-China ties",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "thehindu.com",
+      "nytimes.com",
+      "japantoday.com",
+      "aljazeera.com",
+      "bbc.co.uk",
+      "scmp.com"
+    ],
+    "kagi_story_id": "7bc6b02d-8a56-4e89-92d5-89e91b6e4827"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

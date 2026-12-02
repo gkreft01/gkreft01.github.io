@@ -1,0 +1,62 @@
+{
+  "topic": "israeli politics",
+  "title": {
+    "target": "Le {1|leader} de {2|l'opposition} {1|israélienne}, {3|Eisenkot}, {4|parvient à conclure} un {5|accord} avec un {6|bloc} de partis, et {7|cherche} {8|à faire tomber} {9|Netanyahu}.",
+    "native": "{1|Israeli} {2|opposition} {1|leader} {3|Eisenkot} {4|seals} {6|bloc} {5|deal}, {7|seeks} {8|to oust} {9|Netanyahu}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gadi Eisenkot}, {2|ancien chef militaire d'Israël} {3|et} {4|chef} {5|du parti Yashar}, {6|a déclaré} {7|mardi} {8|qu'il} {9|avait conclu} des {10|accords de coalition} {11|avec les trois partis} {12|de son bloc d'opposition}, {13|notamment} le {14|parti Together} dirigé par {15|l'ancien Premier ministre Naftali Bennett}.",
+          "native": "{1|Gadi Eisenkot}, {2|Israel’s former military chief} {3|and} {4|leader} {5|of the Yashar party}, {6|said} {7|Tuesday} {8|that he} {9|had reached} {10|coalition agreements} {11|with all three partners} {12|in his opposition bloc}, {13|including} {15|former Prime Minister Naftali Bennett’s} {14|Together party}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les quatre partis} {2|détiennent} {3|48 des} {4|120} {5|sièges} {6|de la Knesset}, {7|ce} qui est insuffisant {8|pour} {9|obtenir la majorité} {10|des 61} {5|sièges} {11|nécessaires}.",
+          "native": "{1|The four parties} {2|hold} {3|48 of} {6|the Knesset’s} {4|120} {5|seats}, {7|short} {8|of} {10|the 61} {11|needed} {9|for a majority}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Eisenkot} {2|cherche le} {3|soutien} {4|ou} {5|l'abstention des} {6|partis} {7|dirigés par des Arabes} {8|et} {9|du parti ultra-orthodoxe United Torah Judaism}, {10|qui} {11|compte} {12|sept sièges}.",
+          "native": "{1|Eisenkot} {2|is seeking} {3|support} {4|or} {5|abstentions from} {7|Arab-led} {6|parties} {8|and} {9|the ultra-Orthodox United Torah Judaism party}, {10|which} {11|has} {12|seven seats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les} {2|partis} {3|dirigés} par des représentants {3|arabes} {4|ont} {5|déclaré qu'ils} {6|soutiendraient} {7|son} maintien au pouvoir {8|lors d'un vote de confiance}, {9|tandis} que les {10|négociations} {11|avec le parti United Torah Judaism} {12|se} heurtent à des {13|désaccords} {14|concernant} {15|l'exemption du service militaire} {16|pour les étudiants des séminaires ultra-orthodoxes}.",
+          "native": "{1|The} {3|Arab-led} {2|parties} {4|have} {5|said they} {6|would back} {7|him} {8|in a confidence vote}, {9|while} {10|talks} {11|with United Torah Judaism} {12|face} {13|disagreement} {14|over} {15|military-service exemptions} {16|for ultra-Orthodox seminary students}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-fr-c1-israeli-opposition-leader-eisenkot-seals-bloc-deal-seeks-to-",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli opposition leader Eisenkot seals bloc deal, seeks to oust Netanyahu",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "politicalwire.com",
+      "japantoday.com",
+      "theglobeandmail.com",
+      "cbsnews.com",
+      "theguardian.com",
+      "nytimes.com"
+    ],
+    "kagi_story_id": "795ed79f-b01d-456c-9450-9bcde8f34906"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

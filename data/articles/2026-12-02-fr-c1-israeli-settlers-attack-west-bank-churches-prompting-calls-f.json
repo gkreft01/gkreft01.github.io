@@ -1,0 +1,67 @@
+{
+  "topic": "religious violence",
+  "title": {
+    "target": "{1|Des} {2|colons} israéliens {3|attaquent} des {4|églises dans la Cisjordanie}, {5|ce qui suscite des} {6|appels} à {7|l'arrestation} {8|et une} {9|menace} de {10|sanctions}.",
+    "native": "{1|Israeli} {2|settlers} {3|attack} {4|West Bank churches}, {5|prompting} {6|calls for} {7|arrests} {8|and a} {10|sanctions} {9|warning}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Des {1|colons israéliens} {2|présumés} ont {3|attaqué} {4|deux églises} {5|et} {6|un monastère} {7|dans la Cisjordanie occupée}, {8|tôt} {9|mardi}, {10|1er} {11|décembre}, en {12|incendiant} {13|l'église grecque catholique Melkite} {14|à Taybeh}, {15|en} {16|essayant} {17|d'incendier} {18|l'église paroissiale latine} à {19|Aboud} {20|et en} {21|vandalisant} {22|le monastère de Faran}.",
+          "native": "{2|Suspected} {1|Israeli settlers} {3|attacked} {4|two churches} {5|and} {6|a monastery} {7|in the occupied West Bank} {8|early} {9|Tuesday}, {11|Dec}. {10|1}, {16|setting} {12|fire to} the {13|Melkite Greek Catholic church} {14|in Taybeh}, {15|attempting} {17|to burn} the {18|Latin parish church} {19|in Aboud} {20|and} {21|vandalizing} {22|the Faran monastery}.",
+          "notes": []
+        },
+        {
+          "target": "Les {1|assaillants} ont {2|également} {3|incendié} {4|la} {5|voiture} {6|du} {7|prêtre} {8|d'Aboud} {9|et} {10|ont peint des} {11|slogans} en {12|hébreu}, {13|notamment} « {13|guerre religieuse} ». {14|Aucune} {15|personne} {16|n'a été} {15|blessée}.",
+          "native": "{1|Attackers} {2|also} {3|set fire} {6|to} {4|the} {8|Aboud} {7|priest’s} {5|car} {9|and} {10|spray-painted} {12|Hebrew} {11|slogans}, {13|including} “{13|religious war}”; {14|no} {15|injuries} {16|were} {15|reported}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incendie} {2|a} {3|endommagé} {2|l'intérieur de l'église} de {4|Taybeh} {5|et} a {6|détruit} {7|un modèle} {8|de la} {9|grotte de} la {10|Nativité} {11|ainsi qu'un} {9|sapin} {12|de} {13|Noël}.",
+          "native": "{1|The fire} {3|damaged} {2|the} {4|Taybeh} {2|church’s interior} {5|and} {6|destroyed} {7|a model} {8|of the} {10|Nativity} {9|grotto} {11|and a} {12|Christmas} {13|tree}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les responsables de l'Église} {2|ont qualifié} {3|ces incidents} {4|de} {5|faisant partie} {6|d'un} {7|schéma plus large} {8|de violence des colons contre les communautés palestiniennes}.",
+          "native": "{1|Church leaders} {2|described} {3|the incidents} {4|as} {5|part} {6|of a} {7|broader pattern} {8|of settler violence against Palestinian communities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Bureau des Nations} {2|unies pour la coordination des affaires humanitaires} {3|a enregistré} {4|4} {5|157 attaques contre des colons}, {6|entraînant} des dommages {7|matériels} {8|ou} des {9|pertes} {10|humaines}, {11|entre janvier 2025} {12|et octobre 2026}.",
+          "native": "{1|The UN Office} {2|for the Coordination of Humanitarian Affairs} {3|recorded} {4|4},{5|157 settler attacks} {6|causing} {7|property} {10|damage} {8|or} {9|casualties} {11|from January 2025} {12|through October 2026}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-fr-c1-israeli-settlers-attack-west-bank-churches-prompting-calls-f",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli settlers attack West Bank churches, prompting calls for arrests and a sanctions warning",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "npr.org",
+      "dawn.com",
+      "rt-english.com",
+      "nytimes.com",
+      "pbs.org",
+      "al-monitor.com"
+    ],
+    "kagi_story_id": "210c127a-4ebc-4c39-a938-9a9d8ca72810"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

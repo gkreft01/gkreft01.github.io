@@ -1,0 +1,62 @@
+{
+  "topic": "finance",
+  "title": {
+    "target": "{1|Warren Buffett}, {2|investisseur} {3|qui} a {4|créé} {5|Berkshire Hathaway}, une entreprise d'une valeur de {5|1},{5|2 trillion} de dollars, est {6|décédé} {7|à l'âge de 96} ans.",
+    "native": "{1|Warren Buffett}, {2|investor} {3|who} {4|built} ${5|1}.{5|2 trillion Berkshire Hathaway}, {6|dies} {7|at 96}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Warren Buffett}, {2|l'investisseur} {3|qui a} {4|transformé} {5|Berkshire Hathaway}, {6|autrefois une entreprise textile en difficulté}, {7|en} {8|un conglomérat} {9|d'une valeur} {10|d'environ 1},{10|2 trillion de dollars}, {11|est décédé} {12|le 1er décembre} {13|à l'âge de 96} ans, {14|selon} {15|l'entreprise}.",
+          "native": "{1|Warren Buffett}, {2|the investor} {3|who} {4|transformed} {5|Berkshire Hathaway} {6|from a struggling textile maker} {7|into} {8|a conglomerate} {9|valued} {10|at about} ${10|1}.{10|2 trillion}, {11|died} {12|on Dec}. {12|1} {13|at age 96}, {15|the company} {14|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Berkshire} a {2|déclaré} {3|qu'il} était {4|décédé} {5|paisiblement}, {6|mais} {7|n'a pas précisé} {8|la cause} {9|ou} le lieu de sa {10|mort}.",
+          "native": "{1|Berkshire} {2|said} {3|he} {4|died} {5|peacefully} {6|but} {7|did not disclose} {8|a cause} {9|or} {10|location}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Buffett a} {2|dirigé} {3|Berkshire} {4|pendant six décennies}, {5|en promouvant} des {6|investissements} {7|dans des entreprises qu'il comprenait} {8|et} en {9|maintenant} {10|ces} {6|participations} {11|à long terme}.",
+          "native": "{1|Buffett} {2|led} {3|Berkshire} {4|for six decades}, {5|championing} {6|investments} {7|in businesses he understood} {8|and} {9|holding} {10|them} for {11|the long term}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il a} {2|quitté} ses fonctions {3|de directeur général} {4|à la fin de 2025} ; {5|Greg Abel} {6|a pris} {7|ses fonctions} {8|en janvier 2026}, {9|et} {10|Buffett} a {11|cédé} {12|la présidence} {13|à son fils Howard} {14|en septembre}, {15|devenant} {16|président d'honneur}.",
+          "native": "{1|He} {2|stepped down} {3|as chief executive} {4|at the end of 2025}; {5|Greg Abel} {6|took over} {7|that role} {8|in January 2026}, {9|and} {10|Buffett} {11|transferred} {12|the chairmanship} {13|to his son Howard} {14|in September}, {15|becoming} {16|chairman emeritus}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-fr-c1-warren-buffett-investor-who-built-1-2-trillion-berkshire-hat",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Warren Buffett, investor who built $1.2 trillion Berkshire Hathaway, dies at 96",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "cbsnews.com",
+      "france24.com",
+      "mercopress.com",
+      "japantoday.com",
+      "dw.com",
+      "thehindu.com"
+    ],
+    "kagi_story_id": "d89415e4-44be-40e3-ab64-1dbcd8549a32"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

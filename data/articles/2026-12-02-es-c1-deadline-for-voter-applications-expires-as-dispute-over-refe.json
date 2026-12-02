@@ -1,0 +1,61 @@
+{
+  "topic": "referendum",
+  "title": {
+    "target": "{1|La} fecha límite {2|para} la presentación de solicitudes de {2|votantes} {3|vence} {4|mientras} {3|se intensifica} la {5|disputa} {6|sobre los arreglos para el referéndum}.",
+    "native": "{1|Deadline} {2|for voter applications} {3|expires} {4|as} {5|dispute} {6|over referendum arrangements} {3|escalates}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Hoy} {2|es} {3|la fecha límite} {4|para solicitar} {5|el voto} {6|fuera} {7|del distrito electoral habitual} {8|o} {9|en casa} {10|debido a enfermedad}, {11|así} {12|como} {13|para que los votantes} {14|sin residencia permanente en Eslovenia} {15|se registren}; {16|la controversia} {17|sobre la organización del voto} {18|se está intensificando} con {19|motivo} {20|del referéndum de este domingo} {21|sobre la Ley de Intervención para el Desarrollo}.",
+          "native": "{1|Today} {2|is} {3|the deadline} {4|to apply} {5|to vote} {6|outside} {7|your home electoral district} {8|or} {9|at home} {10|due to illness}, {11|as well} {12|as} {13|for voters} {14|without permanent residence in Slovenia} {15|to register}; {16|the dispute} {17|over the organization of voting} {18|is intensifying} {19|ahead} {20|of Sunday's referendum} {21|on the Developmental Intervention Act}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El voto} anticipado {2|continúa} {3|hasta el jueves} {4|en 99 puestos de votación}, {5|y} {6|en algunos lugares}, {7|los votantes} {8|tuvieron} {9|que buscar} {10|otro} {11|puesto} {12|debido a cambios de ubicación}.",
+          "native": "{1|Early voting} {2|continues} {3|until Thursday} {4|at 99 polling stations}, {5|and} {6|in some places} {7|voters} {8|had} {9|to find} {10|another} {7|polling} {11|station} {12|because of changed locations}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Matjaž} {2|Han}, {3|presidente} del Partido {4|Socialdemócrata} ({5|SD}), {6|instó} {7|a los votantes} {8|a rechazar} {9|la ley} {10|el 1 de diciembre}, {11|argumentando} {12|que} {13|esta} {14|combina} {15|cambios} {16|en diez áreas}, {17|no} {18|tiene} un {19|impacto} {20|financiero} {21|claro} {22|y} {23|fue aprobada} {24|sin un diálogo social}.",
+          "native": "{4|Social Democrats} ({5|SD}) {3|president} {1|Matjaž} {2|Han} {6|called} {7|on voters} {10|on December 1} {8|to reject} {9|the law}, {11|arguing} {12|that} {13|it} {14|combines} {15|changes} {16|in ten areas}, {18|has} {17|no} {21|clear} {20|financial} {19|impact}, {22|and} {23|was passed} {24|without social dialogue}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hoy}, {2|la Asamblea Nacional} {3|debatirá} {4|recomendaciones} {5|sobre una comunicación ética}, {5|precisa y transparente} {6|durante las campañas en una sesión extraordinaria}; {7|además}, {7|los autores} {8|también} {9|se centraron} {10|en el plan de comunicación de Svoboda}.",
+          "native": "{1|Today}, {2|the National Assembly} {3|will discuss} {4|recommendations} {5|for ethical}, {5|accurate}, {5|and transparent communication} {6|during campaigns at an extraordinary session}; {7|the proposers} {8|also} {9|focused} {10|on Svoboda's communication plan}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-es-c1-deadline-for-voter-applications-expires-as-dispute-over-refe",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Deadline for voter applications expires as dispute over referendum arrangements escalates",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "rtvslo.si",
+      "n1info.si",
+      "delo.si",
+      "nova24tv.si",
+      "siol.net"
+    ],
+    "kagi_story_id": "a2757684-802b-48da-b1f1-41799d50e8c6"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

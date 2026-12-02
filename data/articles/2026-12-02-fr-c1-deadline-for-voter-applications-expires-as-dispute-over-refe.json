@@ -1,0 +1,61 @@
+{
+  "topic": "referendum",
+  "title": {
+    "target": "{1|La} date limite {2|pour les inscriptions des électeurs} {3|arrive à échéance} alors {4|que les désaccords concernant l'organisation du référendum} {5|s'intensifient}.",
+    "native": "{1|Deadline} {2|for voter applications} {3|expires} {4|as dispute over referendum arrangements} {5|escalates}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La date limite} {2|pour demander le droit} {3|de voter} {4|en dehors} de {5|votre circonscription électorale} {6|ou} {7|à domicile} {8|en} {9|raison de maladie}, {10|ainsi} {11|que} {12|pour les électeurs} {13|sans résidence permanente en Slovénie}, {14|s'est} {15|aujourd'hui} terminée ; {16|les contestations} {17|concernant l'organisation du vote} {18|s'intensifient} {19|à} l'approche {20|du référendum de dimanche} {21|sur la loi sur l'intervention de développement}.",
+          "native": "{15|Today} {14|is} {1|the deadline} {2|to apply} {3|to vote} {4|outside} {5|your home electoral district} {6|or} {7|at home} {9|due to illness}, {8|as} {10|well} {11|as} {12|for voters} {13|without permanent residence in Slovenia} to register; {16|the dispute} {17|over the organization of voting} {18|is intensifying} {19|ahead} {20|of Sunday's referendum} {21|on the Developmental Intervention Act}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le vote} anticipé {2|se poursuit} {3|jusqu'à jeudi} {4|dans 99 bureaux de vote}, {5|et} {6|dans certains endroits}, les {7|électeurs} {8|ont} {9|dû se rendre} dans {10|un autre bureau de vote} {11|en raison de changements de localisation}.",
+          "native": "{1|Early voting} {2|continues} {3|until Thursday} {4|at 99 polling stations}, {5|and} {6|in some places} {7|voters} {8|had} {9|to find} {10|another polling station} {11|because of changed locations}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Matjaž} {2|Han}, {3|président} du {4|Parti démocrate social} ({5|PDS}), {6|a appelé} {7|les électeurs} {8|à voter contre} {9|cette loi} {10|le 1er décembre}, {11|arguant} {12|qu'elle} {13|combine des} {14|changements} {15|dans dix domaines}, qu'elle {16|n'a} {17|pas d'impact financier clair} {18|et} {12|qu'elle} {19|a été adoptée} {20|sans consultation avec la société}.",
+          "native": "{4|Social Democrats} ({5|SD}) {3|president} {1|Matjaž} {2|Han} {6|called} {7|on voters} {10|on December 1} {8|to reject} {9|the law}, {11|arguing} {12|that it} {13|combines} {14|changes} {15|in ten areas}, {16|has} {17|no clear financial impact}, {18|and} {19|was passed} {20|without social dialogue}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Aujourd'hui}, {2|l'Assemblée nationale} {3|se réunira} {4|en} {5|session} {6|extraordinaire} pour {7|discuter} des {8|recommandations} {9|concernant une communication éthique}, {9|précise et transparente} {10|pendant} {11|les} {12|campagnes} électorales. {13|Les proposants} {14|se} sont {15|également} {14|concentrés} {16|sur le plan de communication de Svoboda}.",
+          "native": "{1|Today}, {2|the National Assembly} {3|will} {7|discuss} {8|recommendations} {9|for ethical}, {9|accurate}, {9|and transparent communication} {10|during} {12|campaigns} {4|at} {11|an} {6|extraordinary} {5|session}; {13|the proposers} {15|also} {14|focused} {16|on Svoboda's communication plan}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-02-fr-c1-deadline-for-voter-applications-expires-as-dispute-over-refe",
+  "date": "2026-12-02",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Deadline for voter applications expires as dispute over referendum arrangements escalates",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "rtvslo.si",
+      "n1info.si",
+      "delo.si",
+      "nova24tv.si",
+      "siol.net"
+    ],
+    "kagi_story_id": "a2757684-802b-48da-b1f1-41799d50e8c6"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}
