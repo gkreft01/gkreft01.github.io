@@ -1,0 +1,77 @@
+{
+  "topic": "migration",
+  "title": {
+    "target": "{1|Secondo} {2|IOM}, a {3|bordo} {4|della} {5|barca} c'erano {6|176 persone}, {7|ma} il {8|numero} esatto dei {9|morti} {10|rimane incerto}.",
+    "native": "{2|IOM} {1|reports} {6|176 people} {3|aboard} {7|as} {4|Senegal} {5|boat} {9|death} {8|toll} {10|remains unclear}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'Organizzazione Internazionale} {2|per le Migrazioni} ({2|IOM}), {3|l'agenzia} delle {4|Nazioni} Unite per la {5|migrazione}, ha {6|dichiarato che} a {7|bordo} {8|di una barca} {9|che ha} {10|raggiunto} la {11|Mauritania} {12|dopo} {11|un} {13|viaggio} {10|attraverso} {11|l'Oceano Atlantico}, {14|c'erano} {15|176 persone}, {16|mentre} {17|il numero} {18|di morti o dispersi} {19|rimane incerto}.",
+          "native": "{1|The International Organization} {2|for Migration} ({2|IOM}), the {4|U}.{5|N}. {5|migration} {3|agency}, {6|says} {15|176 people} {14|were} {7|aboard} {8|a boat} {9|that} {10|reached} {11|Mauritania} {12|after} {11|an Atlantic} {13|crossing}, {16|while} {17|the number} {18|of dead or missing} {19|remains unclear}.",
+          "notes": []
+        },
+        {
+          "target": "Secondo quanto riferito, {1|la barca} {2|è} {3|partita da} {4|Bargny}, in {5|Senegal}, {6|per le Isole Canarie}, {6|in Spagna}.",
+          "native": "{1|The boat} {2|reportedly} {3|left} {4|Bargny}, {5|Senegal}, {6|for Spain’s Canary Islands}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un funzionario locale} {2|afferma che} {3|395 persone} {4|sono} {5|partite} {6|e} {7|224} {4|sono} ancora {8|scomparse}, {9|dati} che {10|non sono stati confermati} da {11|altre autorità}.",
+          "native": "{1|A local official} {2|says} {3|395 people} {5|departed} {6|and} {7|224} {4|are} {8|missing}, {9|figures} {11|other authorities} {10|have not confirmed}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I sopravvissuti} hanno {2|riferito} {3|all'IOM} {4|di} aver {5|esaurito} le {6|scorte di cibo e acqua} {7|durante il viaggio}.",
+          "native": "{1|Survivors} {2|told} {3|the IOM} {4|they} {5|ran} {6|out of food and water} {7|during the journey}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un bambino di due anni} {2|è deceduto} {3|al momento dell'arrivo}, {4|e} {5|un altro sopravvissuto} {6|è morto} {7|successivamente} {8|in ospedale}, {9|secondo} quanto comunicato {10|dall'agenzia}.",
+          "native": "{1|A two-year-old child} {2|died} {3|on arrival} {4|and} {5|another survivor} {7|later} {6|died} {8|in hospital}, {9|the} {10|agency said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Stiamo} {2|collaborando} {3|con le autorità mauriziane} {4|per fornire} {5|assistenza di emergenza e supporto alla protezione} alle {6|vittime}.",
+          "native": "{2|It} {1|is} {2|working} {3|with Mauritanian authorities} {4|to provide} {6|survivors} {5|with emergency aid and protection support}.",
+          "notes": []
+        },
+        {
+          "target": "La {1|guardia} {2|costiera} della {3|Mauritania ha} {4|dichiarato} di {5|aver} {6|salvato} {7|una barca} {8|con a bordo} {9|177 persone}, {10|tra cui una bambina deceduta}, {11|ma} ha {12|negato} {13|che} {14|una nave} {15|sia affondata} {16|nelle acque della Mauritania}.",
+          "native": "{3|Mauritania’s} {2|coast} {1|guard} {4|said} {5|it} {6|rescued} {7|a boat} {8|carrying} {9|177 people}, {10|including a dead girl}, {11|but} {12|denied} {13|that} {14|a vessel} {15|had sunk} {16|in Mauritanian waters}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-it-b2-iom-reports-176-people-aboard-as-senegal-boat-death-toll-rem",
+  "date": "2026-12-03",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "IOM reports 176 people aboard as Senegal boat death toll remains unclear",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "france24.com",
+      "ndtv.com",
+      "allafrica.com",
+      "afp.com",
+      "washingtonpost.com",
+      "bbc.co.uk"
+    ],
+    "kagi_story_id": "9fe2a9b9-11bf-4d02-aa1c-f4c38ccde6b0"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

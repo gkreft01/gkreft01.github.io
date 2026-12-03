@@ -1,0 +1,72 @@
+{
+  "topic": "export controls",
+  "title": {
+    "target": "{1|La} {2|testimonianza} {1|dell'avvocato di} {3|Nvidia} {4|approfondisce} le {5|indagini} in vista {6|dell'audizione di Huang al Senato}",
+    "native": "{3|Nvidia} {1|lawyer’s} {2|testimony} {4|deepens} {5|probe} {6|before Huang’s Senate hearing}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "La {1|testimonianza} di {2|Tim} {3|Teter}, {3|il} {4|legale} {5|generale} di {6|Nvidia}, {7|davanti} al {8|Congresso} {7|mercoledì}, {9|contraddisse} {10|la} {11|versione} {10|fornita} {12|dal CEO} {13|Jensen} {10|Huang} {14|su diversi punti}, {15|secondo i legislatori}, {16|approfondendo} {17|un'indagine congressuale} {18|sulle} {19|accuse di reindirizzamento} {20|di chip AI di Nvidia} {21|verso} la {22|Cina} {23|e} {24|sui legami di Huang} {25|con Alice Huang}, {25|ex dirigente di Megaspeed}, di {26|cui} {27|gli} {28|ufficiali} {29|statunitensi} {30|sospettano} {31|legami con servizi segreti cinesi}.",
+          "native": "{6|Nvidia} {5|General} {4|Counsel} {2|Tim} {3|Teter’s} {8|House} {1|testimony} {7|on Wednesday} {9|contradicted} {12|Chief Executive} {13|Jensen} {10|Huang’s} {11|account} {14|on key points}, {15|according to lawmakers}, {16|deepening} {17|a congressional inquiry} {18|into} {19|suspected diversion} {20|of Nvidia AI chips} {21|to} {22|China} {23|and} {24|Huang’s ties} {25|to former Megaspeed executive Alice Huang}, {26|whom} {27|U}.{29|S}. {28|officials} {30|suspect} {31|of links to Chinese intelligence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Jensen Huang} {2|è} {3|previsto} {4|che} rilasci {5|una} {6|testimonianza} {5|pubblica} {7|davanti alla commissione bancaria del Senato} {8|il giovedì 3 dicembre}, {9|dopo che} i {10|legislatori} hanno {11|affermato} che {12|l'intervista di quasi 12 ore} che ha sostenuto alla {12|Camera} {13|aveva lasciato} {14|aperte domande} {15|riguardanti} il {16|rispetto} {17|delle} {16|normative} {18|sull'esportazione} {19|e} le {20|misure} {17|di sicurezza} {20|nazionale}.",
+          "native": "{1|Jensen Huang} {2|is} {3|due} {4|to} {6|testify} {5|publicly} {7|before the Senate Banking Committee} {8|on Thursday}, {8|Dec}. {8|3}, {9|after} {10|lawmakers} {11|said} {12|his nearly 12-hour House interview} {13|left} {14|unanswered questions} {15|about} {18|export-control} {16|compliance} {19|and} {17|national-security} {20|safeguards}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Il deputato {1|democratico} {2|Gregory Meeks} ha {3|dichiarato che} {4|Teter} ha {5|riferito} ai {6|membri del Congresso che Alice Huang}, una delle {7|dirigenti} {8|di Nvidia}, {9|avrebbe chiesto} a {10|Jensen Huang}, {11|durante} il {12|viaggio con} {13|la} {14|delegazione} {13|del} {15|Presidente} {16|Donald} {17|Trump}, se {18|fosse} possibile {19|ottenere} {20|un incarico di rappresentanza aziendale} {21|presso il governo cinese}.",
+          "native": "{1|Democratic Rep}. {2|Gregory Meeks} {3|said} {4|Teter} {5|told} {6|lawmakers Alice Huang} {9|had asked} {10|Jensen Huang} {19|about} {20|a government-relations job} {8|at Nvidia} {21|in China} {11|while} {13|the} {7|CEO} {18|was} {12|travelling with} {15|President} {16|Donald} {17|Trump’s} {14|delegation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Teter} {2|ha affermato} di aver {3|consigliato a non assumerla}, {4|e} in seguito {5|non} {6|è stata} {7|assunta}.",
+          "native": "{1|Teter} {2|said he advised} {3|against hiring her}, {4|and} {7|she} {6|was} {5|not} {7|hired}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Meeks} ha affermato {2|che} {3|Jensen Huang} {4|non aveva menzionato} {5|la richiesta di lavoro} {6|durante il suo stesso colloquio}.",
+          "native": "{1|Meeks} {2|said} {3|Jensen Huang} {4|had not mentioned} {5|the job request} {6|in his own interview}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I legislatori} hanno {2|inoltre affermato che} {3|Teter} aveva {4|fornito} {5|risposte più dettagliate} {6|rispetto al CEO}, {7|e} {8|che} {9|alcune parti} {10|delle loro testimonianze} {11|erano in conflitto tra loro}.",
+          "native": "{1|Lawmakers} {2|also said} {3|Teter} {4|gave} {5|more detailed answers} {6|than the CEO} {7|and} {8|that} {9|parts} {10|of their accounts} {11|conflicted}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-it-c1-nvidia-lawyer-s-testimony-deepens-probe-before-huang-s-senat",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Nvidia lawyer’s testimony deepens probe before Huang’s Senate hearing",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "semafor.com",
+      "ft.com",
+      "theglobeandmail.com",
+      "pbs.org",
+      "ndtv.com",
+      "csmonitor.com"
+    ],
+    "kagi_story_id": "45df8002-032d-47f4-8108-84c2085615b8"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

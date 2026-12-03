@@ -1,0 +1,72 @@
+{
+  "topic": "coalition politics",
+  "title": {
+    "target": "{1|L'ex primo ministro} israeliano {2|Bennett} {3|rifiuta} il {4|governo} {5|sostenuto dall'Arabia}, {6|minacciando} {7|Eisenkot di sabotare il} {8|tentativo} {9|di rimuovere} {10|Netanyahu}.",
+    "native": "{1|Israeli ex-premier} {2|Bennett} {3|rejects} {5|Arab-backed} {4|government}, {6|threatening} {7|Eisenkot's} {8|bid} {9|to oust} {10|Netanyahu}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Naftali Bennett}, {2|ex} {3|primo} {4|ministro} {5|israeliano} {6|e} {7|leader} {8|del partito} \"{9|Together}\", {5|ha} {10|dichiarato} {11|mercoledì} {12|che} {13|non avrebbe sostenuto} {14|un governo di minoranza} {15|che} {16|si basasse} {17|sul} \"{18|Joint} {19|List}\", un {8|partito} {20|guidato dagli arabi}, {21|rendendo} {22|più} {23|difficile per} {24|Gadi} {22|Eisenkot} {25|formare un} {26|blocco} {27|di quattro partiti} {28|e} {29|sostituire} {30|il} {31|primo ministro Benjamin Netanyahu}, {32|dopo le elezioni inconcludenti di ottobre}.",
+          "native": "{1|Naftali Bennett}, {5|Israel’s} {2|former} {3|prime} {4|minister} {6|and} {7|leader} {8|of the} {9|Together} {8|party}, {10|said} {11|Wednesday} {12|he} {13|would not support} {14|a minority government} {15|that} {16|relies} {17|on} {30|the} {20|Arab-led} {18|Joint} {19|List}, {21|complicating} {24|Gadi} {22|Eisenkot’s} {23|effort to} {25|lead a} {27|four-party} {26|bloc into} {27|government} {28|and} {29|replace} {31|Prime Minister Benjamin Netanyahu} {32|after an inconclusive October election}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo blocco} {2|detiene} {3|48 dei} {4|120} {5|seggi} {6|del Knesset}.",
+          "native": "{1|The bloc} {2|has} {3|48 of} {6|the Knesset’s} {4|120} {5|seats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Anche se} {2|un voto di fiducia} {3|può essere approvato} {4|con più voti} a {5|favore che contrari}, {6|la posizione di Bennett} {7|esclude} {8|una strategia} {9|che} {10|avrebbe potuto permettere} al {11|blocco} {12|di ottenere la maggioranza}, {13|con l'astensione di altri partiti}.",
+          "native": "{1|Although} {2|a confidence vote} {3|can pass} {4|with more votes} {5|for than against}, {6|Bennett’s position} {7|rules out} {8|a route} {9|that} {10|could have allowed} {11|the bloc} {12|to win} {13|with other parties abstaining}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Attualmente}, {2|Eisenkot} {3|ha bisogno} {4|del} {5|sostegno} {6|sia del partito ultra-ortodosso United Torah Judaism} ({7|UTJ}) {8|sia} {9|del partito Ra’am}, {9|guidato dagli arabi}, {10|per ottenere i} {11|63 voti necessari}.",
+          "native": "{2|Eisenkot} {1|now} {3|needs} {5|support} {4|from} {6|both the ultra-Orthodox United Torah Judaism party} ({7|UTJ}) {8|and} {9|the Arab-led Ra’am party} {10|to secure} {11|63 votes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|UTJ} {2|chiede} una {3|legge} che {4|esoneri gli} {5|studenti} {6|delle} {7|seminarie} {8|ultra-ortodossi} {6|dal} {9|servizio militare}, {10|mentre} {11|Eisenkot} {12|sostiene che} {13|una tale legge} {14|richiederebbe} {15|l'approvazione della Corte Suprema}.",
+          "native": "{1|UTJ} {2|wants} {3|legislation} {4|exempting} {8|ultra-Orthodox} {7|seminary} {5|students} {6|from} {9|military service}, {10|while} {11|Eisenkot} {12|says} {13|such a law} {14|would need} {15|Supreme Court approval}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bennett} {2|si oppone} {3|alle esenzioni}.",
+          "native": "{1|Bennett} {2|opposes} {3|the exemptions}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-it-c1-israeli-ex-premier-bennett-rejects-arab-backed-government-th",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli ex-premier Bennett rejects Arab-backed government, threatening Eisenkot's bid to oust Netanyahu",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "thehindu.com",
+      "aljazeera.com",
+      "ndtv.com",
+      "scmp.com",
+      "straitstimes.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "513868c1-ed3d-40b8-bdf8-d1938017b36b"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "basketball",
+  "title": {
+    "target": "{1|Luka Dončić} {2|est} {3|le} {4|joueur} {3|le} {5|plus rapide} {6|à atteindre les} {7|15 000 points}, {8|4 000 rebonds}, {9|4 000 passes} décisives {10|et} {11|700 interceptions}.",
+    "native": "{1|Luka Dončić} {2|is} {3|the} {5|fastest} {6|to reach the} {4|combination} of {7|15},{7|000 points}, {8|4},{8|000 rebounds}, {9|4},{9|000 assists} {10|and} {11|700 steals}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Le {1|joueur de basket-ball slovène Luka Dončić} {2|est devenu} {3|le joueur} {4|de l'histoire de la NBA} {5|à atteindre} {6|les 15 000 points}, {7|4 000 rebonds}, {8|4 000 passes} décisives {9|et} {10|700 interceptions} {11|le plus rapidement}.",
+          "native": "{1|Slovenian basketball player Luka Dončić} {2|has become} {3|the player} {4|in NBA history} {5|to reach} at {6|least 15},{6|000 points}, {7|4},{7|000 rebounds}, {8|4},{8|000 assists} {9|and} {10|700 steals} {11|the fastest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} a {2|fallu} lui {3|534 matchs} {4|pour atteindre} {5|cet} objectif.",
+          "native": "{1|He} {2|needed} {3|534 games} {4|to achieve} {5|this}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il a} {2|atteint} {3|cet objectif} {4|à New Orleans}, {5|où} {6|il a} {7|battu} {8|les Pelicans} {9|129} {10|à 123} {11|avec les Los Angeles Lakers}, {12|et a} {13|réalisé} {14|son premier triple-double} {15|de la saison}, {16|avec 45 points}, {17|12} {18|rebonds et} {19|11 passes décisives}.",
+          "native": "{1|He} {2|reached} {3|the milestone} {4|in New Orleans}, {5|where} {6|he} {7|beat} {8|the Pelicans} {9|129}–{10|123} {11|with the Los Angeles Lakers} {12|and} {13|recorded} {14|his first triple-double} {15|of the season} {16|with 45 points}, {17|12} {18|rebounds and} {19|11 assists}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dončić} {2|est également} {3|devenu} {4|le premier joueur de basketball} {5|à réaliser} {6|un triple-double} (plus de {7|10} {8|points}, {9|10} rebonds {10|et} {11|10} passes {12|décisives}) {13|dans} {14|un match}, {15|avec au moins} {7|45} {8|points}, {9|cinq} {16|interceptions} {10|et} {11|cinq} {12|tirs} à trois points {12|réussis}.",
+          "native": "{1|Dončić} {2|also} {3|became} {4|the first basketball player} {5|to record} {6|a triple-double} {13|in} {14|a single game} {15|with at least} {7|45} {8|points}, {9|five} {16|steals} {10|and} {11|five} {12|three-pointers made}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} a {2|marqué} {3|sept tirs à trois points} {4|et} {5|récupéré} {6|le ballon} {7|cinq} {8|fois}, {9|ce qui}, {10|combiné} {11|à ses autres réalisations}, {12|constitue} {13|une performance sans} {14|précédent}, {15|selon les} {16|données} {17|de la} {18|ligue}.",
+          "native": "{1|He} {2|made} {3|seven three-pointers} {4|and} {5|stole} {6|the ball} {7|five} {8|times}, {9|which}, {10|combined} {11|with his other achievements}, {12|was} {13|the first performance} {17|of its} {14|kind}, {15|according to} {18|league} {16|data}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-fr-c1-luka-don-i-is-the-fastest-to-reach-the-combination-of-15-000",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Luka Dončić is the fastest to reach the combination of 15,000 points, 4,000 rebounds, 4,000 assists and 700 steals",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "yahoo.com",
+      "siol.net",
+      "svet24.si",
+      "delo.si",
+      "sta.si",
+      "24ur.com"
+    ],
+    "kagi_story_id": "d37c1bf7-dc38-4ad3-bfab-83a45a2d0736"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

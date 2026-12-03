@@ -1,0 +1,77 @@
+{
+  "topic": "ukraine war",
+  "title": {
+    "target": "{1|Russische} {2|Angriffe} {3|fordern} {4|24} Todesopfer {5|in der gesamten Ukraine} und {6|beschädigen} das {7|deutsche} {6|Botschaft}.",
+    "native": "{1|Russian} {2|strikes} {3|kill} {4|24} {5|across Ukraine}, {2|damage} {7|German} {6|embassy}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Russische Drohnen}- {1|und Raketenangriffe} forderten {2|am} {3|2}. {4|Dezember} {5|mindestens} {6|24} {7|Todesopfer} {8|und} {9|verletzten} {10|mehr} {11|als} {12|90} {13|Menschen} {14|in ganz der Ukraine}. {15|Dabei} wurden auch das {16|deutsche Botschaft} {17|und} die {18|Nationaloper} {19|in zentralem Kiew} beschädigt, teilte der {20|ukrainische Innenminister Ivan Wychywszkyj} {21|mit}.",
+          "native": "{1|Russian drone and missile attacks} {9|killed} {7|at} {5|least} {6|24} {13|people} {8|and} {9|injured} {10|more} {11|than} {12|90} {14|across Ukraine} {2|on} {15|Wednesday}, {4|Dec}. {3|2}, damaging {16|the German embassy} {17|and} {18|National Opera} {19|in central Kyiv}, {20|Ukrainian Interior Minister Ivan Vyhivskyi} {21|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In Kiew} {2|gab} es {3|Berichte über} {4|10 Tote}; {5|ein Angriff} {6|auf den Hauptbusbahnhof in Charkiw} {7|forderte} {8|sechs} Todesopfer {9|und} {10|verletzte} {11|mindestens} {12|13} Personen.",
+          "native": "{1|In Kyiv}, {2|officials} {3|reported} {4|10 deaths}; {5|a strike} {6|on Kharkiv’s main bus station} {7|killed} {8|six} {9|and} {10|injured at} {11|least} {12|13}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Deutschland} {2|teilte mit}, {2|dass} {3|die Angriffe} {4|Fenster} {5|und} {6|die Fassade des} {7|Botschaftsgebäude} {8|beschädigt} hätten, {9|aber} das {10|Personal} {11|hatte} {12|Schutz} {13|gesucht} {14|und} {15|war} {16|unverletzt geblieben}.",
+          "native": "{1|Germany} {2|said} {3|the attacks} {8|damaged} {7|embassy} {4|windows} {5|and} {6|the facade}, {9|but} {10|staff} {11|had} {13|taken} {12|shelter} {14|and} {15|were} {16|unharmed}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Angriffe} {2|trafen} {3|auch} {4|Wohngebäude}, {5|Verkehrswege} {6|und} die {7|Energieinfrastruktur}, {8|als} die {9|Temperaturen} {10|sanken}.",
+          "native": "{1|The attacks} {3|also} {2|hit} {4|apartment buildings}, {5|transport links} {6|and} {7|energy infrastructure} {8|as} {9|temperatures} {10|fell}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ukrainische Behörden} {2|berichteten} über {3|Stromausfälle} {4|in mehreren Regionen}; {5|ein Angriff} {6|auf die Energieinfrastruktur} {7|hat} die {8|Stadt} {9|Tschernigow} {10|ohne Strom} zurückgelassen.",
+          "native": "{1|Ukrainian officials} {2|reported} {3|power outages} {4|in several regions}; {5|a strike} {6|on energy infrastructure} {7|left} {8|the city} {9|of Chernihiv} {10|without electricity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russland} {2|hat} {3|seine Winterangriffe} {4|verstärkt}.",
+          "native": "{1|Russia} {2|has} {4|increased} {3|its winter bombardment}.",
+          "notes": []
+        },
+        {
+          "target": "Die von {1|den USA unterstützten Friedensgespräche} {2|wurden} {3|im November} {4|nach einer neunmonatigen Unterbrechung} wieder aufgenommen, {5|führten} {6|aber} {5|zu} {7|keinen Durchbrüchen}.",
+          "native": "{1|US-backed peace talks} {2|resumed} {3|in November} {4|after a nine-month pause} {6|but} {5|produced} {7|no breakthrough}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-de-b2-russian-strikes-kill-24-across-ukraine-damage-german-embassy",
+  "date": "2026-12-03",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Russian strikes kill 24 across Ukraine, damage German embassy",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "trtworld.com",
+      "indiatimes.com",
+      "cnn.com",
+      "firstpost.com",
+      "france24.com",
+      "bbc.co.uk"
+    ],
+    "kagi_story_id": "2c9ef942-c13c-4068-bd10-25d5194cb010"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

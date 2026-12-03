@@ -1,0 +1,62 @@
+{
+  "topic": "nato security",
+  "title": {
+    "target": "{1|Rubio} {2|avverte} che i rischi {3|legati} alla {4|guerra} in {5|Ucraina} {6|sono} in {3|aumento}, e {7|che} la {8|divisione} all'interno della {9|NATO} {10|sulla difesa missilistica} potrebbe avere conseguenze negative.",
+    "native": "{1|Rubio} {2|warns} {5|Ukraine} {4|war} {6|risks} {3|spreading} {7|as} {9|NATO} {8|splits} {10|on missile defense}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il} {2|Segretario di} {3|Stato} {4|americano}, {5|Marco} {6|Rubio}, ha {7|avvertito} i {8|alleati della NATO} {9|a Bruxelles il} {10|2} {11|dicembre}, sottolineando {12|che} {13|la} {14|guerra} {13|russa} {15|in Ucraina} {16|potrebbe estendersi} {17|ad altri paesi}, {18|citando} {19|attacchi missilistici e con droni}, atti di {20|sabotaggio} {21|e} {22|presunte cospirazioni per attentati}.",
+          "native": "{1|U}.{4|S}. {2|Secretary of} {3|State} {5|Marco} {6|Rubio} {7|warned} {8|NATO allies} {9|in Brussels on} {11|Dec}. {10|2} {12|that} {13|Russia’s} {14|war} {15|in Ukraine} {16|could spread} {17|to other countries}, {18|citing} {19|missile and drone incursions}, {20|sabotage} {21|and} {22|suspected assassination plots}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|affermato che} la {3|Polonia} {4|avrebbe potuto abbattere} {5|missili russi} {6|che} {7|violassero} lo {8|spazio aereo} {9|ucraino}, {10|a} {11|condizione} che {12|fosse} {13|coordinata} {14|con Kiev}.",
+          "native": "{1|He} {2|said} {3|Poland} {4|could shoot down} {5|Russian missiles} {6|over} {9|Ukrainian} {8|airspace} {11|if} {6|they} {7|threatened} {9|Polish} {8|territory}, {10|provided} {12|Warsaw} {13|coordinated} {14|with Kyiv}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Polonia} {2|ha sollecitato} i suoi {3|alleati} {4|a prendere} in considerazione la possibilità {5|di} {6|intercettare} {7|armi} {8|prima} che {9|entrino} {10|nello spazio aereo della NATO}, {11|in seguito} al fatto che {12|tre missili da crociera russi} sono {13|atterrati} {14|in Polonia} {15|il 20 novembre}.",
+          "native": "{1|Poland} {2|has urged} {3|allies} {4|to consider} {6|intercepting} {7|weapons} {8|before} {5|they} {9|cross} {10|into NATO airspace}, {11|after} {12|three Russian cruise missiles} {13|landed} {14|in Poland} {15|on Nov}. {15|20}.",
+          "notes": []
+        },
+        {
+          "target": "Il {1|segretario generale della} {2|NATO}, {3|Mark} {4|Rutte}, ha {5|dichiarato che} {6|l'alleanza}, {6|composta da 32 membri}, {7|non} {8|aveva} raggiunto {9|un} {10|consenso} {11|sulla} {12|proposta}, {13|che} {14|alcuni governi} {15|considerano} {16|come} {17|un rischio} di una {18|diretta confrontazione} {19|con la Russia}.",
+          "native": "{2|NATO} {1|Secretary-General} {3|Mark} {4|Rutte} {5|said} {6|the 32-member alliance} {8|had} {7|no} {10|consensus} {11|on} {9|the} {12|proposal}, {13|which} {14|some governments} {15|see} {16|as} {17|risking} {18|direct confrontation} {19|with Russia}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-it-c1-rubio-warns-ukraine-war-risks-spreading-as-nato-splits-on-mi",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Rubio warns Ukraine war risks spreading as NATO splits on missile defense",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "dw.com",
+      "semafor.com",
+      "aljazeera.com",
+      "tass.com",
+      "euronews.com",
+      "rferl.org"
+    ],
+    "kagi_story_id": "74ba5796-64fe-4aa6-9ed8-e777df269956"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

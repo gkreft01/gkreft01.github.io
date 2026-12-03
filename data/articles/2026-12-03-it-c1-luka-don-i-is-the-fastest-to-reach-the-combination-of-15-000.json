@@ -1,0 +1,67 @@
+{
+  "topic": "basketball",
+  "title": {
+    "target": "{1|Luka Dončić} {2|è} {3|il giocatore} più {4|veloce} {5|a raggiungere} {6|il traguardo} {7|di 15}.{7|000 punti}, {8|4}.{9|000} {10|rimbalzi}, {11|4}.{11|000 assist} {12|e} {13|700} {10|stoppate}.",
+    "native": "{1|Luka Dončić} {2|is} {3|the} {4|fastest} {5|to reach} {6|the combination} {7|of 15},{7|000 points}, {8|4},{9|000} {10|rebounds}, {11|4},{11|000 assists} {12|and} {13|700} {10|steals}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il giocatore sloveno di basket Luka Dončić} {2|è diventato} {3|il giocatore} {4|nella storia della NBA} {5|a raggiungere} {6|almeno 15}.{6|000 punti}, {7|4}.{8|000} {9|rimbalzi}, {10|4}.{10|000 assist} {11|e} {12|700} {9|stoppate nel} minor tempo {13|possibile}.",
+          "native": "{1|Slovenian basketball player Luka Dončić} {2|has become} {3|the player} {4|in NBA history} {5|to reach} {6|at least 15},{6|000 points}, {7|4},{8|000} {9|rebounds}, {10|4},{10|000 assists} {11|and} {12|700} {9|steals the} {13|fastest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ci} sono {2|volute} {3|534 partite} {4|per raggiungere} {5|questo} risultato.",
+          "native": "{1|He} {2|needed} {3|534 games} {4|to achieve} {5|this}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|raggiunto} {3|questo traguardo} {4|a New Orleans}, {5|dove} {6|ha} {7|sconfitto} {8|i Pelicans} con un punteggio di {9|129-123}, giocando {10|con i Los Angeles Lakers}, {11|e} {12|ha ottenuto} {13|il suo primo triple-doppio} {14|della stagione}, con {15|45 punti}, {16|12 rimbalzi} {17|e} {18|11 assist}.",
+          "native": "{1|He} {2|reached} {3|the milestone} {4|in New Orleans}, {5|where} {6|he} {7|beat} {8|the Pelicans} {9|129}–{9|123} {10|with the Los Angeles Lakers} {11|and} {12|recorded} {13|his first triple-double} {14|of the season} {15|with 45 points}, {16|12 rebounds} {17|and} {18|11 assists}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dončić} {2|è} {3|diventato} {2|anche} {4|il primo giocatore di basket} {5|a realizzare} {6|un} \"{6|triple-double}\" {7|in una singola partita}, {8|ovvero a ottenere almeno 45 punti}, {9|cinque rimbalzi} {10|e} {11|cinque tiri da tre punti} {12|realizzati}.",
+          "native": "{1|Dončić} {2|also} {3|became} {4|the first basketball player} {5|to record} {6|a triple-double} {7|in a single game} {8|with at least 45 points}, {9|five steals} {10|and} {11|five three-pointers} {12|made}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|segnato} {3|sette tiri da tre punti} {4|e} {5|recuperato} {6|la palla} {7|cinque} {8|volte}, {9|un} {10|risultato} {9|che}, {11|combinato} {12|con le sue altre prestazioni}, {13|rappresenta} {14|la prima} {15|di questo tipo} {16|secondo i dati della lega}.",
+          "native": "{1|He} {2|made} {3|seven three-pointers} {4|and} {5|stole} {6|the ball} {7|five} {8|times}, {9|which}, {11|combined} {12|with his other achievements}, {13|was} {14|the first} {10|performance} {15|of its kind}, {16|according to league data}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-it-c1-luka-don-i-is-the-fastest-to-reach-the-combination-of-15-000",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Luka Dončić is the fastest to reach the combination of 15,000 points, 4,000 rebounds, 4,000 assists and 700 steals",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "yahoo.com",
+      "siol.net",
+      "svet24.si",
+      "delo.si",
+      "sta.si",
+      "24ur.com"
+    ],
+    "kagi_story_id": "d37c1bf7-dc38-4ad3-bfab-83a45a2d0736"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

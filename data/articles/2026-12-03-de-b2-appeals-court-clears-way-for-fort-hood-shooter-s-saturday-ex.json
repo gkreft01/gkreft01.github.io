@@ -1,0 +1,72 @@
+{
+  "topic": "military justice",
+  "title": {
+    "target": "{1|Gericht} {2|gibt Freigabe für} die {3|Hinrichtung} {4|des Schützen von} {5|Fort Hood} {6|am Samstag}",
+    "native": "{1|Appeals court} {2|clears way for} {5|Fort Hood} {4|shooter's} {6|Saturday} {3|execution}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein Bundesgericht} {2|hat} {3|am} {4|2}. {5|Dezember} {6|einen} {7|Beschluss eines niedrigeren Gerichts} {2|aufgehoben}, {8|der} {9|die geplante Hinrichtung} {10|des ehemaligen} {11|US-Armee-Majors} auf Eis gelegt hatte.",
+          "native": "{1|A federal} {7|appeals} {1|court} {3|on} {5|Dec}. {4|2} {2|reversed} {6|a} {7|lower-court order} {8|pausing} {9|the planned execution} {10|of former} {11|U}.{11|S}. {11|Army Maj}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nidal Hasan} {2|wurde} {3|verurteilt}, {4|13 Menschen} {5|im Jahr 2009} {6|auf dem Militärstützpunkt Fort Hood} {7|getötet} zu haben.",
+          "native": "{1|Nidal Hasan}, {2|convicted} {3|of} {7|killing} {4|13 people} {6|at Fort Hood} {5|in 2009}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Militär} {2|hat} {3|die Ausführung} {4|durch} {5|Erschießung für} den {6|5}. {7|Dezember} {8|um 13}:{8|00} {9|Uhr} ({10|zentrale Zeit}) auf {11|Samstag} {12|verschoben}.",
+          "native": "{1|The Army} {2|has} {12|rescheduled} {3|his execution} {4|by} {5|firing squad for} {11|Saturday}, {7|Dec}. {6|5}, {8|at 1 p}.{9|m}. {10|Central time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hasan} {2|hat} {1|seine} {3|Anwälte} {4|gebeten}, {5|die Entscheidung des} {6|US-Obersten} {7|Gerichtshofs} {8|zu stoppen}.",
+          "native": "{1|Hasan’s} {3|lawyers} {2|have} {4|asked} {5|the} {6|U}.{6|S}. {7|Supreme Court} {8|to halt it}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Berufungsgericht} {2|erklärte}, {2|dass} {3|Hasan} {4|keine} {5|aussichtlichen Erfolgsaussichten} {6|bei} {7|seinen Klagen} {8|hatte} {9|und} {10|dass} {11|eine} {12|Verschiebung} {13|der Strafe} {14|ihre} {13|abschreckende} {15|und} {16|rehabilitierende} {17|Wirkung} {18|schwächen würde}.",
+          "native": "{1|The appeals panel} {2|said} {3|Hasan} {8|had} {4|not} {5|shown} {11|a} {5|strong likelihood} {6|of} {5|winning} {7|his claims} {9|and} {10|that} {12|delaying} {13|the sentence} {18|would weaken} {14|its} {13|retributive} {15|and} {16|deterrent} {17|purposes}.",
+          "notes": []
+        },
+        {
+          "target": "Der {1|US-Bundesrichter} {2|Anthony} {3|Mattivi} {4|hatte} {5|die Hinrichtung} {6|am 30}. {6|November} {7|gestoppt} {8|und} {9|erklärt}, {10|dass} {11|Hasan} {12|Zeit} {11|benötigte}, {13|um eine} {14|Überprüfung} {15|seiner Strafe durch} die {16|Bundesregierung} anzufordern {8|und} {17|die Rolle} {18|von Präsident} {19|Donald} {20|Trump} {21|sowie} {16|Verteidigungsminister} {22|Pete} {23|Hegseth} {24|bei der Festlegung des Verfahrens und Zeitpunkts der Hinrichtung anzufechten}.",
+          "native": "{1|U}.{1|S}. {1|District Judge} {2|Anthony} {3|Mattivi} {4|had} {7|paused} {5|the execution} {6|on Nov}. {6|30}, {9|saying} {10|Hasan} {11|needed} {12|time} {13|to seek} {16|federal} {14|review} {15|of his sentence} {8|and} {14|challenge} {17|the roles} {18|of President} {19|Donald} {20|Trump} {21|and} {16|Defense Secretary} {22|Pete} {23|Hegseth} {24|in setting the execution’s method and timing}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-de-b2-appeals-court-clears-way-for-fort-hood-shooter-s-saturday-ex",
+  "date": "2026-12-03",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Appeals court clears way for Fort Hood shooter's Saturday execution",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "straitstimes.com",
+      "timesofisrael.com",
+      "dw.com",
+      "france24.com",
+      "scmp.com",
+      "aljazeera.com"
+    ],
+    "kagi_story_id": "85f08da9-9ab7-44ed-9b5a-29e7b9514c51"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,77 @@
+{
+  "topic": "ukraine war",
+  "title": {
+    "target": "Attacchi {1|russi} {2|causano} {3|24} {4|morti} {5|in Ucraina} e danneggiano {6|l'ambasciata} {7|tedesca}.",
+    "native": "{1|Russian strikes} {2|kill} {3|24} {5|across Ukraine}, {4|damage} {7|German} {6|embassy}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gli attacchi con droni e missili} russi hanno {2|causato} {3|almeno} {4|24} {5|morti} {6|e} {7|più} {8|di} {9|90} {10|feriti} {11|in tutta l'Ucraina} {12|mercoledì} {13|2} {14|dicembre}, {15|danneggiando} {16|l'ambasciata tedesca} {17|e} {18|l'Opera nazionale} {19|nel centro di Kyiv}, ha {20|dichiarato} il {21|ministro dell'Interno ucraino Ivan Vyhivskyi}.",
+          "native": "{1|Russian drone and missile attacks} {2|killed at} {3|least} {4|24} {5|people} {6|and} {10|injured} {7|more} {8|than} {9|90} {11|across Ukraine} {12|on Wednesday}, {14|Dec}. {13|2}, {15|damaging} {16|the German embassy} {17|and} {18|National Opera} {19|in central Kyiv}, {21|Ukrainian Interior Minister Ivan Vyhivskyi} {20|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|A Kyiv}, le {2|autorità} hanno {3|comunicato} {4|10 morti}; {5|un attacco} {6|alla principale stazione degli autobus di Kharkiv} ha causato la {7|morte} {8|di} {9|sei} {10|persone} {11|e} {12|almeno} {13|13} feriti.",
+          "native": "{1|In Kyiv}, {2|officials} {3|reported} {4|10 deaths}; {5|a strike} {6|on Kharkiv’s main bus station} {7|killed} {9|six} {11|and} {10|injured} {8|at} {12|least} {13|13}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Germania} ha {2|dichiarato che} {3|gli attacchi} hanno {4|danneggiato} le {5|finestre} {6|e} la {7|facciata} {5|dell'ambasciata}, {8|ma} il {9|personale} {10|si} {11|era} {10|rifugiato} {12|e} non {13|ha} riportato {14|ferite}.",
+          "native": "{1|Germany} {2|said} {3|the attacks} {4|damaged} {5|embassy windows} {6|and} {7|the facade}, {8|but} {9|staff} {11|had} {10|taken shelter} {12|and} {13|were} {14|unharmed}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Gli attacchi} {2|hanno} {3|colpito} {2|anche} {4|edifici} {5|residenziali}, infrastrutture di {6|trasporto} {7|e} {8|impianti energetici}, {9|in} concomitanza con il {10|calo} delle {11|temperature}.",
+          "native": "{1|The attacks} {2|also} {3|hit} {5|apartment} {4|buildings}, {6|transport} {5|links} {7|and} {8|energy infrastructure} {9|as} {11|temperatures} {10|fell}.",
+          "notes": []
+        },
+        {
+          "target": "Funzionari {1|ucraini} {2|hanno} {3|segnalato} {4|interruzioni di corrente} {5|in diverse regioni}; {6|un attacco} {7|alle infrastrutture energetiche} ha {8|lasciato} {9|la città} {10|di Černigiv} {11|senza elettricità}.",
+          "native": "{1|Ukrainian} {2|officials} {3|reported} {4|power outages} {5|in several regions}; {6|a strike} {7|on energy infrastructure} {8|left} {9|the city} {10|of Chernihiv} {11|without electricity}.",
+          "notes": []
+        },
+        {
+          "target": "La {1|Russia} {2|ha intensificato} i {3|suoi attacchi durante l'inverno}.",
+          "native": "{1|Russia} {2|has increased} {3|its winter bombardment}.",
+          "notes": []
+        },
+        {
+          "target": "I {1|negoziati} di {2|pace}, {3|sostenuti dagli Stati Uniti}, sono {4|ripresi} {5|a novembre}, {6|dopo un periodo di pausa di nove mesi}, {7|ma} {8|non} {9|hanno portato} a {10|risultati significativi}.",
+          "native": "{3|US-backed} {2|peace} {1|talks} {4|resumed} {5|in November} {6|after a nine-month pause} {7|but} {9|produced} {8|no} {10|breakthrough}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-it-b2-russian-strikes-kill-24-across-ukraine-damage-german-embassy",
+  "date": "2026-12-03",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Russian strikes kill 24 across Ukraine, damage German embassy",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "trtworld.com",
+      "indiatimes.com",
+      "cnn.com",
+      "firstpost.com",
+      "france24.com",
+      "bbc.co.uk"
+    ],
+    "kagi_story_id": "2c9ef942-c13c-4068-bd10-25d5194cb010"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

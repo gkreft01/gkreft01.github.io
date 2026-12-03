@@ -1,0 +1,77 @@
+{
+  "topic": "ukraine war",
+  "title": {
+    "target": "Les {1|frappes russes} {2|causent} la mort de {3|24} personnes {4|dans l'ensemble de l'Ukraine} et endommagent {5|l'ambassade} {6|allemande}.",
+    "native": "{1|Russian strikes} {2|kill} {3|24} {4|across Ukraine}, {2|damage} {6|German} {5|embassy}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Les {1|attaques de drones et de missiles russes} ont causé la {2|mort} {3|d'au} {4|moins} {5|24} {6|personnes} {7|et} fait {8|plus} {9|de} {10|90} {11|blessés} {12|dans toute l'Ukraine}, {13|mercredi} {14|2} décembre, notamment en {15|endommageant} {16|l'ambassade} {17|allemande} {18|et} {19|l'Opéra national}, {16|situés} {20|au centre de Kyiv}, a {21|déclaré} le {22|ministre de l'Intérieur ukrainien}, {22|Ivan Vyhivskyi}.",
+          "native": "{1|Russian drone and missile attacks} {2|killed} {3|at} {4|least} {5|24} {6|people} {7|and} {11|injured} {8|more} {9|than} {10|90} {12|across Ukraine} {13|on Wednesday}, {13|Dec}. {14|2}, {15|damaging} {16|the} {17|German} {16|embassy} {18|and} {19|National Opera} {20|in central Kyiv}, {22|Ukrainian Interior Minister Ivan Vyhivskyi} {21|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|À Kyiv}, les {2|autorités} ont {3|signalé} {4|10 décès} ; {5|une attaque} {6|sur la principale gare routière de Kharkiv a} {7|fait} {8|six} victimes {9|et} a {10|blessé} {11|au moins} {12|13} personnes.",
+          "native": "{1|In Kyiv}, {2|officials} {3|reported} {4|10 deaths}; {5|a strike} {6|on Kharkiv’s main bus station} {7|killed} {8|six} {9|and} {10|injured} {11|at least} {12|13}.",
+          "notes": []
+        },
+        {
+          "target": "La délégation {1|allemande} a {2|indiqué que} {3|les attaques} {4|avaient} {5|endommagé} les {6|fenêtres} {7|et} la {8|façade} de {9|l'ambassade}, {10|mais} que le {11|personnel} s'était {12|réfugié} {13|et} {14|n'avait} subi aucun {15|dommage}.",
+          "native": "{1|Germany} {2|said} {3|the attacks} {5|damaged} {9|embassy} {6|windows} {7|and} {8|the facade}, {10|but} {11|staff} {4|had} {12|taken shelter} {13|and} {14|were} {15|unharmed}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ces attaques} {2|ont également} {3|visé} des {4|immeubles} d'habitation, des {5|infrastructures} de {6|transport} {7|et} des {8|installations} énergétiques, {9|alors} que les {10|températures} {11|chutaient}.",
+          "native": "{1|The attacks} {2|also} {3|hit} {4|apartment buildings}, {6|transport} {5|links} {7|and} {8|energy} {5|infrastructure} {9|as} {10|temperatures} {11|fell}.",
+          "notes": []
+        },
+        {
+          "target": "Des {1|responsables ukrainiens} ont {2|signalé} {3|des pannes de courant} {4|dans plusieurs régions} ; {5|une attaque} {6|contre les infrastructures énergétiques} {7|a privé} {8|la ville} {9|de Chernihiv} {10|d'électricité}.",
+          "native": "{1|Ukrainian officials} {2|reported} {3|power outages} {4|in several regions}; {5|a strike} {6|on energy infrastructure} {7|left} {8|the city} {9|of Chernihiv} {10|without electricity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Russie} {2|a intensifié ses} {3|bombardements} pendant {4|l'hiver}.",
+          "native": "{1|Russia} {2|has increased its} {4|winter} {3|bombardment}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les négociations de paix}, {2|soutenues par les États-Unis}, ont {3|repris} {4|en novembre} {5|après une pause de neuf mois}, {6|mais} {7|n'ont} {8|abouti} à {7|aucun} {9|progrès significatif}.",
+          "native": "{2|US-backed} {1|peace talks} {3|resumed} {4|in November} {5|after a nine-month pause} {6|but} {8|produced} {7|no} {9|breakthrough}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-fr-b2-russian-strikes-kill-24-across-ukraine-damage-german-embassy",
+  "date": "2026-12-03",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Russian strikes kill 24 across Ukraine, damage German embassy",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "trtworld.com",
+      "indiatimes.com",
+      "cnn.com",
+      "firstpost.com",
+      "france24.com",
+      "bbc.co.uk"
+    ],
+    "kagi_story_id": "2c9ef942-c13c-4068-bd10-25d5194cb010"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

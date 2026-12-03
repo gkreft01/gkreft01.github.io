@@ -1,0 +1,67 @@
+{
+  "topic": "basketball",
+  "title": {
+    "target": "{1|Luka Dončić} {2|es} {3|el jugador más rápido} {4|en alcanzar} {5|la combinación} {6|de 15}.{6|000 puntos}, {7|4}.{7|000 rebotes}, {8|4}.{9|000} {10|asistencias} {11|y} {12|700} {10|robos}.",
+    "native": "{1|Luka Dončić} {2|is} {3|the fastest} {4|to reach} {5|the combination} {6|of 15},{6|000 points}, {7|4},{7|000 rebounds}, {8|4},{9|000} {10|assists} {11|and} {12|700} {10|steals}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "El {1|jugador de baloncesto esloveno Luka Dončić} {2|se ha} {3|convertido en} {4|el jugador de} la {5|NBA} {6|con más récords}, {6|alcanzando} {7|al menos 15}.{7|000 puntos}, {8|4}.{8|000 rebotes}, {9|4}.{10|000} {11|asistencias} {12|y} {13|700} {11|robos en} el tiempo más {14|corto}.",
+          "native": "{1|Slovenian basketball player Luka Dončić} {2|has} {3|become} {4|the player in} {5|NBA} {3|history} {6|to reach} {7|at least 15},{7|000 points}, {8|4},{8|000 rebounds}, {9|4},{10|000} {11|assists} {12|and} {13|700} {11|steals the} {14|fastest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Necesitó} {2|jugar} {3|534 partidos} {4|para lograrlo}.",
+          "native": "{1|He} {2|needed} {3|534 games} {4|to achieve this}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcanzó} {2|esta cifra} {3|en Nueva Orleans}, {4|donde} {5|derrotó} a {6|los Pelicans} con un marcador de {7|129-123}, {8|jugando} {9|con los Los Angeles Lakers}, {10|y} {11|consiguió} {12|su primer triple-doble} {13|de la temporada}, con {14|45 puntos}, {15|12 rebotes} {16|y} {17|11 asistencias}.",
+          "native": "{1|He reached} {2|the milestone} {3|in New Orleans}, {4|where} {8|he} {5|beat} {6|the Pelicans} {7|129}–{7|123} {9|with the Los Angeles Lakers} {10|and} {11|recorded} {12|his first triple-double} {13|of the season} {14|with 45 points}, {15|12 rebounds} {16|and} {17|11 assists}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dončić} {2|también} {3|se convirtió} {4|en el primer jugador de baloncesto} {5|en lograr} {6|un triple-doble} {7|en un solo partido}, {8|con al menos 45 puntos}, {9|cinco robos} {10|y} {11|cinco triples} {12|anotados}.",
+          "native": "{1|Dončić} {2|also} {3|became} {4|the first basketball player} {5|to record} {6|a triple-double} {7|in a single game} {8|with at least 45 points}, {9|five steals} {10|and} {11|five three-pointers} {12|made}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Logró} {2|anotar} {3|siete} {2|triples} {4|y} {5|recuperó} {6|el balón} {7|cinco} {8|veces}, {9|lo que}, {10|junto} {11|con sus otras hazañas}, {12|representó} {13|el mejor rendimiento} {14|de su carrera}, {15|según los datos de la liga}.",
+          "native": "{1|He} {2|made} {3|seven} {2|three-pointers} {4|and} {5|stole} {6|the ball} {7|five} {8|times}, {9|which}, {10|combined} {11|with his other achievements}, {12|was} {13|the first performance} {14|of its kind}, {15|according to league data}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-es-c1-luka-don-i-is-the-fastest-to-reach-the-combination-of-15-000",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Luka Dončić is the fastest to reach the combination of 15,000 points, 4,000 rebounds, 4,000 assists and 700 steals",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "yahoo.com",
+      "siol.net",
+      "svet24.si",
+      "delo.si",
+      "sta.si",
+      "24ur.com"
+    ],
+    "kagi_story_id": "d37c1bf7-dc38-4ad3-bfab-83a45a2d0736"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

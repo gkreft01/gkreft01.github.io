@@ -1,0 +1,67 @@
+{
+  "topic": "basketball",
+  "title": {
+    "target": "{1|Luka Dončić} {2|ist der} {3|Spieler}, der {4|diese Kombination} {5|aus 15}.{5|000 Punkten}, {6|4}.{7|000} {8|Rebounds}, {9|4}.{10|000} {11|Assists} {12|und} {13|700} {8|Abwehrerfolgen} am {14|schnellsten} {15|erreicht} hat.",
+    "native": "{1|Luka Dončić} {2|is the} {14|fastest} {3|to} {15|reach} {4|the combination} {5|of 15},{5|000 points}, {6|4},{7|000} {11|rebounds}, {9|4},{10|000} {11|assists} {12|and} {13|700} {8|steals}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Der {1|slowenische Basketballspieler Luka Dončić} {2|ist} {3|der} {4|schnellste} {5|Spieler} {6|in der NBA-Geschichte}, {6|der} {7|die} folgenden {8|Rekorde} {9|aufgestellt} hat: {10|mindestens} {11|15}.{12|000} {13|Punkte}, {14|4}.{15|000} {16|Rebounds}, {17|4}.{18|000} {19|Assists} {20|und} {21|700} {16|Steals}.",
+          "native": "{1|Slovenian basketball player Luka Dončić} {2|has} {4|become} {3|the} {5|player} {6|in NBA history to} {9|reach} {8|at} {10|least} {11|15},{12|000} {13|points}, {14|4},{15|000} {19|rebounds}, {17|4},{18|000} {19|assists} {20|and} {21|700} {16|steals} {7|the} {16|fastest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|benötigte} {3|534 Spiele}, {4|um} {5|dies} {6|zu erreichen}.",
+          "native": "{1|He} {2|needed} {3|534 games} {4|to} {6|achieve} {5|this}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|erreichte} {3|diese Leistung} {4|in New Orleans}, {5|wo} {6|er} die {7|Pelicans} {8|mit} {9|129}:{10|123} {11|besiegte}, {12|und} {13|erzielte} {14|mit 45 Punkten}, {15|12 Rebounds} {16|und} {17|11 Assists} {18|sein erstes Triple-Double} {19|der Saison}.",
+          "native": "{1|He} {2|reached} {3|the milestone} {4|in New Orleans}, {5|where} {6|he} {11|beat} the {7|Pelicans} {9|129}–{10|123} {8|with} the Los {11|Angeles} {7|Lakers} {12|and} {13|recorded} {18|his first triple-double} {19|of the season} {14|with 45 points}, {15|12 rebounds} {16|and} {17|11 assists}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dončić} {2|wurde} {3|auch} {4|der erste Basketballspieler}, {4|der} {5|in einem einzigen Spiel} {6|eine} {7|Dreifach-Doppel} {8|aus mindestens 45 Punkten}, {9|fünf Abwerscheinlichkeiten} {10|und} {11|fünf erfolgreichen Dreipunktern} {12|erzielte}.",
+          "native": "{1|Dončić} {3|also} {2|became} {4|the first basketball player to} {7|record} {6|a} {7|triple-double} {5|in a single game} {8|with at least 45 points}, {9|five steals} {10|and} {11|five three-pointers} {12|made}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|erzielte} {3|sieben} {4|Dreier} {5|und} {6|erlangte} {7|fünf} {4|Turnover}, {8|was}, in {9|Kombination} {10|mit seinen anderen Leistungen}, {11|laut Liga-Daten} {12|die erste} {13|dieser Art} {14|war}.",
+          "native": "{1|He} {2|made} {3|seven} {4|three-pointers} {5|and} {6|stole} the {4|ball} {7|five} times, {8|which}, {9|combined} {10|with his other achievements}, {14|was} {12|the first} performance {13|of its kind}, {11|according to league data}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-de-c1-luka-don-i-is-the-fastest-to-reach-the-combination-of-15-000",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Luka Dončić is the fastest to reach the combination of 15,000 points, 4,000 rebounds, 4,000 assists and 700 steals",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "yahoo.com",
+      "siol.net",
+      "svet24.si",
+      "delo.si",
+      "sta.si",
+      "24ur.com"
+    ],
+    "kagi_story_id": "d37c1bf7-dc38-4ad3-bfab-83a45a2d0736"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,72 @@
+{
+  "topic": "coalition politics",
+  "title": {
+    "target": "El {1|exprimer ministro} {2|israelí}, {3|Bennett}, {4|rechaza} {5|el} {6|gobierno} {5|respaldado por los árabes}, {7|amenazando} con socavar {8|la} {9|candidatura} {8|de Eisenkot} para {10|destituir a} {11|Netanyahu}.",
+    "native": "{2|Israeli} {1|ex-premier} {3|Bennett} {4|rejects} {5|Arab-backed} {6|government}, {7|threatening} {8|Eisenkot's} {9|bid} {10|to oust} {11|Netanyahu}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Naftali Bennett}, {2|ex primer ministro de Israel} {3|y} {4|líder} {5|del partido} \"{5|Together}\", {6|declaró} el {7|miércoles} {8|que} {9|no apoyaría} {10|un gobierno minoritario} {11|que} {12|dependa} del \"{13|Joint List}\", {13|un grupo liderado por árabes}, lo que {14|complica} los {15|esfuerzos de Gadi Eisenkot} {16|para formar un} {17|bloque} {18|de} {19|cuatro partidos} {20|y} {21|reemplazar} {22|al} {23|primer ministro Benjamin Netanyahu} {24|tras las elecciones inconclusas de octubre}.",
+          "native": "{1|Naftali Bennett}, {2|Israel’s former prime minister} {3|and} {4|leader} {5|of the Together party}, {6|said} {7|Wednesday} {8|he} {9|would not support} {10|a minority government} {11|that} {12|relies} {13|on the Arab-led Joint List}, {14|complicating} {15|Gadi Eisenkot’s effort} {16|to lead a} {19|four-party} {17|bloc} {18|into} {22|government} {20|and} {21|replace} {23|Prime Minister Benjamin Netanyahu} {24|after an inconclusive October election}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Este bloque} {2|cuenta con} {3|48 de} los {4|120} {5|escaños} {6|del Knesset}.",
+          "native": "{1|The bloc} {2|has} {3|48 of} {6|the Knesset’s} {4|120} {5|seats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Aunque} {2|una moción de confianza} {3|puede aprobar} {4|con más votos} a {5|favor que en contra}, {6|la posición de Bennett} {7|descarta} {8|una vía} {9|que} {10|podría haber permitido} a {11|la coalición} {12|obtener la victoria}, {13|con la abstención de otros partidos}.",
+          "native": "{1|Although} {2|a confidence vote} {3|can pass} {4|with more votes} {5|for than against}, {6|Bennett’s position} {7|rules out} {8|a route} {9|that} {10|could have allowed} {11|the bloc} {12|to win} {13|with other parties abstaining}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Ahora, {1|Eisenkot} {2|necesita} {3|el} {4|apoyo} {5|tanto del partido ultraortodoxo United Torah Judaism} ({6|UTJ}) {7|como} {8|del partido Ra’am}, {8|liderado por árabes}, {9|para conseguir los} {10|63 votos necesarios}.",
+          "native": "{1|Eisenkot} {2|now needs} {4|support} {3|from} {5|both the ultra-Orthodox United Torah Judaism party} ({6|UTJ}) {7|and} {8|the Arab-led Ra’am party} {9|to secure} {10|63 votes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|UTJ} {2|quiere} {3|una} {4|ley} que {5|exima a} {6|los estudiantes de seminarios ultraortodoxos} del {7|servicio militar}, {8|mientras que} {9|Eisenkot} {10|afirma que} {11|dicha} {12|ley} {13|requeriría la} {14|aprobación del Tribunal Supremo}.",
+          "native": "{1|UTJ} {2|wants} {4|legislation} {5|exempting} {6|ultra-Orthodox seminary students} {7|from military service}, {8|while} {9|Eisenkot} {10|says} {11|such} {3|a} {12|law} {13|would need} {14|Supreme Court approval}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bennett} {2|se opone} a {3|las exenciones}.",
+          "native": "{1|Bennett} {2|opposes} {3|the exemptions}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-03-es-c1-israeli-ex-premier-bennett-rejects-arab-backed-government-th",
+  "date": "2026-12-03",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli ex-premier Bennett rejects Arab-backed government, threatening Eisenkot's bid to oust Netanyahu",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "thehindu.com",
+      "aljazeera.com",
+      "ndtv.com",
+      "scmp.com",
+      "straitstimes.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "513868c1-ed3d-40b8-bdf8-d1938017b36b"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}
