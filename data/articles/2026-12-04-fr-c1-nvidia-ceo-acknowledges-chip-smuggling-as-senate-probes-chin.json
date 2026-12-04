@@ -1,0 +1,62 @@
+{
+  "topic": "export controls",
+  "title": {
+    "target": "{1|Le PDG de Nvidia} {2|reconnaît} {3|le trafic de puces} {4|comme} {2|l'objet} d'une {5|enquête} du {6|Sénat} {5|sur} les {7|liens} avec la {8|Chine}.",
+    "native": "{1|Nvidia CEO} {2|acknowledges} {3|chip smuggling} {4|as} {6|Senate} {5|probes} {8|China} {7|ties}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Jensen Huang}, {1|PDG de Nvidia}, {2|a reconnu} {3|sous serment} {4|le 3 décembre} {5|que} des {6|ordinateurs} {7|équipés} {8|des puces} de pointe {9|de l'entreprise} {10|étaient déversés} {11|en} {12|Chine}, {13|ce} {14|qui contredit} {15|ses déclarations précédentes selon} {16|lesquelles} {17|il} {18|n'avait constaté} {19|aucune preuve} {20|de détournement}.",
+          "native": "{1|Nvidia Chief Executive Jensen Huang} {2|acknowledged} {3|under oath} {4|on Dec}. {4|3} {5|that} {6|computers} {7|containing} {9|the company’s} {8|advanced} {6|chips} {10|were being smuggled} {11|into} {12|China}, {13|a} {14|reversal from} {15|his earlier assertions} {16|that} {17|he} {18|had seen} {19|no evidence} {20|of diversion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il a} {2|nié} {3|que} {4|Nvidia} ait {5|intentionnellement} {6|vendu} {7|des puces} restreintes à des {8|clients} {9|qu'il} {10|pensait} utiliser pour {11|les} {12|redistribuer}, {13|et} a {14|imputé} la responsabilité à {15|une} « {15|chaîne d'approvisionnement très complexe} », {16|impliquant} des fabricants {17|d'ordinateurs}, des {18|centres de données} {19|et} des fournisseurs de {20|services cloud}.",
+          "native": "{1|He} {2|denied} {3|that} {4|Nvidia} {5|knowingly} {6|sold} {7|restricted chips} to {8|customers} {9|he} {10|believed would} {12|reroute} {11|them}, {13|and} {14|blamed} {15|a} “{15|very complicated}” {15|supply chain} {16|involving} {17|computer makers}, {18|data centers} {19|and} {20|cloud providers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lors} {2|d'une} {3|audience} de {2|trois heures} {3|devant} le {4|comité} {5|bancaire} du {6|Sénat} {7|à Washington}, {8|les législateurs} ont {9|également} {10|interrogé} {11|Huang} {12|au sujet} de {13|sa relation} {14|avec Alice Huang}, {15|ancienne} {16|cadre de} {17|Megaspeed}, {18|une} entreprise {19|cliente} {20|de} {21|Nvidia} {20|basée à Singapour}, {22|dont} {23|les} {24|autorités} {23|américaines} {25|soupçonnent} {26|des liens avec le renseignement chinois}.",
+          "native": "{1|At} {2|a three-hour} {6|Senate} {5|Banking} {4|Committee} {3|hearing} {7|in Washington}, {8|lawmakers} {9|also} {10|questioned} {11|Huang} {12|about} {13|his relationship} {14|with Alice Huang}, {18|a} {15|former} {16|executive at} {20|Singapore-based} {21|Nvidia} {19|customer} {17|Megaspeed} {22|whom} {23|U}.{23|S}. {24|officials} {25|suspect} {26|of links to Chinese intelligence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Huang} a {2|déclaré} {3|qu'il} ne {4|lui} {5|avait pas communiqué} {6|d'informations} {7|sensibles} {8|et} {3|qu'il} {9|ne} {10|pensait} {11|pas} {10|qu'elle} {12|était} {13|une espionne} ; {14|il} a {15|également} {16|reconnu} {3|qu'il} {17|n'avait pas informé le} {18|conseil d'administration de Nvidia de cette} {19|relation}.",
+          "native": "{1|Huang} {2|said} {3|he} {5|had not shared} {7|sensitive} {6|information} {7|with} {4|her} {8|and} {9|did} {11|not} {10|believe she} {12|was} {13|a spy}; {14|he} {15|also} {16|acknowledged} {3|that he} {17|had not disclosed the} {19|relationship} {18|to Nvidia’s board}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-fr-c1-nvidia-ceo-acknowledges-chip-smuggling-as-senate-probes-chin",
+  "date": "2026-12-04",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Nvidia CEO acknowledges chip smuggling as Senate probes China ties",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "straitstimes.com",
+      "france24.com",
+      "ndtv.com",
+      "theglobeandmail.com",
+      "bbc.co.uk",
+      "youtube.com"
+    ],
+    "kagi_story_id": "d1617db1-a858-4014-a7ce-f8491253d71c"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

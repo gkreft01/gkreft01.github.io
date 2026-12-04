@@ -1,0 +1,77 @@
+{
+  "topic": "concealed graves",
+  "title": {
+    "target": "{1|La Corte Costituzionale} {2|sospende} {3|temporaneamente} {2|l'applicazione} {4|della disposizione} riguardante {5|la sepoltura dei resti presso Žale}.",
+    "native": "{1|Constitutional Court} {3|temporarily} {2|suspends enforcement} {4|of provision} {5|on burial of remains at Žale}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il 3 dicembre}, {2|la Corte Costituzionale} ha {3|sospeso} temporaneamente {4|l'applicazione} {5|di una disposizione} {6|secondo la quale} {7|le salme} {8|delle} {9|vittime} {10|sloveni} {11|e} {12|strani}, {9|provenienti} {13|da tutte le guerre e} {14|dalla rivoluzione}, {15|che} {16|non erano ancora state sepolte}, {17|sarebbero state tumulate} {18|nel cimitero di Žale a Lubiana}.",
+          "native": "{1|On December 3}, {2|the Constitutional Court} {3|temporarily suspended} {4|enforcement} {5|of a provision} {6|under which} {7|the remains} {8|of} {10|Slovenian} {11|and} {12|foreign} {9|victims} {13|of all wars and} {14|the revolution} {15|who} {16|have not yet been buried} {17|would be interred} {18|at Žale Cemetery in Ljubljana}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La} Corte ha {2|iniziato} a {3|esaminare} {4|la costituzionalità} {5|di una disposizione} {6|della legge} riguardante {7|le tombe militari segrete} {8|e} {9|le regole} {10|relative al trasferimento e alla sepoltura dei resti}.",
+          "native": "{1|It} {2|began} {3|reviewing} {4|the constitutionality} {5|of a provision} in {6|the law} on {7|concealed wartime graves} {8|and} {9|the rules} {10|on the transfer and burial of remains}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo caso} {2|riceverà la} {3|massima priorità}.",
+          "native": "{1|The case} {2|will be given} {3|absolute priority}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Comune} {2|di Lubiana} {3|ha} {4|richiesto} {5|una revisione costituzionale}, {6|sostenendo} {7|che} {8|la regolamentazione} {9|viola} {10|i suoi poteri costituzionali e statali} in {11|materia di pianificazione territoriale e servizi cimiteriali}.",
+          "native": "{1|The Municipality} {2|of Ljubljana} {4|requested} {5|a constitutional review} {6|because} {3|it} {7|believes} {8|the regulation} {9|infringes} {10|on its constitutional and statutory powers} {11|over spatial planning and cemetery services}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La corte} ha {2|spiegato} {3|che}, in caso di {3|sepoltura} {4|secondo le regole contestate}, {5|si} {6|potrebbero} {7|verificare} {8|conseguenze} {9|difficili} {10|da risolvere}, soprattutto {11|se} in {12|seguito} {13|la} corte dovesse {14|dichiarare} {15|tali regole} {16|incostituzionali}.",
+          "native": "{1|The Court} {2|explained} {3|that burial} {4|under the challenged rules} {6|could} {7|cause} {8|consequences that} {5|would} {6|be} {9|difficult} {10|to remedy} {11|if} {13|it} {12|later} {14|found} {15|the rules} {16|unconstitutional}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il ripristino} {2|dello stato precedente} {3|richiederebbe} che {4|le spoglie} {5|venissero} {6|nuovamente} {7|esumate}.",
+          "native": "{1|Restoring} {2|the previous state} {3|would require} {4|the remains} {5|to be} {7|exhumed} {6|again}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo la Corte}, {2|la sospensione} {3|non impedisce} {4|alle autorità competenti} {5|di scegliere} un {6|luogo} {7|e} un {8|metodo} {9|per una sepoltura permanente e dignitosa}, {10|in conformità con le normative applicabili}.",
+          "native": "{1|According to the Court}, {2|the suspension} {3|does not prevent} {4|the competent authorities} {5|from selecting} {6|a location} {7|and} {8|method} {9|for a permanent}, {9|dignified burial} {10|in accordance with applicable regulations}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-it-c1-constitutional-court-temporarily-suspends-enforcement-of-pro",
+  "date": "2026-12-04",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Constitutional Court temporarily suspends enforcement of provision on burial of remains at Žale",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "sta.si",
+      "rtvslo.si",
+      "n1info.si",
+      "delo.si",
+      "dnevnik.si",
+      "reporter.si"
+    ],
+    "kagi_story_id": "7d5a5eec-e957-46d7-ae27-b54638348a1c"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

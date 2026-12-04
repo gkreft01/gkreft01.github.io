@@ -1,0 +1,82 @@
+{
+  "topic": "military conflict",
+  "title": {
+    "target": "{1|Quattro ufficiali siriani}, {2|tra cui il capo della marina}, {3|uccisi} {4|in una base militare saudita}.",
+    "native": "{1|Four Syrian officers}, {2|including navy chief}, {3|killed} {4|at Saudi base}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Quattro ufficiali siriani}, tra {2|cui il comandante navale}, il tenente colonnello {2|Brig}.",
+          "native": "{1|Four Syrian officers}, {2|including naval commander Brig}.",
+          "notes": []
+        },
+        {
+          "target": "Il {1|generale} {2|Mohammed al-Saud} è {3|stato ucciso} {4|e} {5|sette persone} sono rimaste {6|ferite}, {7|giovedì}, in un incidente {8|presso una base navale saudita}.",
+          "native": "{1|Gen}. {2|Mohammed al-Saud}, {3|were killed} {4|and} {5|seven others} {6|injured} {7|Thursday} {8|at a Saudi naval base}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le} {2|dichiarazioni} {3|dei} {4|paesi} hanno {5|fornito} {6|la prima} {2|conferma} {7|ufficiale} {8|della} {9|presenza di} {10|soldati siriani} {11|nel} {12|regno}.",
+          "native": "{1|The} {4|countries}’ {2|statements} {5|provided} {6|the first} {7|official} {2|confirmation} {8|that} {10|Syrian soldiers} {9|were stationed} {11|in} {3|the} {12|kingdom}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Siria} {2|e} {3|Arabia Saudita} {4|hanno dichiarato} che la {5|causa} {6|delle morti} è {5|stata} un {7|incidente} {8|durante un esercizio congiunto}; {9|l'Arabia Saudita} {10|ha annunciato} la {11|creazione di una commissione} {12|per indagare} sull'accaduto.",
+          "native": "{1|Syria} {2|and} {3|Saudi Arabia} {4|said} {7|an accident} {8|during a joint exercise} {5|caused} {6|the deaths}; {9|Saudi Arabia} {10|said} {11|a joint committee} {12|would investigate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La delegazione siriana} {2|era} {3|presente alla base} {4|per osservare} gli {5|addestramenti} {6|nell'ambito} {7|dell'accordo di cooperazione militare tra i due paesi}.",
+          "native": "{1|The Syrian delegation} {2|was} {3|at the base} {4|to observe} {5|training} {6|under} {7|the two countries}’ {7|military cooperation agreement}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La causa} {2|è} ancora oggetto di {2|discussione}.",
+          "native": "{1|The cause} {2|remains disputed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Funzionari} {2|siriani}, {3|intervistati} {4|da The Associated Press e Reuters}, hanno {5|attribuito} {6|le morti} {7|a un} {8|attacco} di gruppo, {9|mentre} i {10|funzionari} del gruppo {2|Houthi} hanno {11|affermato che} {12|le loro forze} {13|avevano colpito un} {14|campo} {15|militare} {16|saudita} {17|nelle regioni di Asir e Jizan}.",
+          "native": "{2|Syrian} {1|officials} {3|speaking} {4|to The Associated Press and Reuters} {5|attributed} {6|the deaths} {7|to a} {2|Houthi} {8|strike}, {9|while} {2|Houthi} {10|officials} {11|separately claimed} {12|their forces} {13|had hit a} {16|Saudi} {15|military} {14|camp} {17|in the Asir and Jizan regions}.",
+          "notes": []
+        },
+        {
+          "target": "La {1|dichiarazione pubblica} dei {2|Houthis} {3|menzionava} {4|attacchi} {5|contro due campi nel sud}, {6|ma} {7|non identificava eventuali} {8|vittime siriane}.",
+          "native": "{2|The Houthis}’ {1|public statement} {3|listed} {4|attacks} {5|on two southern camps} {6|but} {7|did not identify} {8|Syrian casualties}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-it-b2-four-syrian-officers-including-navy-chief-killed-at-saudi-ba",
+  "date": "2026-12-04",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Four Syrian officers, including navy chief, killed at Saudi base",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "deccanchronicle.com",
+      "koreatimes.co.kr",
+      "apnews.com",
+      "abcnews.com",
+      "al-monitor.com",
+      "japantoday.com"
+    ],
+    "kagi_story_id": "2c60c73b-9531-4aae-b448-727ab0c05264"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

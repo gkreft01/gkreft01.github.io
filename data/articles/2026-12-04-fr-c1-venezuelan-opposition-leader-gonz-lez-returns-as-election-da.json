@@ -1,0 +1,67 @@
+{
+  "topic": "venezuelan politics",
+  "title": {
+    "target": "Le {1|leader} de {2|l'opposition} {3|vénézuélienne}, {4|González}, {5|revient} après {6|que} {7|la date des élections} n'ait {8|toujours} pas {9|été fixée}.",
+    "native": "{3|Venezuelan} {2|opposition} {1|leader} {4|González} {5|returns} {6|as} {7|election date} {8|remains} {9|unset}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Edmundo} {2|González}, {3|figure} de {4|l'opposition} {5|vénézuélienne}, {6|est retourné} {7|au Venezuela} {8|le jeudi} {9|3} {10|décembre}, {11|après} {12|plus de deux ans} {13|d'exil} {14|en Espagne}.",
+          "native": "{5|Venezuelan} {4|opposition} {3|figure} {1|Edmundo} {2|González} {6|returned} {7|to Venezuela} {8|on Thursday}, {10|Dec}. {9|3}, {11|after} {12|more than two years} {13|in exile} {14|in Spain}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La leader} de {2|l'opposition}, {3|María} {4|Corina} {5|Machado}, {6|et} {7|ses partisans} {8|l'ont accueilli} {9|près de Caracas}.",
+          "native": "{2|Opposition} {1|leader} {3|María} {4|Corina} {5|Machado} {6|and} {7|supporters} {8|welcomed him} {9|near Caracas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|González}, {2|âgé} de 77 ans, a {3|déclaré} {4|qu'il} {5|avait} {6|la responsabilité} {7|d'aider} {8|le pays} à {9|se diriger} {10|vers une démocratie durable}, {11|mais} il a mis en garde {12|contre} {13|la} {14|nécessité} d'une {15|grande prudence} dans le {16|contexte} {17|actuel}.",
+          "native": "{1|González}, {2|77}, {3|said} {4|he} {5|had} {6|a responsibility} {7|to} {9|help} {7|move} {8|the country} {10|toward lasting democracy} {11|but} {12|warned} that {13|the} {17|current} {16|period} {14|required} {15|particular prudence}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|González} a {2|quitté} ses fonctions {3|après que l'autorité électorale vénézuélienne} a {4|déclaré} que {5|le} {6|président} {7|Nicolás} {8|Maduro} avait {9|remporté} {10|les élections contestées de juillet 2024}, {11|malgré} {12|les résultats} {13|publiés} {14|par l'opposition}, {15|que} {16|González} {17|et} {18|ses alliés} {19|affirmaient} {20|montrer} {21|qu'il} {22|avait gagné}.",
+          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {4|declared} {6|President} {7|Nicolás} {8|Maduro} {5|the} {9|winner} {10|of the disputed July 2024 vote}, {11|despite} {12|tally sheets} {13|published} {14|by the opposition} {15|that} {16|González} {17|and} {18|his allies} {19|said} {20|showed} {21|he} {22|had won}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les forces américaines} {2|ont} {3|capturé} {4|Maduro} {5|en janvier 2026} ; {6|son ancien vice-président}, {7|Delcy Rodríguez}, {8|est} {9|désormais} à la tête {10|du gouvernement provisoire}, {11|tandis que} {12|l'administration Trump} a privilégié une {13|collaboration} avec {14|elle plutôt qu'avec Machado}.",
+          "native": "{1|U}.{1|S}. {1|forces} {3|captured} {4|Maduro} {5|in January 2026}; {6|his former deputy}, {7|Delcy Rodríguez}, {9|now} {8|leads} {10|the interim government}, {11|while} {12|the Trump administration} {2|has} {13|worked} with {14|her rather than Machado}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-fr-c1-venezuelan-opposition-leader-gonz-lez-returns-as-election-da",
+  "date": "2026-12-04",
+  "level": "C1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Venezuelan opposition leader González returns as election date remains unset",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "theglobeandmail.com",
+      "thehindu.com",
+      "npr.org",
+      "scmp.com",
+      "lemonde.fr",
+      "straitstimes.com"
+    ],
+    "kagi_story_id": "e97b3e51-f249-4416-8cb1-f15e71c33c08"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

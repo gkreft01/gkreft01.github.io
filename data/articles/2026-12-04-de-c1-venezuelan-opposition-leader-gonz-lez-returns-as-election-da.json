@@ -1,0 +1,67 @@
+{
+  "topic": "venezuelan politics",
+  "title": {
+    "target": "{1|Der venezolanische Oppositionsführer González} {2|kehrt zurück}, {3|während} das {4|Datum der bevorstehenden Wahlen} {5|noch} {6|nicht festgelegt wurde}.",
+    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {4|election date} {5|remains} {6|unset}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der venezolanische Oppositionelle Edmundo González} {2|kehrte} {3|am Donnerstag}, {3|dem} {4|3}. Dezember, {5|nach Venezuela} {2|zurück}, {6|nachdem} {7|er über zwei Jahre} {8|im Exil} {9|in Spanien} verbracht hatte.",
+          "native": "{1|Venezuelan opposition figure Edmundo González} {2|returned} {5|to Venezuela} {3|on Thursday}, {3|Dec}. {4|3}, {6|after} {7|more than two years} {8|in exile} {9|in Spain}.",
+          "notes": []
+        },
+        {
+          "target": "Die {1|Oppositionsführerin María Corina Machado} {2|und} {3|ihre Anhänger} {4|empfingen} {5|ihn} {6|in der Nähe von Caracas}.",
+          "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {4|welcomed} {5|him} {6|near Caracas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|González}, {2|77}, {3|erklärte}, {3|dass} {4|er} {5|eine Verantwortung} {6|habe}, {7|dazu beizutragen}, {8|dass} {9|das Land} {10|eine dauerhafte Demokratie} erreicht, {11|betonte} {12|aber}, {13|dass} {14|die gegenwärtige Situation} {15|besondere} {16|Vorsicht erfordert}.",
+          "native": "{1|González}, {2|77}, {3|said} {4|he} {6|had} {5|a responsibility} {7|to help} {8|move} {9|the country} {10|toward lasting democracy} {12|but} {11|warned} {13|that} {14|the current period} {16|required} {15|particular} {16|prudence}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|González} {2|verließ das Amt}, {3|nachdem die venezolanische Wahlbehörde} {4|Präsident} {5|Nicolás} {6|Maduro} {7|zum Gewinner} {8|der umstrittenen Wahl vom 20}. {8|Juli 2024} {9|erklärt} hatte, {10|obwohl} die {11|von der Opposition} {12|veröffentlichten} {13|Wahlprotokolle} {14|zeigten}, {15|dass} {16|er} {17|gewonnen hatte}, {15|wie} {18|González} {19|und} {20|seine Verbündeten} {21|behaupteten}.",
+          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {9|declared} {4|President} {5|Nicolás} {6|Maduro} {7|the winner of} {8|the disputed July 2024 vote}, {10|despite} {13|tally sheets} {12|published} {11|by the opposition} {15|that} {18|González} {19|and} {20|his allies} {21|said} {14|showed} {16|he} {17|had won}.",
+          "notes": []
+        },
+        {
+          "target": "{1|US-Truppen} {2|haben} {3|Maduro} {4|im Januar 2026} {2|gefangen}. {5|Sein ehemaliger Stellvertreter}, {6|Delcy Rodríguez}, {7|leitet} {8|nun} {9|die Übergangsregierung}, {10|während} {11|die Trump-Regierung} {12|mit ihr} {13|zusammengearbeitet hat}, {14|anstatt} {15|mit} {16|Machado}.",
+          "native": "{1|U}.{1|S}. {1|forces} {2|captured} {3|Maduro} {4|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {8|now} {7|leads} {9|the interim government}, {10|while} {11|the Trump administration} {13|has worked} {12|with her} {14|rather} {15|than} {16|Machado}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-de-c1-venezuelan-opposition-leader-gonz-lez-returns-as-election-da",
+  "date": "2026-12-04",
+  "level": "C1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Venezuelan opposition leader González returns as election date remains unset",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "theglobeandmail.com",
+      "thehindu.com",
+      "npr.org",
+      "scmp.com",
+      "lemonde.fr",
+      "straitstimes.com"
+    ],
+    "kagi_story_id": "e97b3e51-f249-4416-8cb1-f15e71c33c08"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "venezuelan politics",
+  "title": {
+    "target": "Il {1|leader dell'opposizione venezuelana}, {1|González}, {2|torna} alla carica, {3|ma} la {4|data delle elezioni} {5|rimane} ancora da {6|definire}.",
+    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {4|election date} {5|remains} {6|unset}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Edmundo} {2|González}, {3|figura} di spicco {4|dell'opposizione} {5|venezuelana}, è {6|tornato} {7|in Venezuela} {8|il giovedì} {9|3} {10|dicembre}, {11|dopo} {12|oltre due anni} {13|di esilio} {14|in Spagna}.",
+          "native": "{5|Venezuelan} {4|opposition} {3|figure} {1|Edmundo} {2|González} {6|returned} {7|to Venezuela} {8|on Thursday}, {10|Dec}. {9|3}, {11|after} {12|more than two years} {13|in exile} {14|in Spain}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La leader dell'opposizione}, {1|María Corina Machado}, {2|e} i suoi {3|sostenitori} {4|lo} hanno {5|accolto} {6|nei pressi di Caracas}.",
+          "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {5|welcomed} {4|him} {6|near Caracas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|González}, {2|77} anni, ha {3|affermato} {4|di} {5|avere} {6|la responsabilità} {7|di contribuire a} {8|portare} {9|il paese} {10|verso una democrazia duratura}, {11|ma} ha {12|avvertito} {13|che} {14|il momento attuale} {15|richiede} {16|particolare cautela}.",
+          "native": "{1|González}, {2|77}, {3|said} {4|he} {5|had} {6|a responsibility} {7|to help} {8|move} {9|the country} {10|toward lasting democracy} {11|but} {12|warned} {13|that} {14|the current period} {15|required} {16|particular prudence}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|González} è {2|andato via} {3|dopo che l'autorità elettorale venezuelana} {4|aveva} {5|dichiarato} {6|il} {7|presidente} {8|Nicolás} {9|Maduro} {10|vincitore} {11|delle contestate elezioni del 20 luglio 2024}, {12|nonostante} {13|i risultati} {14|pubblicati} {15|dall'opposizione}, {16|secondo} {17|cui} dimostravano {18|la} {19|vittoria} {20|di} {1|Maduro}.",
+          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {5|declared} {7|President} {8|Nicolás} {9|Maduro} {6|the} {10|winner} {11|of the disputed July 2024 vote}, {12|despite} {13|tally sheets} {14|published} {15|by the opposition} {17|that} {1|González} and {20|his} allies said {16|showed} {18|he} {4|had} {19|won}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le forze statunitensi} hanno {2|arrestato} {3|Maduro} {4|nel gennaio 2026}; {5|il suo ex vice}, {6|Delcy Rodríguez}, {7|ora} {8|guida} {9|il governo provvisorio}, {10|mentre} {11|l'amministrazione Trump} {12|ha collaborato} con {13|lei piuttosto che con Machado}.",
+          "native": "{1|U}.{1|S}. {1|forces} {2|captured} {3|Maduro} {4|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {7|now} {8|leads} {9|the interim government}, {10|while} {11|the Trump administration} {12|has worked} {13|with her rather than Machado}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-it-c1-venezuelan-opposition-leader-gonz-lez-returns-as-election-da",
+  "date": "2026-12-04",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Venezuelan opposition leader González returns as election date remains unset",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "theglobeandmail.com",
+      "thehindu.com",
+      "npr.org",
+      "scmp.com",
+      "lemonde.fr",
+      "straitstimes.com"
+    ],
+    "kagi_story_id": "e97b3e51-f249-4416-8cb1-f15e71c33c08"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

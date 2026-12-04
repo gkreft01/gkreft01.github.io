@@ -1,0 +1,82 @@
+{
+  "topic": "ukraine war",
+  "title": {
+    "target": "{1|Rusia} {2|acusa} a {1|Ucrania} de haber {3|atacado} una {4|nueva} {5|subestación}, lo que habría provocado la {6|muerte} de {7|cuatro} personas en un {8|ataque} a un {9|centro} comercial {10|en} {11|Kiev}.",
+    "native": "{1|Russia} {2|claims} {4|new} {5|substation} {3|strikes} {10|as} {11|Kyiv} {9|mall} {8|attack} {6|kills} {7|four}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Ministerio de Defensa de Rusia} {2|anunció} el {3|viernes} {4|que} {5|había atacado} {6|subestaciones eléctricas} en {7|la región de Kiev y en Dnipro}, {8|mientras que} {9|DTEK}, la {10|mayor empresa de energía privada de Ucrania}, {11|atribuyó} las {12|interrupciones} del suministro {13|en Dnipro y las zonas} circundantes {14|a un accidente}.",
+          "native": "{1|Russia’s Defense Ministry} {2|said} {3|Friday} {4|it} {5|had struck} {6|power substations} {7|in the Kyiv region and Dnipro}, {8|while} {10|Ukraine’s largest private energy company}, {9|DTEK}, {11|attributed} {12|outages} {13|in Dnipro and nearby areas} {14|to an accident}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Estas denuncias} se produjeron {2|después} de {3|un tercer día consecutivo de} {4|ataques} {5|rusos} {6|durante} el {7|día}, ocurrido el {8|jueves}, {9|cuando} {10|un ataque} {11|en un centro comercial de Kiev} {12|causó la muerte} de {13|cuatro personas}.",
+          "native": "{1|The claims} {2|followed} {3|a third consecutive day of} {5|Russian} {7|daytime} {4|attacks} {6|on} {8|Thursday}, {9|when} {10|a strike} {11|on a Kyiv shopping mall} {12|killed} {13|four people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|informaron} de {3|otra muerte} {4|en la capital}.",
+          "native": "{1|Officials} {2|reported} {3|another death} {4|in the capital}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según funcionarios ucranianos}, {2|al menos 33 civiles} {3|murieron} {4|en Ucrania} {5|durante los tres días}.",
+          "native": "{2|At least 33 civilians} {3|were killed} {4|in Ukraine} {5|over the three days}, {1|according to Ukrainian officials}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los ataques} {2|se han dirigido} a {3|objetivos civiles} {4|e} {5|infraestructuras energéticas}, {6|mientras} {7|Ucrania} {8|enfrenta} el {9|invierno}, {10|y} {11|se han reportado} {12|ataques} {13|en Kiev}, {13|Kharkiv y Zaporizhzhia}.",
+          "native": "{1|The strikes} {2|have hit} {3|civilian sites} {4|and} {5|energy infrastructure} {6|as} {7|Ukraine} {8|faces} {9|winter}, {10|with} {12|attacks} {11|reported} {13|in Kyiv}, {13|Kharkiv and Zaporizhzhia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un ataque el 2} de diciembre {2|causó daños} {3|en la Ópera Nacional} {4|y} {5|resultó en la muerte} de {6|Oleksandr Melnyk}, {6|el bajista}.",
+          "native": "{1|A Dec}. {1|2 attack} {2|damaged} {3|the National Opera} {4|and} {5|killed} {6|double bassist Oleksandr Melnyk}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El teatro} {2|suspendió} {3|las funciones}, {4|y} {5|su director} {6|afirmó que} {7|la explosión} {8|había hecho} añicos {9|91 ventanas}.",
+          "native": "{1|The theatre} {2|suspended} {3|performances}, {4|and} {5|its director} {6|said} {7|the blast} {8|shattered} {9|91 windows}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rusia} {2|afirma que} {3|sus ataques} se dirigen {4|a} {5|instalaciones} que {6|apoyan} {7|al ejército ucraniano} {8|y} {9|niega} haber {10|atacado} {11|objetivos civiles}.",
+          "native": "{1|Russia} {2|says} {3|its strikes} {4|target} {5|facilities} {6|supporting} {7|Ukraine’s military} {8|and} {9|denies} {10|targeting} {11|civilian sites}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-es-b2-russia-claims-new-substation-strikes-as-kyiv-mall-attack-kil",
+  "date": "2026-12-04",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Russia claims new substation strikes as Kyiv mall attack kills four",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "france24.com",
+      "thehindu.com",
+      "theguardian.com",
+      "meduza.io",
+      "bbc.co.uk",
+      "japantoday.com"
+    ],
+    "kagi_story_id": "d5bed288-87f4-461a-bdde-5cfad0a94522"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

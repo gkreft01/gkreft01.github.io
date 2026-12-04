@@ -1,0 +1,82 @@
+{
+  "topic": "military conflict",
+  "title": {
+    "target": "{1|Vier syrische Offiziere}, {2|darunter der Chef der Marine}, wurden {3|auf einer Militärbasis in Saudi-Arabien} {4|getötet}.",
+    "native": "{1|Four Syrian officers}, {2|including navy chief}, {4|killed} {3|at Saudi base}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Vier syrische Offiziere}, {2|darunter der Marinekommandant Brig}.",
+          "native": "{1|Four Syrian officers}, {2|including naval commander Brig}.",
+          "notes": []
+        },
+        {
+          "target": "{1|General} {2|Mohammed al-Saud} {3|wurde} am {4|Donnerstag} bei einem Angriff auf eine {5|saudische Marinebasis} {6|getötet}, {7|zusammen mit} {8|sieben weiteren} {9|Personen}.",
+          "native": "{1|Gen}. {2|Mohammed al-Saud}, {3|were} {6|killed} {7|and} {8|seven others} {9|injured} {4|Thursday} {5|at a Saudi naval base}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die} {2|Aussagen} {3|der} {4|Länder} {5|stellten} {6|die erste offizielle Bestätigung} {5|dar}, {7|dass} {8|syrische Soldaten} {9|im} {10|Königreich} {11|stationiert} waren.",
+          "native": "{1|The} {4|countries}’ {2|statements} {5|provided} {6|the first official confirmation} {7|that} {8|Syrian soldiers} {11|were stationed} {9|in} {3|the} {10|kingdom}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Syrien} {2|und} {3|Saudi-Arabien} {4|gaben an}, {4|dass} {5|der Unfall} {6|während eines gemeinsamen Übungsmanövers} {7|die Todesfälle} {8|verursacht} hat. {9|Saudi-Arabien} {10|teilte mit}, dass {11|eine gemeinsame} {12|Untersuchungskommission} die Ursache ermitteln {13|werde}.",
+          "native": "{1|Syria} {2|and} {3|Saudi Arabia} {4|said} {5|an accident} {6|during a joint exercise} {8|caused} {7|the deaths}; {9|Saudi Arabia} {10|said} {11|a joint} {12|committee} {13|would} {12|investigate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die syrische} {2|Delegation} {3|war} {4|vor} {5|Ort}, {6|um} die {7|Ausbildung} {8|im} Rahmen des {9|militärischen} {10|Kooperationsabkommens} {11|zwischen} {12|den} {11|beiden} {13|Ländern} {14|zu beobachten}.",
+          "native": "{1|The Syrian} {2|delegation} {3|was} {4|at} {5|the} {2|base} {6|to} {14|observe} {7|training} {8|under} {12|the} {11|two} {13|countries}’ {9|military} {10|cooperation} {14|agreement}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Ursache} {2|ist weiterhin umstritten}.",
+          "native": "{1|The cause} {2|remains disputed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Syrische} {2|Beamte}, {3|die} {4|mit der Associated Press und Reuters} gesprochen haben, {5|führten} {6|die Todesfälle} {7|auf einen Angriff der Houthis} {5|zurück}. {8|Die} {9|Houthis} {10|selbst} {11|behaupteten} jedoch, {12|ihre Truppen} {13|hätten} {14|ein saudisches Militärlager} {15|in den Regionen Asir und Jizan} {16|angegriffen}.",
+          "native": "{1|Syrian} {2|officials} {3|speaking} {4|to The Associated Press and Reuters} {5|attributed} {6|the deaths} {7|to a Houthi strike}, {8|while} {9|Houthi} {2|officials} {10|separately} {11|claimed} {12|their forces} {13|had} {16|hit} {14|a Saudi military camp} {15|in the Asir and Jizan regions}.",
+          "notes": []
+        },
+        {
+          "target": "In ihrer {1|öffentlichen Erklärung} {2|nannten} {3|die Houthis} {4|Angriffe} {5|auf zwei Lagern im Süden}, {6|identifizierten} {7|aber} {8|keine} {9|syrische Opfer}.",
+          "native": "{3|The Houthis}’ {1|public statement} {2|listed} {4|attacks} {5|on two southern camps} {7|but} {6|did} {8|not} {6|identify} {9|Syrian casualties}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-de-b2-four-syrian-officers-including-navy-chief-killed-at-saudi-ba",
+  "date": "2026-12-04",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Four Syrian officers, including navy chief, killed at Saudi base",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "deccanchronicle.com",
+      "koreatimes.co.kr",
+      "apnews.com",
+      "abcnews.com",
+      "al-monitor.com",
+      "japantoday.com"
+    ],
+    "kagi_story_id": "2c60c73b-9531-4aae-b448-727ab0c05264"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,72 @@
+{
+  "topic": "disinformation",
+  "title": {
+    "target": "La {1|Russie} {2|convoque} les {3|ambassadeurs britanniques et français} suite à la controverse concernant le contenu d'un {4|appel téléphonique} {5|concernant} {6|l'Ukraine}.",
+    "native": "{1|Russia} {2|summons} {3|British and French envoys} {5|over} {6|disputed Ukraine} {4|call transcript}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Russie} {2|a convoqué} {3|les ambassadeurs britannique et français} {4|à Moscou} {5|le 3 décembre}, {6|suite} à {7|une transcription en ligne} {8|qui prétend} {9|enregistrer une discussion} entre le {10|Premier ministre britannique Andy Burnham} {11|et} le {12|président français Emmanuel Macron} {9|concernant} la {13|manière} {14|de prolonger} la {15|guerre} {16|en Ukraine}, de {17|bloquer} {18|l'accès de la Russie} à la {19|mer} {20|et} de {21|s'emparer} de la {22|Crimée} {23|et} de {24|Kaliningrad}.",
+          "native": "{1|Russia} {2|summoned} {3|the British and French ambassadors} {4|in Moscow} {5|on Dec}. {5|3} {6|over} {7|an online transcript} {8|purporting} {9|to record} {10|British Prime Minister Andy Burnham} {11|and} {12|French President Emmanuel Macron} {9|discussing} {13|how} {14|to prolong} the {15|war} {16|in Ukraine}, {17|blockade} {18|Russian access} {19|to the sea} {20|and} {21|seize} {22|Crimea} {23|and} {24|Kaliningrad}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Kremlin} a {2|déclaré que} {3|le document} {4|était} {5|authentique} {6|et} a {7|accusé} {8|les deux dirigeants} {9|d'avoir planifié une guerre nucléaire}.",
+          "native": "{1|The Kremlin} {2|said} {3|the document} {4|was} {5|genuine} {6|and} {7|accused} {8|the two leaders} {9|of planning a nuclear war}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La transcription} {2|n'a pas été vérifiée de manière indépendante}.",
+          "native": "{1|The transcript} {2|has not been independently verified}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Londres} {2|et} {3|Paris} ont {4|rejeté} {5|le procès-verbal} {6|comme} {4|étant faux}.",
+          "native": "{1|London} {2|and} {3|Paris} {4|rejected} {5|the transcript} {6|as} {4|fabricated}.",
+          "notes": []
+        },
+        {
+          "target": "La {1|porte-parole du ministère des Affaires étrangères russe}, {1|Maria Zakharova}, a {2|promis} des « {3|mesures} {4|concrètes} » {4|non spécifiées}, {5|tandis que} le {6|ministre des Affaires étrangères}, {6|Sergueï Lavrov}, a {7|déclaré que} {8|Moscou} ne {9|voyait} {10|aucune} {9|possibilité} {11|de pourparlers} {12|avec Burnham}, {12|Macron ou leurs équipes}.",
+          "native": "{1|Russian Foreign Ministry spokeswoman Maria Zakharova} {2|promised} {4|unspecified} “{4|practical} {3|decisions},” {5|while} {6|Foreign Minister Sergey Lavrov} {7|said} {8|Moscow} {9|saw} {10|no} {9|prospect} {11|of talks} {12|with Burnham}, {12|Macron or their teams}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le vendredi} {2|4} décembre, {3|la France} {4|a} {5|convoqué} {4|le} {6|chargé} {7|d'affaires} {4|russe} {8|à Paris}, {9|en réponse à l'action menée par Moscou}.",
+          "native": "{1|On Friday}, {1|Dec}. {2|4}, {3|France} {5|summoned} {4|Russia’s} {6|chargé} {7|d’affaires} {8|in Paris} {9|in response to Moscow’s action}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-fr-b2-russia-summons-british-and-french-envoys-over-disputed-ukrai",
+  "date": "2026-12-04",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Russia summons British and French envoys over disputed Ukraine call transcript",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "thehindu.com",
+      "france24.com",
+      "meduza.io",
+      "tass.com",
+      "theguardian.com",
+      "straitstimes.com"
+    ],
+    "kagi_story_id": "fbb84cbf-5b97-4311-82fc-fe4eb6afd243"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "elections",
+  "title": {
+    "target": "{1|Six parlementaires israéliens} {2|défient} {3|l'ancien Premier ministre Bennett} et {4|relancent} la {5|tentative} de formation d'une {5|coalition dirigée par Eisenkot}.",
+    "native": "{1|Six Israeli lawmakers} {2|defy} {3|ex-premier Bennett}, {4|revive} {5|Eisenkot coalition bid}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Six} {2|députés}, {3|élus} {4|avec le ancien Premier ministre israélien Naftali Bennett}, ont {5|rompu} leurs liens {6|avec lui} {7|jeudi} {8|et} ont {9|repris} des {2|négociations} {10|indépendantes} {11|avec le chef de l'opposition}, {11|Gadi Eisenkot}, {12|relançant} ainsi {13|ses efforts} {14|pour former} {15|un gouvernement} {16|et} {17|remplacer} le {18|Premier ministre Benjamin Netanyahu}.",
+          "native": "{1|Six} {2|lawmakers} {3|elected} {4|with former Israeli Prime Minister Naftali Bennett} {5|broke} {6|with him} {7|Thursday} {8|and} {9|resumed} {10|independent} {2|talks} {11|with opposition leader Gadi Eisenkot}, {12|reviving} {13|his effort} {14|to form} {15|a government} {16|and} {17|replace} {18|Prime Minister Benjamin Netanyahu}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les élections d'octobre} {2|n'ont} {3|permis} à {2|aucun} des {4|camps} {5|de Netanyahu} {6|ni} à {7|ceux d'Eisenkot} {8|d'obtenir une majorité claire pour gouverner}.",
+          "native": "{1|The October election} {3|left} {2|neither} {5|Netanyahu’s} {4|camp} {6|nor} {7|Eisenkot’s partners} {8|with a clear governing majority}.",
+          "notes": []
+        },
+        {
+          "target": "Le {1|parti Yashar d'Eisenkot} a {2|déclaré que} {3|les chefs de coalition} {4|avaient} {5|convenu} {6|des principes et des prochaines étapes}, {7|mais} {4|n'avaient} {8|pas} {9|annoncé} {10|formellement} la {9|formation} {11|d'un gouvernement}.",
+          "native": "{1|Eisenkot’s Yashar party} {2|said} {3|the coalition leaders} {4|had} {5|agreed} {6|on principles and next steps}, {7|but} {4|did} {8|not} {10|formally} {9|announce} {11|a government}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Bennett} {2|avait rejeté} {3|une coalition minoritaire} {4|qui} {5|dépendait} {6|de la Liste commune}, {6|dirigée} par des représentants {6|arabes}, {7|ce qui réduisait} {8|les options d'Eisenkot}.",
+          "native": "{1|Bennett} {2|had rejected} {3|a minority government} {4|that} {5|depended} {6|on the Arab-led Joint List}, {7|narrowing} {8|Eisenkot’s options}.",
+          "notes": []
+        },
+        {
+          "target": "Le {1|bloc dirigé par Eisenkot} {2|détient} {3|48} {4|des 120 sièges au Parlement}, {5|et} {6|a besoin} du {7|soutien} {8|d'autres partis} {9|pour former} {10|un gouvernement}.",
+          "native": "{1|Eisenkot’s bloc} {2|holds} {3|48} {4|of the 120 seats in the Knesset} {5|and} {6|needs} {7|support} {8|from other parties} {9|to form} {10|a government}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-04-fr-b2-six-israeli-lawmakers-defy-ex-premier-bennett-revive-eisenko",
+  "date": "2026-12-04",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Six Israeli lawmakers defy ex-premier Bennett, revive Eisenkot coalition bid",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "thehindu.com",
+      "scmp.com",
+      "nytimes.com",
+      "washingtonpost.com",
+      "newarab.com",
+      "theglobeandmail.com"
+    ],
+    "kagi_story_id": "53f7b17a-a5ee-4e25-9b0b-2873b62b23ef"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:4b + simalign",
+  "sample": false
+}
