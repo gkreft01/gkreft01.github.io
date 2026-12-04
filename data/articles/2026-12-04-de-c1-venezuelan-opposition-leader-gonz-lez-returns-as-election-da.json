@@ -1,26 +1,26 @@
 {
   "topic": "venezuelan politics",
   "title": {
-    "target": "{1|Der venezolanische Oppositionsführer González} {2|kehrt zurück}, {3|während} das {4|Datum der bevorstehenden Wahlen} {5|noch} {6|nicht festgelegt wurde}.",
-    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {4|election date} {5|remains} {6|unset}",
+    "target": "{1|Der venezolanische Oppositionsführer González} {2|kehrt zurück}, {3|während} {4|das Datum} {5|der bevorstehenden Wahlen} {6|noch} {7|nicht festgelegt wurde}.",
+    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {5|election} {4|date} {6|remains} {7|unset}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Der venezolanische Oppositionelle Edmundo González} {2|kehrte} {3|am Donnerstag}, {3|dem} {4|3}. Dezember, {5|nach Venezuela} {2|zurück}, {6|nachdem} {7|er über zwei Jahre} {8|im Exil} {9|in Spanien} verbracht hatte.",
-          "native": "{1|Venezuelan opposition figure Edmundo González} {2|returned} {5|to Venezuela} {3|on Thursday}, {3|Dec}. {4|3}, {6|after} {7|more than two years} {8|in exile} {9|in Spain}.",
+          "target": "{1|Der venezolanische Oppositionelle Edmundo González} {2|kehrte} {3|am} {4|Donnerstag}, {3|dem} {5|3}. {6|Dezember}, {7|nach Venezuela} {6|zurück}, {8|nachdem} er {9|über zwei Jahre} {10|im Exil} {11|in Spanien} verbracht hatte.",
+          "native": "{1|Venezuelan opposition figure Edmundo González} {2|returned} {7|to Venezuela} {3|on} {4|Thursday}, {6|Dec}. {5|3}, {8|after} {9|more than two years} {10|in exile} {11|in Spain}.",
           "notes": []
         },
         {
-          "target": "Die {1|Oppositionsführerin María Corina Machado} {2|und} {3|ihre Anhänger} {4|empfingen} {5|ihn} {6|in der Nähe von Caracas}.",
-          "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {4|welcomed} {5|him} {6|near Caracas}.",
+          "target": "Die {1|Oppositionsführerin María Corina Machado} {2|und ihre} {3|Anhänger} {4|empfingen} {5|ihn} {6|in der Nähe} von {7|Caracas}.",
+          "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {4|welcomed} {5|him} {6|near} {7|Caracas}.",
           "notes": []
         },
         {
-          "target": "{1|González}, {2|77}, {3|erklärte}, {3|dass} {4|er} {5|eine Verantwortung} {6|habe}, {7|dazu beizutragen}, {8|dass} {9|das Land} {10|eine dauerhafte Demokratie} erreicht, {11|betonte} {12|aber}, {13|dass} {14|die gegenwärtige Situation} {15|besondere} {16|Vorsicht erfordert}.",
-          "native": "{1|González}, {2|77}, {3|said} {4|he} {6|had} {5|a responsibility} {7|to help} {8|move} {9|the country} {10|toward lasting democracy} {12|but} {11|warned} {13|that} {14|the current period} {16|required} {15|particular} {16|prudence}.",
+          "target": "{1|González}, {2|77}, {3|erklärte}, {4|dass} {5|er} {6|eine Verantwortung} {7|habe}, {8|dazu beizutragen}, dass {9|das Land} {10|eine dauerhafte Demokratie} {11|erreicht}, {12|betonte} {13|aber}, {4|dass} {14|die gegenwärtige Situation} {15|besondere Vorsicht} {16|erfordert}.",
+          "native": "{1|González}, {2|77}, {3|said} {5|he} {7|had} {6|a responsibility} {8|to help} {11|move} {9|the country} {10|toward lasting democracy} {13|but} {12|warned} {4|that} {14|the current period} {16|required} {15|particular prudence}.",
           "notes": []
         }
       ]
@@ -28,8 +28,8 @@
     {
       "sentences": [
         {
-          "target": "{1|González} {2|verließ das Amt}, {3|nachdem die venezolanische Wahlbehörde} {4|Präsident} {5|Nicolás} {6|Maduro} {7|zum Gewinner} {8|der umstrittenen Wahl vom 20}. {8|Juli 2024} {9|erklärt} hatte, {10|obwohl} die {11|von der Opposition} {12|veröffentlichten} {13|Wahlprotokolle} {14|zeigten}, {15|dass} {16|er} {17|gewonnen hatte}, {15|wie} {18|González} {19|und} {20|seine Verbündeten} {21|behaupteten}.",
-          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {9|declared} {4|President} {5|Nicolás} {6|Maduro} {7|the winner of} {8|the disputed July 2024 vote}, {10|despite} {13|tally sheets} {12|published} {11|by the opposition} {15|that} {18|González} {19|and} {20|his allies} {21|said} {14|showed} {16|he} {17|had won}.",
+          "target": "{1|González} {2|verließ} das Amt, {3|nachdem die venezolanische Wahlbehörde} {4|Präsident} {5|Nicolás} {6|Maduro} {7|zum Gewinner} {8|der} {9|umstrittenen} {10|Wahl} vom 20. {11|Juli} {12|2024} {13|erklärt} hatte, {14|obwohl} die {15|von der Opposition} {16|veröffentlichten} {17|Wahlprotokolle} {18|zeigten}, dass {19|er} {20|gewonnen} {21|hatte}, {22|wie} {23|González} {24|und} {25|seine Verbündeten} {20|behaupteten}.",
+          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {13|declared} {4|President} {5|Nicolás} {6|Maduro} {7|the winner} {8|of the} {9|disputed} {11|July} {12|2024} {10|vote}, {14|despite} {17|tally sheets} {16|published} {15|by the opposition} {22|that} {23|González} {24|and} {25|his allies} {20|said} {18|showed} {19|he} {21|had} {20|won}.",
           "notes": []
         },
         {

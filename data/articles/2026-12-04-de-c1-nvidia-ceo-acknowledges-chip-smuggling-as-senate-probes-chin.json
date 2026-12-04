@@ -1,21 +1,21 @@
 {
   "topic": "export controls",
   "title": {
-    "target": "Der {1|CEO} von {2|Nvidia} {3|räumt} den {4|illegalen Handel} mit {5|Chips} {3|ein}, {6|während} der {7|Senat} die {8|Beziehungen} zwischen {2|Nvidia} und {9|China} {5|untersucht}.",
-    "native": "{2|Nvidia} {1|CEO} {3|acknowledges} {5|chip} {4|smuggling} {6|as} {7|Senate} {5|probes} {9|China} {8|ties}",
+    "target": "{1|Der CEO} von {2|Nvidia} {3|räumt} {4|den illegalen Handel} mit {5|Chips} {3|ein}, {6|während} {7|der Senat} {8|die Beziehungen} zwischen {2|Nvidia} und {9|China} {10|untersucht}.",
+    "native": "{2|Nvidia} {1|CEO} {3|acknowledges} {5|chip} {4|smuggling} {6|as} {7|Senate} {10|probes} {9|China} {8|ties}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Der CEO von Nvidia}, {1|Jensen Huang}, {2|räumte} {3|am 3}. {3|Dezember} {4|unter Eid} {3|ein}, {5|dass} {6|Computer}, {7|die} die {8|fortschrittlichen} {9|Chips} {10|des Unternehmens enthielten}, {11|in} die {12|Volksrepublik China} {13|geschmuggelt würden}. Dies stellt {14|eine Kehrtwende} {15|gegenüber} {16|seinen} {17|früheren} {18|Aussagen dar}, {18|in denen} {19|er} erklärt {20|hatte}, {21|dass} {19|er} {22|keine} {18|Beweise} {23|für eine Umleitung} der Produkte {24|gefunden} habe.",
-          "native": "{1|Nvidia Chief Executive Jensen Huang} {2|acknowledged} {4|under oath} {3|on Dec}. {3|3} {5|that} {6|computers} {7|containing} {10|the company’s} {8|advanced} {9|chips} {13|were being smuggled} {11|into} {12|China}, {14|a reversal} {15|from} {16|his} {17|earlier} {18|assertions} {21|that} {19|he} {20|had} {24|seen} {22|no} {18|evidence} {23|of diversion}.",
+          "target": "{1|Der} {2|CEO} von {3|Nvidia}, {4|Jensen} {5|Huang}, {6|räumte} {7|am 3}. {7|Dezember} {8|unter Eid} {7|ein}, {9|dass} {10|Computer}, die {11|die fortschrittlichen Chips des Unternehmens} {12|enthielten}, {13|in die} {14|Volksrepublik China} {15|geschmuggelt würden}. Dies stellt {16|eine Kehrtwende} {17|gegenüber} {18|seinen} {19|früheren} {20|Aussagen dar}, {20|in denen} {21|er} {20|erklärt} {22|hatte}, {23|dass} {21|er} {24|keine Beweise} {25|für eine Umleitung} der Produkte {26|gefunden} habe.",
+          "native": "{3|Nvidia} {1|Chief} {2|Executive} {4|Jensen} {5|Huang} {6|acknowledged} {8|under oath} {7|on Dec}. {7|3} {9|that} {10|computers} {12|containing} {11|the company’s advanced chips} {15|were being smuggled} {13|into} {14|China}, {16|a reversal} {17|from} {18|his} {19|earlier} {20|assertions} {23|that} {21|he} {22|had} {26|seen} {24|no evidence} {25|of diversion}.",
           "notes": []
         },
         {
-          "target": "{1|Er} {2|bestritt}, {3|dass} {4|Nvidia} {5|absichtlich} {6|restriktierte Chips} an {7|Kunden} {8|verkauft} habe, von denen {9|er} {10|glaubte}, dass {11|diese} {12|sie} an Dritte {11|weitergeben} {13|würden}, {14|und} die {15|Schuld} {16|einer} „{16|sehr komplexen}“ {16|Lieferkette} übernahm, {17|die} {18|Computerhersteller}, {19|Rechenzentren} {20|und} {21|Cloud-Anbieter} umfasst.",
-          "native": "{1|He} {2|denied} {3|that} {4|Nvidia} {5|knowingly} {8|sold} {6|restricted chips} to {7|customers} {9|he} {10|believed} {13|would} {11|reroute} {12|them}, {14|and} {15|blamed} {16|a} “{16|very complicated}” {16|supply chain} {17|involving} {18|computer makers}, {19|data centers} {20|and} {21|cloud providers}.",
+          "target": "{1|Er} {2|bestritt}, {3|dass} {4|Nvidia} {5|absichtlich} {6|restriktierte Chips} an {7|Kunden} {8|verkauft} habe, von {9|denen er} {10|glaubte}, {3|dass} {11|diese sie} an {12|Dritte weitergeben würden}, {13|und} {14|die Schuld} {15|einer} „{15|sehr komplexen}“ {15|Lieferkette} {16|übernahm}, {16|die} {17|Computerhersteller}, {18|Rechenzentren} {19|und} {20|Cloud-Anbieter} umfasst.",
+          "native": "{1|He} {2|denied} {3|that} {4|Nvidia} {5|knowingly} {8|sold} {6|restricted chips} to {7|customers} {9|he} {10|believed} {12|would reroute} {11|them}, {13|and} {14|blamed} {15|a} “{15|very complicated}” {15|supply chain} {16|involving} {17|computer makers}, {18|data centers} {19|and} {20|cloud providers}.",
           "notes": []
         }
       ]
@@ -23,13 +23,13 @@
     {
       "sentences": [
         {
-          "target": "{1|Bei einer dreistündigen Anhörung des Bankausschusses des Senats} {2|in Washington} {3|befragten} die {4|Gesetzgeber} {5|auch} {6|Huang} {7|nach} {8|seiner Beziehung} {9|zu Alice Huang}, {10|einer ehemaligen Führungskraft bei} dem in {11|Singapur ansässigen Nvidia-Kunden Megaspeed}, von der {12|US-Behörden} {13|vermuten}, {14|dass} {15|sie} {16|Verbindungen} {17|zu chinesischen Geheimdiensten} hat.",
-          "native": "{1|At a three-hour Senate Banking Committee hearing} {2|in Washington}, {4|lawmakers} {5|also} {3|questioned} {6|Huang} {7|about} {8|his relationship} {9|with Alice Huang}, {10|a former executive at} {11|Singapore-based Nvidia customer Megaspeed} {15|whom} {12|U}.{12|S}. {12|officials} {13|suspect} {14|of} {16|links} {17|to Chinese intelligence}.",
+          "target": "{1|Bei einer} {2|dreistündigen} {3|Anhörung} {4|des Bankausschusses} {5|des Senats} in {6|Washington} {7|befragten} {8|die Gesetzgeber} {9|auch} {10|Huang} {11|nach} {12|seiner Beziehung} {13|zu Alice Huang}, {14|einer ehemaligen Führungskraft} {15|bei dem} in {16|Singapur ansässigen Nvidia-Kunden Megaspeed}, von {17|der US-Behörden} {18|vermuten}, {19|dass} {20|sie} {21|Verbindungen} {22|zu chinesischen Geheimdiensten} hat.",
+          "native": "{1|At a} {2|three-hour} {5|Senate} {4|Banking Committee} {3|hearing} {6|in Washington}, {8|lawmakers} {9|also} {7|questioned} {10|Huang} {11|about} {12|his relationship} {13|with Alice Huang}, {14|a former executive} {15|at} {16|Singapore-based Nvidia customer Megaspeed} {20|whom} {17|U}.{17|S}. {17|officials} {18|suspect} {19|of} {21|links} {22|to Chinese intelligence}.",
           "notes": []
         },
         {
-          "target": "{1|Huang} {2|sagte}, {3|er} {4|habe} {5|ihr} {6|keine} {7|sensiblen Informationen} {8|mitgeteilt} {9|und} {10|glaubte} {11|nicht}, {12|dass} {13|sie} {14|eine} {15|Spionin} sei; {16|er} {17|räumte} {18|auch} {17|ein}, {19|dass} {20|er} {21|die Beziehung} {22|nicht} {23|an den Vorstand von Nvidia} {10|gemeldet} {24|habe}.",
-          "native": "{1|Huang} {2|said} {3|he} {4|had} {6|not} {8|shared} {7|sensitive information} with {5|her} {9|and} {10|did} {11|not} {12|believe} {13|she} {14|was a} {15|spy}; {16|he} {18|also} {17|acknowledged} {19|that} {20|he} {24|had} {22|not} {10|disclosed} {21|the relationship} {23|to Nvidia’s board}.",
+          "target": "{1|Huang} {2|sagte}, {3|er} {4|habe} {5|ihr} {6|keine} {7|sensiblen Informationen} {8|mitgeteilt} {9|und} {10|glaubte nicht}, {11|dass} {12|sie} {13|eine Spionin} sei; {14|er} {15|räumte} {16|auch} {15|ein}, {17|dass} {18|er} {19|die Beziehung} {20|nicht} {21|an den Vorstand von Nvidia} {22|gemeldet} {23|habe}.",
+          "native": "{1|Huang} {2|said} {3|he} {4|had} {6|not} {8|shared} {7|sensitive information} {5|with her} {9|and} {10|did not believe} {12|she} {11|was} {13|a spy}; {14|he} {16|also} {15|acknowledged} {17|that} {18|he} {23|had} {20|not} {22|disclosed} {19|the relationship} {21|to Nvidia’s board}.",
           "notes": []
         }
       ]

@@ -1,26 +1,26 @@
 {
   "topic": "disinformation",
   "title": {
-    "target": "{1|Rusia} {2|llama} a los {3|embajadores británicos y franceses} para {2|discutir} el contenido de la {4|llamada} {5|telefónica} {6|sobre} {7|Ucrania}, cuya autoría es objeto de {8|controversia}.",
-    "native": "{1|Russia} {2|summons} {3|British and French envoys} {6|over} {8|disputed} {7|Ukraine} {4|call} {5|transcript}",
+    "target": "{1|Rusia} {2|llama} a {3|los embajadores británicos y franceses} para {2|discutir} {4|el contenido} de {5|la llamada telefónica} {6|sobre} {7|Ucrania}, cuya {4|autoría} es objeto {4|de controversia}.",
+    "native": "{1|Russia} {2|summons} {3|British and French envoys} {6|over} {4|disputed} {7|Ukraine} {5|call} {4|transcript}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Rusia} {2|llamó a} {3|los} {2|embajadores} {4|británico} {5|y} {6|francés} {7|en Moscú} {8|el 3 de diciembre}, {9|citando} {10|un informe en línea que} {9|supuestamente} {11|mostraba} al {12|Primer Ministro británico}, {12|Andy Burnham}, {13|y} al {14|Presidente francés}, {14|Emmanuel Macron}, {15|discutiendo} {16|cómo} {17|prolongar} {18|la guerra} {19|en Ucrania}, {20|bloquear} {21|el} {22|acceso de Rusia al} {23|mar} {24|y} {25|tomar} {26|Crimea} {27|y} {28|Kaliningrado}.",
-          "native": "{1|Russia} {2|summoned} {3|the} {4|British} {5|and} {6|French} {2|ambassadors} {7|in Moscow} {8|on Dec}. {8|3} {9|over} {10|an online transcript} {9|purporting to} {11|record} {12|British Prime Minister Andy Burnham} {13|and} {14|French President Emmanuel Macron} {15|discussing} {16|how} {17|to prolong} {18|the war} {19|in Ukraine}, {20|blockade} {22|Russian access to} {21|the} {23|sea} {24|and} {25|seize} {26|Crimea} {27|and} {28|Kaliningrad}.",
+          "target": "{1|Rusia} {2|llamó a} {3|los embajadores británico y francés} {4|en Moscú} {5|el 3 de diciembre}, {6|citando} {7|un informe en línea} {8|que} {9|supuestamente} {10|mostraba} al {11|Primer Ministro británico}, {11|Andy Burnham}, {12|y} al {13|Presidente francés}, {13|Emmanuel Macron}, {9|discutiendo} {14|cómo} {15|prolongar} {16|la guerra} {17|en Ucrania}, {18|bloquear} {19|el} {20|acceso} {21|de Rusia} {22|al} {23|mar} {24|y} {25|tomar} {26|Crimea} {27|y} {28|Kaliningrado}.",
+          "native": "{1|Russia} {2|summoned} {3|the British and French ambassadors} {4|in Moscow} {5|on Dec}. {5|3} {6|over} {7|an online transcript} {9|purporting} {8|to} {10|record} {11|British Prime Minister Andy Burnham} {12|and} {13|French President Emmanuel Macron} {9|discussing} {14|how} {15|to prolong} {16|the war} {17|in Ukraine}, {18|blockade} {21|Russian} {20|access} {22|to} {19|the} {23|sea} {24|and} {25|seize} {26|Crimea} {27|and} {28|Kaliningrad}.",
           "notes": []
         },
         {
-          "target": "{1|El Kremlin} {2|afirmó que} {3|el documento} {4|era} {5|auténtico} {6|y} {7|acusó} {8|a los dos líderes} {9|de planear una guerra nuclear}.",
+          "target": "{1|El Kremlin} {2|afirmó} que {3|el documento} {4|era} {5|auténtico} {6|y} {7|acusó} a {8|los dos líderes} {9|de planear una guerra nuclear}.",
           "native": "{1|The Kremlin} {2|said} {3|the document} {4|was} {5|genuine} {6|and} {7|accused} {8|the two leaders} {9|of planning a nuclear war}.",
           "notes": []
         },
         {
-          "target": "{1|El acta} {2|no ha sido verificada de forma independiente}.",
-          "native": "{1|The transcript} {2|has not been independently verified}.",
+          "target": "{1|El acta} {2|no ha sido verificada} {3|de forma independiente}.",
+          "native": "{1|The transcript} {2|has not been} {3|independently} {2|verified}.",
           "notes": []
         }
       ]
@@ -33,12 +33,12 @@
           "notes": []
         },
         {
-          "target": "La {1|portavoz del Ministerio de Asuntos Exteriores de Rusia}, {1|María Zakharova}, {2|prometió} \"{3|medidas} {4|prácticas}\" sin {5|especificar} cuáles, {6|mientras que} el {7|ministro de Asuntos Exteriores}, {7|Serguéi Lavrov}, {8|declaró que} {9|Moscú} {10|no} {11|veía} ninguna {2|posibilidad} {12|de diálogo} {13|con Burnham}, {13|Macron o sus equipos}.",
-          "native": "{1|Russian Foreign Ministry spokeswoman Maria Zakharova} {2|promised} {5|unspecified} “{3|practical} {4|decisions},” {6|while} {7|Foreign Minister Sergey Lavrov} {8|said} {9|Moscow} {11|saw} {10|no} {2|prospect} {12|of talks} {13|with Burnham}, {13|Macron or their teams}.",
+          "target": "{1|La portavoz} del {2|Ministerio} de Asuntos {3|Exteriores} {4|de Rusia}, {5|María} {6|Zakharova}, {7|prometió} \"{8|medidas} {9|prácticas}\" {10|sin especificar} cuáles, {11|mientras que} {12|el ministro} {13|de Asuntos Exteriores}, {14|Serguéi} {15|Lavrov}, {16|declaró que} {17|Moscú} {18|no} {19|veía} {18|ninguna} {20|posibilidad} {21|de diálogo} {22|con Burnham}, {22|Macron o sus equipos}.",
+          "native": "{4|Russian} {3|Foreign} {2|Ministry} {1|spokeswoman} {5|Maria} {6|Zakharova} {7|promised} {10|unspecified} “{9|practical} {8|decisions},” {11|while} {13|Foreign} {12|Minister} {14|Sergey} {15|Lavrov} {16|said} {17|Moscow} {19|saw} {18|no} {20|prospect} {21|of talks} {22|with Burnham}, {22|Macron or their teams}.",
           "notes": []
         },
         {
-          "target": "{1|El viernes} {2|4} {3|de} {2|diciembre}, {4|Francia} {5|llamó a} la {6|representante} {7|de embajada} {8|de} {9|Rusia} {8|en} {10|París}, {11|en respuesta a la acción de Moscú}.",
+          "target": "{1|El viernes} {2|4} {3|de diciembre}, {4|Francia} {5|llamó a} {6|la representante} {7|de embajada} {8|de} {9|Rusia} {8|en} {10|París}, {11|en respuesta a la acción de Moscú}.",
           "native": "{1|On Friday}, {3|Dec}. {2|4}, {4|France} {5|summoned} {9|Russia’s} {6|chargé} {7|d’affaires} {8|in} {10|Paris} {11|in response to Moscow’s action}.",
           "notes": []
         }

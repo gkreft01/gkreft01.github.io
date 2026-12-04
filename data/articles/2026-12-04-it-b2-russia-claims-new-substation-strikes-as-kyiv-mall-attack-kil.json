@@ -1,31 +1,31 @@
 {
   "topic": "ukraine war",
   "title": {
-    "target": "{1|La Russia} {2|afferma} che gli {3|attacchi} contro {4|una} {5|nuova} {6|sottostazione elettrica} sono stati compiuti da {7|Kiev}, e che {8|l'attacco} al {7|centro} {9|commerciale} ha causato la {10|morte di} {11|quattro persone}.",
-    "native": "{1|Russia} {2|claims} {5|new} {6|substation} {3|strikes} {4|as} {7|Kyiv} {9|mall} {8|attack} {10|kills} {11|four}",
+    "target": "{1|La Russia} {2|afferma che} {3|gli attacchi} contro una {4|nuova} {5|sottostazione} elettrica sono stati compiuti {6|da} {7|Kiev}, {6|e} che {8|l'attacco} al {9|centro} {7|commerciale} {10|ha causato la morte} {11|di quattro persone}.",
+    "native": "{1|Russia} {2|claims} {4|new} {5|substation} {3|strikes} {6|as} {7|Kyiv} {9|mall} {8|attack} {10|kills} {11|four}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "Il {1|Ministero} della {2|Difesa} {3|russo ha} {4|dichiarato} {5|venerdì} {6|di} {7|aver colpito} {8|sottostazioni elettriche} {9|nella regione di Kyiv e a Dnipro}, {10|mentre} {11|DTEK}, la {12|più grande} {13|azienda} {14|energetica} {15|privata} {16|dell'Ucraina}, {16|ha} {17|attribuito} le {18|interruzioni} di corrente {19|a Dnipro e nelle aree} circostanti {20|a un incidente}.",
-          "native": "{3|Russia’s} {2|Defense} {1|Ministry} {4|said} {5|Friday} {6|it} {7|had struck} {8|power substations} {9|in the Kyiv region and Dnipro}, {10|while} {16|Ukraine’s} {12|largest} {15|private} {14|energy} {13|company}, {11|DTEK}, {17|attributed} {18|outages} {19|in Dnipro and nearby areas} {20|to an accident}.",
+          "target": "{1|Il Ministero della Difesa russo} {2|ha dichiarato} {3|venerdì} {4|di} {5|aver colpito} {6|sottostazioni elettriche} nella {7|regione di Kyiv} {8|e} {9|a Dnipro}, {10|mentre} {11|DTEK}, la {12|più grande} {13|azienda} {14|energetica} {15|privata} {16|dell'Ucraina}, {17|ha attribuito} {18|le interruzioni} di corrente a {19|Dnipro e nelle aree circostanti} {20|a un incidente}.",
+          "native": "{1|Russia’s Defense Ministry} {2|said} {3|Friday} {4|it} {5|had struck} {6|power substations} in {7|the Kyiv region} {8|and} {9|Dnipro}, {10|while} {16|Ukraine’s} {12|largest} {15|private} {14|energy} {13|company}, {11|DTEK}, {17|attributed} {18|outages} {19|in Dnipro and nearby areas} {20|to an accident}.",
           "notes": []
         },
         {
-          "target": "{1|Queste accuse} {2|seguono} {3|un terzo giorno consecutivo di} {4|attacchi} {5|russi} {6|durante} il {5|giorno}, avvenuti {7|giovedì}, {8|quando} un {9|attacco} {10|su un centro commerciale di Kyiv} ha {11|causato la morte} di {12|quattro persone}.",
-          "native": "{1|The claims} {2|followed} {3|a third consecutive day of} {5|Russian daytime} {4|attacks} {6|on} {7|Thursday}, {8|when} {9|a strike} {10|on a Kyiv shopping mall} {11|killed} {12|four people}.",
+          "target": "{1|Queste accuse} {2|seguono} {3|un terzo giorno consecutivo di} {4|attacchi} {5|russi} {6|durante} {7|il giorno}, avvenuti {8|giovedì}, {9|quando} {10|un attacco} {11|su un} {12|centro} {13|commerciale} {14|di Kyiv} {15|ha causato} la morte {16|di quattro persone}.",
+          "native": "{1|The claims} {2|followed} {3|a third consecutive day of} {5|Russian} {7|daytime} {4|attacks} {6|on} {8|Thursday}, {9|when} {10|a strike} {11|on a} {14|Kyiv} {13|shopping} {12|mall} {15|killed} {16|four people}.",
           "notes": []
         },
         {
-          "target": "I {1|funzionari} hanno {2|segnalato} {3|un'altra morte} {4|nella capitale}.",
-          "native": "{1|Officials} {2|reported} {3|another death} {4|in the capital}.",
+          "target": "{1|I} {2|funzionari} {3|hanno segnalato} {4|un'altra morte nella} {5|capitale}.",
+          "native": "{2|Officials} {3|reported} {4|another death in} {1|the} {5|capital}.",
           "notes": []
         },
         {
           "target": "{1|Secondo fonti ucraine}, {2|almeno 33 civili} {3|sono stati uccisi} {4|in Ucraina} {5|nell'arco di tre giorni}.",
-          "native": "At {2|least 33 civilians} {3|were killed} {4|in Ukraine} {5|over the three days}, {1|according to Ukrainian officials}.",
+          "native": "{2|At least 33 civilians} {3|were killed} {4|in Ukraine} {5|over the three days}, {1|according to Ukrainian officials}.",
           "notes": []
         }
       ]
@@ -38,17 +38,17 @@
           "notes": []
         },
         {
-          "target": "{1|Un attacco del 2} dicembre ha {2|danneggiato} {3|l'Opera Nazionale} {4|e} {5|causato la morte} del {6|bassista Oleksandr Melnyk}.",
+          "target": "{1|Un attacco del 2 dicembre} {2|ha danneggiato} {3|l'Opera Nazionale} {4|e} {5|causato la morte} {6|del bassista Oleksandr Melnyk}.",
           "native": "{1|A Dec}. {1|2 attack} {2|damaged} {3|the National Opera} {4|and} {5|killed} {6|double bassist Oleksandr Melnyk}.",
           "notes": []
         },
         {
-          "target": "{1|Il teatro} ha {2|sospeso} {3|gli spettacoli}, {4|e} {5|il suo direttore} ha {6|dichiarato che} {7|l'esplosione} ha {8|fatto saltare} in aria {9|91 finestre}.",
-          "native": "{1|The theatre} {2|suspended} {3|performances}, {4|and} {5|its director} {6|said} {7|the blast} {8|shattered} {9|91 windows}.",
+          "target": "{1|Il teatro} {2|ha sospeso} {3|gli spettacoli}, {4|e} {5|il suo direttore} {6|ha dichiarato che} {7|l'esplosione} {8|ha fatto saltare} in aria {9|91 finestre}.",
+          "native": "The {1|theatre} {2|suspended} {3|performances}, {4|and} {5|its director} {6|said} {7|the blast} {8|shattered} {9|91 windows}.",
           "notes": []
         },
         {
-          "target": "{1|La Russia} {2|afferma che} i {3|suoi attacchi} {4|sono} mirati a {5|obiettivi} che {6|supportano} {7|l'esercito ucraino} {8|e} {9|nega} di {10|aver preso} di mira {11|siti} {12|civili}.",
+          "target": "{1|La Russia} {2|afferma che} {3|i suoi attacchi} {4|sono mirati} a {5|obiettivi} che {6|supportano} {7|l'esercito ucraino} {8|e} {9|nega} di {10|aver preso di mira} {11|siti} {12|civili}.",
           "native": "{1|Russia} {2|says} {3|its strikes} {4|target} {5|facilities} {6|supporting} {7|Ukraine’s military} {8|and} {9|denies} {10|targeting} {12|civilian} {11|sites}.",
           "notes": []
         }

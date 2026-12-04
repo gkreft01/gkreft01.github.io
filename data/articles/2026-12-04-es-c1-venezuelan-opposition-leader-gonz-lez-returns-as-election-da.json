@@ -1,25 +1,25 @@
 {
   "topic": "venezuelan politics",
   "title": {
-    "target": "El {1|líder de la oposición venezolana}, {1|González}, {2|regresa} {3|tras} la incertidumbre sobre la {4|fecha} {5|de} {6|las elecciones}.",
-    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {6|election} {4|date} {5|remains} unset",
+    "target": "{1|El líder} de la {2|oposición} {3|venezolana}, {4|González}, {5|regresa} {6|tras} {7|la incertidumbre} sobre {8|la fecha} {9|de} {10|las elecciones}.",
+    "native": "{3|Venezuelan} {2|opposition} {1|leader} {4|González} {5|returns} {6|as} {10|election} {8|date} {9|remains} {7|unset}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "El {1|líder de la oposición venezolana}, {1|Edmundo González}, {2|regresó} {3|a Venezuela} {4|el jueves} {5|3} de diciembre, {6|después de} {7|más de dos años} {8|en el exilio} {9|en España}.",
-          "native": "{1|Venezuelan opposition figure Edmundo González} {2|returned} {3|to Venezuela} {4|on Thursday}, {4|Dec}. {5|3}, {6|after} {7|more than two years} {8|in exile} {9|in Spain}.",
+          "target": "{1|El líder} de la {2|oposición} {3|venezolana}, {4|Edmundo} {5|González}, {6|regresó} {7|a Venezuela} {8|el jueves} {9|3} {10|de diciembre}, {11|después} de {12|más de dos años en} {13|el exilio} {14|en España}.",
+          "native": "{3|Venezuelan} {2|opposition} {1|figure} {4|Edmundo} {5|González} {6|returned} {7|to Venezuela} {8|on Thursday}, {10|Dec}. {9|3}, {11|after} {12|more than two years in} {13|exile} {14|in Spain}.",
           "notes": []
         },
         {
-          "target": "{1|La líder de la oposición}, {1|María Corina Machado}, {2|y} {3|sus seguidores} {4|lo} {5|recibieron} {6|cerca de Caracas}.",
-          "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {5|welcomed} {4|him} {6|near Caracas}.",
+          "target": "{1|La líder} {2|de la oposición}, {3|María} {4|Corina} {5|Machado}, {6|y sus} {7|seguidores} {8|lo} {9|recibieron} {10|cerca de Caracas}.",
+          "native": "{2|Opposition} {1|leader} {3|María} {4|Corina} {5|Machado} {6|and} {7|supporters} {9|welcomed} {8|him} {10|near Caracas}.",
           "notes": []
         },
         {
-          "target": "{1|González}, {2|de} 77 años, {3|afirmó} {4|que} {5|tenía} {6|la responsabilidad} {7|de ayudar a} {8|impulsar} {9|el país} {10|hacia una democracia duradera}, {11|pero} {12|advirtió} {13|que} {14|el momento actual} {15|requería} {16|una especial prudencia}.",
+          "target": "{1|González}, {2|de 77 años}, {3|afirmó} {4|que} {5|tenía} {6|la responsabilidad} {7|de ayudar a} {8|impulsar} {9|el país} {10|hacia una democracia duradera}, {11|pero} {12|advirtió} {13|que} {14|el momento actual} {15|requería} {16|una especial prudencia}.",
           "native": "{1|González}, {2|77}, {3|said} {4|he} {5|had} {6|a responsibility} {7|to help} {8|move} {9|the country} {10|toward lasting democracy} {11|but} {12|warned} {13|that} {14|the current period} {15|required} {16|particular prudence}.",
           "notes": []
         }
@@ -28,13 +28,13 @@
     {
       "sentences": [
         {
-          "target": "{1|González} {2|abandonó} el cargo {3|después de que la autoridad electoral venezolana} {4|declarara} {5|al} {6|presidente} {7|Nicolás} {8|Maduro} {9|ganador} {10|de las controvertidas elecciones de julio de 2024}, {11|a pesar} de los {12|recuentos de votos} {13|publicados} {14|por la oposición}, {15|que} {16|González} {17|y} {18|sus aliados} {19|afirmaban} {20|mostraban} que {21|él} {22|había ganado}.",
-          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {4|declared} {6|President} {7|Nicolás} {8|Maduro} {5|the} {9|winner} {10|of the disputed July 2024 vote}, {11|despite} {12|tally sheets} {13|published} {14|by the opposition} {15|that} {16|González} {17|and} {18|his allies} {19|said} {20|showed} {21|he} {22|had won}.",
+          "target": "{1|González} {2|abandonó} el cargo {3|después de} que {4|la autoridad electoral} {5|venezolana} {6|declarara} {7|al} {8|presidente} {9|Nicolás} {10|Maduro} {11|ganador de} las {12|controvertidas} {13|elecciones} de {14|julio de} {15|2024}, {16|a pesar} de los {17|recuentos de votos} {18|publicados} {19|por la oposición}, {20|que} {21|González} {22|y} {23|sus aliados} {24|afirmaban} {25|mostraban} {26|que él} {27|había ganado}.",
+          "native": "{1|González} {2|left} {3|after} {5|Venezuela’s} {4|electoral authority} {6|declared} {8|President} {9|Nicolás} {10|Maduro} {7|the} {11|winner of} the {12|disputed} {14|July} {15|2024} {13|vote}, {16|despite} {17|tally sheets} {18|published} {19|by the opposition} {20|that} {21|González} {22|and} {23|his allies} {24|said} {25|showed} {26|he} {27|had won}.",
           "notes": []
         },
         {
-          "target": "{1|Las fuerzas estadounidenses} {2|capturaron} a {3|Maduro} {4|en enero de 2026}; {5|su antiguo vicepresidente}, {6|Delcy Rodríguez}, {7|ahora} {8|lidera} {9|el gobierno interino}, {10|mientras que} {11|la administración de Trump} {12|ha colaborado} {13|con ella en lugar de con Machado}.",
-          "native": "{1|U}.{1|S}. {1|forces} {2|captured} {3|Maduro} {4|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {7|now} {8|leads} {9|the interim government}, {10|while} {11|the Trump administration} {12|has worked} {13|with her rather than Machado}.",
+          "target": "{1|Las fuerzas estadounidenses} {2|capturaron} {3|a Maduro} {4|en enero de 2026}; {5|su antiguo vicepresidente}, {6|Delcy Rodríguez}, {7|ahora} {8|lidera} {9|el gobierno interino}, {10|mientras que} {11|la administración de Trump} {12|ha colaborado} {13|con ella} {14|en lugar} {15|de} con {16|Machado}.",
+          "native": "{1|U}.{1|S}. {1|forces} {2|captured} {3|Maduro} {4|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {7|now} {8|leads} {9|the interim government}, {10|while} {11|the Trump administration} {12|has worked} {13|with her} {14|rather} {15|than} {16|Machado}.",
           "notes": []
         }
       ]

@@ -1,26 +1,26 @@
 {
   "topic": "elections",
   "title": {
-    "target": "{1|Seis legisladores israelíes} {2|desafían} al {3|ex primer ministro Bennett} y {4|reanudan} la {5|propuesta de una coalición liderada por Eisenkot}.",
-    "native": "{1|Six Israeli lawmakers} {2|defy} {3|ex-premier Bennett}, {4|revive} {5|Eisenkot coalition bid}",
+    "target": "{1|Seis legisladores israelíes} {2|desafían} al {3|ex primer ministro} {4|Bennett} {5|y} {6|reanudan} {7|la propuesta} de una {8|coalición liderada} {4|por Eisenkot}.",
+    "native": "{1|Six Israeli lawmakers} {2|defy} {3|ex-premier} {5|Bennett}, {6|revive} {4|Eisenkot} {8|coalition} {7|bid}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Seis legisladores}, {2|elegidos} junto {3|con el ex primer ministro israelí Naftali Bennett}, {4|rompieron} {5|con él} el {6|jueves} {7|y} {8|retomaron} las {9|negociaciones independientes} {10|con el líder de la oposición}, {10|Gadi Eisenkot}, {11|reviviendo} {12|sus esfuerzos} {13|para formar} {14|un gobierno} {15|y} {16|reemplazar} al {17|primer ministro}, {17|Benjamin Netanyahu}.",
-          "native": "{1|Six lawmakers} {2|elected} {3|with former Israeli Prime Minister Naftali Bennett} {4|broke} {5|with him} {6|Thursday} {7|and} {8|resumed} {9|independent talks} {10|with opposition leader Gadi Eisenkot}, {11|reviving} {12|his effort} {13|to form} {14|a government} {15|and} {16|replace} {17|Prime Minister Benjamin Netanyahu}.",
+          "target": "{1|Seis legisladores}, {2|elegidos} junto {3|con} el {4|ex primer ministro israelí Naftali Bennett}, {5|rompieron} {6|con él} {7|el jueves} {8|y} {9|retomaron} {10|las negociaciones independientes con} {11|el líder} {12|de la oposición}, {13|Gadi} {14|Eisenkot}, {15|reviviendo} {16|sus esfuerzos} {17|para formar} {18|un gobierno} {19|y} {20|reemplazar} al {21|primer ministro}, {21|Benjamin Netanyahu}.",
+          "native": "{1|Six lawmakers} {2|elected} {3|with} {4|former Israeli Prime Minister Naftali Bennett} {5|broke} {6|with him} {7|Thursday} {8|and} {9|resumed} {10|independent talks with} {12|opposition} {11|leader} {13|Gadi} {14|Eisenkot}, {15|reviving} {16|his effort} {17|to form} {18|a government} {19|and} {20|replace} {21|Prime Minister Benjamin Netanyahu}.",
           "notes": []
         },
         {
-          "target": "{1|Las elecciones de octubre} {2|no} {3|otorgaron} a {2|ninguno} de los {4|bandos} de {5|Netanyahu} {6|ni} {7|a los} {8|aliados de} {7|Eisenkot} {9|una} {10|mayoría} {11|clara} para {12|gobernar}.",
-          "native": "{1|The October election} {3|left} {2|neither} {5|Netanyahu’s} {4|camp} {6|nor} {7|Eisenkot’s} {8|partners with} {9|a} {11|clear} {12|governing} {10|majority}.",
+          "target": "{1|Las elecciones de octubre} {2|no} {3|otorgaron} a {2|ninguno} de {4|los} {5|bandos} {4|de Netanyahu} {6|ni} {7|a los} {8|aliados} {7|de Eisenkot} {9|una mayoría clara para gobernar}.",
+          "native": "{1|The October election} {3|left} {2|neither} {4|Netanyahu’s} {5|camp} {6|nor} {7|Eisenkot’s} {8|partners} {9|with a clear governing majority}.",
           "notes": []
         },
         {
-          "target": "El {1|partido Yashar de Eisenkot} {2|afirmó que} {3|los líderes de la coalición} {4|habían} {5|acordado} los {6|principios} {7|y} los {8|próximos pasos}, {9|pero} {10|no habían anunciado formalmente la formación} de {11|un gobierno}.",
-          "native": "{1|Eisenkot’s Yashar party} {2|said} {3|the coalition leaders} {4|had} {5|agreed on} {6|principles} {7|and} {8|next steps}, {9|but} {10|did not formally announce} {11|a government}.",
+          "target": "{1|El partido Yashar de Eisenkot} {2|afirmó que} {3|los líderes} {4|de la coalición} {5|habían acordado} {6|los principios} {7|y} {8|los próximos pasos}, {9|pero} {10|no} {11|habían} {12|anunciado} {13|formalmente} {12|la formación} {14|de un gobierno}.",
+          "native": "{1|Eisenkot’s Yashar party} {2|said} the {4|coalition} {3|leaders} {5|had agreed} {6|on principles} {7|and} {8|next steps}, {9|but} {11|did} {10|not} {13|formally} {12|announce} {14|a government}.",
           "notes": []
         }
       ]
@@ -28,13 +28,13 @@
     {
       "sentences": [
         {
-          "target": "{1|Bennett} {2|había rechazado} {3|un gobierno minoritario} {4|que} {5|dependía} {6|del} \"{6|Joint List}\", {6|un grupo liderado por árabes}, lo que {7|limitaba} las {8|opciones de Eisenkot}.",
-          "native": "{1|Bennett} {2|had rejected} {3|a minority government} {4|that} {5|depended} {6|on the Arab-led Joint List}, {7|narrowing} {8|Eisenkot’s options}.",
+          "target": "{1|Bennett} {2|había rechazado} {3|un gobierno minoritario} {4|que} {5|dependía del} \"{6|Joint} {7|List}\", un grupo {8|liderado por árabes}, lo {4|que} {9|limitaba} {10|las opciones} {11|de} {12|Eisenkot}.",
+          "native": "{1|Bennett} {2|had rejected} {3|a minority government} {4|that} {5|depended on} {11|the} {8|Arab-led} {6|Joint} {7|List}, {9|narrowing} {12|Eisenkot’s} {10|options}.",
           "notes": []
         },
         {
-          "target": "El {1|bloque liderado por Eisenkot} {2|controla} {3|48} {4|de los 120 escaños en la Knesset} {5|y} {6|necesita} {7|el apoyo} {8|de otros partidos} {9|para formar} {10|un gobierno}.",
-          "native": "{1|Eisenkot’s bloc} {2|holds} {3|48} {4|of the 120 seats in the Knesset} {5|and} {6|needs} {7|support} {8|from other parties} {9|to form} {10|a government}.",
+          "target": "{1|El} {2|bloque} {1|liderado por Eisenkot} {3|controla} {4|48} {5|de los 120 escaños en la Knesset} {6|y} {7|necesita} {8|el apoyo} {9|de otros partidos} {10|para formar} {11|un gobierno}.",
+          "native": "{1|Eisenkot’s} {2|bloc} {3|holds} {4|48} {5|of the 120 seats in the Knesset} {6|and} {7|needs} {8|support} {9|from other parties} {10|to form} {11|a government}.",
           "notes": []
         }
       ]
