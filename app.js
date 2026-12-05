@@ -5,7 +5,6 @@ const LANGS = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', i
 const VOICE = { de: 'de-DE', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', sl: 'sl-SI', hr: 'hr-HR',
   nl: 'nl-NL', pt: 'pt-PT', pl: 'pl-PL' };
 const EDITION_ORDER = ['fr', 'de', 'it', 'es'];
-const CLOTH = { fr: '#2f3e73', de: '#b5800f', it: '#55652a', es: '#8c1c3a' };
 const HUES = 4;
 const DAY = 86400000;
 const GROUP_RE = /\{(\d+)\|([^{}|]*)\}/g;
@@ -87,7 +86,6 @@ function agoEl(item) {
   return t;
 }
 const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
-const minutes = w => `${Math.max(1, Math.round(w / 90))} min`;
 function setEdition(lang) {
   document.body.dataset.ed = lang || '';
 }
@@ -108,15 +106,24 @@ function streak() {
 }
 function refreshHeader() {
   const n = streak();
-  document.getElementById('streak').textContent = n ? `${n} ${n === 1 ? 'morning' : 'mornings'} in a row` : '';
+  document.getElementById('streak').textContent = n && document.body.dataset.route !== 'home' ? `${n} ${n === 1 ? 'morning' : 'mornings'} in a row` : '';
   const due = store.get('saved', []).filter(s => s.due <= Date.now()).length;
   const dc = document.getElementById('due-count');
   dc.textContent = due || '';
   dc.title = due ? `${due} to review` : '';
 }
 
-/* ---------- edition: a contents page per language ---------- */
+/* ---------- home: the briefing, one edition per language ---------- */
+const NEXT = 'New stories arrive at about 4:00, 14:30 and 19:45.';
+function metaFor(a, read) {
+  const m = el('div', 'meta', [topicName(a.topic), a.level].join(' · '));
+  if (a.first_reported || a.published) m.append(' · ', agoEl(a));
+  if (a.sample) m.append(' · demo');
+  if (read) { const d = icon('check'); d.classList.add('done'); d.removeAttribute('aria-hidden'); d.setAttribute('aria-label', 'read'); d.setAttribute('role', 'img'); m.append(d); }
+  return m;
+}
 async function showHome() {
+  current = null;
   const idx = await loadIndex();
   const all = idx.editions.flatMap(e => e.articles);
   const langs = EDITION_ORDER.filter(l => all.some(a => a.target_lang === l))
@@ -125,44 +132,68 @@ async function showHome() {
   setEdition(prefs.ed);
   const read = new Set(store.get('read', []));
   app.replaceChildren();
+  const home = el('div', 'home');
+  home.append(el('h1', 'vh', `Today’s stories in ${LANGS[prefs.ed] || 'your language'}`));
 
-  const tp = el('section', 'title-page');
-  const latest = idx.editions[0]?.date;
-  tp.append(el('h1', null, latest === today() ? 'This morning’s edition' : (latest ? `The edition of ${fmtDate(latest)}` : 'No edition yet')),
-    el('p', null, latest ? `${fmtDate(latest)} · the day’s news, read in the language you’re learning` : 'New stories arrive at about 4:00, 14:30 and 19:45.'));
-  if (langs.length) {
-    const eds = el('div', 'editions'); eds.setAttribute('role', 'group'); eds.setAttribute('aria-label', 'Language edition');
+  if (langs.length > 1) {
+    const eds = el('div', 'seg langs'); eds.setAttribute('role', 'group'); eds.setAttribute('aria-label', 'Language');
     for (const l of langs) {
-      const b = el('button', 'spine');
-      const sw = el('i'); sw.style.setProperty('--c', CLOTH[l] || 'var(--ink-3)');
-      b.append(sw, LANGS[l] || l);
-      b.setAttribute('aria-pressed', l === prefs.ed);
+      const b = el('button');
+      if (l === prefs.ed) { const d = el('i', 'dot'); d.style.setProperty('--c', 'var(--ed)'); b.append(d); }
+      b.append(LANGS[l] || l);
+      b.lang = l; b.setAttribute('aria-pressed', l === prefs.ed);
       b.onclick = () => { prefs.ed = l; savePrefs(); showHome(); };
       eds.append(b);
     }
-    tp.append(eds);
+    home.append(eds);
   }
-  app.append(tp);
+  app.append(home);
 
-  let shown = 0;
+  let n = 0, leadDone = false, first = null;
   for (const ed of idx.editions) {
     const arts = ed.articles.filter(a => a.target_lang === prefs.ed);
     if (!arts.length) continue;
-    const sec = el('section', 'contents');
-    sec.append(el('h2', 'sc', ed.date === today() ? 'Contents · today' : `Contents · ${fmtDate(ed.date)}`));
+    first ??= ed;
+    if (leadDone || ed.date !== today()) home.append(el('h2', 'day', ed.date === today() ? 'Today' : fmtDate(ed.date)));
     arts.forEach((a, i) => {
-      const c = el('a', 'entry' + (read.has(a.id) ? ' read' : ''));
-      c.href = '#/a/' + encodeURIComponent(a.id);
-      const mt = el('span', 'mt sc', [topicName(a.topic), a.level].join(' · '));
-      if (a.first_reported || a.published) mt.append(' · ', agoEl(a));
-      if (a.sample) mt.append(' · demo');
-      if (read.has(a.id)) { const d = icon('check'); d.classList.add('done'); d.setAttribute('aria-label', 'read'); mt.append(d); }
-      c.append(el('span', 'no', `${i + 1}`), el('span', 'tt', a.title_target), mt, el('span', 'tn', a.title_native));
-      sec.append(c); shown++;
+      n++;
+      const href = '#/a/' + encodeURIComponent(a.id);
+      if (!leadDone) {
+        leadDone = true;
+        const lead = el('a', 'lead' + (read.has(a.id) ? ' read' : '')); lead.href = href;
+        if (a.illustration) { const img = el('img', 'spot'); img.src = a.illustration; img.alt = ''; img.loading = 'lazy'; lead.append(img); }
+        const h = el('h2', null, a.title_target); h.lang = a.target_lang;
+        lead.append(h, el('p', 'en', a.title_native), metaFor(a, read.has(a.id)));
+        home.append(lead);
+        firstSentence(a).then(p => p && lead.append(p));
+        return;
+      }
+      const r = el('a', 'row' + (read.has(a.id) ? ' read' : '')); r.href = href;
+      const h = el('h3', null, a.title_target); h.lang = a.target_lang;
+      const body = el('div'); body.append(h, metaFor(a, read.has(a.id)));
+      r.append(el('span', 'n', ed === first ? n : ''), body);
+      home.append(r);
     });
-    app.append(sec);
   }
-  if (!shown) app.append(el('p', 'empty', 'Nothing in this edition yet. New stories arrive at about 4:00, 14:30 and 19:45.'));
+  if (!n) home.append(el('p', 'empty', 'Nothing in this edition yet. ' + NEXT));
+  else {
+    const k = streak();
+    home.append(el('p', 'home-foot', (k ? `${k} ${k === 1 ? 'morning' : 'mornings'} in a row · ` : '') + NEXT));
+  }
+}
+// the lead shows its opening sentence with its colour pairs, so the page says what Parallel does
+async function firstSentence(a) {
+  try {
+    const art = await (await fetch('data/' + a.file)).json();
+    const s = art.paragraphs?.[0]?.sentences?.[0];
+    if (!s) return null;
+    const p = el('p', 'first mode-colour'); p.lang = a.target_lang;
+    for (const seg of parse(s.target)) {
+      if (seg.g == null) p.append(seg.text);
+      else p.append(el('span', `ph h${(seg.g - 1) % HUES}`, seg.text));
+    }
+    return p;
+  } catch { return null; }
 }
 
 /* ---------- article ---------- */
@@ -191,19 +222,15 @@ async function showArticle(id) {
   if (!entry) { indexCache = null; entry = find(await loadIndex()); }   // built after this page loaded
   if (!entry) { location.hash = '#/'; return; }
   const art = await (await fetch('data/' + entry.file, { cache: 'no-store' })).json();
-  const idx = await loadIndex();
-  const edition = idx.editions.find(e => e.articles.some(a => a.id === art.id));
-  const siblings = (edition?.articles || []).filter(a => a.target_lang === art.target_lang);
-  const no = siblings.findIndex(a => a.id === art.id) + 1;
   current = { art, sentences: new Map(), order: [] };
   setEdition(art.target_lang);
   stopSpeech(); closeSheet();
   app.replaceChildren();
 
   // running head
-  const rh = el('div', 'rh sc');
-  const back = el('a'); back.href = '#/'; back.append(icon('back'), `No. ${no || '–'} · ${topicName(art.topic)}`);
-  const layoutBtn = el('button', 'layout-btn sc');
+  const rh = el('div', 'rh');
+  const back = el('a'); back.href = '#/'; back.append(icon('back'), 'All stories');
+  const layoutBtn = el('button', 'layout-btn');
   const syncLayoutBtn = () => {
     layoutBtn.replaceChildren(icon(layout() === 'side' ? 'lines' : 'facing'), el('span', 'wide-only', layout() === 'side' ? 'Line by line' : 'Facing pages'));
     layoutBtn.setAttribute('aria-label', layout() === 'side' ? 'Show the English under each sentence' : 'Show the English on the facing page');
@@ -217,10 +244,10 @@ async function showArticle(id) {
   // title
   current.sentences.set('title', art.title); current.order.push('title');
   const head = el('header', 'art-head');
-  const h1 = el('h1', 'art-title tg'); h1.append(renderSentence(art.title, 'title', 't'));
+  const h1 = el('h1', 'art-title tg'); h1.lang = art.target_lang; h1.append(renderSentence(art.title, 'title', 't'));
   const hn = el('p', 'art-title-n nt'); hn.append(renderSentence(art.title, 'title', 'n'));
   const when = { first_reported: art.first_reported || entry.first_reported, published: art.published || entry.published };
-  const meta = el('div', 'colophon-line sc', [topicName(art.topic), art.level, fmtDate(art.date)].join(' · '));
+  const meta = el('div', 'meta', [topicName(art.topic), art.level, fmtDate(art.date)].join(' · '));
   if (when.first_reported || when.published) meta.append(' · ', agoEl(when));
   if (art.sample) meta.append(' · demo');
   head.append(h1, hn, meta);
@@ -233,7 +260,7 @@ async function showArticle(id) {
     body.replaceChildren();
     let n = 0;
     if (layout() === 'side') {
-      const fh = el('div', 'facing-head sc');
+      const fh = el('div', 'facing-head');
       fh.append(el('span', null, LANGS[art.target_lang]), el('span', null, LANGS[art.native_lang]));
       body.append(fh);
     }
@@ -270,7 +297,7 @@ async function showArticle(id) {
   // end matter: words to keep, colophon, finish
   const end = el('section', 'end');
   if (art.vocabulary.length) {
-    const box = el('div'); box.append(el('h2', 'sc', 'Words to keep'));
+    const box = el('div'); box.append(el('h2', null, 'Words to keep'));
     const ul = el('ul', 'vocab');
     for (const v of art.vocabulary) {
       const li = el('li');
@@ -285,7 +312,7 @@ async function showArticle(id) {
     }
     box.append(ul); end.append(box);
   }
-  const about = el('div'); about.append(el('h2', 'sc', 'About this story'));
+  const about = el('div'); about.append(el('h2', null, 'About this story'));
   about.append(colophon(art));
   const finWrap = el('div', 'finish-wrap');
   const fin = el('button', 'finish');
@@ -314,7 +341,7 @@ async function showArticle(id) {
 
   // bottom bar: three support modes + listen
   const bar = el('div', 'bar'); const bi = el('div', 'bar-in');
-  const modes = el('div', 'modes'); modes.setAttribute('role', 'group'); modes.setAttribute('aria-label', 'How much English to show');
+  const modes = el('div', 'seg modes'); modes.setAttribute('role', 'group'); modes.setAttribute('aria-label', 'How much English to show');
   for (const [v, label] of [['colour', 'Colours'], ['hover', 'On tap'], ['hidden', 'Hidden']]) {
     const b = el('button', null, label); b.dataset.mode = v; b.setAttribute('aria-pressed', prefs.mode === v);
     b.onclick = () => {
@@ -377,7 +404,7 @@ function light(k, on) { groupEls(k).forEach(x => x.classList.toggle('on', on || 
 app.addEventListener('mouseover', e => { const ph = e.target.closest('.ph'); if (ph) light(ph.dataset.k, true); });
 app.addEventListener('mouseout', e => { const ph = e.target.closest('.ph'); if (ph) light(ph.dataset.k, false); });
 function activate(ph) {
-  if (!current) return;
+  if (!current || !ph.dataset.k) return;
   if (prefs.mode === 'hidden') groupEls(ph.dataset.k).forEach(x => x.classList.add('revealed'));
   openSheet(ph.dataset.k);
 }
@@ -450,8 +477,8 @@ function showGlossary() {
   if (due.length) {
     const it = due[0];
     setEdition(it.lang);
-    const card = el('div', 'card');
-    card.append(el('div', 'q sc', `${LANGS[it.lang] || it.lang} · what does the marked part mean?`), markGroup(it.mt, it.g, it.t, 'tg'));
+    const card = el('div', 'review');
+    card.append(el('div', 'q', `${LANGS[it.lang] || it.lang} · what does the marked part mean?`), markGroup(it.mt, it.g, it.t, 'tg'));
     const reveal = el('button', 'finish reveal', 'Show the English');
     reveal.onclick = () => {
       reveal.remove();
@@ -469,7 +496,7 @@ function showGlossary() {
     card.append(reveal); app.append(card);
   }
   const ul = el('ul', 'entries');
-  ul.append(el('h2', 'sc', 'All kept phrases'));
+  ul.append(el('h2', null, 'All kept phrases'));
   for (const s of [...saved].reverse()) {
     const li = el('li'); const del = el('button', null, 'Remove');
     del.onclick = () => { store.set('saved', store.get('saved', []).filter(x => x.key !== s.key)); refreshHeader(); showGlossary(); };
@@ -529,6 +556,12 @@ function route() {
   onNarrowChange = null;
   closeSheet();
   const h = location.hash.slice(1) || '/';
+  const r = h.startsWith('/a/') ? 'article' : (h === '/glossary' || h === '/saved') ? 'glossary' : 'home';
+  document.body.dataset.route = r;
+  const dl = document.getElementById('dateline');
+  dl.textContent = r === 'home' ? new Date().toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) : '';
+  dl.dateTime = today();
+  refreshHeader();
   const go = h.startsWith('/a/') ? showArticle(decodeURIComponent(h.slice(3)))
     : (h === '/glossary' || h === '/saved') ? showGlossary() : showHome();
   Promise.resolve(go).catch(err => {

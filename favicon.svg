@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-96 -92 192 192">
+  <style>
+    .i { fill: #141414; } .r { fill: #2b4c9b; } .s { stroke: #141414; }
+    @media (prefers-color-scheme: dark) { .i { fill: #ececea; } .r { fill: #8fa8ec; } .s { stroke: #ececea; } }
+  </style>
+  <path class="i" d="M-8,-5 A78,78 0 0 0 -31.26,-63.1 A31,31 0 1 0 -69.79,-14.94 A78,78 0 0 0 -8,-5 Z"/><path class="i" d="M-8,8 A56,56 0 0 0 -57.66,33.64 A21,21 0 0 0 -26.21,60.84 A56,56 0 0 0 -8,8 Z"/>
+  <path class="r" d="M8,-5 A78,78 0 0 1 31.26,-63.1 A31,31 0 1 1 69.79,-14.94 A78,78 0 0 1 8,-5Z"/><path class="r" d="M8,8 A56,56 0 0 1 57.66,33.64 A21,21 0 0 1 26.21,60.84 A56,56 0 0 1 8,8Z"/>
+</svg>
