@@ -77,8 +77,11 @@ main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter) 
 /* the cat sits on the bottom edge of the page, at the right; on articles it sits on the bar */
 .cat-foot { display: block; flex: none; align-self: flex-end; margin: auto var(--gutter) 0 0; width: 110px; height: 150px; color: var(--ink); pointer-events: none; }
 [data-route="article"] main { padding-bottom: var(--bar-h, calc(59px + env(safe-area-inset-bottom))); }
-.end-side { display: grid; gap: 32px; grid-template-rows: auto auto 1fr; }
-.end-side .cat-foot { margin: 8px 0 0; justify-self: start; align-self: end; }
+/* About and the finish button on the left, the cat to their right, standing on the reading bar */
+.end-side { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; column-gap: 20px; row-gap: 32px; }
+.end-side > div:first-child { grid-column: 1; grid-row: 1; }
+.end-side .finish-wrap { grid-column: 1; grid-row: 2; align-self: start; }
+.end-side .cat-foot { grid-column: 2; grid-row: 1 / span 2; margin: 0; align-self: end; }
 @media (max-width: 420px) { .cat-foot { width: 88px; height: 120px; } }
 @media (max-width: 359px) { .dateline { display: none; } }
 
