@@ -61,9 +61,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* header */
 .top { max-width: 1040px; margin: 0 auto; padding: 16px var(--gutter) 10px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.brand { display: inline-flex; align-items: center; gap: 9px; font-size: 20px; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
-.mark { width: 26px; height: 26px; flex: none; }
-.mark .l { fill: var(--ink); } .mark .r { fill: var(--ed); }
+.brand { display: inline-flex; align-items: center; gap: 6px; font-size: 20px; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
+.toucan { width: 25px; height: 30px; flex: none; margin-left: -1px; color: var(--ink); }
 .top nav { display: flex; align-items: center; gap: 16px; font-size: 14px; }
 .top nav a { text-decoration: none; color: var(--ink-2); font-weight: 500; display: inline-flex; align-items: center; }
 .top nav a:hover { color: var(--ink); }
