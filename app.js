@@ -23,6 +23,8 @@ const ICON = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   facing: '<rect x="3.5" y="5" width="17" height="14" rx="1"/><path d="M12 5v14"/>',
   lines: '<path d="M4 7h16M4 11h11M4 15h16M4 19h11"/>',
+  moon: '<path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
 };
 function icon(name) {
   const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -36,8 +38,18 @@ const store = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem('pn.' + k)); return v ?? d; } catch { return d; } },
   set(k, v) { localStorage.setItem('pn.' + k, JSON.stringify(v)); },
 };
-const prefs = Object.assign({ mode: 'colour', layout: null, rate: 0.85, ed: null }, store.get('prefs', {}));
+const prefs = Object.assign({ mode: 'colour', layout: null, rate: 0.85, ed: null, theme: 'light' }, store.get('prefs', {}));
 const savePrefs = () => store.set('prefs', prefs);
+// light unless the reader picks night; index.html applies a saved choice before first paint
+const themeBtn = document.getElementById('theme-btn');
+function applyTheme() {
+  const dark = prefs.theme === 'dark';
+  if (dark) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme;
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#111213' : '#ffffff';
+  themeBtn.replaceChildren(icon(dark ? 'sun' : 'moon'));
+  themeBtn.setAttribute('aria-label', dark ? 'Switch to the light theme' : 'Switch to the dark theme');
+}
+themeBtn.onclick = () => { prefs.theme = prefs.theme === 'dark' ? 'light' : 'dark'; savePrefs(); applyTheme(); };
 // facing pages need room: phones always get the English under each sentence
 const NARROW = matchMedia('(max-width: 699px)');
 const layout = () => NARROW.matches ? 'inter' : prefs.layout || (innerWidth >= 900 ? 'side' : 'inter');
@@ -574,6 +586,7 @@ function route() {
     console.error(err);
   });
 }
+applyTheme();
 addEventListener('hashchange', route);
 refreshHeader();
 route();

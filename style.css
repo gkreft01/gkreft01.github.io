@@ -37,13 +37,12 @@
   --ease: cubic-bezier(.16, 1, .3, 1);
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+/* light is the default; night is the reader's choice (the moon button), kept in prefs */
+:root[data-theme="dark"] {
     --bg: #111213; --bg-2: #1c1d1f; --ink: #ececea; --ink-2: #b4b4af; --ink-3: #9a9a95; --num: #74746f; --rule: #2a2b2e;
     --p0: #56b4e9; --p1: #e69f00; --p2: #2bc79a; --p3: #e08dc0;
     --ed: #8fa8ec; --ed-ink: #111213;
     color-scheme: dark;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -69,6 +68,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .top nav a { text-decoration: none; color: var(--ink-2); font-weight: 500; display: inline-flex; align-items: center; }
 .top nav a:hover { color: var(--ink); }
 .streak { color: var(--ink-3); font-size: 13px; }
+.theme-btn { width: 36px; height: 36px; margin-right: -8px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; color: var(--ink-3); }
+.theme-btn:hover { color: var(--ink); }
 .due { margin-left: 6px; min-width: 20px; padding: 0 6px; border-radius: 10px; background: var(--ed); color: var(--ed-ink);
   font-size: 12px; font-weight: 700; text-align: center; line-height: 20px; font-variant-numeric: tabular-nums; }
 .due:empty { display: none; }
@@ -80,7 +81,7 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter) 120px; outlin
   display: inline-flex; align-items: center; justify-content: center; gap: 7px; transition: color .15s, background-color .15s; }
 .seg button:hover { color: var(--ink); }
 .seg button[aria-pressed="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .12), 0 0 0 1px rgba(0, 0, 0, .03); }
-@media (prefers-color-scheme: dark) { .seg button[aria-pressed="true"] { background: var(--rule); box-shadow: none; } }
+:root[data-theme="dark"] .seg button[aria-pressed="true"] { background: var(--rule); box-shadow: none; }
 
 /* home: the briefing */
 .home { max-width: 680px; margin-inline: auto; }
