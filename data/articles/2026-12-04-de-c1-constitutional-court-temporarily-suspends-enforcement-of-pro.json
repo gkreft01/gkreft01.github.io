@@ -1,26 +1,26 @@
 {
   "topic": "concealed graves",
   "title": {
-    "target": "{1|Der Verfassungsgericht} {2|verhängt} {3|vorläufig} eine Aussetzung {4|der} {5|Durchsetzung} {4|der} {6|Bestimmungen} {7|über die} {8|Bestattung} {9|von Leichen} {10|auf dem} Friedhof {11|Žale}.",
-    "native": "{1|Constitutional Court} {3|temporarily} {2|suspends} {5|enforcement} {4|of} {6|provision} {7|on} {8|burial} {9|of remains} {10|at} {11|Žale}",
+    "target": "{1|Der Verfassungsgericht} {2|verhängt} {3|vorläufig} {2|eine Aussetzung} {4|der} {5|Durchsetzung} {4|der} {6|Bestimmungen} {7|über} {8|die Bestattung} {9|von Leichen auf dem Friedhof Žale}.",
+    "native": "{1|Constitutional Court} {3|temporarily} {2|suspends} {5|enforcement} {4|of} {6|provision} {7|on} {8|burial} {9|of remains at Žale}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Am 3}. {1|Dezember} {2|suspendierte} {3|das Verfassungsgericht} {4|vorübergehend} {5|die} {6|Durchsetzung} {7|einer Bestimmung}, {8|wonach} {9|die Überreste} {10|von slowenischen} {11|und} {12|ausländischen} {13|Opfern} {14|aller Kriege} {15|und} {16|der Revolution}, {17|die} {18|noch} {19|nicht beerdigt worden waren}, {20|auf} {21|dem Friedhof Žale} {22|in Ljubljana} {23|bestattet würden}.",
-          "native": "{1|On December 3}, {3|the Constitutional Court} {4|temporarily} {2|suspended} {6|enforcement} {5|of} {7|a provision} {8|under which} {9|the remains} {10|of Slovenian} {11|and} {12|foreign} {13|victims of} {14|all wars} {15|and} {16|the revolution} {17|who} {19|have not} {18|yet} {19|been buried} {23|would be interred} {20|at} {21|Žale Cemetery} {22|in Ljubljana}.",
+          "target": "{1|Am 3}. {1|Dezember} {2|suspendierte} {3|das Verfassungsgericht} {4|vorübergehend} {5|die Durchsetzung} {6|einer Bestimmung}, {7|wonach} {8|die Überreste} {9|von slowenischen und ausländischen Opfern} {10|aller Kriege und} {11|der Revolution}, {12|die} {13|noch} {14|nicht beerdigt worden waren}, {15|auf} {16|dem Friedhof Žale} {17|in Ljubljana} {18|bestattet würden}.",
+          "native": "{1|On December 3}, {3|the Constitutional Court} {4|temporarily} {2|suspended} {5|enforcement} of {6|a provision} {7|under which} {8|the remains} {9|of Slovenian and foreign victims} {10|of all wars and} {11|the revolution} {12|who} {14|have not} {13|yet} {14|been buried} {18|would be interred} {15|at} {16|Žale Cemetery} {17|in Ljubljana}.",
           "notes": []
         },
         {
-          "target": "{1|Es} {2|begann} {3|mit der Prüfung} {4|der Verfassungsmäßigkeit} {5|einer Bestimmung} {6|in dem Gesetz} {7|über} {8|die Behandlung} {9|von} {10|Kriegsgräbern} {11|und} {12|den Regeln für} {13|die Überführung} {14|und} {15|Bestattung} {16|von Überresten}.",
-          "native": "{1|It} {2|began} {3|reviewing} {4|the constitutionality} {9|of} {5|a provision} {6|in the law} {7|on} {8|concealed} {10|wartime graves} {11|and} {12|the rules on} {13|the transfer} {14|and} {15|burial} {16|of remains}.",
+          "target": "{1|Es} {2|begann} mit {3|der Prüfung} {4|der Verfassungsmäßigkeit} {5|einer Bestimmung} {6|in dem Gesetz} {7|über} die Behandlung von {8|Kriegsgräbern} {9|und} {10|den Regeln} {11|für die Überführung und Bestattung von Überresten}.",
+          "native": "{1|It} {2|began} {3|reviewing} {4|the constitutionality} of {5|a provision} {6|in the law} {7|on} {8|concealed wartime graves} {9|and} {10|the rules} {11|on the transfer and burial of remains}.",
           "notes": []
         },
         {
           "target": "{1|Dieser Fall} {2|wird} {3|höchste Priorität} {4|erhalten}.",
-          "native": "{1|The case} {2|will be} {4|given} {3|absolute priority}.",
+          "native": "{1|The case} {2|will} be {4|given} {3|absolute priority}.",
           "notes": []
         }
       ]
@@ -28,23 +28,23 @@
     {
       "sentences": [
         {
-          "target": "{1|Die Stadt} {2|Ljubljana} hat {3|eine Verfassungsprüfung} {4|beantragt}, {5|da} {6|sie} {7|der Ansicht} {8|ist}, {8|dass} {9|die Regelung} {10|die} durch {11|die Verfassung} {12|und} {13|die entsprechenden Gesetze} {8|gewährten} {14|Befugnisse} {15|der Stadt} in {16|Bezug} {17|auf} {18|Stadtplanung und Bestattungsdienste} {8|verletzt}.",
-          "native": "{1|The Municipality} {15|of} {2|Ljubljana} {4|requested} {3|a constitutional review} {5|because} {6|it} {7|believes} {9|the regulation} {8|infringes} {17|on} {10|its} {11|constitutional} {12|and} {13|statutory} {14|powers} {16|over} {18|spatial planning and cemetery services}.",
+          "target": "{1|Die Stadt} {2|Ljubljana} hat {3|eine Verfassungsprüfung} {4|beantragt}, {5|da} {6|sie} {7|der Ansicht ist}, dass {8|die Regelung} die {9|durch} {10|die Verfassung} {11|und} die entsprechenden Gesetze {12|gewährten} {13|Befugnisse} {14|der} {10|Stadt} {15|in Bezug auf Stadtplanung und Bestattungsdienste} {12|verletzt}.",
+          "native": "{1|The Municipality} {2|of Ljubljana} {4|requested} {3|a constitutional review} {5|because} {6|it} {7|believes} {8|the regulation} {12|infringes} {9|on} {14|its} {10|constitutional} {11|and} statutory {13|powers} {15|over spatial planning and cemetery services}.",
           "notes": []
         },
         {
-          "target": "{1|Das Gericht} {2|erklärte}, {3|dass} {4|die Beerdigung} {5|gemäß den umstrittenen Regeln} zu {6|Konsequenzen} {7|führen könnte}, {8|die} {9|schwer} {10|zu beheben} {11|wären}, {12|falls} {13|das} {1|Gericht} {14|später} {15|feststellen} {11|würde}, {3|dass} {16|die Regeln} {17|verfassungswidrig sind}.",
+          "target": "{1|Das Gericht} {2|erklärte}, {3|dass} {4|die Beerdigung} {5|gemäß den umstrittenen Regeln} zu {6|Konsequenzen} {7|führen könnte}, {8|die} {9|schwer} {10|zu beheben} {11|wären}, {12|falls} {13|das Gericht} {14|später} {15|feststellen würde}, dass {16|die Regeln} {17|verfassungswidrig} sind.",
           "native": "{1|The Court} {2|explained} {3|that} {4|burial} {5|under the challenged rules} {7|could cause} {6|consequences} {8|that} {11|would be} {9|difficult} {10|to remedy} {12|if} {13|it} {14|later} {15|found} {16|the rules} {17|unconstitutional}.",
           "notes": []
         },
         {
           "target": "{1|Die Wiederherstellung} {2|des vorherigen Zustands} {3|würde} {4|eine} {5|erneute} {6|Ausgrabung} {7|der Überreste} {8|erfordern}.",
-          "native": "{1|Restoring} {2|the previous state} {3|would} {8|require} {7|the remains} {4|to} be {6|exhumed} {5|again}.",
+          "native": "{1|Restoring} {2|the previous state} {3|would} {8|require} {7|the remains} to {4|be} {6|exhumed} {5|again}.",
           "notes": []
         },
         {
-          "target": "{1|Laut dem Gericht} {2|verhindert} {3|die Anordnung} {4|nicht}, {5|dass} {6|die zuständigen Behörden} einen {7|geeigneten} {8|Ort} {9|und} {10|eine Methode} {11|für eine dauerhafte}, {11|würdige Bestattung} {12|gemäß den geltenden Vorschriften} {7|auswählen}.",
-          "native": "{1|According to the Court}, {3|the suspension} {2|does} {4|not} {2|prevent} {6|the competent authorities} {5|from} {7|selecting} {8|a location} {9|and} {10|method} {11|for a permanent}, {11|dignified burial} {12|in accordance with applicable regulations}.",
+          "target": "{1|Laut dem Gericht} {2|verhindert} {3|die Anordnung} {4|nicht}, {5|dass} {6|die zuständigen Behörden} {7|einen} geeigneten {8|Ort} {9|und} {10|eine Methode} {11|für eine dauerhafte}, {11|würdige Bestattung} {12|gemäß den geltenden Vorschriften} {13|auswählen}.",
+          "native": "{1|According to the Court}, {3|the suspension} does {4|not} {2|prevent} {6|the competent authorities} {5|from} {13|selecting} {7|a} {8|location} {9|and} {10|method} {11|for a permanent}, {11|dignified burial} {12|in accordance with applicable regulations}.",
           "notes": []
         }
       ]

@@ -1,8 +1,8 @@
 {
   "topic": "venezuelan politics",
   "title": {
-    "target": "{1|El líder} de la {2|oposición} {3|venezolana}, {4|González}, {5|regresa} {6|tras} {7|la incertidumbre} sobre {8|la fecha} {9|de} {10|las elecciones}.",
-    "native": "{3|Venezuelan} {2|opposition} {1|leader} {4|González} {5|returns} {6|as} {10|election} {8|date} {9|remains} {7|unset}",
+    "target": "{1|El líder} de {2|la oposición} {3|venezolana}, {4|González}, {5|regresa} {6|tras} {7|la incertidumbre} sobre {8|la fecha} {9|de las elecciones}.",
+    "native": "{3|Venezuelan} {2|opposition} {1|leader} {4|González} {5|returns} {6|as} {9|election} {8|date} remains {7|unset}",
     "notes": []
   },
   "paragraphs": [
@@ -14,7 +14,7 @@
           "notes": []
         },
         {
-          "target": "{1|La líder} {2|de la oposición}, {3|María} {4|Corina} {5|Machado}, {6|y sus} {7|seguidores} {8|lo} {9|recibieron} {10|cerca de Caracas}.",
+          "target": "{1|La líder} {2|de la oposición}, {3|María} {4|Corina} {5|Machado}, {6|y} {7|sus seguidores} {8|lo} {9|recibieron} {10|cerca de Caracas}.",
           "native": "{2|Opposition} {1|leader} {3|María} {4|Corina} {5|Machado} {6|and} {7|supporters} {9|welcomed} {8|him} {10|near Caracas}.",
           "notes": []
         },
@@ -28,8 +28,8 @@
     {
       "sentences": [
         {
-          "target": "{1|González} {2|abandonó} el cargo {3|después de} que {4|la autoridad electoral} {5|venezolana} {6|declarara} {7|al} {8|presidente} {9|Nicolás} {10|Maduro} {11|ganador de} las {12|controvertidas} {13|elecciones} de {14|julio de} {15|2024}, {16|a pesar} de los {17|recuentos de votos} {18|publicados} {19|por la oposición}, {20|que} {21|González} {22|y} {23|sus aliados} {24|afirmaban} {25|mostraban} {26|que él} {27|había ganado}.",
-          "native": "{1|González} {2|left} {3|after} {5|Venezuela’s} {4|electoral authority} {6|declared} {8|President} {9|Nicolás} {10|Maduro} {7|the} {11|winner of} the {12|disputed} {14|July} {15|2024} {13|vote}, {16|despite} {17|tally sheets} {18|published} {19|by the opposition} {20|that} {21|González} {22|and} {23|his allies} {24|said} {25|showed} {26|he} {27|had won}.",
+          "target": "{1|González} {2|abandonó} el cargo {3|después de} que {4|la autoridad electoral} {5|venezolana} {6|declarara} {7|al} {8|presidente} {9|Nicolás} {10|Maduro} {11|ganador} {12|de las controvertidas elecciones de julio de 2024}, {13|a pesar de} los {14|recuentos} de votos {15|publicados} {16|por la oposición}, {17|que} {18|González} {19|y} {20|sus aliados} {21|afirmaban} {22|mostraban} que {23|él} {24|había ganado}.",
+          "native": "{1|González} {2|left} {3|after} {5|Venezuela’s} {4|electoral authority} {6|declared} {8|President} {9|Nicolás} {10|Maduro} {7|the} {11|winner} {12|of the disputed July 2024 vote}, {13|despite} {14|tally sheets} {15|published} {16|by the opposition} {17|that} {18|González} {19|and} {20|his allies} {21|said} {22|showed} {23|he} {24|had won}.",
           "notes": []
         },
         {

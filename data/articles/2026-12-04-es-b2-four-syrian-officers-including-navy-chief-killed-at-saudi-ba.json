@@ -1,15 +1,15 @@
 {
   "topic": "military conflict",
   "title": {
-    "target": "{1|Cuatro oficiales sirios}, {2|incluyendo} {3|el jefe} {4|de la marina}, {5|muertos en} {6|una base saudí}.",
-    "native": "{1|Four Syrian officers}, {2|including} {4|navy} {3|chief}, {5|killed at} {6|Saudi base}",
+    "target": "{1|Cuatro oficiales sirios}, {2|incluyendo} {3|el jefe} {4|de la marina}, {5|muertos} {6|en una base saudí}.",
+    "native": "{1|Four Syrian officers}, {2|including} {4|navy} {3|chief}, {5|killed} {6|at Saudi base}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Cuatro oficiales sirios}, {2|incluyendo} el {3|comandante} {4|naval}, el teniente coronel {5|Brig}.",
+          "target": "{1|Cuatro oficiales sirios}, {2|incluyendo} {3|el comandante} {4|naval}, el teniente coronel {5|Brig}.",
           "native": "{1|Four Syrian officers}, {2|including} {4|naval} {3|commander} {5|Brig}.",
           "notes": []
         },
@@ -19,18 +19,18 @@
           "notes": []
         },
         {
-          "target": "{1|Las} {2|declaraciones} {3|de los países} {4|proporcionaron} {5|la primera confirmación oficial} de {6|que} {7|soldados sirios} {8|estaban desplegados} {9|en el reino}.",
-          "native": "{1|The} {3|countries}’ {2|statements} {4|provided} {5|the first official confirmation} {6|that} {7|Syrian soldiers} {8|were stationed} {9|in the kingdom}.",
+          "target": "{1|Las declaraciones} {2|de los países} {3|proporcionaron} {4|la primera confirmación oficial} {5|de que} {6|soldados sirios} {7|estaban desplegados} {8|en el reino}.",
+          "native": "The {2|countries}’ {1|statements} {3|provided} {4|the first official confirmation} {5|that} {6|Syrian soldiers} {7|were stationed} {8|in the kingdom}.",
           "notes": []
         },
         {
-          "target": "{1|Siria} {2|y} {3|Arabia Saudita} {4|afirmaron} que {5|una accidente} {6|durante un ejercicio conjunto} fue la {7|causa} {8|de las muertes}; {9|Arabia Saudita} {10|indicó} que {11|se crearía} {12|una comisión conjunta} para {13|investigar} el incidente.",
+          "target": "{1|Siria} {2|y} {3|Arabia Saudita} {4|afirmaron} que {5|una accidente} {6|durante un ejercicio conjunto} {7|fue la causa} {8|de las muertes}; {9|Arabia Saudita} {10|indicó que} {11|se crearía} {12|una comisión conjunta} para {13|investigar} el incidente.",
           "native": "{1|Syria} {2|and} {3|Saudi Arabia} {4|said} {5|an accident} {6|during a joint exercise} {7|caused} {8|the deaths}; {9|Saudi Arabia} {10|said} {12|a joint committee} {11|would} {13|investigate}.",
           "notes": []
         },
         {
-          "target": "{1|La delegación siria} {2|se encontraba} {3|en la base} {4|para observar} {5|la formación}, {6|en el marco} {7|del} {8|acuerdo} de {9|cooperación} {10|militar} entre {11|ambos} {12|países}.",
-          "native": "{1|The Syrian delegation} {2|was} {3|at the base} {4|to observe} {5|training} {6|under} {7|the} {11|two} {12|countries}’ {10|military} {9|cooperation} {8|agreement}.",
+          "target": "{1|La delegación siria} {2|se encontraba} {3|en la base} {4|para observar} {5|la formación}, {6|en el marco} del {7|acuerdo} de {8|cooperación} {9|militar} {10|entre} {11|ambos} {12|países}.",
+          "native": "{1|The Syrian delegation} {2|was} {3|at the base} {4|to observe} {5|training} {6|under} {10|the} {11|two} {12|countries}’ {9|military} {8|cooperation} {7|agreement}.",
           "notes": []
         }
       ]
@@ -38,18 +38,18 @@
     {
       "sentences": [
         {
-          "target": "{1|La causa} {2|sigue} siendo objeto {3|de debate}.",
+          "target": "{1|La causa} {2|sigue siendo} objeto {3|de debate}.",
           "native": "{1|The cause} {2|remains} {3|disputed}.",
           "notes": []
         },
         {
-          "target": "Según {1|funcionarios sirios} que {2|hablaron} {3|con The Associated Press y Reuters}, {4|las muertes se} {5|atribuyen} {6|a un} {7|ataque} {8|de los hutíes}. {9|Por} {10|separado}, {11|funcionarios} {12|de los hutíes} {13|afirmaron} que {14|sus fuerzas} {15|habían atacado} {16|un campamento militar saudí} {17|en las regiones de Asir y Jizan}.",
-          "native": "{1|Syrian officials} {2|speaking} {3|to The Associated Press and Reuters} {5|attributed} {4|the deaths} {6|to a} {8|Houthi} {7|strike}, {9|while} {12|Houthi} {11|officials} {10|separately} {13|claimed} {14|their forces} {15|had hit} {16|a Saudi military camp} {17|in the Asir and Jizan regions}.",
+          "target": "Según {1|funcionarios sirios} que {2|hablaron} {3|con The Associated Press y Reuters}, {4|las muertes} {5|se atribuyen} {6|a un} {7|ataque} {8|de los hutíes}. {9|Por separado}, {10|funcionarios} {11|de los hutíes} {12|afirmaron que} {13|sus fuerzas} {14|habían atacado} {15|un campamento militar saudí} {16|en las} {17|regiones} de {18|Asir} {19|y} {20|Jizan}.",
+          "native": "{1|Syrian officials} {2|speaking} {3|to The Associated Press and Reuters} {5|attributed} {4|the deaths} {6|to a} {8|Houthi} {7|strike}, while {11|Houthi} {10|officials} {9|separately} {12|claimed} {13|their forces} {14|had hit} {15|a Saudi military camp} {16|in the} {18|Asir} {19|and} {20|Jizan} {17|regions}.",
           "notes": []
         },
         {
-          "target": "{1|La declaración pública} {2|de los hutíes} {3|mencionaba} {4|ataques} {5|en dos} {6|campamentos} {7|del sur}, {8|pero} {9|no identificaba a} {10|las víctimas sirias}.",
-          "native": "{2|The Houthis}’ {1|public statement} {3|listed} {4|attacks} {5|on two} {7|southern} {6|camps} {8|but} {9|did not identify} {10|Syrian casualties}.",
+          "target": "{1|La declaración pública} {2|de los hutíes} {3|mencionaba} {4|ataques} {5|en dos campamentos del sur}, {6|pero} {7|no identificaba} {8|a las víctimas sirias}.",
+          "native": "{2|The Houthis}’ {1|public statement} {3|listed} {4|attacks} {5|on two southern camps} {6|but} {7|did not identify} {8|Syrian casualties}.",
           "notes": []
         }
       ]

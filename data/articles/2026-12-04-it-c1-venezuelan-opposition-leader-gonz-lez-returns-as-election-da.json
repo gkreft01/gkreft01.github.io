@@ -1,26 +1,26 @@
 {
   "topic": "venezuelan politics",
   "title": {
-    "target": "{1|Il leader dell'opposizione venezuelana}, {1|González}, {2|torna} alla carica, {3|ma} {4|la data} {5|delle elezioni} {6|rimane} ancora da {7|definire}.",
-    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {5|election} {4|date} {6|remains} {7|unset}",
+    "target": "{1|Il leader dell'opposizione venezuelana}, {1|González}, {2|torna alla carica}, {3|ma} {4|la data delle elezioni} {5|rimane ancora} da {6|definire}.",
+    "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {4|election date} {5|remains} {6|unset}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Edmundo} {2|González}, {3|figura di spicco dell'opposizione} {4|venezuelana}, {5|è tornato} {6|in Venezuela} {7|il giovedì} {8|3} {9|dicembre}, {10|dopo} {11|oltre due anni} di {12|esilio} {13|in Spagna}.",
-          "native": "{4|Venezuelan} {3|opposition figure} {1|Edmundo} {2|González} {5|returned} {6|to Venezuela} {7|on Thursday}, {9|Dec}. {8|3}, {10|after} {11|more than two years} {12|in exile} {13|in Spain}.",
+          "target": "{1|Edmundo} {2|González}, {3|figura di spicco} {4|dell'opposizione} {5|venezuelana}, {6|è tornato} {7|in Venezuela} {8|il giovedì} {9|3} {10|dicembre}, {11|dopo} {12|oltre due anni} {13|di esilio} {14|in Spagna}.",
+          "native": "{5|Venezuelan} {4|opposition} {3|figure} {1|Edmundo} {2|González} {6|returned} {7|to Venezuela} {8|on Thursday}, {10|Dec}. {9|3}, {11|after} {12|more than two years} {13|in exile} {14|in Spain}.",
           "notes": []
         },
         {
-          "target": "{1|La leader dell'opposizione}, {1|María Corina Machado}, {2|e i} suoi {3|sostenitori} {4|lo} {5|hanno accolto} {6|nei pressi} {7|di Caracas}.",
+          "target": "{1|La leader dell'opposizione}, {1|María Corina Machado}, {2|e} {3|i suoi sostenitori} {4|lo} {5|hanno accolto} {6|nei pressi} {7|di Caracas}.",
           "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {5|welcomed} {4|him} {6|near} {7|Caracas}.",
           "notes": []
         },
         {
-          "target": "{1|González}, {2|77 anni}, {3|ha} {4|affermato} di {5|avere} {6|la responsabilità} {7|di contribuire a} {8|portare} {9|il paese} {10|verso una democrazia duratura}, {11|ma} {12|ha avvertito} {13|che} {14|il momento attuale} {15|richiede} {16|particolare cautela}.",
-          "native": "{1|González}, {2|77}, {4|said} {3|he} {5|had} {6|a responsibility} {7|to help} {8|move} {9|the country} {10|toward lasting democracy} {11|but} {12|warned} {13|that} {14|the current period} {15|required} {16|particular prudence}.",
+          "target": "{1|González}, {2|77 anni}, {3|ha affermato} {4|di} {5|avere} {6|la responsabilità} {7|di contribuire} a {8|portare} {9|il paese} {10|verso una democrazia duratura}, {11|ma} {12|ha avvertito} {13|che} {14|il momento attuale} {15|richiede} {16|particolare cautela}.",
+          "native": "{1|González}, {2|77}, {3|said} {4|he} {5|had} {6|a responsibility} {7|to help} {8|move} {9|the country} {10|toward lasting democracy} {11|but} {12|warned} {13|that} {14|the current period} {15|required} {16|particular prudence}.",
           "notes": []
         }
       ]
@@ -28,13 +28,13 @@
     {
       "sentences": [
         {
-          "target": "{1|González} {2|è andato} via {3|dopo} che {4|l'autorità} {5|elettorale} {4|venezuelana} {6|aveva dichiarato} {7|il} {8|presidente} {9|Nicolás} {10|Maduro} {11|vincitore} {12|delle} {13|contestate} {14|elezioni} {15|del} 20 {16|luglio} {17|2024}, {18|nonostante} {19|i} {20|risultati} {21|pubblicati} {22|dall'opposizione}, {23|secondo} {24|cui} {25|dimostravano} {26|la} {27|vittoria} {28|di} {29|Maduro}.",
-          "native": "{1|González} {2|left} {3|after} {4|Venezuela’s} {5|electoral} {4|authority} {6|declared} {8|President} {9|Nicolás} {10|Maduro} {7|the} {11|winner} {12|of} {15|the} {13|disputed} {16|July} {17|2024} {14|vote}, {18|despite} {13|tally} {20|sheets} {21|published} {22|by the opposition} {24|that} {29|González} {28|and} {19|his} {22|allies} {23|said} {25|showed} {26|he} {25|had} {27|won}.",
+          "target": "{1|González} {2|è andato} via {3|dopo} che {4|l'autorità elettorale} {5|venezuelana} {6|aveva dichiarato} {7|il presidente} {8|Nicolás} {9|Maduro} {10|vincitore} {11|delle} {12|contestate} {13|elezioni} del {14|20} {15|luglio} {14|2024}, {16|nonostante} {17|i risultati} {18|pubblicati} {19|dall'opposizione}, {20|secondo} {21|cui} {22|dimostravano} {23|la vittoria} {24|di Maduro}.",
+          "native": "{1|González} {2|left} {3|after} {5|Venezuela’s} {4|electoral authority} {6|declared} {7|President} {8|Nicolás} {9|Maduro} {10|the winner} {11|of the} {12|disputed} {15|July} {14|2024} {13|vote}, {16|despite} {17|tally sheets} {18|published} {19|by the opposition} {21|that} González and his allies {20|said} {22|showed} {24|he} {23|had won}.",
           "notes": []
         },
         {
-          "target": "{1|Le forze statunitensi} {2|hanno} {3|arrestato} {4|Maduro} {5|nel gennaio 2026}; {6|il suo ex vice}, {7|Delcy Rodríguez}, {8|ora} {9|guida} {10|il governo provvisorio}, {11|mentre} {12|l'amministrazione Trump} {2|ha} {13|collaborato} {14|con lei} {15|piuttosto} {16|che} {17|con Machado}.",
-          "native": "{1|U}.{1|S}. {1|forces} {3|captured} {4|Maduro} {5|in January 2026}; {6|his former deputy}, {7|Delcy Rodríguez}, {8|now} {9|leads} {10|the interim government}, {11|while} {12|the Trump administration} {2|has} {13|worked} with {14|her} {15|rather} {16|than} {17|Machado}.",
+          "target": "{1|Le forze statunitensi} {2|hanno arrestato} {3|Maduro} {4|nel gennaio 2026}; {5|il suo ex vice}, {6|Delcy Rodríguez}, {7|ora} {8|guida} {9|il governo provvisorio}, {10|mentre} {11|l'amministrazione Trump} {12|ha collaborato} {13|con lei} {14|piuttosto} {15|che} {16|con Machado}.",
+          "native": "{1|U}.{1|S}. {1|forces} {2|captured} {3|Maduro} {4|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {7|now} {8|leads} {9|the interim government}, {10|while} {11|the Trump administration} {12|has worked} {13|with her} {14|rather} {15|than} {16|Machado}.",
           "notes": []
         }
       ]

@@ -1,7 +1,7 @@
 {
   "topic": "venezuelan politics",
   "title": {
-    "target": "{1|Der venezolanische Oppositionsführer González} {2|kehrt zurück}, {3|während} {4|das Datum} {5|der bevorstehenden Wahlen} {6|noch} {7|nicht festgelegt wurde}.",
+    "target": "{1|Der venezolanische Oppositionsführer González} {2|kehrt zurück}, {3|während} {4|das Datum} {5|der bevorstehenden Wahlen} {6|noch} {7|nicht festgelegt} {6|wurde}.",
     "native": "{1|Venezuelan opposition leader González} {2|returns} {3|as} {5|election} {4|date} {6|remains} {7|unset}",
     "notes": []
   },
@@ -9,18 +9,18 @@
     {
       "sentences": [
         {
-          "target": "{1|Der venezolanische Oppositionelle Edmundo González} {2|kehrte} {3|am} {4|Donnerstag}, {3|dem} {5|3}. {6|Dezember}, {7|nach Venezuela} {6|zurück}, {8|nachdem} er {9|über zwei Jahre} {10|im Exil} {11|in Spanien} verbracht hatte.",
-          "native": "{1|Venezuelan opposition figure Edmundo González} {2|returned} {7|to Venezuela} {3|on} {4|Thursday}, {6|Dec}. {5|3}, {8|after} {9|more than two years} {10|in exile} {11|in Spain}.",
+          "target": "Der {1|venezolanische Oppositionelle Edmundo González} {2|kehrte} {3|am Donnerstag}, {4|dem} {5|3}. {4|Dezember}, {6|nach Venezuela} {4|zurück}, {7|nachdem} er {8|über zwei Jahre} {9|im Exil} {10|in Spanien} verbracht hatte.",
+          "native": "{1|Venezuelan opposition figure Edmundo González} {2|returned} {6|to Venezuela} {3|on Thursday}, {4|Dec}. {5|3}, {7|after} {8|more than two years} {9|in exile} {10|in Spain}.",
           "notes": []
         },
         {
-          "target": "Die {1|Oppositionsführerin María Corina Machado} {2|und ihre} {3|Anhänger} {4|empfingen} {5|ihn} {6|in der Nähe} von {7|Caracas}.",
+          "target": "Die {1|Oppositionsführerin María Corina Machado} {2|und} {3|ihre Anhänger} {4|empfingen} {5|ihn} {6|in der Nähe} von {7|Caracas}.",
           "native": "{1|Opposition leader María Corina Machado} {2|and} {3|supporters} {4|welcomed} {5|him} {6|near} {7|Caracas}.",
           "notes": []
         },
         {
-          "target": "{1|González}, {2|77}, {3|erklärte}, {4|dass} {5|er} {6|eine Verantwortung} {7|habe}, {8|dazu beizutragen}, dass {9|das Land} {10|eine dauerhafte Demokratie} {11|erreicht}, {12|betonte} {13|aber}, {4|dass} {14|die gegenwärtige Situation} {15|besondere Vorsicht} {16|erfordert}.",
-          "native": "{1|González}, {2|77}, {3|said} {5|he} {7|had} {6|a responsibility} {8|to help} {11|move} {9|the country} {10|toward lasting democracy} {13|but} {12|warned} {4|that} {14|the current period} {16|required} {15|particular prudence}.",
+          "target": "{1|González}, {2|77}, {3|erklärte}, dass {4|er} {5|eine Verantwortung} {6|habe}, dazu {7|beizutragen}, dass {8|das Land} {9|eine dauerhafte Demokratie erreicht}, {10|betonte} {11|aber}, {12|dass} {13|die gegenwärtige Situation} {14|besondere Vorsicht} {15|erfordert}.",
+          "native": "{1|González}, {2|77}, {3|said} {4|he} {6|had} {5|a responsibility} {7|to help move} {8|the country} {9|toward lasting democracy} {11|but} {10|warned} {12|that} {13|the current period} {15|required} {14|particular prudence}.",
           "notes": []
         }
       ]
@@ -28,13 +28,13 @@
     {
       "sentences": [
         {
-          "target": "{1|González} {2|verließ} das Amt, {3|nachdem die venezolanische Wahlbehörde} {4|Präsident} {5|Nicolás} {6|Maduro} {7|zum Gewinner} {8|der} {9|umstrittenen} {10|Wahl} vom 20. {11|Juli} {12|2024} {13|erklärt} hatte, {14|obwohl} die {15|von der Opposition} {16|veröffentlichten} {17|Wahlprotokolle} {18|zeigten}, dass {19|er} {20|gewonnen} {21|hatte}, {22|wie} {23|González} {24|und} {25|seine Verbündeten} {20|behaupteten}.",
-          "native": "{1|González} {2|left} {3|after Venezuela’s electoral authority} {13|declared} {4|President} {5|Nicolás} {6|Maduro} {7|the winner} {8|of the} {9|disputed} {11|July} {12|2024} {10|vote}, {14|despite} {17|tally sheets} {16|published} {15|by the opposition} {22|that} {23|González} {24|and} {25|his allies} {20|said} {18|showed} {19|he} {21|had} {20|won}.",
+          "target": "{1|González} {2|verließ} das Amt, {3|nachdem} die {4|venezolanische} {5|Wahlbehörde} {6|Präsident} {7|Nicolás} {8|Maduro} {9|zum Gewinner} {10|der umstrittenen} {11|Wahl} vom {12|20}. {13|Juli} {12|2024} {14|erklärt hatte}, {15|obwohl} die {16|von der Opposition} {17|veröffentlichten} {18|Wahlprotokolle} {19|zeigten}, {20|dass} {21|er} {22|gewonnen hatte}, wie {23|González} {24|und} {25|seine Verbündeten} {26|behaupteten}.",
+          "native": "{1|González} {2|left} {3|after} {4|Venezuela’s} {5|electoral authority} {14|declared} {6|President} {7|Nicolás} {8|Maduro} {9|the winner} of {10|the disputed} {13|July} {12|2024} {11|vote}, {15|despite} {18|tally sheets} {17|published} {16|by the opposition} {20|that} {23|González} {24|and} {25|his allies} {26|said} {19|showed} {21|he} {22|had won}.",
           "notes": []
         },
         {
-          "target": "{1|US-Truppen} {2|haben} {3|Maduro} {4|im Januar 2026} {2|gefangen}. {5|Sein ehemaliger Stellvertreter}, {6|Delcy Rodríguez}, {7|leitet} {8|nun} {9|die Übergangsregierung}, {10|während} {11|die Trump-Regierung} {12|mit ihr} {13|zusammengearbeitet hat}, {14|anstatt} {15|mit} {16|Machado}.",
-          "native": "{1|U}.{1|S}. {1|forces} {2|captured} {3|Maduro} {4|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {8|now} {7|leads} {9|the interim government}, {10|while} {11|the Trump administration} {13|has worked} {12|with her} {14|rather} {15|than} {16|Machado}.",
+          "target": "{1|US-Truppen} haben {2|Maduro} {3|im Januar 2026} {4|gefangen}. {5|Sein ehemaliger Stellvertreter}, {6|Delcy Rodríguez}, {7|leitet} {8|nun} {9|die Übergangsregierung}, {10|während} {11|die Trump-Regierung} mit {12|ihr} {13|zusammengearbeitet hat}, {14|anstatt} mit {15|Machado}.",
+          "native": "{1|U}.{1|S}. {1|forces} {4|captured} {2|Maduro} {3|in January 2026}; {5|his former deputy}, {6|Delcy Rodríguez}, {8|now} {7|leads} {9|the interim government}, {10|while} {11|the Trump administration} {13|has worked} with {12|her} {14|rather than} {15|Machado}.",
           "notes": []
         }
       ]
