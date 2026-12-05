@@ -1,0 +1,67 @@
+{
+  "topic": "cuba tensions",
+  "title": {
+    "target": "{1|Un piloto canadiense} {2|lanzó} {3|folletos antigubernamentales} {4|sobre La Habana}, lo {5|que provocó} {6|una protesta en Cuba}.",
+    "native": "{1|Canadian pilot} {2|drops} {3|anti-government leaflets} {4|over Havana}, {5|prompting} {6|Cuban protest}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El piloto canadiense Steven Edwin Mylrea} {2|sobrevoló} {3|La Habana} {4|el viernes 4 de diciembre} {5|en una pequeña aeronave}, {6|dispersando} {7|folletos} que {8|instaban a} la celebración {9|de elecciones libres} {10|y} a la garantía {11|de libertades políticas}, {12|antes de} {13|realizar} {14|un aterrizaje forzoso en} {15|las Florida Keys}, según {16|informaron} {17|las autoridades}.",
+          "native": "{1|Canadian pilot Steven Edwin Mylrea} {2|flew} {5|a small aircraft} {2|over} {3|Havana} {4|on Friday}, {4|Dec}. {4|4}, {6|scattering} {7|leaflets} {8|calling for} {9|free elections} {10|and} {11|political freedoms} {12|before} {13|making} {14|a belly landing in} {15|the Florida Keys}, {17|authorities} {16|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El presidente cubano}, {1|Miguel Díaz-Canel}, {2|condenó} {3|el sobrevuelo} {4|sobre zonas pobladas} {5|como una violación del espacio aéreo nacional}, {6|mientras que} el {7|Ministerio de} Relaciones {8|Exteriores} {9|de Cuba} {10|afirmó que} {11|esta incursión} \"{12|no puede} {13|quedar} {14|impune}\".",
+          "native": "{1|Cuban President Miguel Díaz-Canel} {2|condemned} {3|the flight} {4|over populated areas} {5|as a violation of national airspace}, {6|while} {9|Cuba’s} {8|Foreign} {7|Ministry} {10|said} {11|the incursion} “{12|cannot} {13|go} {14|unpunished}”.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El folleto}, {2|titulado} \"{3|La Declaración} {4|de Independencia del Pueblo Cubano}\", {5|también} {6|exigía} {7|la libertad} {8|de religión}, {9|la libertad} {10|de prensa} {11|y} {12|el derecho} {13|a la reunión pacífica}.",
+          "native": "{1|The leaflet}, {2|titled} “{3|The Declaration} {4|of Independence of the Cuban People},” {5|also} {6|called for} {7|freedom} {8|of religion}, {9|freedom} {10|of the press} {11|and} {12|the right} {13|to peaceful assembly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La aeronave} {2|también} {3|lanzó} {4|pequeños paquetes}; {5|según} los {6|informes}, {7|estos} {8|contenían} {9|teléfonos}, {10|ropa y pasta de tomate}.",
+          "native": "{1|The aircraft} {2|also} {3|dropped} {4|small packages}; {6|reports} {5|said} {7|they} {8|contained} {9|phones}, {10|clothing and tomato paste}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mylrea} {2|no fue reportado} como {3|herido} {4|ni} {5|arrestado}, {6|y} las {7|agencias} {8|federales} de {9|Estados} {10|Unidos} {11|están investigando} {12|el incidente}.",
+          "native": "{1|Mylrea} {2|was not reported} {3|injured} {4|or} {5|arrested}, {6|and} {9|U}.{10|S}. {8|federal} {7|agencies} {11|are investigating} {12|the flight}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-es-c1-canadian-pilot-drops-anti-government-leaflets-over-havana-pr",
+  "date": "2026-12-05",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Canadian pilot drops anti-government leaflets over Havana, prompting Cuban protest",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "npr.org",
+      "aljazeera.com",
+      "elpais.com",
+      "apnews.com",
+      "nytimes.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "f7288d24-11c5-451f-8e66-0d5368149643"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

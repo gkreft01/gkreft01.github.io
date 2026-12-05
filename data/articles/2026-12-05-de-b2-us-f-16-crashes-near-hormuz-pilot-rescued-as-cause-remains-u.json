@@ -1,0 +1,72 @@
+{
+  "topic": "military conflict",
+  "title": {
+    "target": "Eine {1|US-amerikanische} {2|F-16-Kampfflugzeug} ist {3|in der Nähe} {4|des Hormus-Stromes} {5|abgestürzt}. {6|Der Pilot} {7|wurde gerettet}, {8|die Ursache} des Absturzes {9|ist noch} {10|unklar}.",
+    "native": "{1|US} {2|F-16} {5|crashes} {3|near} {4|Hormuz}; {6|pilot} {7|rescued} {8|as cause} {9|remains} {10|unclear}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Am 4}. {1|Dezember} {2|stürzte} {3|ein US-amerikanisches} {4|F-16-Kampfflugzeug} {5|in der Nähe} {6|der Straße} {7|von Hormuz} {2|ab}. {8|Der} {9|Pilot} {10|wurde} {11|nach} {12|dem Ausstieg} in {13|der Nähe} von {14|Oman} {15|gerettet}, {16|teilte} {17|das US-Zentralkommando} {16|mit}.",
+          "native": "{3|A U}.{3|S}. Air Force {4|F-16 fighter jet} {2|went down} {5|near} {6|the Strait} {7|of Hormuz} {1|on Dec}. {1|4}, {8|and its} {9|pilot} {10|was} {15|rescued} {11|after} {12|ejecting} {13|near} {14|Oman}, {17|U}.{17|S}. {17|Central Command} {16|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Laut} {2|Angaben} von {3|US-Beamten} {4|barg} {5|ein} {6|unbemanntes} {7|Boot} vom Typ {8|Saronic} {9|Corsair} {10|den Piloten}, {11|bevor} {12|ein US-Luftwaffen-Such}- {12|und Rettungsteam} die Rettungsmaßnahmen {13|übernahm}.",
+          "native": "{5|A} {8|Saronic} {9|Corsair} {6|unmanned} {7|boat} {4|recovered} {10|the pilot} {11|before} {12|a U}.{12|S}. {12|Air Force search-and-rescue team} {13|took over}, {1|according} {2|to} {3|U}.{3|S}. {3|officials}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Pilot} {2|befand sich} {3|in gutem Zustand} {4|und} {5|erhielt} {6|medizinische Versorgung}.",
+          "native": "{1|The pilot} {2|was} {3|in good condition} {4|and} {5|receiving} {6|medical care}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Ursache} {2|wird} {3|untersucht}.",
+          "native": "{1|The cause} {2|is} {3|under investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Präsident Donald Trump} {2|sagte}, {3|das Flugzeug} {4|sei möglicherweise getroffen worden} {5|oder} habe {6|eine mechanische Störung} {7|erlitten}. {8|Laut} {9|Quellen}, die {10|von der Washington Post} {11|zitiert} wurden, {12|erwägte} {13|das Pentagon} {14|die Möglichkeit} {15|eines iranischen Raketenangriffs vom Boden} {12|aus}.",
+          "native": "{1|President Donald Trump} {2|said} {3|the jet} {4|might have been hit} {5|or} {7|suffered} {6|a mechanical problem}, while {13|the Pentagon} {12|considered} {15|an Iranian surface-to-air missile strike} {14|likely}, {8|according to} {9|officials} {11|cited} {10|by The Washington Post}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Auch} die {2|iranischen Angaben} waren {3|widersprüchlich}: {4|Die halbamtliche Nachrichtenagentur Mehr} {5|berichtete}, dass {6|ein Raketenangriff} {7|das Flugzeug} zum {8|Absturz brachte}, {9|während} {10|das iranische Militärkommando} {11|erklärte}, {12|es} {13|sei} {14|von freundlichem Feuer} {15|einer anderen F-16} {16|getroffen} {13|worden}.",
+          "native": "{2|Iranian accounts} {1|also} {3|differed}: {4|the semi-official Mehr news agency} {5|said} {6|a missile} {8|brought} {7|the plane} {8|down}, {9|while} {10|Iran’s military command} {11|said} {12|it} {13|was} {16|hit} {14|by friendly fire} {15|from another F-16}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-de-b2-us-f-16-crashes-near-hormuz-pilot-rescued-as-cause-remains-u",
+  "date": "2026-12-05",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "US F-16 crashes near Hormuz; pilot rescued as cause remains unclear",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "bbc.co.uk",
+      "aljazeera.com",
+      "wgntv.com",
+      "firstpost.com",
+      "scmp.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "08fde65f-c8b2-4581-97dc-aff01d855210"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "cuba tensions",
+  "title": {
+    "target": "{1|Un pilota canadese} {2|ha fatto volare} {3|volantini antigovernativi} {4|sulla} città {5|de L'Avana}, {6|scatenando} {7|una protesta} {8|da parte di Cuba}.",
+    "native": "{1|Canadian pilot} {2|drops} {3|anti-government leaflets} {4|over} {5|Havana}, {6|prompting} {8|Cuban} {7|protest}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il pilota canadese Steven Edwin Mylrea} {2|ha fatto volare} {3|un piccolo aereo} {4|sopra L'Avana} {5|venerdì 4 dicembre}, {6|distribuendo} {7|volantini} che {8|invitavano} a {9|elezioni libere} {10|e} {11|a libertà politiche}, {12|prima di} {13|effettuare} {14|un atterraggio di emergenza} {15|nelle Florida Keys}, secondo quanto {16|riferito} {17|dalle} {18|autorità}.",
+          "native": "{1|Canadian pilot Steven Edwin Mylrea} {2|flew} {3|a small aircraft} {4|over Havana} {5|on Friday}, {5|Dec}. {5|4}, {6|scattering} {7|leaflets} {8|calling for} {9|free elections} {10|and} {11|political freedoms} {12|before} {13|making} {14|a belly landing} {17|in} {15|the Florida Keys}, {18|authorities} {16|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il presidente cubano Miguel Díaz-Canel} {2|ha condannato} {3|il sorvolo} {4|di aree densamente popolate} {5|come una violazione dello spazio aereo nazionale}, {6|mentre} {7|il Ministero} degli {8|Affari Esteri} {9|di Cuba} {10|ha affermato} che \"{11|questa violazione} {12|non può} {13|rimanere} {14|impunita}\".",
+          "native": "{1|Cuban President Miguel Díaz-Canel} {2|condemned} {3|the flight} {4|over populated areas} {5|as a violation of national airspace}, {6|while} {9|Cuba’s} {8|Foreign} {7|Ministry} {10|said} {11|the incursion} “{12|cannot} {13|go} {14|unpunished}”.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il volantino}, {2|intitolato} \"{3|La Dichiarazione} {4|di Indipendenza del Popolo Cubano}\", {5|invocava} {6|anche} {7|la libertà} {8|di religione}, {9|la libertà} {10|di stampa} {11|e} {12|il diritto} {13|di riunione pacifica}.",
+          "native": "{1|The leaflet}, {2|titled} “{3|The Declaration} {4|of Independence of the Cuban People},” {6|also} {5|called for} {7|freedom} {8|of religion}, {9|freedom} {10|of the press} {11|and} {12|the right} {13|to peaceful assembly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'aereo} {2|ha} {3|anche} {2|lanciato} {4|piccoli pacchi}; {5|secondo} {6|alcune notizie}, {7|questi} {8|contenevano} {9|telefoni}, {9|vestiti} {10|e} concentrato {11|di pomodoro}.",
+          "native": "{1|The aircraft} {3|also} {2|dropped} {4|small packages}; {6|reports} {5|said} {7|they} {8|contained} {9|phones}, {9|clothing} {10|and} {11|tomato paste}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mylrea} {2|non} {3|ha} {4|riportato} {5|ferite} {6|e} {2|non} è {7|stato arrestato}, {8|e} {9|le autorità federali statunitensi} {10|stanno indagando} {11|sull'incidente}.",
+          "native": "{1|Mylrea} {3|was} {2|not} {4|reported} {5|injured} {6|or} {7|arrested}, {8|and} {9|U}.{9|S}. {9|federal agencies} {10|are investigating} {11|the flight}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-it-c1-canadian-pilot-drops-anti-government-leaflets-over-havana-pr",
+  "date": "2026-12-05",
+  "level": "C1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Canadian pilot drops anti-government leaflets over Havana, prompting Cuban protest",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "npr.org",
+      "aljazeera.com",
+      "elpais.com",
+      "apnews.com",
+      "nytimes.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "f7288d24-11c5-451f-8e66-0d5368149643"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

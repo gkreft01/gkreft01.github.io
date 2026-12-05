@@ -1,0 +1,67 @@
+{
+  "topic": "basketball",
+  "title": {
+    "target": "{1|El jugador francés Wembanyama} {2|supera} {3|a Dončić en} {4|las listas} {5|de candidatos} al {6|premio MVP} {7|de} {8|la} {7|NBA}.",
+    "native": "{1|Frenchman Wembanyama} {2|overtakes} {3|Dončić in} {8|the} {7|NBA} {6|MVP} {5|candidate} {4|rankings}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El jugador francés Victor Wembanyama}, {2|del equipo San Antonio Spurs}, {3|ha superado} al {4|esloveno Luka Dončić}, {5|de los Los Angeles Lakers}, {6|en la} {7|clasificación} {8|semanal} {7|de} {9|los jugadores más valiosos} {10|de la NBA}, {11|relegándolo} {12|al segundo puesto}.",
+          "native": "{1|French center Victor Wembanyama} {2|of the San Antonio Spurs} {3|has overtaken} {4|Slovenian star Luka Dončić} {5|of the Los Angeles Lakers} {6|in the} {8|weekly} {10|NBA} {9|Most Valuable Player} {7|rankings}, {11|pushing him} down {12|to second place}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dončić} {2|promedió} {3|36}.{3|3 puntos}, {4|6}.{4|6 rebotes} {5|y} {6|7}.{6|9 asistencias} {7|por partido}, {8|mientras que} {9|Wembanyama} {10|promedió} {11|31 puntos}, {12|12}.{13|5} {14|rebotes} {15|y} {16|3}.{17|8} {18|bloqueos}.",
+          "native": "{1|Dončić} {2|averaged} {3|36}.{3|3 points}, {4|6}.{4|6 rebounds} {5|and} {6|7}.{6|9 assists} {7|per game}, {8|while} {9|Wembanyama} {10|averaged} {11|31 points}, {12|12}.{13|5} {14|rebounds} {15|and} {16|3}.{17|8} {18|blocks}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Wembanyama} {2|se colocó} en {3|el primer lugar} {4|de la clasificación} {5|después de} que {6|San Antonio} {7|derrotara} {8|a los Lakers} {9|por 99-96}.",
+          "native": "{1|Wembanyama} {2|took} {3|the top spot} {4|in the rankings} {5|after} {6|San Antonio} {7|beat} {8|the Lakers} {9|99}–{9|96}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Después de 23 partidos}, {2|los Spurs} {3|habían obtenido} {4|18 victorias} {5|y} {6|5 derrotas}, {7|mientras que} {8|los Lakers} {9|habían logrado} {10|17 victorias} {11|y} sufrido {12|5 derrotas} {13|tras 22 partidos}.",
+          "native": "{1|After 23 games}, {2|the Spurs} {3|had} {4|18 wins} {5|and} {6|five losses}, {7|while} {8|the Lakers} {9|had} {10|17 wins} {11|and} {12|five losses} {13|after 22 games}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su próximo enfrentamiento directo} {2|será} {3|el 6 de febrero en Los Ángeles}, {4|y el} {5|premio} al {6|Jugador Más Valioso} ({6|MVP}) {7|se entregará} {8|después de} que {9|finalice} {10|la temporada regular}.",
+          "native": "{1|Their next head-to-head matchup} {2|will be} {3|on February 6 in Los Angeles}, {4|and the} {6|MVP} {5|award} {7|will be presented} {8|after} {10|the regular season} {9|ends}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-es-c1-frenchman-wembanyama-overtakes-don-i-in-the-nba-mvp-candidat",
+  "date": "2026-12-05",
+  "level": "C1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Frenchman Wembanyama overtakes Dončić in the NBA MVP candidate rankings",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · Slovenia",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "sta.si",
+      "24ur.com",
+      "rtvslo.si",
+      "delo.si",
+      "svet24.si",
+      "blogdebasket.com"
+    ],
+    "kagi_story_id": "84b57807-10ae-4f76-9db5-2c63e510ccc1"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

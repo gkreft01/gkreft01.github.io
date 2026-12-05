@@ -1,0 +1,72 @@
+{
+  "topic": "disinformation",
+  "title": {
+    "target": "{1|Das Vereinigte Königreich} {2|und} {3|Frankreich} {4|verurteilen} {5|die Behauptung} {6|Russlands} über einen {7|gefälschten} {8|Anruf} und {9|fordern} {10|Friedensgespräche}.",
+    "native": "{1|UK} {2|and} {3|France} {4|condemn} {6|Russia's} {7|fake} {8|call} {5|claim}, {9|demand} {10|peace talks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Großbritannien} {2|und} {3|Frankreich} {4|verurteilten} {5|am Freitag} {6|gemeinsam} die von {7|Moskau verbreitete} {8|Behauptung}, es habe {9|ein} {10|Gespräch} {11|zwischen} {12|Premierminister Andy Burnham} {13|und} {14|Präsident Emmanuel Macron} gegeben. Sie {15|erklärten}, dass {16|dieses angebliche Gespräch}, in dem es {17|um} {18|eine Verlängerung} {19|des Ukraine-Kriegs} {20|und} {21|die Besetzung} {22|russischen Territoriums} gegangen sein soll, {23|niemals stattgefunden} habe.",
+          "native": "{1|Britain} {2|and} {3|France} {5|on Friday} {6|jointly} {4|condemned} {7|Moscow’s promotion} of {9|a} {8|purported} {10|call} {11|between} {12|Prime Minister Andy Burnham} {13|and} {14|President Emmanuel Macron}, {15|saying} {16|the alleged conversation} {17|about} {18|prolonging} {19|the Ukraine war} {20|and} {21|seizing} {22|Russian territory} {23|never happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russland} {2|lud} {3|die Botschafter beider Länder} {4|nach Moskau} {2|ein}, was zu {5|einem diplomatischen Protest Frankreichs} {6|führte}.",
+          "native": "{1|Russia} {2|summoned} {3|both countries}’ {3|ambassadors} {4|in Moscow}, {6|prompting} {5|a French diplomatic protest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Moskau} {2|warnte} {3|zudem}, {4|dass} {5|es} {6|möglicherweise} {7|Vergeltungsmaßnahmen} ergreifen {6|könnte}, {8|falls} {9|London} {10|und} {11|Paris} {12|ihre Politik}, {13|die} {14|Russland} {15|als} {16|eskalierend} {15|betrachtet}, {17|fortsetzen}.",
+          "native": "{1|Moscow} {3|also} {2|warned} {4|that} {5|it} {6|may} {7|retaliate} {8|if} {9|London} {10|and} {11|Paris} {17|continue} {13|what} {14|it} {15|calls} an {16|escalatory} {12|policy}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Führer} {2|sagten}, {3|diese Behauptungen} {4|dienten} {5|dazu}, {6|die Aufmerksamkeit von} {7|den Friedensbemühungen} {8|und} {9|den Angriffen Russlands} {10|auf ukrainische Zivilisten} {11|abzulenken}.",
+          "native": "{1|The leaders} {2|said} {3|the claims} {4|were intended} {5|to} {11|divert} {6|attention from} {7|peace efforts} {8|and} {9|Russia’s attacks} {10|on Ukrainian civilians}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Moskau} {2|bestreitet} weiterhin nicht, dass {3|das Protokoll} {4|echt} {5|ist}, {6|hat} {7|aber} bisher {8|keine Beweise} dafür {9|vorgelegt}.",
+          "native": "{1|Moscow} {2|maintains} {3|the transcript} {5|is} {4|authentic} {7|but} {6|has} {9|offered} {8|no supporting evidence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kreml-Sprecher Dmitri Peskow} {2|sagte}, {3|das angebliche Gespräch} {4|mache} {5|die Beteiligung europäischer Länder} an {6|den Verhandlungen über die Ukraine} „{6|sehr problematisch}“.",
+          "native": "{1|Kremlin spokesman Dmitry Peskov} {2|said} {3|the alleged conversation} {4|makes} {5|European participation} {6|in Ukraine negotiations} “{6|very problematic}”.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-de-b2-uk-and-france-condemn-russia-s-fake-call-claim-demand-peace-",
+  "date": "2026-12-05",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "UK and France condemn Russia's fake call claim, demand peace talks",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "tass.com",
+      "kleinezeitung.at",
+      "firstpost.com",
+      "pbs.org",
+      "bbc.co.uk",
+      "meduza.io"
+    ],
+    "kagi_story_id": "3711cb5f-07e3-49b3-bba5-5ca0a941f289"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

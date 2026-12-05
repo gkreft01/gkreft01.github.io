@@ -1,0 +1,72 @@
+{
+  "topic": "national security",
+  "title": {
+    "target": "Der {1|ehemalige} {2|Sicherheitsberater} von {3|Präsident Trump}, {4|Bolton}, {5|wurde} {6|zu} {7|einer sechsmonatigen Haftstrafe} {8|wegen} des Umgangs mit {9|vertraulichen Dokumenten} {5|verurteilt}.",
+    "native": "{1|Former} {3|Trump} {2|national security adviser} {4|Bolton} {5|sentenced} {6|to} {7|six months} {8|over} {9|classified records}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Der {1|ehemalige} {2|US-amerikanische} {3|National} {4|Sicherheitsberater} {5|John} {6|Bolton} {7|wurde} {8|am} {9|4}. {10|Dezember} {11|zu sechs} {12|Monaten} {13|Haft} {14|in} {15|einem Bundesgefängnis} {16|verurteilt}, {17|weil} er {18|widerrechtlich} {19|vertrauliche} {20|Informationen} zur {21|nationalen} {22|Verteidigung} {23|aus seiner Zeit in} {24|der ersten Regierung} von {25|Präsident} {26|Donald Trump} in {27|seinem Besitz behalten} hatte.",
+          "native": "{1|Former} {2|U}.{2|S}. {3|national} {4|security adviser} {5|John} {6|Bolton} {7|was} {16|sentenced} {8|on} {10|Dec}. {9|4} {11|to six} {12|months} {14|in} {15|federal} {13|prison} {17|for} {18|unlawfully} {27|retaining} {19|classified} {21|national} {22|defense} {20|information} {23|from his time in} {25|President} {26|Donald Trump’s} {24|first administration}.",
+          "notes": []
+        },
+        {
+          "target": "Der {1|US-Bezirksrichter} {2|Theodore} {3|Chuang} {4|ordnete} {5|außerdem} {4|an}, dass {6|Bolton}, {7|78} Jahre alt, {8|eine} {9|Geldstrafe} von {10|2},{11|25} {12|Millionen Dollar} {13|zahlen} {14|und} auf {15|seine staatliche Altersrente} {16|verzichten} muss.",
+          "native": "{1|U}.{1|S}. {1|District Judge} {2|Theodore} {3|Chuang} {5|also} {4|ordered} {6|Bolton}, {7|78}, {13|to pay} {8|a} ${10|2}.{11|25} {12|million} {9|fine} {14|and} {16|forfeit} {15|his federal pension}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Fall} {2|drehte sich} {3|um} {4|mehr als 1}.{4|000 Seiten} {5|an Tagebucheinträgen}, die {6|Bolton} {7|seiner Frau} {8|und} {9|Tochter} {10|in persönlichen Aufzeichnungen} {11|zukommen} {12|ließ}, {13|während} {14|er sein} {15|Memoiren} aus {16|dem Jahr 2020} {17|verfasste}.",
+          "native": "{1|The case} {2|centered} {3|on} {4|more than 1},{4|000 pages} {5|of diary-style notes} {6|Bolton} {12|shared} {11|with} {7|his wife} {8|and} {9|daughter} {10|through personal accounts} {13|while} {17|preparing} {14|his} {16|2020} {15|memoir}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Staatsanwälte} {2|gaben an}, {3|dass} {4|die Notizen} {5|geheime Informationen} {6|enthielten}, {7|und} {3|dass ein} {8|Hacker}, der mit {9|dem Iran in Verbindung} stand, {10|später} auf {11|ein Konto} {12|zugriff}, das {13|zur Weitergabe} {14|dieser Informationen} {15|verwendet} wurde.",
+          "native": "{1|Prosecutors} {2|said} {4|the notes} {6|contained} {5|classified information} {7|and} {3|that an} {9|Iran-linked} {8|hacker} {10|later} {12|accessed} {11|an account} {15|used} {13|to share} {14|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|argumentierten}, {3|dass} {4|Boltons} {5|Verhalten} die {6|nationale} {7|Sicherheit} {8|gefährde} {9|und} {10|forderten} {11|eine Haftstrafe} von {12|fünf Jahren}.",
+          "native": "{1|They} {2|argued} {3|that} {4|Bolton’s} {5|conduct} {8|endangered} {6|national} {7|security} {9|and} {10|sought} {12|five years} {11|in prison}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bolton} {2|gab zu}, gegen {3|das Gesetz} {4|verstoßen} {5|zu haben}, {2|betonte} {6|aber}, dass {7|er} {8|niemals} {9|die Absicht} hatte, {10|die Sicherheit} der {11|Vereinigten} {12|Staaten} {13|zu gefährden}.",
+          "native": "{1|Bolton} {2|admitted} {5|he} {4|broke} {3|the law} {6|but} {2|said} {7|he} {8|never} {9|intended to put} {11|U}.{12|S}. {10|security} {13|at risk}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-de-b2-former-trump-national-security-adviser-bolton-sentenced-to-s",
+  "date": "2026-12-05",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Former Trump national security adviser Bolton sentenced to six months over classified records",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "cbsnews.com",
+      "allsides.com",
+      "firstpost.com",
+      "japantoday.com",
+      "dawn.com",
+      "france24.com"
+    ],
+    "kagi_story_id": "f028c0f6-03e9-4daa-b83a-01eacbda9408"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

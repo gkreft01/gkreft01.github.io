@@ -1,0 +1,67 @@
+{
+  "topic": "cuba tensions",
+  "title": {
+    "target": "{1|Ein kanadischer Pilot} hat {2|Flugblätter gegen die Regierung} {3|über Havanna} {4|abgeworfen}, was zu {5|kubanischen Protesten} {6|führte}.",
+    "native": "{1|Canadian pilot} {4|drops} {2|anti-government leaflets} {3|over Havana}, {6|prompting} {5|Cuban protest}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der kanadische Pilot Steven Edwin Mylrea} {2|überflog} {3|am Freitag}, {3|dem 4}. {3|Dezember}, {4|Havanna} mit {5|einem kleinen Flugzeug} und {6|verteilte} dabei {7|Flugblätter}, in denen {8|freie Wahlen} {9|und} {10|politische Freiheiten} {11|gefordert} wurden, {12|bevor} er {13|in} {14|den Florida Keys} {15|eine Notlandung} {16|durchführte}, wie {17|die Behörden} {18|mitteilten}.",
+          "native": "{1|Canadian pilot Steven Edwin Mylrea} {2|flew} {5|a small aircraft} {2|over} {4|Havana} {3|on Friday}, {3|Dec}. {3|4}, {6|scattering} {7|leaflets} {11|calling for} {8|free elections} {9|and} {10|political freedoms} {12|before} {16|making} {15|a belly landing} {13|in} {14|the Florida Keys}, {17|authorities} {18|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der kubanische Präsident Miguel Díaz-Canel} {2|verurteilte} {3|den Überflug} {4|über bewohnte Gebiete} {5|als eine Verletzung des nationalen Luftraums}. {6|Das} {7|kubanische Außenministerium} {8|erklärte}, dass {9|diese} \"{9|Einmischung} {10|nicht} {11|ungestraft} {12|bleiben} {10|dürfe}\".",
+          "native": "{1|Cuban President Miguel Díaz-Canel} {2|condemned} {3|the flight} {4|over populated areas} {5|as a violation of national airspace}, {6|while} {7|Cuba’s Foreign Ministry} {8|said} {9|the incursion} “{10|cannot} {12|go} {11|unpunished}”.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Flugblatt} {2|mit dem Titel} „{3|Die Unabhängigkeitserklärung} {4|des kubanischen Volkes}“ {5|forderte} {6|außerdem} {7|Religionsfreiheit}, {8|Pressefreiheit} {9|und} {10|das Recht} {11|auf friedliche Versammlungen}.",
+          "native": "{1|The leaflet}, {2|titled} “{3|The Declaration of Independence} {4|of the Cuban People},” {6|also} {5|called for} {7|freedom of religion}, {8|freedom of the press} {9|and} {10|the right} {11|to peaceful assembly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Flugzeug} hat {2|außerdem} {3|kleine Pakete} {4|abgeworfen}; {5|Berichten} {6|zufolge} {7|enthielten} {8|diese} {9|Telefone}, {10|Kleidung und Tomatenmark}.",
+          "native": "{1|The aircraft} {2|also} {4|dropped} {3|small packages}; {5|reports} {6|said} {8|they} {7|contained} {9|phones}, {10|clothing and tomato paste}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mylrea} {2|wurde} {3|nicht} als {4|verletzt} {5|gemeldet} {6|und} wurde {7|ebenfalls} {3|nicht} {8|festgenommen}. {9|Die US-Bundesbehörden} {10|untersuchen} {11|den Vorfall}.",
+          "native": "{1|Mylrea} {2|was} {3|not} {5|reported} {4|injured} {7|or} {8|arrested}, {6|and} {9|U}.{9|S}. {9|federal agencies} {10|are investigating} {11|the flight}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-de-c1-canadian-pilot-drops-anti-government-leaflets-over-havana-pr",
+  "date": "2026-12-05",
+  "level": "C1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Canadian pilot drops anti-government leaflets over Havana, prompting Cuban protest",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "npr.org",
+      "aljazeera.com",
+      "elpais.com",
+      "apnews.com",
+      "nytimes.com",
+      "pbs.org"
+    ],
+    "kagi_story_id": "f7288d24-11c5-451f-8e66-0d5368149643"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}

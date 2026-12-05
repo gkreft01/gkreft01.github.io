@@ -1,0 +1,82 @@
+{
+  "topic": "separatist insurgency",
+  "title": {
+    "target": "{1|Ein Militäreinsatz} in einem {2|pakistanischen} {3|Bergwerk} hat {4|fünf} {5|Todesopfer} gefordert, {6|während} {7|die Sicherheitskräfte} {8|nach} {9|den verbliebenen Geiseln} {8|suchen}.",
+    "native": "{2|Pakistan} {3|mine} {1|raid} {5|kills} {4|five} {6|as} {7|forces} {8|seek} {9|remaining hostages}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nach Angaben der australischen Regierung} haben {2|Separatisten} ein {3|Kupfer}- {3|und Goldbergbauprojekt} von {4|Barrick} {5|Mining in} {6|Reko} {7|Diq}, {8|in} {9|der pakistanischen Provinz Balochistan}, {10|angegriffen} und dabei {11|Arbeiter} als {12|Geiseln} {13|genommen}, {14|darunter mindestens zwei Australier}.",
+          "native": "{2|Separatist militants} {10|attacked} {4|Barrick} {5|Mining’s} {6|Reko} {7|Diq} {3|copper-and-gold project} {8|in} {9|Balochistan}, {9|Pakistan}, {13|taking} {11|workers} {12|hostage}, {14|including at least two Australians}, {1|according to Australia’s government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Ministerpräsident} von {2|Belutschistan}, {3|Sarfraz} {4|Bugti}, {5|gab} {6|in seiner neuesten Erklärung} {5|bekannt}, {7|dass} {8|fünf Menschen} {9|getötet wurden}, {10|etwa} {11|zwei} {12|Dutzend} weitere in {13|Gefangenschaft} {14|gehalten werden} {15|und dass} {16|Sicherheitskräfte} {17|950 Menschen} {18|aus dem Lager} {19|befreit haben}.",
+          "native": "{2|Balochistan} {1|Chief Minister} {3|Sarfraz} {4|Bugti} {5|said} {6|in the latest account} {7|that} {8|five people} {9|had been killed}, {10|about} {11|two} {12|dozen} {14|remained} {13|captive} {15|and} {16|security forces} {19|had rescued} {17|950 people} {18|from the camp}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|berichtete} {3|außerdem} von {4|drei} {5|getöteten} {6|Militanten} {7|und} {8|14} {9|verwundeten} {10|Personen}.",
+          "native": "{1|He} {3|also} {2|reported} {4|three} {6|militants} {5|killed} {7|and} {8|14} {10|people} {9|wounded}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Frühere Berichte} {2|nannten} {3|eine australische Schätzung} {4|von etwa 30 verschleppten Bergleuten}, {5|während} {6|ein pakistanischer Militärbeamter} {7|zunächst} {8|die Zahl der Gefangenen} {9|mit drei oder vier} {10|bezifferte}.",
+          "native": "{1|Earlier accounts} {2|cited} {3|an Australian estimate} {4|of about 30 miners seized}, {5|while} {6|a Pakistani military official} {7|initially} {10|put} {8|the number} {10|held} {9|at three or four}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Balochistan Liberation Front} ({2|BLF}) {3|bekannte sich} zu {4|dem Angriff} und {5|gab an}, {6|ihre Kämpfer} hätten das Gelände {7|betreten}, {8|nachdem} sie {9|ein Eingangstor} in die Luft {10|gesprengt} hatten.",
+          "native": "{1|The Balochistan Liberation Front} ({2|BLF}) {3|claimed} {4|responsibility}, {5|saying} {6|its fighters} {7|entered} {8|after} {10|blowing up} {9|an entrance gate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Provinzregierung} {2|machte} {3|anfänglich} {4|die Balochistan Liberation Army} ({5|BLA}) für den Vorfall {2|verantwortlich} {6|und} {7|erhob den Vorwurf} {8|einer indischen Unterstützung}, {9|eine Anschuldigung}, {10|die Indien} {11|wiederholt} {12|zurückgewiesen hat}.",
+          "native": "{1|The provincial government} {3|initially} {2|blamed} {4|the Balochistan Liberation Army} ({5|BLA}) {6|and} {7|alleged} {8|Indian backing}, {9|an accusation} {10|India} {12|has} {11|repeatedly} {12|denied}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gruppen} {2|argumentieren}, dass {3|Projekte} zur {4|Rohstoffgewinnung} {5|keinen} {6|Nutzen für} {7|die lokale Bevölkerung} {8|bringen}.",
+          "native": "{1|The groups} {2|say} {4|resource} {3|projects} {8|do} {5|not} {6|benefit} {7|local people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Balochistan} {2|ist} seit {3|Jahrzehnten} von {4|einer} {5|separatistischen} {6|Aufstandsbewegung} {7|betroffen}.",
+          "native": "{1|Balochistan} {2|has} {7|faced} {4|a} {3|decades-long} {5|separatist} {6|insurgency}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-de-b2-pakistan-mine-raid-kills-five-as-forces-seek-remaining-hosta",
+  "date": "2026-12-05",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Pakistan mine raid kills five as forces seek remaining hostages",
+    "url": "https://news.kagi.com/",
+    "publisher": "Kagi News · World",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "based_on": [
+      "theguardian.com",
+      "thehindu.com",
+      "scmp.com",
+      "dw.com",
+      "abcnews.com",
+      "firstpost.com"
+    ],
+    "kagi_story_id": "22eb1ec0-639a-47fb-9d02-18459ed60d37"
+  },
+  "generated_by": "Kagi News (en text) + translategemma:12b + simalign",
+  "sample": false
+}
