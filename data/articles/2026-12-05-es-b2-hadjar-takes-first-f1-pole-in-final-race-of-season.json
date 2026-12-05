@@ -1,0 +1,107 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Hadjar} {2|consigue} su {3|primera} {4|pole} position {5|en la Fórmula 1} {6|en} {7|la última carrera de} {8|la temporada}.",
+    "native": "{1|Hadjar} {2|takes} {3|first} {5|F1} {4|pole} {6|in} {7|final race of} {8|season}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Isack Hadjar}, {1|de Red Bull}, {2|logró} {3|su primera} {4|pole} {5|position} en {6|la Fórmula} {7|1} {8|durante} {9|la última carrera} {10|de la temporada}, que {11|se disputó en} {12|Abu Dhabi}.",
+          "native": "{1|Red Bull's Isack Hadjar} {2|won} {3|his first} {6|Formula} {7|One} {4|pole} {5|position} {8|in} {9|the final race} {10|of the season} {11|in} {12|Abu Dhabi}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fue} el {2|más rápido} {3|en todas} las {4|sesiones} {5|de clasificación} {6|y} {7|registró el tiempo} de {8|vuelta} {9|más rápido}, con un tiempo de {10|1 minuto y 23}.{11|956} {12|segundos}.",
+          "native": "He {1|was} {2|fastest} {3|in all} {4|parts} {5|of qualifying} {6|and} {7|set the} {9|fastest} {8|lap} {10|of one minute 23}.{11|956} {12|seconds}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Kimi} {2|Antonelli}, {3|de Mercedes}, {4|obtuvo} {5|el segundo mejor tiempo} en las clasificaciones, {6|mientras que} {7|George} {8|Russell}, también de Mercedes, quedó {9|en tercer lugar}.",
+          "native": "{3|Mercedes}' {1|Kimi} {2|Antonelli} {4|qualified} {5|second}, {6|with} {7|George} {8|Russell} {9|third}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La actuación de Hadjar} {2|contribuyó} a que {3|Red Bull} {4|se mantuviera} {5|en la lucha} {6|por el tercer puesto} {7|en el campeonato de constructores}.",
+          "native": "{1|Hadjar's pole} {2|helped} {3|Red Bull} {4|stay} {5|in the battle} {6|for third place} {7|in the constructors}' {7|standings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} {2|que} {3|se sentía} {4|más seguro en} {5|las últimas carreras} {6|y} que {7|estaba} {8|contento de} {9|haber ganado} {10|al final}.",
+          "native": "{1|He said} {2|he} {3|felt} {4|more confident in} {5|recent races} {6|and} {7|was} {8|happy to} {9|win} {10|at the end}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Antonelli} {2|estuvo} {3|cerca} {4|del tiempo de Hadjar}, {5|pero} {6|aún} fue {7|0}.{8|117 segundos más lento}.",
+          "native": "{1|Antonelli} {2|was} {3|close} {4|to Hadjar's time} {5|but} {6|still} {7|0}.{8|117 seconds slower}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russell} {2|afirmó que} {3|Mercedes} {4|ya} {5|no} {6|es} {7|el} equipo {8|más rápido} {9|y} {10|que} {11|Red Bull} {12|se encuentra} {13|en una buena posición para la carrera}.",
+          "native": "{1|Russell} {2|said} {3|Mercedes} {6|were} {5|no} {4|longer} {7|the} {8|fastest} {9|and} {10|that} {11|Red Bull} {12|were} {13|in a good position for the race}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las clasificaciones} {2|se interrumpieron} {3|brevemente} {4|debido a} {5|un problema} técnico que {6|sufrió} {7|uno} {8|de los coches}.",
+          "native": "{1|The qualifying} {2|was} {3|briefly} {2|stopped} {4|when} {7|a} {8|car} {6|had} {5|a problem}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Norris} {2|afirmó que} {3|McLaren} {4|tuvo dificultades} {5|con su coche en} {6|las clasificaciones} {7|y que} {8|no fue} lo {9|suficientemente rápido}.",
+          "native": "{1|Norris} {2|said} {3|McLaren} {4|struggled} {5|with their car in} {6|qualifying} {7|and} {8|were not} {9|quick enough}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hadjar} {2|había superado} {3|a Verstappen} en {4|siete} {5|ocasiones} {6|esta} {7|temporada}, {8|incluyendo en Qatar}.",
+          "native": "{1|Hadjar} {2|had beaten} {3|Verstappen} {4|seven} {5|times} {6|this} {7|season}, {8|including in Qatar}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Verstappen} {2|dijo} que {3|ahora} {4|necesitaban} {5|concentrarse} {6|en la carrera}.",
+          "native": "{1|Verstappen} {2|said} they {4|needed to} {5|focus} {6|on the race} {3|now}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T17:30:00+00:00",
+  "id": "2026-12-05-es-b2-hadjar-takes-first-f1-pole-in-final-race-of-season",
+  "date": "2026-12-05",
+  "published": "2026-12-05T18:41:39+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Hadjar takes first F1 pole in final race of season",
+    "url": "https://www.geosuper.tv/latest/61831-hadjar-secures-his-first-f1-pole-in-last-race-of-campaign",
+    "publisher": "geosuper.tv",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "geosuper.tv",
+        "url": "https://www.geosuper.tv/latest/61831-hadjar-secures-his-first-f1-pole-in-last-race-of-campaign",
+        "title": "Hadjar secures his first F1 pole in last race of campaign"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

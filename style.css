@@ -107,10 +107,11 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter) 120px; outlin
 .empty { padding: 48px 0; color: var(--ink-2); font-style: italic; max-width: 34em; }
 
 /* article */
-.rh { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0 10px; border-bottom: 1px solid var(--rule); color: var(--ink-3); }
+.rh { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 0 10px; border-bottom: 1px solid var(--rule); color: var(--ink-3); }
 .rh a { text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .rh a:hover { color: var(--ink); }
-.layout-btn { color: var(--ink-3); }
+.layout-btn { color: var(--ink-3); display: inline-flex; align-items: center; gap: 6px; }
+@media (max-width: 699px) { .layout-btn { display: none; } }
 .layout-btn:hover { color: var(--ink); }
 .art-head { padding: 26px 0 18px; max-width: 40em; }
 .art-head .art-title { font-size: clamp(27px, 5.6vw, 40px); line-height: 1.16; font-weight: 700; margin: 0; letter-spacing: -.012em; text-wrap: balance; }
@@ -164,6 +165,11 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter) 120px; outlin
 .finish:active { transform: scale(.98); }
 .finish[disabled] { background: none; color: var(--ink-2); padding-left: 0; cursor: default; }
 .finish[disabled] .icon { color: var(--cloth); }
+.finish-wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 18px; row-gap: 4px; justify-self: start; }
+.undo-read { font-family: var(--sans); font-size: 13px; color: var(--ink-3); text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); padding: 10px 0; }
+.undo-read:hover { color: var(--ink); }
+.undo-read[hidden] { display: none; }
 .link-btn { display: inline-flex; align-items: center; gap: 6px; font-family: var(--sans); font-size: 13px; color: var(--ink-2);
   padding: 6px 10px; border: 1px solid var(--rule); border-radius: 3px; }
 .link-btn:hover { color: var(--ink); border-color: var(--ink-3); }
@@ -221,7 +227,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter) 120px; outlin
 @media (min-width: 900px) {
   :root { --gutter: 40px; }
   .end { grid-template-columns: 1fr 1fr; max-width: none; column-gap: 60px; }
-  .end .finish { grid-column: 2; align-self: start; }
+  .end .finish-wrap { grid-column: 2; align-self: start; }
 }
 @media (max-width: 640px) { .wide-only { display: none; } }
 @media (max-width: 420px) {
@@ -232,5 +238,5 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter) 120px; outlin
   .modes button, .tool { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
-.rh-r { display: inline-flex; align-items: baseline; gap: 14px; }
+.rh-r { display: inline-flex; align-items: center; gap: 14px; }
 .rh-pair[hidden] { display: none; }

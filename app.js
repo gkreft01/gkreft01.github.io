@@ -39,7 +39,11 @@ const store = {
 };
 const prefs = Object.assign({ mode: 'colour', layout: null, rate: 0.85, ed: null }, store.get('prefs', {}));
 const savePrefs = () => store.set('prefs', prefs);
-const layout = () => prefs.layout || (innerWidth >= 900 ? 'side' : 'inter');
+// facing pages need room: phones always get the English under each sentence
+const NARROW = matchMedia('(max-width: 699px)');
+const layout = () => NARROW.matches ? 'inter' : prefs.layout || (innerWidth >= 900 ? 'side' : 'inter');
+let onNarrowChange = null;   // set by the open article, so turning a tablet re-lays it out
+NARROW.addEventListener('change', () => onNarrowChange?.());
 
 /* ---------- helpers ---------- */
 function el(tag, cls, text) {
@@ -62,6 +66,26 @@ function parse(str) {
 const plain = s => s.replace(GROUP_RE, '$2');
 const piecesOf = (s, g) => parse(s).filter(x => x.g === g).map(x => x.text);
 const today = () => new Date().toISOString().slice(0, 10);
+const TOPICS = { world: 'World', usa: 'USA', science: 'Science', technology: 'Technology', sport: 'Sport' };
+const topicName = t => TOPICS[t] || (t ? t[0].toUpperCase() + t.slice(1) : 'World');
+function ago(iso) {   // "just now", "25 min ago", "3h ago", "yesterday", "4 days ago"
+  if (!iso) return '';
+  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if (m < 2) return 'just now';
+  if (m < 60) return `${m} min ago`;
+  const h = Math.round(m / 60);
+  if (h < 24) return `${h}h ago`;
+  const d = Math.round(h / 24);
+  return d === 1 ? 'yesterday' : `${d} days ago`;
+}
+// "3h ago", worked out in the reader's browser when the page renders
+// a story found in the news shows when it first appeared there; others when they were published here
+function agoEl(item) {
+  const first = item.first_reported, iso = first || item.published;
+  const t = el('time', 'ago', (first ? 'first reported ' : '') + ago(iso)); t.dateTime = iso;
+  t.title = (first ? 'First reported ' : 'Published ') + new Date(iso).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+  return t;
+}
 const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
 const minutes = w => `${Math.max(1, Math.round(w / 90))} min`;
 function setEdition(lang) {
@@ -105,7 +129,7 @@ async function showHome() {
   const tp = el('section', 'title-page');
   const latest = idx.editions[0]?.date;
   tp.append(el('h1', null, latest === today() ? 'This morning’s edition' : (latest ? `The edition of ${fmtDate(latest)}` : 'No edition yet')),
-    el('p', null, latest ? `${fmtDate(latest)} · world news, read in the language you’re learning` : 'The first edition arrives at 3:00.'));
+    el('p', null, latest ? `${fmtDate(latest)} · the day’s news, read in the language you’re learning` : 'New stories arrive at about 4:00, 14:30 and 19:45.'));
   if (langs.length) {
     const eds = el('div', 'editions'); eds.setAttribute('role', 'group'); eds.setAttribute('aria-label', 'Language edition');
     for (const l of langs) {
@@ -129,15 +153,16 @@ async function showHome() {
     arts.forEach((a, i) => {
       const c = el('a', 'entry' + (read.has(a.id) ? ' read' : ''));
       c.href = '#/a/' + encodeURIComponent(a.id);
-      const mt = el('span', 'mt sc', `${a.level} · ${minutes(a.words)}`);
-      if (a.sample) mt.textContent += ' · demo';
+      const mt = el('span', 'mt sc', [topicName(a.topic), a.level].join(' · '));
+      if (a.first_reported || a.published) mt.append(' · ', agoEl(a));
+      if (a.sample) mt.append(' · demo');
       if (read.has(a.id)) { const d = icon('check'); d.classList.add('done'); d.setAttribute('aria-label', 'read'); mt.append(d); }
       c.append(el('span', 'no', `${i + 1}`), el('span', 'tt', a.title_target), mt, el('span', 'tn', a.title_native));
       sec.append(c); shown++;
     });
     app.append(sec);
   }
-  if (!shown) app.append(el('p', 'empty', 'Nothing in this edition yet. New stories are set every night at 3:00.'));
+  if (!shown) app.append(el('p', 'empty', 'Nothing in this edition yet. New stories arrive at about 4:00, 14:30 and 19:45.'));
 }
 
 /* ---------- article ---------- */
@@ -177,13 +202,12 @@ async function showArticle(id) {
 
   // running head
   const rh = el('div', 'rh sc');
-  const back = el('a'); back.href = '#/'; back.append(icon('back'), `No. ${no || '–'} · ${art.topic || 'World'}`);
+  const back = el('a'); back.href = '#/'; back.append(icon('back'), `No. ${no || '–'} · ${topicName(art.topic)}`);
   const layoutBtn = el('button', 'layout-btn sc');
   const syncLayoutBtn = () => {
     layoutBtn.replaceChildren(icon(layout() === 'side' ? 'lines' : 'facing'), el('span', 'wide-only', layout() === 'side' ? 'Line by line' : 'Facing pages'));
     layoutBtn.setAttribute('aria-label', layout() === 'side' ? 'Show the English under each sentence' : 'Show the English on the facing page');
   };
-  layoutBtn.style.display = 'inline-flex'; layoutBtn.style.alignItems = 'center'; layoutBtn.style.gap = '6px';
   layoutBtn.onclick = () => { prefs.layout = layout() === 'side' ? 'inter' : 'side'; savePrefs(); renderBody(); syncLayoutBtn(); };
   syncLayoutBtn();
   const pairLbl = el('span', 'rh-pair', `${art.target_lang.toUpperCase()} / ${art.native_lang.toUpperCase()}`);
@@ -195,7 +219,10 @@ async function showArticle(id) {
   const head = el('header', 'art-head');
   const h1 = el('h1', 'art-title tg'); h1.append(renderSentence(art.title, 'title', 't'));
   const hn = el('p', 'art-title-n nt'); hn.append(renderSentence(art.title, 'title', 'n'));
-  const meta = el('div', 'colophon-line sc', `${art.level} · ${fmtDate(art.date)}${art.sample ? ' · demo' : ''}`);
+  const when = { first_reported: art.first_reported || entry.first_reported, published: art.published || entry.published };
+  const meta = el('div', 'colophon-line sc', [topicName(art.topic), art.level, fmtDate(art.date)].join(' · '));
+  if (when.first_reported || when.published) meta.append(' · ', agoEl(when));
+  if (art.sample) meta.append(' · demo');
   head.append(h1, hn, meta);
 
   const body = el('article', 'text');
@@ -238,6 +265,7 @@ async function showArticle(id) {
   }
   function register(sid, s) { if (!current.sentences.has(sid)) { current.sentences.set(sid, s); current.order.push(sid); } }
   renderBody();
+  onNarrowChange = () => { renderBody(); syncLayoutBtn(); };
 
   // end matter: words to keep, colophon, finish
   const end = el('section', 'end');
@@ -259,18 +287,30 @@ async function showArticle(id) {
   }
   const about = el('div'); about.append(el('h2', 'sc', 'About this story'));
   about.append(colophon(art));
+  const finWrap = el('div', 'finish-wrap');
   const fin = el('button', 'finish');
+  const undo = el('button', 'undo-read', 'Mark as unread');
   const syncFin = () => {
-    const r = store.get('read', []).includes(art.id); fin.disabled = r;
+    const r = store.get('read', []).includes(art.id); fin.disabled = r; undo.hidden = !r;
     fin.replaceChildren(icon('check'), r ? `Finished${streak() > 1 ? ` · ${streak()} mornings in a row` : ''}` : 'I’ve read this story');
   };
   fin.onclick = () => {
     store.set('read', [...new Set([...store.get('read', []), art.id])]);
     store.set('days', [...new Set([...store.get('days', []), today()])]);
-    syncFin(); refreshHeader();
+    store.set('readOn', { ...store.get('readOn', {}), [art.id]: today() });
+    syncFin(); refreshHeader(); undo.focus();
+  };
+  undo.onclick = () => {
+    store.set('read', store.get('read', []).filter(id => id !== art.id));
+    const readOn = store.get('readOn', {}), day = readOn[art.id];
+    delete readOn[art.id]; store.set('readOn', readOn);
+    // the day stops counting towards the streak only if this was the one story finished that day
+    if (day && !Object.values(readOn).includes(day)) store.set('days', store.get('days', []).filter(d => d !== day));
+    syncFin(); refreshHeader(); fin.focus();
   };
   syncFin();
-  end.append(about, fin);
+  finWrap.append(fin, undo);
+  end.append(about, finWrap);
 
   // bottom bar: three support modes + listen
   const bar = el('div', 'bar'); const bi = el('div', 'bar-in');
@@ -306,6 +346,17 @@ function colophon(art) {
     src.append('Story summary from ', k, ' (', l, '), based on reporting by ',
       (art.source.based_on || []).join(', ') || 'several outlets',
       '. Translated and colour-matched by machine', ', so a phrase may be paired or translated wrongly.');
+    return src;
+  }
+  if (art.source.sources) {
+    const link = (text, href) => { const a = el('a', null, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+    src.append(`Written by a language model for ${art.level} learners, from facts reported by `);
+    art.source.sources.forEach((s, i) => {
+      if (i) src.append(i === art.source.sources.length - 1 ? ' and ' : ', ');
+      src.append(link(s.outlet, s.url));
+    });
+    if (art.source.found_with) src.append('. Story found with ', link(art.source.found_with, art.source.found_with_url));
+    src.append('. Translated and colour-matched by machine, so a phrase may be paired or translated wrongly.');
     return src;
   }
   src.append(`Written for ${art.level} learners from facts in `);
@@ -475,6 +526,7 @@ function stopSpeech() {
 
 /* ---------- routing ---------- */
 function route() {
+  onNarrowChange = null;
   closeSheet();
   const h = location.hash.slice(1) || '/';
   const go = h.startsWith('/a/') ? showArticle(decodeURIComponent(h.slice(3)))

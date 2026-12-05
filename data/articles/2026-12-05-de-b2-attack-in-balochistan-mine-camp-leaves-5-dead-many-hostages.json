@@ -1,0 +1,97 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Angriff auf} {2|ein Bergbaulager in Balochistan}: {3|Fünf} {4|Tote}, {5|zahlreiche} {6|Geiseln}.",
+    "native": "{1|Attack} {2|in Balochistan mine camp} leaves {3|5} {4|dead}, {5|many} {6|hostages}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein Bergbaulager} {2|in Belutschistan} {3|wurde angegriffen}, wobei {4|fünf Menschen} {5|getötet} {6|und} {7|viele} weitere als {8|Geiseln} {9|genommen} wurden, {10|so} {11|ein pakistanischer Beamter}.",
+          "native": "{1|A mine camp} {2|in Balochistan} {3|was attacked}, {5|killing} {4|5 people} {6|and} {9|holding} {7|many} {8|hostage}, {11|a Pakistani official} {10|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bei dem Angriff} {2|starben} {3|vier Zivilisten} {4|und} {5|ein Sicherheitsmitarbeiter}.",
+          "native": "{3|Four civilians} {4|and} {5|a security worker} {2|died} {1|in the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ungefähr 20 Personen}, {2|darunter auch Ausländer}, {3|befinden sich} {4|noch} {5|in} {6|Haft}.",
+          "native": "{1|About 20 people}, {2|including foreign nationals}, {3|are} {4|still} {5|being} {6|held}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Pakistanische Beamte} {2|gaben bekannt}, dass {3|Sicherheitskräfte} {4|950 Menschen}, {5|darunter Ausländer}, {6|gerettet haben} {7|und} {8|versuchen}, {9|die verbleibenden Geiseln} {10|zu befreien}.",
+          "native": "{1|Pakistani officials} {2|said} {3|security forces} {6|rescued} {4|950 people}, {5|including foreigners}, {7|and} {8|are trying} {10|to free} {9|the remaining hostages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein Beamter} {2|gab an}, dass {3|drei Angreifer} {4|getötet wurden}, {5|während} {6|zehn Zivilisten} {7|und} {8|vier Sicherheitskräfte} {9|verletzt wurden}.",
+          "native": "{1|The official} {2|said} {3|three attackers} {4|were killed}, {5|and} {6|10 civilians} {7|and} {8|four security workers} {9|were hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Angreifer} {2|waren} {3|einer Gruppe} {4|namens} \"{5|Fitna al Hindustan}\" {6|zugeordnet}, {7|die} {8|Verbindungen} {9|zur} {10|Baloch} {11|Liberation} {12|Army} hat. {13|Diese Organisation} {14|wurde} von {15|den USA} als {16|terroristische Organisation} {17|eingestuft}.",
+          "native": "{1|The attackers} {2|were} {6|linked} to {3|a group} {4|called} {5|Fitna al Hindustan}, {7|which} {8|is connected} {9|to the} {10|Baloch} {11|Liberation} {12|Army}, {13|a group} {15|the US} {14|has} {17|labeled} {16|a terrorist organization}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die australische Regierung} {2|gab bekannt}, dass {3|zwei} {4|ihrer Staatsbürger} {5|zu den Geiseln} {6|gehörten}.",
+          "native": "{1|The Australian government} {2|said} {3|two} {4|of its citizens} {6|were} {5|among the hostages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein kanadisches Unternehmen}, das {2|an dem Bergwerk} {3|beteiligt ist}, {4|bestätigte} {5|den Angriff}, {6|machte} {7|aber} {8|keine Angaben} {9|zu den Geiseln}.",
+          "native": "{1|A Canadian company} {3|involved} {2|in the mine} {4|confirmed} {5|the attack} {7|but} {6|gave} {8|no details} {9|about the hostages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Angriff} {2|unterstreicht} {3|die anhaltende Gewalt} {4|in der Region}, {5|wo} {6|separatistische Gruppen} {7|Bergbauprojekte} {8|und} {9|ausländische Investitionen} ins {10|Visier} nehmen.",
+          "native": "{1|The attack} {2|highlights} {3|ongoing violence} {4|in the area}, {5|where} {6|separatist groups} {10|target} {7|mining projects} {8|and} {9|foreign investments}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "id": "2026-12-05-de-b2-attack-in-balochistan-mine-camp-leaves-5-dead-many-hostages",
+  "date": "2026-12-05",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Attack in Balochistan mine camp leaves 5 dead, many hostages",
+    "url": "https://knpr.org/npr/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "publisher": "knpr.org, wkms.org",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "knpr.org",
+        "url": "https://knpr.org/npr/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
+      },
+      {
+        "outlet": "wkms.org",
+        "url": "https://www.wkms.org/npr-news/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false,
+  "first_reported": "2026-12-05T11:15:00+00:00"
+}

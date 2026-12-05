@@ -1,0 +1,98 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Un avión de combate {1|F-16} de la Fuerza Aérea de {2|Estados} {3|Unidos} {4|se estrelló en} el {5|Estrecho} {6|de Ormuz}; {7|el piloto} {8|fue rescatado}.",
+    "native": "{2|U}.{3|S}. {1|F-16} {4|crashes in} {5|Strait} {6|of Hormuz}, {7|pilot} {8|rescued}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un} {2|avión} {3|de combate} {4|F-16} de la Fuerza Aérea {5|de Estados Unidos} {6|se estrelló} {7|en el Estrecho de Ormuz}, {8|según informó} {9|Irán}.",
+          "native": "{1|A} {5|U}.{5|S}. {4|F-16} {3|fighter} {2|jet} {6|crashed} {7|in the Strait of Hormuz}, {9|Iran} {8|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según} {2|el mando militar iraní}, {3|el accidente} {4|ocurrió} {5|después de} que {6|el avión} {7|fuera alcanzado} {8|por un misil} {9|proveniente de otra aeronave estadounidense}.",
+          "native": "{3|The crash} {4|happened} {5|after} {6|the plane} {7|was hit} {8|by a missile} {9|from another U}.{9|S}. {9|aircraft}, {1|according to} {2|Iran's military command}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El piloto} {2|fue rescatado} {3|después de} {4|una emergencia} que obligó {5|a su expulsión} {6|cerca de Omán}.",
+          "native": "{1|The pilot} {2|was rescued} {3|after} {4|an emergency} {5|ejection} {6|near Oman}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las} {2|fuerzas} armadas de {3|Estados} {4|Unidos} {5|confirmaron} que {6|el piloto} {7|se encuentra} {8|en buen} {9|estado de salud}.",
+          "native": "{1|The} {3|U}.{4|S}. {2|military} {5|confirmed} {6|the pilot} {7|is} {8|in good} {9|condition}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se} {2|ha informado} de que {3|la causa exacta} {4|del accidente} {5|aún} {6|está} {7|siendo investigada}.",
+          "native": "{1|They} {2|said} {3|the exact cause} {4|of the crash} {6|is} {5|still} {7|under investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las fuerzas militares de Irán} {2|declararon} que {3|el accidente} {4|se} {5|debió} {6|a un error} {7|por parte de} las {8|fuerzas} {9|estadounidenses}.",
+          "native": "{1|Iran’s military} {2|said} {3|the crash} {4|was} {5|due} {6|to a mistake} {7|by} {9|U}.{9|S}. {8|forces}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El presidente Trump} {2|afirmó} {3|que} {4|no} {3|está} {4|claro} {5|si} {6|el avión} {7|fue derribado} {8|o} {5|si} {9|sufrió} {10|un problema técnico}.",
+          "native": "{1|President Trump} {2|said} {3|it’s} {4|unclear} {5|if} {6|the plane} {7|was shot down} {8|or} {9|had} {10|a technical problem}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el piloto} {3|está} {4|bien} {5|y que} {6|Estados Unidos} {7|está} {8|intentando} {9|evitar} {10|más conflictos}.",
+          "native": "{1|He said} {2|the pilot} {3|is} {4|fine} {5|and} {6|the U}.S. {7|is} {8|trying to} {9|avoid} {10|more conflict}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|están trabajando} {3|para evitar} {4|un retorno} {5|a la guerra} {6|en la región}.",
+          "native": "{1|Officials} {2|are working} {3|to prevent} {4|a return} {5|to war} {6|in the region}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T06:30:00+00:00",
+  "id": "2026-12-05-es-b1-u-s-f-16-crashes-in-strait-of-hormuz-pilot-rescued",
+  "date": "2026-12-05",
+  "published": "2026-12-05T18:23:55+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. F-16 crashes in Strait of Hormuz, pilot rescued",
+    "url": "https://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+    "publisher": "africanews.com, manilatimes.net",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "africanews.com",
+        "url": "https://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+        "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says"
+      },
+      {
+        "outlet": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/12/06/world/americas-emea/f-16-fighter-jet-goes-down-over-hormuz/2484288",
+        "title": "F-16 fighter jet goes down over Hormuz"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
