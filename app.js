@@ -116,10 +116,16 @@ function refreshHeader() {
 /* ---------- home: the briefing, one edition per language ---------- */
 const NEXT = 'New stories arrive at about 4:00, 14:30 and 19:45.';
 function metaFor(a, read) {
-  const m = el('div', 'meta', [topicName(a.topic), a.level].join(' · '));
-  if (a.first_reported || a.published) m.append(' · ', agoEl(a));
-  if (a.sample) m.append(' · demo');
+  const m = metaLine([topicName(a.topic), a.level]);
+  if (a.first_reported || a.published) m.append(agoEl(a));
+  if (a.sample) m.append(el('span', null, 'demo'));
   if (read) { const d = icon('check'); d.classList.add('done'); d.removeAttribute('aria-hidden'); d.setAttribute('aria-label', 'read'); d.setAttribute('role', 'img'); m.append(d); }
+  return m;
+}
+// topic, level and time sit apart with space between them, not dots
+function metaLine(parts) {
+  const m = el('div', 'meta');
+  for (const p of parts) if (p) m.append(el('span', null, p));
   return m;
 }
 async function showHome() {
@@ -139,7 +145,6 @@ async function showHome() {
     const eds = el('div', 'seg langs'); eds.setAttribute('role', 'group'); eds.setAttribute('aria-label', 'Language');
     for (const l of langs) {
       const b = el('button');
-      if (l === prefs.ed) { const d = el('i', 'dot'); d.style.setProperty('--c', 'var(--ed)'); b.append(d); }
       b.append(LANGS[l] || l);
       b.lang = l; b.setAttribute('aria-pressed', l === prefs.ed);
       b.onclick = () => { prefs.ed = l; savePrefs(); showHome(); };
@@ -247,9 +252,9 @@ async function showArticle(id) {
   const h1 = el('h1', 'art-title tg'); h1.lang = art.target_lang; h1.append(renderSentence(art.title, 'title', 't'));
   const hn = el('p', 'art-title-n nt'); hn.append(renderSentence(art.title, 'title', 'n'));
   const when = { first_reported: art.first_reported || entry.first_reported, published: art.published || entry.published };
-  const meta = el('div', 'meta', [topicName(art.topic), art.level, fmtDate(art.date)].join(' · '));
-  if (when.first_reported || when.published) meta.append(' · ', agoEl(when));
-  if (art.sample) meta.append(' · demo');
+  const meta = metaLine([topicName(art.topic), art.level, fmtDate(art.date)]);
+  if (when.first_reported || when.published) meta.append(agoEl(when));
+  if (art.sample) meta.append(el('span', null, 'demo'));
   head.append(h1, hn, meta);
 
   const body = el('article', 'text');
