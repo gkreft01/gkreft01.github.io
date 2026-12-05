@@ -10,6 +10,7 @@ const DAY = 86400000;
 const GROUP_RE = /\{(\d+)\|([^{}|]*)\}/g;
 
 const app = document.getElementById('app');
+const cat = document.querySelector('.cat-foot');   // sits on the page's bottom edge; articles move it into their end matter
 const sheet = document.getElementById('sheet');
 
 /* ---------- icons: one stroke family ---------- */
@@ -354,7 +355,10 @@ async function showArticle(id) {
   };
   syncFin();
   finWrap.append(fin, undo);
-  end.append(about, finWrap);
+  // about, the finish button and the cat share one column, so the cat lines up with the About text
+  const side = el('div', 'end-side');
+  side.append(about, finWrap, cat);
+  end.append(side);
 
   // bottom bar: three support modes + listen
   const bar = el('div', 'bar'); const bi = el('div', 'bar-in');
@@ -571,6 +575,7 @@ function stopSpeech() {
 /* ---------- routing ---------- */
 function route() {
   onNarrowChange = null;
+  app.after(cat);
   closeSheet();
   const h = location.hash.slice(1) || '/';
   const r = h.startsWith('/a/') ? 'article' : (h === '/glossary' || h === '/saved') ? 'glossary' : 'home';

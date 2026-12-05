@@ -76,7 +76,9 @@ main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter) 
 .top { width: 100%; }
 /* the cat sits on the bottom edge of the page, at the right; on articles it sits on the bar */
 .cat-foot { display: block; flex: none; align-self: flex-end; margin: auto var(--gutter) 0 0; width: 110px; height: 150px; color: var(--ink); pointer-events: none; }
-[data-route="article"] .cat-foot { margin-bottom: calc(59px + env(safe-area-inset-bottom)); }
+[data-route="article"] main { padding-bottom: calc(59px + env(safe-area-inset-bottom)); }
+.end-side { display: grid; gap: 32px; grid-template-rows: auto auto 1fr; }
+.end-side .cat-foot { margin: 8px 0 0; justify-self: start; align-self: end; }
 @media (max-width: 420px) { .cat-foot { width: 88px; height: 120px; } }
 @media (max-width: 359px) { .dateline { display: none; } }
 
@@ -248,7 +250,7 @@ main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter) 
 @media (min-width: 900px) {
   :root { --gutter: 40px; }
   .end { grid-template-columns: 1fr 1fr; max-width: none; column-gap: 60px; }
-  .end .finish-wrap { grid-column: 2; align-self: start; }
+  .end .end-side { grid-column: 2; }
 }
 @media (max-width: 640px) { .wide-only { display: none; } }
 @media (max-width: 420px) {
