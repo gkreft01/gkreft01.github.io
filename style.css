@@ -254,6 +254,8 @@ main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter) 
   :root { --gutter: 40px; }
   .end { grid-template-columns: 1fr 1fr; max-width: none; column-gap: 60px; }
   .end .end-side { grid-column: 2; }
+  /* no word list: About starts at the left edge, in line with the paragraphs, and the cat stays far right */
+  .end .end-side:only-child { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) { .wide-only { display: none; } }
 @media (max-width: 420px) {
