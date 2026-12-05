@@ -382,6 +382,8 @@ async function showArticle(id) {
   bi.append(modes, listen, rate); bar.append(bi);
 
   app.append(rh, head, body, end, bar);
+  // the cat rests on the bar, whatever height the bar ends up at
+  new ResizeObserver(() => document.body.style.setProperty('--bar-h', bar.offsetHeight + 'px')).observe(bar);
   scrollTo(0, 0);
 }
 
