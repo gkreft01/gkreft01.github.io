@@ -1,0 +1,94 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|I Warriors} {2|sperano} che {3|Curry} {4|torni} in campo {5|contro i Pelicans}.",
+    "native": "{1|Warriors} {2|Hope} {3|Curry} {4|Returns} {5|Against Pelicans}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|I Golden State Warriors} {2|sperano} {3|di poter contare} {4|su Stephen Curry} {5|per la partita contro i Pelicans}, {5|in} {6|programma lunedì}.",
+          "native": "{1|The Golden State Warriors} {2|are hoping} {3|to have} {4|Stephen Curry} {3|back} {5|for their game against the Pelicans on} {6|Monday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'allenatore Steve Kerr} {2|ha dichiarato} che {3|la squadra} {4|inserirà} {5|Curry} nella lista dei giocatori la cui partecipazione {6|è} {7|incerta}, {8|ma} {9|sembra} {10|probabile} {11|che giochi}.",
+          "native": "{1|Coach Steve Kerr} {2|said} {3|the team} {4|will list} {5|Curry} {6|as} {7|questionable}, {8|but} he {9|seems} {10|likely} {11|to play}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Curry} {2|è rimasto} {3|fuori} {4|per nove partite} {5|a causa} {6|di un infortunio muscolare} all'adduttore.",
+          "native": "{1|Curry} {2|has been} {3|away} {4|for nine games} {5|after} {6|a torn oblique injury}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Curry} {2|si è allenato} {3|venerdì e sabato}, {4|eseguendo} {5|esercizi} {6|leggeri} {7|e} {8|poi} {5|esercizi} {9|più intensi}.",
+          "native": "{1|Curry} {2|practiced} {3|on Friday and Saturday}, {4|doing} {6|light} {7|and} {8|then} {9|more intense} {5|drills}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|dato} {3|ottime impressioni} {4|in entrambe} le {5|sessioni} di allenamento {6|ed} {7|è} {8|pronto per} {9|la partenza della squadra in volo domenica}.",
+          "native": "{1|He} {2|looked} {3|good} {4|in both} {5|sessions} {6|and} {7|is} {8|ready for} {9|the team's Sunday flight}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kerr} {2|ha dichiarato} che {3|Curry} {4|è} {5|entusiasta} {6|di tornare} {7|in campo}.",
+          "native": "{1|Kerr} {2|said} {3|Curry} {4|is} {5|excited} {6|to return} {7|to the court}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'infortunio di Curry} {2|è avvenuto} {3|alla fine di novembre}, {4|interrompendo una} {5|serie} {6|di vittorie}.",
+          "native": "{1|Curry's injury} {2|came} {3|in late November}, {4|stopping a} {6|winning} {5|streak}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dopo} la {2|sua} {3|partenza}, {4|i Warriors} {5|hanno perso} {6|le successive quattro partite}, {7|scendendo a} un record di {8|8 vittorie e 8 sconfitte}. {9|Da allora}, {10|hanno vinto} {11|tre} {12|delle ultime cinque partite disputate}.",
+          "native": "{4|The Warriors} {5|lost} {6|their next four games} {1|after} {2|he} {3|left}, {7|dropping to} {8|8-8}. They {10|have} {9|since} {10|won} {11|three} {12|of their last five games}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Con cinque} {2|giorni} {3|di riposo} {4|prima} della {5|partita contro} {6|i Pelicans}, {7|la squadra} {8|spera} {9|di ritrovare} {10|la giusta dinamica} con {11|il ritorno} {12|di Curry}.",
+          "native": "{1|With five} {2|days} {3|off} {4|before} the {6|Pelicans} {5|game}, {7|the team} {8|is hoping} {9|to regain} {10|momentum} {12|with Curry} {11|back}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Titolo 2}.",
+          "native": "{1|headline2}",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T23:30:00+00:00",
+  "id": "2026-12-06-it-b1-warriors-hope-curry-returns-against-pelicans",
+  "date": "2026-12-06",
+  "published": "2026-12-06T02:39:09+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Warriors Hope Curry Returns Against Pelicans",
+    "url": "https://www.tsn.ca/nba/article/report-warriors-expect-curry-back-vs-pelicans-on-monday-n1-50695591/",
+    "publisher": "tsn.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nba/article/report-warriors-expect-curry-back-vs-pelicans-on-monday-n1-50695591/",
+        "title": "Golden State Warriors expect Stephen Curry back vs. Pelicans on Monday"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

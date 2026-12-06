@@ -1,0 +1,93 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Marlyne} {2|Barrett}, {3|actriz} de la serie \"{4|Chicago} {5|Med}\", {6|fallece a} {7|los 48 años}.",
+    "native": "{4|Chicago} {5|Med} {3|Star} {1|Marlyne} {2|Barrett} {6|Dies at} {7|48}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Marlyne Barrett}, {2|conocida} {3|por su papel} {4|de} {5|Maggie Lockwood en} la serie {6|Chicago Med}, {7|ha fallecido a} {8|los 48 años}.",
+          "native": "{1|Marlyne Barrett}, {2|known} {3|for her role} {4|as} {5|Maggie Lockwood in} {6|Chicago Med}, {7|has died at} {8|48}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su representante} {2|confirmó} {3|su fallecimiento} {4|el 5 de diciembre}. {5|La actriz} {6|había hablado} {7|abiertamente} {8|sobre su} {9|lucha} {10|contra el cáncer}, y {11|había revelado} {12|su diagnóstico} {13|en 2022}.",
+          "native": "{1|Her representative} {2|confirmed} {3|her passing} {4|on December 5}. {5|The actress} {6|had been} {7|open} {8|about her} {10|cancer} {9|battle}, {11|sharing} {12|her diagnosis} {13|in 2022}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Después de una cirugía para} reparar {2|una hernia}, {3|Barrett} {4|fue diagnosticada} con {5|cáncer de útero y cáncer de ovario}.",
+          "native": "{3|Barrett} {4|faced} {5|uterine and ovarian cancer} {1|after surgery for} {2|a hernia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|describió} que {3|se sentía} {4|mal}, {4|con} {5|acumulación} de {6|líquidos} {7|y} {8|dificultad} {9|para respirar}.",
+          "native": "{1|She} {2|described} {3|feeling} {4|unwell with} {6|fluid} {5|buildup} {7|and} {8|shortness} {9|of breath}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los médicos} {2|detectaron un} {3|tumor} {4|de gran tamaño} {5|en su ovario izquierdo}, {6|lo que llevó} {7|a un tratamiento intensivo}.",
+          "native": "{1|Doctors} {2|found a} {4|large} {3|tumor} {5|on her left ovary}, {6|leading} {7|to aggressive treatment}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Recibió} {2|30 ciclos} {3|de quimioterapia} {4|y} se sometió {5|a una cirugía}, {6|logrando} {7|la remisión} {8|en 2024}.",
+          "native": "She {1|completed} {2|30 rounds} {3|of chemotherapy} {4|and} {5|surgery}, {6|achieving} {7|remission} {8|in 2024}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Barrett} {2|habló} {3|sobre su valentía y determinación} {4|para afrontar} {5|su enfermedad}.",
+          "native": "{1|Barrett} {2|spoke} {3|about her courage and determination} {4|to face} {5|her illness}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NBC} {2|y} {3|Universal Television} {4|elogiaron} {5|sus contribuciones} {6|al programa} {7|y} {8|su impacto} {9|en los fans}.",
+          "native": "{1|NBC} {2|and} {3|Universal Television} {4|praised} {5|her contributions} {6|to the show} {7|and} {8|her impact} {9|on fans}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T13:30:00+00:00",
+  "id": "2026-12-06-es-b1-chicago-med-star-marlyne-barrett-dies-at-48",
+  "date": "2026-12-06",
+  "published": "2026-12-06T01:53:41+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Chicago Med Star Marlyne Barrett Dies at 48",
+    "url": "https://www.hellomagazine.com/us/939280/chicago-med-star-marlyne-barrett-dies-at-48/",
+    "publisher": "hellomagazine.com, indiatimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "hellomagazine.com",
+        "url": "https://www.hellomagazine.com/us/939280/chicago-med-star-marlyne-barrett-dies-at-48/",
+        "title": "Chicago Med star Marlyne Barrett dies at 48"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/world/us/marlyne-barrett-cause-of-death-reason-maggie-lockwood-chicago-med-age-cancer-illness/articleshow/136491517.cms",
+        "title": "Marlyne Barrett of Chicago Med dies: What happened to 48-year-old actor who appeared in 10 seasons of hit NBC series?"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

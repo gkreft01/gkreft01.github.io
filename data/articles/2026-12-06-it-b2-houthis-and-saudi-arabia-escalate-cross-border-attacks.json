@@ -1,0 +1,98 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Gli Houthi} {2|e} {3|l'Arabia} {4|Saudita} {5|intensificano} gli {6|attacchi} {7|transfrontalieri}.",
+    "native": "{1|Houthis} {2|and} {4|Saudi} {3|Arabia} {5|Escalate} {7|Cross-Border} {6|Attacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gli Houthi} {2|e} {3|l'Arabia Saudita} {4|hanno intensificato} {5|gli attacchi} {6|oltre la frontiera}, {7|con entrambe le parti} che {8|minacciano} {9|obiettivi} di {10|grande} {9|importanza}.",
+          "native": "{1|Houthis} {2|and} {3|Saudi Arabia} {4|have escalated} {5|attacks} {6|across the border}, {7|with both sides} {8|threatening} {10|major} {9|targets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I} {2|ribelli} {3|Houthi} {4|hanno dichiarato} di {5|aver colpito} {6|il quartiere finanziario} {7|di Riyadh} {8|e} {9|hanno avvertito} {10|le compagnie aeree} {11|che} {12|lo spazio aereo saudita} {13|sarebbe diventato} {14|pericoloso}.",
+          "native": "{1|The} {3|Houthis} {4|said} {2|they} {5|struck} {6|the financial district} {7|in Riyadh} {8|and} {9|warned} {10|airlines} {11|that} {12|Saudi airspace} {13|would be} {14|unsafe}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|inoltre} {3|annunciato} che {4|avrebbero} {5|preso di mira} {6|la sede centrale} della compagnia petrolifera {7|saudita} {8|Aramco} {9|e} {10|la torre Al Faisaliah}, {11|invitando} {12|le persone} {13|a lasciare} {14|immediatamente} {13|i luoghi}.",
+          "native": "{1|They} {2|also} {3|said} {4|they would} {5|target} {7|Saudi} {8|Aramco’s} {6|headquarters} {9|and} {10|the Al Faisaliah Tower}, {11|telling} {12|people} {13|to leave} {14|immediately}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|coalizione} {3|guidata dall'Arabia Saudita} {4|ha risposto} {5|con una} \"{5|risposta militare decisiva}\" {6|in seguito} agli {7|attacchi} {8|dei ribelli Houthi} {9|sul territorio saudita}.",
+          "native": "{1|The} {3|Saudi-led} {2|coalition} {4|responded} {5|with a} '{5|decisive military response}' {6|after} {8|Houthi} {7|attacks} {9|on Saudi territory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|ordinato} {3|ai civili} {4|di evacuare un} {5|deposito} di {6|carburante} {7|vicino a Sanaa} {8|e} {9|ha dichiarato} di {10|aver} {11|sventato un} {12|attacco} {13|di miliziani Houthi} {14|a una centrale elettrica}.",
+          "native": "{1|It} {2|told} {3|civilians} {4|to leave a} {6|fuel} {5|depot} {7|near Sanaa} {8|and} {9|said} {11|it} {10|had} {11|stopped a} {13|Houthi} {12|attack} {14|on a power station}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La coalizione} {2|ha} {3|inoltre} {2|dichiarato} {4|di} {5|aver colpito} {6|un missile degli Houthi} {7|nei pressi dell'isola di Farasan}, {8|senza} {9|causare} {10|feriti}.",
+          "native": "{1|The coalition} {3|also} {2|said} {4|it} {5|had hit} {6|a Houthi missile} {7|near Farasan Island}, {9|causing} {8|no} {10|injuries}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Entrambe le parti} {2|sono in conflitto} {3|da} {4|settembre}, {5|quando} {6|i ribelli Houthi} {7|hanno preso} {8|il controllo di} {9|alcune zone della} {10|costa} {11|yemenita} sul {12|Mar} {13|Rosso}.",
+          "native": "{1|Both sides} {2|have been fighting} {3|since} {4|September}, {5|when} {6|Houthis} {7|took} {8|control of} {9|parts of} {11|Yemen’s} {13|Red} {12|Sea} {10|coast}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un cessate} il fuoco, {2|siglato} {3|dalle Nazioni Unite} {4|nel 2022}, {5|è stato violato}, {6|e} {7|gli attacchi} {8|sono aumentati}, {9|con entrambe le parti} che {10|si accusano} {11|reciprocamente di} {12|aver preso di mira} impianti {13|energetici} {14|e} {15|infrastrutture}.",
+          "native": "{1|A} {4|2022} {3|UN} {2|truce} {5|has broken}, {6|and} {7|attacks} {8|have increased}, {9|with both sides} {10|blaming} {11|each other for} {12|targeting} {13|energy} {14|and} {15|infrastructure}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il conflitto} {2|ha suscitato} {3|timori} {4|di ulteriori episodi} {5|di violenza} {6|e} {7|di danni a} {8|siti} {9|di particolare importanza}.",
+          "native": "{1|The conflict} {2|has raised} {3|fears} {4|of more} {5|violence} {6|and} {7|damage to} {9|key} {8|sites}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T13:15:00+00:00",
+  "id": "2026-12-06-it-b2-houthis-and-saudi-arabia-escalate-cross-border-attacks",
+  "date": "2026-12-06",
+  "published": "2026-12-06T01:35:33+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Houthis and Saudi Arabia Escalate Cross-Border Attacks",
+    "url": "https://www.illawarramercury.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
+    "publisher": "illawarramercury.com.au, zerohedge.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "illawarramercury.com.au",
+        "url": "https://www.illawarramercury.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
+        "title": "Saudis launch response as Houthis threaten Riyadh sites"
+      },
+      {
+        "outlet": "zerohedge.com",
+        "url": "http://www.zerohedge.com/geopolitical/leave-saudi-arabia-immediately-houthis-name-aramco-hq-next-target-after-claiming",
+        "title": "\"Leave Saudi Arabia Immediately\": Houthis Name Aramco HQ As Next Target After Claiming Riyadh Strike"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

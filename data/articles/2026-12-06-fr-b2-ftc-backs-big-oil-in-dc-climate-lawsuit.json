@@ -1,0 +1,88 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|La Commission fédérale} du commerce {2|soutient} {3|les grandes compagnies pétrolières} {4|dans} {5|une affaire climatique} intentée {6|à Washington}.",
+    "native": "{1|FTC} {2|Backs} {3|Big Oil} {4|in} {6|DC} {5|Climate Lawsuit}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Commission fédérale du commerce} ({2|FTC}) {3|a soutenu} {4|plusieurs grandes compagnies pétrolières} {5|dans} {6|une action en justice} {7|intentée depuis} {8|Washington}, {9|D}.{10|C}., {10|qui} {11|allègue} {12|qu'elles} {13|ont induit} {14|les automobilistes} {13|en erreur} {15|concernant l'essence et le changement climatique}.",
+          "native": "{1|The Federal Trade Commission} ({2|FTC}) {3|has supported} {4|major oil companies} {5|in} {6|a lawsuit} {7|from} {8|Washington}, {9|DC}, {10|which} {11|claims} {12|they} {13|misled} {14|drivers} {15|about gas and climate change}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La FTC} {2|a déclaré} que {3|cette affaire} {4|ne repose pas} {5|sur une tromperie réelle} {6|et} {7|souhaite} que {8|le tribunal} {9|rejette} {10|l'argumentation du district}.",
+          "native": "{1|The FTC} {2|said} {3|the case} {4|is not based} {5|on real deception} {6|and} {7|wants} {8|the court} {9|to reject} {10|the District’s argument}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La plainte} {2|allègue} que {3|les compagnies pétrolières} {4|ont menti} {5|sur} {6|le rôle} {7|de l'essence} {8|dans le changement climatique}.",
+          "native": "{1|The lawsuit} {2|says} {3|oil companies} {4|have lied} {5|about} {6|the role} {7|of gasoline} {8|in climate change}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La FTC} {2|a soutenu} {3|qu'aucune} {4|personne} {5|raisonnable} {6|ne pourrait croire que} {7|le gaz} {8|n'est pas} {9|un combustible fossile}.",
+          "native": "{1|The FTC} {2|argued} {3|that no} {5|reasonable} {4|person} {6|would think} {7|gas} {8|is not} {9|a fossil fuel}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La commission} {2|a} {3|également} {2|déclaré} que {4|la loi} {5|ne permet pas} {6|aux tribunaux} {7|d'examiner} {8|l'ensemble des déclarations antérieures} {9|de manière globale}.",
+          "native": "{1|The commission} {3|also} {2|said} {4|the law} {5|does not allow} {6|courts} {7|to look at} {8|all past statements} {9|together}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'affaire} {2|est} {3|toujours} {4|en cours} {5|de procédure judiciaire}.",
+          "native": "{1|The case} {2|is} {3|still} {4|going through} {5|the court process}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un juge} avait {2|précédemment} {3|refusé} {4|de rejeter} {5|la plainte}, {6|mais} {7|le soutien} {8|de} {9|la} {8|FTC} ({8|Federal Trade Commission}) {10|pourrait modifier} {11|la manière} dont {12|l'affaire} {13|est traitée}.",
+          "native": "{1|A judge} {2|previously} {3|refused} {4|to throw out} {5|the lawsuit}, {6|but} {9|the} {8|FTC’s} {7|support} {10|may change} {11|how} {12|the case} {13|is handled}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les avocats du district} {2|n'ont} {3|pas} {4|commenté} {5|la position de la FTC}.",
+          "native": "{1|The District’s lawyers} {2|did} {3|not} {4|comment on} {5|the FTC’s position}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T19:00:00+00:00",
+  "id": "2026-12-06-fr-b2-ftc-backs-big-oil-in-dc-climate-lawsuit",
+  "date": "2026-12-06",
+  "published": "2026-12-06T01:57:21+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "FTC Backs Big Oil in DC Climate Lawsuit",
+    "url": "https://www.themainewire.com/2026/12/trumps-ftc-sides-with-big-oil-against-dc-climate-suit-says-every-driver-knows-gas-is-a-fossil-fuel/",
+    "publisher": "themainewire.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "themainewire.com",
+        "url": "https://www.themainewire.com/2026/12/trumps-ftc-sides-with-big-oil-against-dc-climate-suit-says-every-driver-knows-gas-is-a-fossil-fuel/",
+        "title": "Trump's FTC Sides With Big Oil Against DC Climate Suit, Says Every Driver Knows Gas Is A Fossil Fuel"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

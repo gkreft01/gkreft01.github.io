@@ -1,0 +1,103 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Der Leiter} {2|des britischen Geheimdiensts MI6} {1|fordert} {3|die Einrichtung} von {4|direkten Kommunikationskanälen} zum {5|Thema Künstliche Intelligenz} {6|mit China} {7|sowie} {8|die Festlegung von Prüfstandards}.",
+    "native": "{2|MI6} {1|Head Calls} {3|for} {5|AI} {4|Hotlines} {6|with China} {7|and} {8|Testing Rules}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Leiter des} britischen {2|Geheimdienstes MI6}, {3|Blaise Metreweli}, {4|sagte}, {4|dass} {5|Länder} {6|wie Großbritannien und China} {7|Krisentelefone} {8|einrichten sollten}, {9|um} {10|mit} {11|den Risiken} {12|der Künstlichen Intelligenz} {13|umzugehen}.",
+          "native": "{1|The head of} {2|MI6}, {3|Blaise Metreweli}, {4|said} {5|countries} {6|like the UK and China} {8|should set up} {7|crisis hotlines} {9|to} {13|deal} {10|with} {12|AI} {11|risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|machte} {3|diese Aussage} {4|während} {5|einer Rede} {6|beim Doha-Forum in Katar}.",
+          "native": "{1|She} {2|made} {3|the call} {4|during} {5|a speech} {6|at the Doha Forum in Qatar}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Metreweli} {2|sagte}, {3|die Welt} {4|müsse} {5|zusammenarbeiten}, {6|um sicherzustellen}, dass {7|die Menschheit} {8|die Kontrolle} {9|über} {10|die Technologie} {11|der künstlichen Intelligenz} behält.",
+          "native": "{1|Metreweli} {2|said} {3|the world} {4|needs to} {5|work together} {6|to keep} {7|humans} {8|in control} {9|of} {11|AI} {10|technology}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Metreweli} {2|warnte}, {3|dass} {4|KI} zwar bei {5|der Erkennung} {6|und} {7|Behebung} von {8|Sicherheitsproblemen} im Bereich {8|der Cybersicherheit} {9|helfen kann}, {10|dies} {11|aber} {12|auch} {13|zu weiteren Cyberproblemen} {14|führen} {12|könnte}.",
+          "native": "{1|Metreweli} {2|warned} {3|that} {4|AI} {9|is helping} {5|find} {6|and} {7|fix} {8|cybersecurity problems}, {11|but} {10|this} {12|could} {14|lead} {13|to more cyber issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte}, {3|die Welt} {4|solle sich} auf {5|eine Zeit} {6|komplexer} {7|Cyberangriffe und} -{7|störungen} {8|einstellen}.",
+          "native": "{1|She} {2|said} {3|the world} {4|should} {8|expect} {5|a time} of {6|complex} {7|cyber disruption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|erwähnte} {3|auch}, {4|dass} {5|Russland} {6|Künstliche Intelligenz} {7|einsetzt}, {8|um} {9|Falschmeldungen} {8|zu} {10|verbreiten} {11|und} die Verbreitung von {12|Fehlinformationen} {13|zu verstärken}.",
+          "native": "{1|She} {3|also} {2|mentioned} {4|that} {5|Russia} {7|is using} {6|AI} {8|to} {10|spread} {9|fake stories} {11|and} {13|increase} {12|misinformation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Metreweli} hat {2|Entwickler} von {3|Künstlicher Intelligenz} {4|aufgefordert}, {5|unabhängigen Prüfern} die Möglichkeit {6|zu geben}, {7|ihre Modelle} {8|vor} {9|der Veröffentlichung} {10|zu testen}.",
+          "native": "{1|Metreweli} {4|asked} {3|AI} {2|developers} {6|to let} {5|independent testers} {10|check} {7|their models} {8|before} {9|release}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte}, {3|dies} {4|sollte} {5|ein Standard} {6|für alle großen KI-Projekte} {7|sein}.",
+          "native": "{1|She} {2|said} {3|this} {4|should} {7|be} {5|standard} {6|for all big AI projects}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|forderte} {3|auch} {4|eine stärkere menschliche Kontrolle} {5|über} {6|Entscheidungen}, die von {7|Künstlicher Intelligenz} getroffen werden.",
+          "native": "{1|She} {3|also} {2|called for} {4|more human control} {5|over} {7|AI} {6|decisions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte}, {3|China} {4|spiele} {5|eine wichtige Rolle bei} der {6|globalen} {7|Bewältigung} {8|von Risiken} im Bereich der künstlichen Intelligenz {9|und} {10|sollte} {11|Teil} {12|jeder Vereinbarung} {13|über die Sicherheit von KI} {14|sein}.",
+          "native": "{1|She} {2|said} {3|China} {4|has} {5|a valuable role in} {7|managing} {8|AI risks} {6|globally} {9|and} {10|should} {14|be} {11|part of} {12|any agreement} {13|on AI safety}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T20:30:00+00:00",
+  "id": "2026-12-06-de-b2-mi6-head-calls-for-ai-hotlines-with-china-and-testing-rules",
+  "date": "2026-12-06",
+  "published": "2026-12-06T02:18:11+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "MI6 Head Calls for AI Hotlines with China and Testing Rules",
+    "url": "https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471",
+    "publisher": "gizmodo.com, thenextweb.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "gizmodo.com",
+        "url": "https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471",
+        "title": "Head of MI6 Calls For AI Crisis Hotlines With China"
+      },
+      {
+        "outlet": "thenextweb.com",
+        "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+        "title": "MI6 chief wants crisis hotlines with China and AI testing before release"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

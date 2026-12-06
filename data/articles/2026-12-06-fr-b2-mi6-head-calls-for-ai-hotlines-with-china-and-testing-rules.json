@@ -1,0 +1,103 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Le chef du MI6} {2|plaide} pour la mise en place de {3|lignes directes} sur {4|l'intelligence artificielle} {5|avec la Chine} {6|et} pour l'établissement {7|de règles de test}.",
+    "native": "{1|MI6 Head} {2|Calls} for {4|AI} {3|Hotlines} {5|with China} {6|and} {7|Testing Rules}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le chef} {2|du renseignement extérieur britannique}, {3|Blaise Metreweli}, {4|a déclaré} que {5|des pays} {6|comme} {7|le Royaume-Uni} {8|et} {9|la Chine} {10|devraient mettre en place} {11|des lignes d'urgence} {12|pour faire face} aux {13|risques} liés {14|à l'intelligence artificielle}.",
+          "native": "{1|The head} {2|of MI6}, {3|Blaise Metreweli}, {4|said} {5|countries} {6|like} {7|the UK} {8|and} {9|China} {10|should set up} {11|crisis hotlines} {12|to deal with} {14|AI} {13|risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a fait} {3|cette déclaration} {4|lors} {5|d'un discours} prononcé {6|lors du} {7|Forum} {8|de Doha}, {9|au Qatar}.",
+          "native": "{1|She} {2|made} {3|the call} {4|during} {5|a speech} {6|at the} {8|Doha} {7|Forum} {9|in Qatar}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Metreweli} {2|a déclaré} que {3|le monde} {4|doit} {5|travailler} {6|ensemble} {7|pour garantir que} les {8|humains} {9|conservent} {10|le contrôle de} {11|la technologie} {12|de l'intelligence artificielle}.",
+          "native": "{1|Metreweli} {2|said} {3|the world} {4|needs to} {5|work} {6|together} {7|to keep} {8|humans} {9|in} {10|control of} {12|AI} {11|technology}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Metreweli} {2|a averti} {3|que} {4|l'intelligence artificielle} {5|contribue} à {6|identifier} {7|et} {8|à résoudre} {9|les problèmes} {10|de cybersécurité}, {11|mais} {12|cela} {13|pourrait} également {14|entraîner} de {15|nouveaux} {16|problèmes} liés {17|à la cybersécurité}.",
+          "native": "{1|Metreweli} {2|warned} {3|that} {4|AI} {5|is helping} {6|find} {7|and} {8|fix} {10|cybersecurity} {9|problems}, {11|but} {12|this} {13|could} {14|lead to} {15|more} {17|cyber} {16|issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a déclaré} que {3|le monde} {4|devrait s'attendre} à {5|une période de} {6|perturbations} {7|complexes} liées {8|à la cybersécurité}.",
+          "native": "{1|She} {2|said} {3|the world} {4|should expect} {5|a time of} {7|complex} {8|cyber} {6|disruption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} a {2|également} {3|mentionné} {4|que} {5|la Russie} {6|utilise} {7|l'intelligence} artificielle {8|pour diffuser} {9|de fausses informations} {10|et} {11|accroître} {12|la désinformation}.",
+          "native": "{1|She} {2|also} {3|mentioned} {4|that} {5|Russia} {6|is using} {7|AI} {8|to spread} {9|fake stories} {10|and} {11|increase} {12|misinformation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Metreweli} {2|a demandé} aux {3|développeurs d'intelligence} artificielle {4|de permettre} à des {5|testeurs indépendants} de {6|vérifier} {7|leurs modèles} {8|avant} leur mise {9|en production}.",
+          "native": "{1|Metreweli} {2|asked} {3|AI developers} {4|to let} {5|independent testers} {6|check} {7|their models} {8|before} {9|release}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a déclaré} que {3|cela} {4|devrait être} une pratique {5|standard} {6|pour tous} les {7|grands} {8|projets} {9|d'intelligence} artificielle.",
+          "native": "{1|She} {2|said} {3|this} {4|should be} {5|standard} {6|for all} {7|big} {9|AI} {8|projects}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} a {2|également} {3|plaidé pour} un {4|contrôle} {5|humain} {6|accru} {7|sur} {8|les décisions} prises {9|par l'intelligence artificielle}.",
+          "native": "{1|She} {2|also} {3|called for} {6|more} {5|human} {4|control} {7|over} {9|AI} {8|decisions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a déclaré} que {3|la Chine} {4|joue} {5|un rôle important} {6|dans} {7|la gestion} {8|des risques} liés à l'intelligence artificielle {9|au niveau mondial} {10|et qu'elle devrait} {11|faire} {12|partie} {13|de tout accord} {14|concernant} {15|la sécurité} {16|de l'IA}.",
+          "native": "{1|She} {2|said} {3|China} {4|has} {5|a valuable role} {6|in} {7|managing} {8|AI risks} {9|globally} {10|and should} {11|be} {12|part} {13|of any agreement} {14|on} {16|AI} {15|safety}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T20:30:00+00:00",
+  "id": "2026-12-06-fr-b2-mi6-head-calls-for-ai-hotlines-with-china-and-testing-rules",
+  "date": "2026-12-06",
+  "published": "2026-12-06T02:13:34+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "MI6 Head Calls for AI Hotlines with China and Testing Rules",
+    "url": "https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471",
+    "publisher": "gizmodo.com, thenextweb.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "gizmodo.com",
+        "url": "https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471",
+        "title": "Head of MI6 Calls For AI Crisis Hotlines With China"
+      },
+      {
+        "outlet": "thenextweb.com",
+        "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+        "title": "MI6 chief wants crisis hotlines with China and AI testing before release"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
