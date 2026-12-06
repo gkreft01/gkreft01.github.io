@@ -1,0 +1,128 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Une entreprise} {2|minière} {3|canadienne} {4|suspend} {5|ses activités} {6|après} la {7|mort} {8|d'otages} {9|lors} {10|d'une attaque} {11|au Pakistan}.",
+    "native": "{3|Canadian} {2|Mining} {1|Company} {4|Halts} {5|Work} {6|After} {8|Hostages} {7|Killed} {9|in} {11|Pakistan} {10|Attack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Une} {2|entreprise} {3|minière} {4|canadienne} {5|a suspendu} {6|ses activités} {7|dans sa mine située au Pakistan} {8|après que} {9|des militants} aient {10|tué} {11|huit personnes}, {12|dont} des {13|ressortissants étrangers}.",
+          "native": "{1|A} {4|Canadian} {3|mining} {2|company} {5|has stopped} {6|work} {7|at its Pakistan mine} {8|after} {9|militants} {10|killed} {11|eight people}, {12|including} {13|foreign nationals}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attaque} {2|a eu lieu} {3|sur le} {4|site du projet} de {5|Reko} {6|Diq}, {7|situé} {8|dans} la province {9|de Baloutchistan}.",
+          "native": "{1|The attack} {2|happened} {3|at the} {5|Reko} {6|Diq} {4|project}, which {7|is} {8|in} {9|Balochistan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'entreprise} {2|a annoncé} {3|qu'elle} {4|suspendait} {5|temporairement} {6|toutes ses activités} {7|sur ce site}.",
+          "native": "{1|The company} {2|said} {3|it} is {5|temporarily} {4|halting} {6|all operations} {7|there}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement pakistanais} {2|a confirmé} {3|que} {4|sept assaillants} {5|ont été tués} {6|lors d'une} {7|opération} {8|de sauvetage}.",
+          "native": "{1|The Pakistani government} {2|confirmed} {3|that} {4|seven attackers} {5|were killed} {6|during a} {8|rescue} {7|operation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un soldat} {2|a} {3|également} {2|été} {4|tué}, {5|et} {6|plus de 1 000 travailleurs} {7|ont été évacués} {8|vers} des {9|endroits} {10|plus sûrs}.",
+          "native": "{1|A soldier} {2|was} {3|also} {4|killed}, {5|and} {6|over 1},{6|000 workers} {7|were safely moved} {8|to} {10|safer} {9|places}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le} {2|Front} de {3|libération} {4|du Baloutchistan}, {5|un groupe séparatiste}, {6|a déclaré} {7|qu'il} {8|était} {9|responsable} {10|de l'attaque}.",
+          "native": "{1|The} {4|Balochistan} {3|Liberation} {2|Front}, {5|a separatist group}, {6|said} {7|it} {8|was} {9|responsible} {10|for the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le groupe} {2|a pris} {3|des otages}, {4|a} {5|réalisé} {6|des vidéos} {7|de propagande}, {8|avant d'en tuer certains}.",
+          "native": "{1|The group} {2|took} {3|hostages} {4|and} {5|made} {7|propaganda} {6|videos} {8|before killing some of them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'entreprise} {2|a déclaré} que {3|quatre} {4|de ses employés} {5|et} {6|quatre sous-traitants} {7|avaient été tués}.",
+          "native": "{1|The company} {2|said} {3|four} {4|of its workers} {5|and} {6|four contractors} {7|were killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Leurs familles} {2|ont été informées}.",
+          "native": "{1|Their families} {2|have been told}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le dirigeant de l'entreprise} {2|a déclaré} que {3|l'attaque} {4|était} {5|très triste} {6|et} {7|que} {8|l'entreprise} {9|apportait son aide} {10|aux familles}.",
+          "native": "{1|The company’s leader} {2|said} {3|the attack} {4|was} {5|very sad} {6|and} {7|that} {8|they} {9|are helping} {10|the families}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Des responsables pakistanais} {2|ont déclaré} que {3|cet attentat} {4|pourrait rendre} {5|plus difficile} {6|le travail} {7|des investisseurs étrangers} {8|dans la région}.",
+          "native": "{1|Pakistani officials} {2|said} {3|the attack} {4|could make} it {5|harder} {7|for foreign investors} {6|to work} {8|in the region}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement} {2|a déclaré} {3|qu'il} {4|menait} {5|une enquête} {6|sur l'attaque}.",
+          "native": "{1|The government} {2|said} {3|it} {4|is} {5|looking} {6|into the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'Australie} {2|et} {3|l'Afrique} {4|du Sud} {5|ont confirmé} que {6|certains} {7|de leurs ressortissants} {8|ont été tués}.",
+          "native": "{1|Australia} {2|and} {4|South} {3|Africa} {5|confirmed} {6|some} {7|of their citizens} {8|were killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ambassade américaine} {2|a salué} {3|l'armée pakistanaise} pour avoir contribué à {4|sauver des vies lors de l'attaque}.",
+          "native": "{1|The US embassy} {2|praised} {3|Pakistan’s military} {4|for saving lives during the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La mine} {2|est} {3|l'un} {4|des plus grands} {5|projets} {6|de cuivre} {7|et} {8|d'or} {9|au monde}, {10|mais} {11|elle} {12|est} {13|actuellement} {14|suspendue}.",
+          "native": "{1|The mine} {2|is} {3|one of} {4|the biggest} {6|copper} {7|and} {8|gold} {5|projects} {9|in the world}, {10|but} {13|now} {11|it} {12|is} {14|on hold}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T00:45:00+00:00",
+  "id": "2026-12-06-fr-b1-canadian-mining-company-halts-work-after-hostages-killed-in-",
+  "date": "2026-12-06",
+  "published": "2026-12-06T12:47:50+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Canadian Mining Company Halts Work After Hostages Killed in Pakistan Attack",
+    "url": "https://www.wbaa.org/npr-news/2026-12-06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "publisher": "wbaa.org, krdo.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wbaa.org",
+        "url": "https://www.wbaa.org/npr-news/2026-12-06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+        "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8"
+      },
+      {
+        "outlet": "krdo.com",
+        "url": "https://krdo.com/news/national-world/cnn-world/2026/12/06/hostages-including-foreign-nationals-taken-in-pakistan-says-provincial-official/",
+        "title": "Canadian firm halts Pakistani mine project after foreign hostages killed in militant attack"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

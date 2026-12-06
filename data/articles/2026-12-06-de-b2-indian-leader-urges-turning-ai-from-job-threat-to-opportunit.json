@@ -1,0 +1,93 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Indischer Politiker} {2|fordert}, dass {3|Künstliche Intelligenz von} {4|einer Bedrohung} für {5|Arbeitsplätze} {6|in eine Chance} {7|umgewandelt} wird.",
+    "native": "{1|Indian leader} {2|urges} {7|turning} {3|AI from} {5|job} {4|threat} {6|to opportunity}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Eine führende Persönlichkeit der indischen Wirtschaft} {2|hat} {3|sich} {4|dafür} {3|ausgesprochen}, dass {5|künstliche Intelligenz} {6|nicht als} {7|Bedrohung} für {8|Arbeitsplätze}, sondern {9|als Chance für neue Arbeitsplätze} {10|betrachtet} werden sollte.",
+          "native": "{1|A top Indian business leader} {2|has} {3|called} {4|for} {10|turning} {5|artificial intelligence} {6|from} {7|a} {8|job} {7|threat} {9|into a chance for new jobs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Narayana Murthy}, {2|der Gründer} {3|von Infosys}, {4|sagte}, {4|dass} {5|Künstliche Intelligenz} {6|viele Routineaufgaben} {7|in der Softwareindustrie} {8|ersetzt}.",
+          "native": "{1|Narayana Murthy}, {2|founder} {3|of Infosys}, {4|said} {5|AI} {8|is replacing} {6|many routine tasks} {7|in the software industry}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|forderte} {3|indische Unternehmen} {2|auf}, {4|ihre Geschäftsmodelle} {5|zu ändern} {6|und} {7|in neue Bereiche} {8|zu investieren}.",
+          "native": "{1|He} {2|urged} {3|Indian companies} {5|to change} {4|their business models} {6|and} {8|invest} {7|in new areas}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Murthy} {2|sagte}, {3|Indien} {4|müsse} {5|sich} {6|darauf} {5|konzentrieren}, {7|Unternehmen} {8|zu gründen}, die auf {9|künstlicher Intelligenz basieren}, {10|und} {11|die} {12|Mitarbeiter} {11|weiterbilden}.",
+          "native": "{1|Murthy} {2|said} {3|India} {4|must} {5|focus} {6|on} {8|creating} {9|AI-driven} {7|businesses} {10|and} {11|reskilling} {12|workers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|betonte} {3|die Notwendigkeit} {4|von Innovation}, {4|Forschung und Entwicklung} {5|sowie} {6|der Entwicklung} von {7|technologischen Lösungen}, die {8|auf} {9|die spezifischen Bedürfnisse} {10|Indiens} zugeschnitten sind.",
+          "native": "{1|He} {2|stressed} {3|the need} {4|for innovation}, {4|research and development}, {5|and} {6|building} {7|technology solutions} {8|for} {10|India's} {9|own needs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|forderte} {3|außerdem} {4|eine bessere Ausbildung} {5|und} {6|mehr Ausbildungsplätze}, {7|um} {8|den Arbeitnehmern} {9|zu helfen}, {10|sich} {11|an} {12|die Veränderungen} durch {13|Künstliche Intelligenz} {10|anzupassen}.",
+          "native": "{1|He} {3|also} {2|called for} {4|better training} {5|and} {6|apprenticeships} {7|to} {9|help} {8|workers} {10|adapt} {11|to} {13|AI} {12|changes}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Er} {2|ermutigte} {3|die Studierenden}, {4|Mathematik}, {5|Statistik} {6|und} {7|Kommunikation} {8|zu studieren} {9|und} {10|zu lernen}, {11|wie} sie {12|KI-Tools} {13|einsetzen} können.",
+          "native": "{1|He} {2|encouraged} {3|students} {8|to study} {4|math}, {5|statistics} {6|and} {7|communication}, {9|and} {10|to learn} {11|how} {13|to use} {12|AI tools}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Murthy} {2|sagte}, {2|dass} {3|Bildungseinrichtungen} {4|ihre Lehrpläne} {5|aktualisieren sollten} {6|und} {7|Unternehmen} {8|Möglichkeiten zur Weiterbildung} {9|anbieten sollten}.",
+          "native": "{1|Murthy} {2|said} {3|educational institutions} {5|should update} {4|their courses} {6|and} {7|companies} {9|should offer} {8|learning opportunities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|betonte} {3|auch} {4|das Potenzial der} künstlichen {5|Intelligenz}, {6|um} {7|digitale Dienstleistungen} {8|für kleine Unternehmen} {9|und} {10|andere Gruppen} {11|in Indien} {12|zu verbessern}.",
+          "native": "{1|He} {3|also} {2|highlighted} {4|the potential of} {5|AI} {6|to} {12|improve} {7|digital services} {8|for small businesses} {9|and} {10|other groups} {11|in India}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T05:45:00+00:00",
+  "id": "2026-12-06-de-b2-indian-leader-urges-turning-ai-from-job-threat-to-opportunit",
+  "date": "2026-12-06",
+  "published": "2026-12-06T13:28:55+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Indian leader urges turning AI from job threat to opportunity",
+    "url": "https://www.ibtimes.co.in/we-need-turn-ai-job-eliminator-into-job-creator-narayana-murthy-908934",
+    "publisher": "ibtimes.co.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ibtimes.co.in",
+        "url": "https://www.ibtimes.co.in/we-need-turn-ai-job-eliminator-into-job-creator-narayana-murthy-908934",
+        "title": "We need to turn AI from a job eliminator into a job creator: Narayana Murthy"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

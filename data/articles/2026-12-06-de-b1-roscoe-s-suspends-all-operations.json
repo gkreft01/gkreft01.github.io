@@ -1,0 +1,108 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Roscoe's} {2|setzt} {3|alle Aktivitäten} vorübergehend {2|aus}.",
+    "native": "{1|Roscoe's} {2|Suspends} {3|All Operations}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Restaurant Roscoe's House} {2|of Chicken} '{3|N Waffles} {4|hat} {5|alle Geschäftstätigkeiten} {6|eingestellt}.",
+          "native": "{1|Roscoe's House} {2|of Chicken} '{3|N Waffles} {4|has} {6|stopped} {5|all business operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Restaurantkette}, die {2|für ihre} traditionelle, {3|herzhafte} {4|Küche} {5|bekannt} ist, hat {6|diese Entscheidung} {7|nach mehr als 50 Jahren im Geschäft} {8|getroffen}.",
+          "native": "{1|The restaurant chain}, {5|known} {2|for its} {3|soul} {4|food}, {8|made} {6|the decision} {7|after more than 50 years in business}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Unternehmen} hat {2|die Neuigkeiten} {3|über} {4|einen Beitrag} in den {5|sozialen} {6|Medien} {7|bekannt gegeben}.",
+          "native": "{1|The company} {7|shared} {2|the news} {3|through} a {5|social} {6|media} {4|post}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Unternehmen} {2|erklärte}, dass {3|dies} {4|eine schwierige Entscheidung} {5|gewesen} sei.",
+          "native": "{1|The company} {2|said} {3|it} {5|was} {4|a difficult choice}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|erwähnten}, dass {3|sie} {4|alle} möglichen {5|Optionen} in {6|Betracht gezogen hätten}, {7|um} {8|den Betrieb} {9|aufrechtzuerhalten}.",
+          "native": "{1|They} {2|mentioned} {3|they} {6|had considered} {4|all} {5|options} {7|to} {9|keep} {8|the doors} {9|open}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Allerdings} {2|gaben} {3|sie} {4|nicht} {2|an}, {5|warum} {6|sie} {7|den Betrieb} {8|eingestellt} haben.",
+          "native": "{1|However}, {3|they} {2|did} {4|not} {2|say} {5|why} {6|they} {8|stopped} {7|operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Anfang} {2|dieses} {3|Jahres} {4|planten} {5|sie}, {6|neue Filialen} {7|in San Francisco und San Diego} {8|zu eröffnen}.",
+          "native": "{1|Earlier} {2|this} {3|year}, {5|they} {4|had plans} {8|to open} {6|new locations} {7|in San Francisco and San Diego}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Roscoe's} {2|bedankte sich} bei {3|seinen Mitarbeitern} {4|für ihre Arbeit}.",
+          "native": "{1|Roscoe's} {2|thanked} {3|its employees} {4|for their work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Restaurant} {2|hat} im Laufe der Jahre {3|viele berühmte Persönlichkeiten} {4|bewirtet}, {5|darunter ehemalige Präsidenten und Prominente}.",
+          "native": "{1|The restaurant} {2|has} {4|served} {3|many famous people}, {5|including former presidents and celebrities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|gibt} {3|Niederlassungen} {4|in Los Angeles}, {5|Pasadena}, {6|Long Beach} {7|und} {8|anderen Regionen}.",
+          "native": "{1|It} {2|has} {3|locations} {4|in Los Angeles}, {5|Pasadena}, {6|Long Beach}, {7|and} {8|other areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Unternehmen} {2|hofft}, {3|bald} {4|wieder} {5|den Geschäftsbetrieb aufnehmen} {6|zu} können.",
+          "native": "{1|The company} {2|hopes} {6|to} {4|return} {5|to business} {3|soon}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T01:15:00+00:00",
+  "id": "2026-12-06-de-b1-roscoe-s-suspends-all-operations",
+  "date": "2026-12-06",
+  "published": "2026-12-06T13:13:02+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Roscoe's Suspends All Operations",
+    "url": "https://kfiam640.iheart.com/content/2026-12-05-roscoes-house-of-chicken-n-waffles-suspends-all-operations/",
+    "publisher": "iheart.com, foxbusiness.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://kfiam640.iheart.com/content/2026-12-05-roscoes-house-of-chicken-n-waffles-suspends-all-operations/",
+        "title": "Roscoe's House of Chicken 'N Waffles Suspends All Operations"
+      },
+      {
+        "outlet": "foxbusiness.com",
+        "url": "https://www.foxbusiness.com/lifestyle/iconic-los-angeles-restaurant-roscoes-house-chicken-n-waffles-suspends-all-operations-after-50-years",
+        "title": "Roscoe's House of Chicken 'N Waffles suspends all business operations"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
