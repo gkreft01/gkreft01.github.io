@@ -1,0 +1,118 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Österreichischer Skifahrer} {2|gewinnt} den {3|ersten} {4|Super-G} {5|des Weltcups}.",
+    "native": "{1|Austrian Skier} {2|Wins} {3|First} {5|World Cup} {4|Super-G}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Raphael Haaser} {2|aus Österreich} {3|gewann} {4|am Samstag} {5|seinen ersten Super-G-Weltcuprennen}.",
+          "native": "{1|Raphael Haaser} {2|of Austria} {3|won} {5|his first World Cup super-G race} {4|on Saturday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|beendete} {1|das Rennen} {3|0},{4|17} {5|Sekunden} {6|vor} {7|Marco Odermatt} {8|aus der Schweiz}.",
+          "native": "{1|He} {2|finished} {3|0}.{4|17} {5|seconds} {6|ahead of} {7|Marco Odermatt} {8|from Switzerland}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Drei österreichische Skirennläufer} {2|belegten} {3|die vordersten} {4|Plätze}, {5|darunter Vincent Kriechmayr}, {6|der den dritten Platz} erreichte.",
+          "native": "{1|Three Austrian skiers} {2|finished in} {3|the top} {4|four}, {5|including Vincent Kriechmayr} {6|in third place}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Haaser} {2|sagte}, {3|er} {4|sei} sehr {5|erfreut}, {6|dieses Ziel} {7|nach vielen Versuchen} {8|erreicht zu} haben.",
+          "native": "{1|Haaser} {2|said} {3|he} {4|was} {5|happy} {8|to achieve} {6|this goal} {7|after many attempts}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Haaser} {2|machte} {3|in den letzten Kurven} {4|einen Fehler}, {5|konnte} {6|aber} {7|dennoch} {8|stark} ins Ziel {9|fahren}.",
+          "native": "{1|Haaser} {2|made} {4|a mistake} {3|in the last turns} {6|but} {5|managed} {7|to} {9|finish} {8|strong}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kriechmayr} {2|sagte}, {3|er} {4|habe} {5|im letzten Abschnitt des Rennens} {6|etwas Zeit} {4|verloren}, {7|zeigte} {8|aber} {9|dennoch} {10|eine gute Leistung}.",
+          "native": "{1|Kriechmayr} {2|said} {3|he} {4|lost} {6|some time} {5|in the final part of the race} {8|but} {9|still} {7|had} {10|a good performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beide Skifahrer} {2|lobten} {3|die Strecke} {4|und} {5|die Bedingungen}.",
+          "native": "{1|Both skiers} {2|praised} {3|the course} {4|and} {5|the conditions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ryan Cochran-Siegle} {2|aus den} {3|USA} {4|belegte} {5|den sechsten Platz} {6|und verlängerte} damit die {7|lange} {8|Durststrecke} {9|des US-Teams} {10|nach einem} {11|Sieg} im {12|Super-G}.",
+          "native": "{1|Ryan Cochran-Siegle} {2|from the} {3|U}.{3|S}. {4|finished} {5|sixth}, {6|continuing} {9|the U}.{9|S}. {9|team’s} {7|long} {8|wait} {10|for a} {12|super-G} {11|win}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Odermatt}, {2|der} {3|am Vortag} {4|den Abfahrtswettbewerb} {5|gewonnen} hatte, {6|erreichte} {7|dennoch} {8|einen} {9|Platz} auf {10|dem Podium}.",
+          "native": "{1|Odermatt}, {2|who} {5|won} {4|the downhill} {3|the day before}, {7|still} {6|managed} {8|a} {10|podium} {9|finish}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte}, {3|das Rennen} {4|sei} {5|anspruchsvoll} {4|gewesen}, {6|mit vielen Kurven und hoher Geschwindigkeit}.",
+          "native": "{1|He} {2|said} {3|the race} {4|was} {5|difficult} {6|with many turns and high speed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cochran-Siegle} {2|sagte}, {3|der Golfplatz} {4|sei} {5|in gutem Zustand}, {5|aber anspruchsvoll}.",
+          "native": "{1|Cochran-Siegle} {2|said} {3|the course} {4|was} {5|in good shape but challenging}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der französische Skifahrer Cyprien Sarrazin}, der {2|nach einer Verletzung} {3|zurückkehrt}, {4|belegte} {5|nach einer starken Leistung} {6|den achten Platz}.",
+          "native": "{1|French skier Cyprien Sarrazin}, {3|returning} {2|from injury}, {4|finished} {6|eighth} {5|after a strong performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Veranstaltung} {2|endete} {3|am Sonntag} {4|mit einem Riesenslalom-Rennen}.",
+          "native": "{1|The event} {2|ended} {4|with a giant slalom race} {3|on Sunday}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T20:30:00+00:00",
+  "id": "2026-12-06-de-b1-austrian-skier-wins-first-world-cup-super-g",
+  "date": "2026-12-06",
+  "published": "2026-12-06T18:32:41+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Austrian Skier Wins First World Cup Super-G",
+    "url": "https://www.aspentimes.com/news/haaser-claims-first-career-world-cup-win-at-birds-of-prey-super-g/",
+    "publisher": "aspentimes.com, durangoherald.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aspentimes.com",
+        "url": "https://www.aspentimes.com/news/haaser-claims-first-career-world-cup-win-at-birds-of-prey-super-g/",
+        "title": "Haaser claims first career World Cup win at Birds of Prey super-G"
+      },
+      {
+        "outlet": "durangoherald.com",
+        "url": "https://www.durangoherald.com/articles/associated-press/austrian-ski-racer-raphael-haaser-finds-late-speed-takes-opening-super-g-for-1st-world-cup-win/",
+        "title": "Austrian ski racer Raphael Haaser finds late speed, takes opening super-G for 1st World Cup win"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

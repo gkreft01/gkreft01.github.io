@@ -1,0 +1,118 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Un skieur autrichien} {2|remporte} {3|la première Coupe du monde de super-G}.",
+    "native": "{1|Austrian Skier} {2|Wins} {3|First World Cup Super-G}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Raphael Haaser}, {2|originaire d'Autriche}, {3|a remporté} {4|samedi} {5|sa première} {6|course} {7|de Coupe} {8|du monde} {9|de super-G}.",
+          "native": "{1|Raphael Haaser} {2|of Austria} {3|won} {5|his first} {8|World} {7|Cup} {9|super-G} {6|race} {4|on Saturday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a franchi} la ligne d'arrivée avec un temps de {3|0},{4|17} {5|seconde} de {6|moins} {7|que} {8|Marco Odermatt}, originaire {9|de Suisse}.",
+          "native": "{1|He} {2|finished} {3|0}.{4|17} {5|seconds} {6|ahead} {7|of} {8|Marco Odermatt} {9|from Switzerland}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trois skieurs autrichiens} {2|se sont classés} {3|parmi les quatre premiers}, {4|dont Vincent Kriechmayr}, qui {5|a} {2|terminé} {6|troisième}.",
+          "native": "{1|Three Austrian skiers} {2|finished} {3|in the top four}, {4|including Vincent Kriechmayr} {5|in} {6|third place}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Haaser} {2|a déclaré} {3|qu'il} {4|était} {5|heureux} {6|d'avoir atteint} {7|cet objectif} {8|après} {9|de nombreuses tentatives}.",
+          "native": "{1|Haaser} {2|said} {3|he} {4|was} {5|happy} {6|to achieve} {7|this goal} {8|after} {9|many attempts}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Haaser} {2|a commis} {3|une erreur} {4|dans les derniers virages}, {5|mais} a {6|réussi} {7|à terminer} la course {8|en force}.",
+          "native": "{1|Haaser} {2|made} {3|a mistake} {4|in the last turns} {5|but} {6|managed} {7|to finish} {8|strong}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kriechmayr} {2|a déclaré} avoir {3|perdu} {4|du temps} {5|dans la dernière partie de la course}, {6|mais} {7|qu'il} avait tout de {8|même} {9|réalisé} {10|une bonne performance}.",
+          "native": "{1|Kriechmayr} {2|said} {7|he} {3|lost} {4|some time} {5|in the final part of the race} {6|but} {8|still} {9|had} {10|a good performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les deux skieurs} ont fait {2|l'éloge} {3|du parcours} {4|et} {5|des conditions}.",
+          "native": "{1|Both skiers} {2|praised} {3|the course} {4|and} {5|the conditions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ryan Cochran-Siegle}, {2|des États-Unis}, {3|a terminé} {4|sixième}, {5|prolongeant} ainsi {6|l'attente} {7|de l'équipe} {8|américaine} {9|pour une victoire en super-G}.",
+          "native": "{1|Ryan Cochran-Siegle} {2|from the U}.{2|S}. {3|finished} {4|sixth}, {5|continuing} {8|the U}.{8|S}. {7|team’s} {6|long wait} {9|for a super-G win}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Odermatt}, {2|qui} {3|avait remporté} {4|la descente} {5|la veille}, a {6|tout de même} {7|réussi à} {8|se classer} parmi les trois {9|premiers}.",
+          "native": "{1|Odermatt}, {2|who} {3|won} {4|the downhill} {5|the day before}, {6|still} {7|managed} {8|a} {9|podium} {8|finish}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} que {3|la course} {4|était} {5|difficile}, {5|avec} {6|de nombreux virages} {7|et} {8|des vitesses élevées}.",
+          "native": "{1|He} {2|said} {3|the race} {4|was} {5|difficult with} {6|many turns} {7|and} {8|high speed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cochran-Siegle} {2|a déclaré} que {3|le parcours} {4|était} {5|en bon état}, {6|mais} qu'il {7|était exigeant}.",
+          "native": "{1|Cochran-Siegle} {2|said} {3|the course} {4|was} {5|in good shape} {6|but} {7|challenging}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le skieur français Cyprien Sarrazin}, {2|de retour} {3|après une blessure}, {4|a terminé} {5|huitième} {6|après une performance solide}.",
+          "native": "{1|French skier Cyprien Sarrazin}, {2|returning} {3|from injury}, {4|finished} {5|eighth} {6|after a strong performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'événement} {2|s'est conclu} {3|dimanche} {4|par une course de slalom géant}.",
+          "native": "{1|The event} {2|ended} {4|with a giant slalom race} {3|on Sunday}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T20:30:00+00:00",
+  "id": "2026-12-06-fr-b1-austrian-skier-wins-first-world-cup-super-g",
+  "date": "2026-12-06",
+  "published": "2026-12-06T18:27:49+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Austrian Skier Wins First World Cup Super-G",
+    "url": "https://www.aspentimes.com/news/haaser-claims-first-career-world-cup-win-at-birds-of-prey-super-g/",
+    "publisher": "aspentimes.com, durangoherald.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aspentimes.com",
+        "url": "https://www.aspentimes.com/news/haaser-claims-first-career-world-cup-win-at-birds-of-prey-super-g/",
+        "title": "Haaser claims first career World Cup win at Birds of Prey super-G"
+      },
+      {
+        "outlet": "durangoherald.com",
+        "url": "https://www.durangoherald.com/articles/associated-press/austrian-ski-racer-raphael-haaser-finds-late-speed-takes-opening-super-g-for-1st-world-cup-win/",
+        "title": "Austrian ski racer Raphael Haaser finds late speed, takes opening super-G for 1st World Cup win"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,103 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Gewalttätige Angriffe} {2|töten} {3|Dutzende Menschen} {4|in Nigeria}, {5|die Opferzahlen} {6|variieren} {7|je nach} {8|betroffener Gruppe}.",
+    "native": "{1|Violent Attacks} {2|Kill} {3|Dozens} {4|in Nigeria}, {5|Casualties} {6|Vary} {7|by} {8|Group}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Laut Angaben lokaler Behörden} sind {2|bei den jüngsten Angriffen} {3|auf Dörfer im Zentrum Nigerias} {4|mindestens 80 Menschen} {5|ums Leben} gekommen.",
+          "native": "{4|At least 80 people} {5|have died} {2|in recent attacks} {3|on villages in central Nigeria}, {1|according to local officials}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gewalt}, {2|die} {3|sich} {4|über zwei Tage} {3|erstreckte}, {5|hat} dazu {6|geführt}, dass {7|viele Leichen} {8|noch immer} {9|im} {10|Freien liegen}.",
+          "native": "{1|The violence}, {2|which} {3|took place} {4|over two days}, {5|has} {6|left} {7|many bodies} {8|still} {10|lying} {9|in} {10|the open}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die genaue Zahl} {2|der Todesfälle} {3|ist} {4|unklar}, {5|da verschiedene Gruppen unterschiedliche Angaben machen}.",
+          "native": "{1|The exact number} {2|of deaths} {3|is} {4|unclear}, {5|with different groups giving varying figures}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die lokalen Behörden} {2|bestätigten} {3|die Angriffe}, {4|gaben} {5|aber} {6|keine} {7|endgültige} {8|Zahl} {9|der Todesopfer} {4|bekannt}.",
+          "native": "{1|Local authorities} {2|confirmed} {3|the attacks} {5|but} {4|did} {6|not} {4|provide} {6|a} {7|final} {9|death} {8|toll}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Angriffe} {2|richteten sich} gegen {3|Gemeinschaften} {4|im Bundesstaat Plateau}, {5|wo} {6|langjährige Konflikte} {7|um Land und Ressourcen} {8|häufig zu Zusammenstößen} {9|führen}.",
+          "native": "{1|The attacks} {2|targeted} {3|communities} {4|in Plateau state}, {5|where} {6|long-standing conflicts} {7|over land and resources} {9|have led} {8|to frequent clashes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Muslimische Viehzüchter} {2|und} {3|christliche Bauern} {4|stehen} {5|seit Jahren in Konflikt}.",
+          "native": "{1|Muslim herders} {2|and} {3|Christian farmers} {4|have been} {5|at odds for years}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Verschiedene Gruppen}, {2|darunter} {3|eine lokale Jugendorganisation} {4|und eine} {5|Mitarbeiterin} des {6|Roten} {7|Kreuzes}, {8|meldeten} {9|unterschiedliche} {10|Todeszahlen}, {11|was} {12|es} {13|schwierig} {11|macht}, {14|die tatsächliche Zahl} {15|der Todesfälle} {16|zu ermitteln}.",
+          "native": "{1|Different groups}, {2|including} {3|a local youth organisation} {4|and a} {6|Red} {7|Cross} {5|worker}, {8|reported} {9|different} {10|numbers} {15|of} {10|deaths}, {11|making} {12|it} {13|hard} {16|to know} {14|the true toll}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der} {2|Gouverneur} {3|des Bundesstaates} {4|beschrieb} {5|die Situation} {6|als} {7|äußerst schwierig} {8|und} {9|verhängte} {10|neue Einschränkungen}, {11|um} {12|die Sicherheit} {13|zu verbessern}.",
+          "native": "{1|The} {3|state} {2|governor} {4|described} {5|the situation} {6|as} {7|very difficult} {8|and} {9|imposed} {10|new restrictions} {11|to} {13|improve} {12|security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angesichts} der {2|bevorstehenden} {3|Wahlen} {4|warnten} {5|Beobachter}, {6|dass} {7|die Unsicherheit} {8|die Glaubwürdigkeit} {9|der Wahl} {10|beeinflussen könnte}.",
+          "native": "{1|With} {3|elections} {2|coming soon}, {5|observers} {4|warned} {6|that} {7|insecurity} {10|could affect} {8|the credibility} {9|of the vote}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Konflikt} {2|verstärkt} {3|weiterhin} {4|die Spannungen} {5|aufgrund} {6|der schwindenden Ressourcen} {7|in der Region}.",
+          "native": "{1|The conflict} {3|continues to} {2|fuel} {4|tensions} {5|over} {6|dwindling resources} {7|in the region}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T07:00:00+00:00",
+  "id": "2026-12-06-de-b2-violent-attacks-kill-dozens-in-nigeria-casualties-vary-by-gr",
+  "date": "2026-12-06",
+  "published": "2026-12-06T18:14:37+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Violent Attacks Kill Dozens in Nigeria, Casualties Vary by Group",
+    "url": "https://www.ghanamma.com/2026/12/06/scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks/",
+    "publisher": "ghanamma.com, openthemagazine.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/06/scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks/",
+        "title": "Scores killed in north-central Nigeria during spate of violent attacks"
+      },
+      {
+        "outlet": "openthemagazine.com",
+        "url": "https://openthemagazine.com/world/hamas-military-wing-commander-killed-in-israeli-strike-in-gaza-idf-confirms",
+        "title": "Hamas Military Wing Commander Nafid Zibeh Killed in Israeli Airstrike, IDF Confirms"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

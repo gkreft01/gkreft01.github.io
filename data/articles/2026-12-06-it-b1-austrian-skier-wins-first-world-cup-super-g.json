@@ -1,0 +1,118 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Lo sciatore austriaco} {2|vince} {3|la prima gara} di {4|Coppa} del {5|Mondo} {6|di Super-G}.",
+    "native": "{1|Austrian Skier} {2|Wins} {3|First} {5|World} {4|Cup} {6|Super-G}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Sabato}, {2|Raphael Haaser}, {3|austriaco}, {4|ha vinto} {5|la sua} {6|prima} {7|gara} di {8|Coppa} {9|del Mondo} {10|nella} {11|specialità super-gigante}.",
+          "native": "{2|Raphael Haaser} {3|of Austria} {4|won} {5|his} {6|first} {9|World} {8|Cup} {11|super-G} {7|race} {10|on} {1|Saturday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|concluso} {1|la gara} con {3|un vantaggio} di {4|0},{5|17} {6|secondi} su {7|Marco Odermatt}, {8|proveniente dalla Svizzera}.",
+          "native": "{1|He} {2|finished} {4|0}.{5|17} {6|seconds} {3|ahead of} {7|Marco Odermatt} {8|from Switzerland}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tre sciatori austriaci} {2|si sono classificati} {3|tra i primi quattro}, {4|tra cui Vincent Kriechmayr}, che si è piazzato {5|al terzo posto}.",
+          "native": "{1|Three Austrian skiers} {2|finished} {3|in the top four}, {4|including Vincent Kriechmayr} {5|in third place}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Haaser} {2|ha dichiarato} {3|di} {4|essere} molto {5|contento} {6|di aver raggiunto} {7|questo obiettivo} {8|dopo numerosi tentativi}.",
+          "native": "{1|Haaser} {2|said} {3|he} {4|was} {5|happy} {6|to achieve} {7|this goal} {8|after many attempts}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Haaser} {2|ha commesso} {3|un errore} {4|negli ultimi tornanti}, {5|ma} {6|è riuscita} {7|a concludere} la gara {8|con una buona performance}.",
+          "native": "{1|Haaser} {2|made} {3|a mistake} {4|in the last turns} {5|but} {6|managed} {7|to finish} {8|strong}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kriechmayr} {2|ha dichiarato} di {3|aver} {4|perso} {5|un po}' {6|di tempo} {7|nella parte finale della gara}, {8|ma} di aver {9|comunque} {10|offerto} {11|una buona prestazione}.",
+          "native": "{1|Kriechmayr} {2|said} {3|he} {4|lost} {5|some} {6|time} {7|in the final part of the race} {8|but} {9|still} {10|had} {11|a good performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sia} gli {2|sciatori} che gli snowboarder {3|hanno elogiato} {4|il percorso} {5|e} {6|le condizioni}.",
+          "native": "{1|Both} {2|skiers} {3|praised} {4|the course} {5|and} {6|the conditions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ryan Cochran-Siegle}, {2|degli} {3|Stati Uniti}, {4|si è classificato} {5|sesto}, {6|prolungando} {7|l'attesa} {8|della} {9|squadra} {10|statunitense} {11|per una} {12|vittoria} {13|nella discesa libera}.",
+          "native": "{1|Ryan Cochran-Siegle} {2|from the} {3|U}.{3|S}. {4|finished} {5|sixth}, {6|continuing} {8|the} {10|U}.{10|S}. {9|team’s} {7|long wait} {11|for a} {13|super-G} {12|win}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Odermatt}, {2|che} {3|il giorno} {4|prima} {5|aveva vinto} {6|la discesa}, è {7|comunque} {8|riuscito} a conquistare {9|un posto} {10|sul podio}.",
+          "native": "{1|Odermatt}, {2|who} {5|won} {6|the downhill} {3|the day} {4|before}, {7|still} {8|managed} {9|a} {10|podium finish}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|detto che} {3|la gara} {4|era} {5|impegnativa}, {6|con molte curve e velocità elevate}.",
+          "native": "{1|He} {2|said} {3|the race} {4|was} {5|difficult} {6|with many turns and high speed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cochran-Siegle} {2|ha affermato} che {3|il percorso} {4|era} {5|in buone condizioni}, {6|ma} presentava {7|delle difficoltà}.",
+          "native": "{1|Cochran-Siegle} {2|said} {3|the course} {4|was} {5|in good shape} {6|but} {7|challenging}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il francese Cyprien Sarrazin}, {2|reduce da} {3|un infortunio}, {4|si è classificato} {5|ottavo} {6|grazie a una prestazione di alto livello}.",
+          "native": "{1|French skier Cyprien Sarrazin}, {2|returning from} {3|injury}, {4|finished} {5|eighth} {6|after a strong performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'evento} {2|si è concluso} {3|domenica} {4|con una} {5|gara} di {6|slalom} {7|gigante}.",
+          "native": "{1|The event} {2|ended} {4|with a} {7|giant} {6|slalom} {5|race} {3|on Sunday}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-05T20:30:00+00:00",
+  "id": "2026-12-06-it-b1-austrian-skier-wins-first-world-cup-super-g",
+  "date": "2026-12-06",
+  "published": "2026-12-06T18:37:45+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Austrian Skier Wins First World Cup Super-G",
+    "url": "https://www.aspentimes.com/news/haaser-claims-first-career-world-cup-win-at-birds-of-prey-super-g/",
+    "publisher": "aspentimes.com, durangoherald.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aspentimes.com",
+        "url": "https://www.aspentimes.com/news/haaser-claims-first-career-world-cup-win-at-birds-of-prey-super-g/",
+        "title": "Haaser claims first career World Cup win at Birds of Prey super-G"
+      },
+      {
+        "outlet": "durangoherald.com",
+        "url": "https://www.durangoherald.com/articles/associated-press/austrian-ski-racer-raphael-haaser-finds-late-speed-takes-opening-super-g-for-1st-world-cup-win/",
+        "title": "Austrian ski racer Raphael Haaser finds late speed, takes opening super-G for 1st World Cup win"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
