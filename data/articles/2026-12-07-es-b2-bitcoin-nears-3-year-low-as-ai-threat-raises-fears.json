@@ -1,0 +1,117 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|El precio de Bitcoin} {2|se acerca} a {3|su mínimo} de {4|los últimos tres años}, {5|mientras que} {6|las preocupaciones} {7|sobre la inteligencia artificial} {8|generan} {9|temor}.",
+    "native": "{1|Bitcoin} {2|nears} {4|3-year} {3|low} {5|as} {7|AI} {6|threat} {8|raises} {9|fears}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El precio} {2|de Bitcoin} {3|se} {4|acerca} {5|a su} {6|mínimo} {7|en casi tres años}, {8|debido a} las {9|crecientes} {10|preocupaciones} {11|sobre cómo} {12|la inteligencia artificial} {13|podría comprometer} {14|los sistemas} {15|de encriptación}.",
+          "native": "{2|Bitcoin} {3|is} {4|close} {5|to its} {6|lowest} {1|price} {7|in almost three years}, {8|as} {10|worries} {11|about} {12|AI} {13|breaking} {15|encryption} {14|systems} {9|grow}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La} {2|criptomoneda} más {3|grande}, {4|Bitcoin}, {5|cayó} por {6|debajo} de los {7|41}.{8|000 dólares} {9|durante el fin} {10|de semana} {11|y} {12|ha perdido} {13|más} {14|del} {15|40}% de su valor {16|este} {17|año}.",
+          "native": "{1|The} {3|biggest} {2|cryptocurrency}, {4|Bitcoin}, {5|dropped} {6|below} ${7|41},{8|000} {9|over the} {10|weekend} {11|and} {12|has fallen} {13|more} {14|than} {15|40}% {16|this} {17|year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos expertos} {2|afirman} que {3|los riesgos} {4|asociados a} {5|la inteligencia artificial} {6|podrían afectar} a {7|las carteras digitales} {8|tradicionales}, {9|pero} {10|no a} {11|la tecnología blockchain} {12|en sí}.",
+          "native": "{1|Some experts} {2|say} {3|the risks} {4|from} {5|AI} {6|could hurt} {8|old-style} {7|wallets}, {9|but} {10|not} {11|the blockchain} {12|itself}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|Agencia} {3|de Seguridad} {4|Nacional} {5|de Estados Unidos} {6|está} {7|estudiando} {8|nuevas normas para} {9|la investigación} en {10|inteligencia artificial} {11|aplicada a la criptografía}.",
+          "native": "{1|The} {5|US} {4|National} {3|Security} {2|Agency} {6|is} {7|looking at} {8|new rules for} {10|AI} {9|research} {11|in cryptography}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunas empresas} {2|están implementando} {3|medidas} {4|de seguridad} {5|para evitar} {6|que} {7|la inteligencia artificial} {8|comprometa} {9|la seguridad de internet}.",
+          "native": "{1|Some companies} {2|are adding} {4|safety} {3|measures} {5|to stop} {7|AI} {6|from} {8|attacking} {9|internet security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Binance} {2|está apoyando} a {3|la} {4|industria} {5|de las criptomonedas} {6|con un} {7|plan} de {8|10} {9|millones} de dólares {10|para prepararse} {11|ante estas amenazas}.",
+          "native": "{1|Binance} {2|is helping} {3|the} {5|crypto} {4|industry} {6|with a} ${8|10} {9|million} {7|plan} {10|to prepare} {11|for these threats}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las acciones} {2|de empresas de ciberseguridad} {3|han aumentado}, {4|ya que} {5|los inversores} {6|apuestan} {7|a una mayor demanda} {8|de herramientas de protección}.",
+          "native": "{2|Cybersecurity} {1|stocks} {3|have gone up} {4|as} {5|investors} {6|bet} {7|on more demand} {8|for protection tools}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Empresas} {2|como Zscaler y CrowdStrike} {3|han experimentado} {4|un aumento} en {5|el valor} de {6|sus} {5|acciones}.",
+          "native": "{1|Companies} {2|like Zscaler and CrowdStrike} {3|have seen} {6|their} {5|shares} {4|rise}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos expertos} {2|afirman} que {3|la situación actual} {4|demuestra} {5|la necesidad} {6|de mejorar} {7|la seguridad}, {8|pero} {9|no} es motivo {10|para} entrar {11|en pánico}.",
+          "native": "{1|Some experts} {2|say} {3|the current situation} {4|shows} {5|the need} {6|for better} {7|security}, {8|but} {9|not} {10|to} {11|panic}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NEAR}, {2|una cadena de bloques} {3|que} {4|afirma} {5|ser} {6|resistente} {7|a los ataques cuánticos}, {8|ha experimentado} {9|un} {10|fuerte} {9|aumento} {11|en su valor recientemente}.",
+          "native": "{1|NEAR}, {2|a blockchain} {3|that} {4|says} {5|it is} {6|safe} {7|from quantum attacks}, {8|has} {9|risen} {10|sharply} {11|recently}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los mercados} {2|de criptomonedas} {3|han sido} {4|inestables} {5|debido} {6|a la incertidumbre} {7|sobre} {8|la magnitud de la} {9|amenaza} {10|que representa} {11|la inteligencia artificial}.",
+          "native": "{2|Crypto} {1|markets} {3|have been} {4|unstable} {5|because} {6|of the uncertainty} {7|about} {8|how big the} {11|AI} {9|threat} {10|is}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos} {2|afirman} que {3|el momento actual} {4|demuestra} {5|las ventajas} {6|de contar} con {7|sistemas} {8|seguros} y {9|centralizados}.",
+          "native": "{1|Some} {2|say} {3|the current moment} {4|shows} {5|the benefits} {6|of having} {8|secure}, {9|centralized} {7|systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El sector} {2|aún} {3|está lidiando} {4|con importantes ataques informáticos} {5|que} {6|han provocado} {7|la pérdida} de miles {8|de millones} {9|de activos digitales} {10|desde 2021}.",
+          "native": "{1|The industry} {3|is} {2|still} {3|dealing} {4|with major hacks} {5|that} {6|have} {7|stolen} {8|billions} {9|in digital assets} {10|since 2021}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T03:00:00+00:00",
+  "id": "2026-12-07-es-b2-bitcoin-nears-3-year-low-as-ai-threat-raises-fears",
+  "date": "2026-12-07",
+  "published": "2026-12-07T13:39:15+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Bitcoin nears 3-year low as AI threat raises fears",
+    "url": "https://www.deccanherald.com/business/markets/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-4244757",
+    "publisher": "deccanherald.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "deccanherald.com",
+        "url": "https://www.deccanherald.com/business/markets/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-4244757",
+        "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,127 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Amerikaner} {2|begehen} das {3|85}. {3|Jahrestag des} {4|Angriffs} auf {5|Pearl} {6|Harbor}.",
+    "native": "{1|Americans} {2|mark} {3|85th anniversary of} {5|Pearl} {6|Harbour} {4|attack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Amerikaner} {2|gedenken} {3|des 85}. {3|Jahrestages des} {4|Angriffs} auf {5|Pearl} {6|Harbor}, {7|der} dazu {8|führte}, dass {9|die USA} in {10|den Zweiten Weltkrieg} {11|eintraten}.",
+          "native": "{1|Americans} {2|are remembering} {3|the 85th anniversary of} the {5|Pearl} {6|Harbour} {4|attack}, {7|which} {8|led} {9|the US} {11|to join} {10|World War II}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eine zentrale Zeremonie} {2|ist} {3|für Hawaii} {4|geplant}, {5|wo} {6|der Angriff} {7|begann}.",
+          "native": "{1|A main ceremony} {2|is} {4|planned} {3|in Hawaii}, {5|where} {6|the attack} {7|started}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Weitere Veranstaltungen} {2|finden} {3|in New Orleans und Washington} {2|statt}, {4|darunter} die {5|Verlesung} {6|der Namen} {7|der Verstorbenen}.",
+          "native": "{1|Other events} {2|will take} place {3|in New Orleans and Washington}, {4|including} {5|reading} {6|the names} {7|of those who died}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Angriff} {2|ereignete sich} {3|am} {4|7}. {5|Dezember} {6|1941}, {7|als} {8|japanische Flugzeuge} {9|US-Streitkräfte} {10|in Pearl Harbor} {11|und} in {12|umliegenden Stützpunkten} {13|überraschten}.",
+          "native": "{1|The attack} {2|happened} {3|on} {5|December} {4|7}, {6|1941}, {7|when} {8|Japanese planes} {13|surprised} {9|US forces} {10|at Pearl Harbour} {11|and} {12|nearby bases}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Über} {2|2}.{3|400 Amerikaner} {4|wurden getötet}, {5|und} {6|viele Schiffe} {7|und} {8|Flugzeuge} {9|wurden zerstört}.",
+          "native": "{1|Over} {2|2},{3|400 Americans} {4|were killed}, {5|and} {6|many ships} {7|and} {8|planes} {9|were destroyed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Am nächsten} {2|Tag} {3|erklärten} {4|die Vereinigten Staaten} {5|Japan den} {6|Krieg}, {7|nachdem} {8|Präsident Roosevelt} {9|den Tag} {10|als} {11|einen Tag} {12|der Schande} {10|bezeichnet} hatte.",
+          "native": "{4|The US} {3|declared} {6|war} {5|on Japan} {1|the next} {2|day}, {7|after} {8|President Roosevelt} {10|called} {9|it} {11|a day} {12|of shame}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Es} {2|sind} {3|nur} noch {4|wenige Überlebende}, von denen {5|etwa} {6|10} {7|noch} {8|leben}.",
+          "native": "{4|Few survivors} {2|are left}, {1|with} {3|only} {5|about} {6|10} {7|still} {8|alive}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einer} {2|von ihnen}, {3|Freeman Johnson}, {4|verstarb im} Alter von {5|106 Jahren}.",
+          "native": "{1|One} {2|of them}, {3|Freeman Johnson}, {4|died at} {5|106}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein Projekt} {2|wird} {3|ebenfalls} {4|gestartet}, {5|um} {6|die Überreste} {7|von Seeleuten} {8|und} {9|Marinesoldaten} {10|zu identifizieren}, die {11|bei dem Angriff} {12|getötet} wurden.",
+          "native": "{1|A project} {2|is} {3|also} {4|starting} {5|to} {10|identify} {6|remains} {7|of sailors} {8|and} {9|Marines} {12|killed} {11|in the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Familienangehörige} {2|werden} {3|während der Zeremonie} {4|gelbe Rosen auf} {5|die Sargabsichten} {6|legen}.",
+          "native": "{1|Family members} {2|will} {6|place} {4|yellow roses on} {5|caskets} {3|during the ceremony}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Einige Menschen}, {2|wie Seymour Rosenthal}, haben {3|den Angriff} {4|überlebt}.",
+          "native": "{1|Some people}, {2|like Seymour Rosenthal}, {4|lived through} {3|the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|war} {3|am Tag} {4|zuvor} {5|spät} {6|unterwegs} {7|und} {8|schlief} {9|während des Bombenangriffs}.",
+          "native": "{1|He} {2|stayed} {6|out} {5|late} {3|on the day} {4|before} {7|and} {8|slept} {9|through the bombing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Seine Söhne} {2|besuchen} {3|jetzt} {4|Hawaii}, {5|um} an {6|ihn} {7|zu erinnern}.",
+          "native": "{1|His sons} {2|are} {3|now} {2|visiting} {4|Hawaii} {5|to} {7|remember} {6|him}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Man} {2|sagt}, {3|seine Erfahrungen} {4|seien} {5|zu schmerzhaft} gewesen, {6|um sie zu} {7|teilen}.",
+          "native": "{1|They} {2|say} {3|his experience} {4|was} {5|too painful} {6|to} {7|share}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T03:00:00+00:00",
+  "id": "2026-12-07-de-b1-americans-mark-85th-anniversary-of-pearl-harbour-attack",
+  "date": "2026-12-07",
+  "published": "2026-12-07T13:06:26+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Americans mark 85th anniversary of Pearl Harbour attack",
+    "url": "https://www.warringtonguardian.co.uk/news/national/26794260.americans-observe-85th-anniversary-attack-pearl-harbour/",
+    "publisher": "warringtonguardian.co.uk, miningjournal.net",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "warringtonguardian.co.uk",
+        "url": "https://www.warringtonguardian.co.uk/news/national/26794260.americans-observe-85th-anniversary-attack-pearl-harbour/",
+        "title": "Americans to observe 85th anniversary of attack on Pearl Harbour"
+      },
+      {
+        "outlet": "miningjournal.net",
+        "url": "https://www.miningjournal.net/news/front-page-news/2026/12/a-night-out-before-the-pearl-harbor-attack-85-years-ago-may-have-saved-an-army-privates-life/",
+        "title": "A night out before the Pearl Harbor attack 85 years ago may have saved an Army private's life"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

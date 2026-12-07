@@ -1,0 +1,93 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|US-Militär} {2|greift} {3|Boot} {4|im Karibischen Meer} {2|an}, {5|zwei Menschen} {6|sterben}.",
+    "native": "{1|U}.{1|S}. {1|military} {2|attacks} drug {3|boat} {4|in Caribbean Sea}, {6|killing} {5|2 people}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Das US-Militär} {2|hat} {3|ein Boot} {2|zerstört}, {4|das} {5|angeblich} {6|Drogen} {7|im Karibischen Meer} {8|schmuggelte}. Dabei {9|kamen} {10|zwei Menschen} {9|ums Leben}.",
+          "native": "{1|The U}.{1|S}. {1|military} {2|destroyed} {3|a boat} {4|it} {5|said} {8|was smuggling} {6|drugs} {7|in the Caribbean Sea}, {9|killing} {10|two people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Angriff} {2|ereignete sich} {3|im} {4|Rahmen} {5|einer Kampagne} {6|gegen} {7|Gruppen}, die {8|die USA} {9|in Lateinamerika} {10|als} \"{11|Drogenterroristen}\" {10|bezeichnen}.",
+          "native": "{1|The attack} {2|happened} {3|as} {4|part of} {5|a campaign} {6|against} {7|groups} {8|the U}.S. {10|calls} '{11|narcoterrorists}' {9|in Latin America}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Militär} {2|hat} {3|keine} {4|Beweise} dafür {5|vorgelegt}, dass {6|das Boot} {7|Drogen} {8|transportiert hat}.",
+          "native": "{1|The military} {2|did} {3|not} {5|show} {4|proof} {6|the boat} {8|was carrying} {7|drugs}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Angriff} {2|erhöht} {3|die Gesamtzahl der} {4|bei solchen Angriffen} {5|getöteten} {6|Menschen} {7|auf mindestens 248} {8|seit September 2025}.",
+          "native": "{1|The attack} {2|brings} {3|the total number of} {6|people} {5|killed} {4|in such strikes} {7|to at least 248} {8|since September 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kritiker} {2|bemängeln}, dass {3|die Angriffe} {4|möglicherweise} {5|illegal} {6|sind} {7|und} {8|den Drogenkonsum} {9|in den} {10|USA} {11|nicht gestoppt haben}. {12|Einige Gesetzgeber} {13|äußern Zweifel}, {14|ob} {15|diese Angriffe} im {16|Einklang} {17|mit dem Völkerrecht} {18|stehen}.",
+          "native": "{1|Critics} {2|say} {3|the strikes} {4|may} {6|be} {5|illegal} {7|and} {11|have not stopped} {8|drug use} {9|in the} {10|U}.{10|S}. {12|Some lawmakers} {13|are questioning} {14|whether} {15|the attacks} {18|are} {16|fair} {17|under international law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Bei dem Angriff} {2|setzte} {3|das Militär} {4|ein Flugzeug} {2|ein}, {5|das} {6|einem gewöhnlichen zivilen Flugzeug} {7|ähnelte}.",
+          "native": "{3|The military} {2|used} {4|a plane} {5|that} {7|looked like} {6|a regular civilian aircraft} {1|in the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die US-Regierung} {2|hat} {3|keine} {4|eindeutigen Beweise} {5|dafür} {6|vorgelegt}, {7|welche Rolle das Boot} {8|im Drogenhandel} gespielt hat.",
+          "native": "{1|The U}.{1|S}. {1|government} {2|has} {3|not} {6|provided} {4|clear evidence} {5|about} {7|the boat's role} {8|in drug trafficking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Gesetzgeber} {2|fordern} {3|weitere Informationen} {4|über} {5|die Angriffe} {6|und} {7|deren Auswirkungen} {8|auf den Drogenkonsum} {9|in den Vereinigten Staaten}.",
+          "native": "{1|Some lawmakers} {2|are asking for} {3|more information} {4|about} {5|the attacks} {6|and} {7|their effects} {8|on drug use} {9|in the U}.{9|S}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T00:45:00+00:00",
+  "id": "2026-12-07-de-b2-u-s-military-attacks-drug-boat-in-caribbean-sea-killing-2-pe",
+  "date": "2026-12-07",
+  "published": "2026-12-07T12:48:21+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. military attacks drug boat in Caribbean Sea, killing 2 people",
+    "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+    "publisher": "cbsnews.com, naharnet.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+        "title": "U.S. military destroys alleged drug boat in Caribbean Sea, killing 2 people"
+      },
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com:443/stories/en/324246-israel-s-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+        "title": "Israel's Eisenkot says he has formed a new government for parliament approval"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
