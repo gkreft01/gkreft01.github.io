@@ -1,0 +1,93 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Le sommet Gitex} {2|2026} {3|abordera} les thèmes {4|de l'intelligence artificielle}, {5|de la sécurité} {6|et} {7|des tendances technologiques mondiales}.",
+    "native": "{1|Gitex Summit} {2|2026} {3|to discuss} {4|AI}, {5|security} {6|and} {7|global tech trends}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le sommet Gitex} {2|2026} {3|se déroulera} {4|à Dubaï} {5|le 7 décembre} et sera {6|axé} {7|sur} {8|l'intelligence artificielle}, {9|les investissements technologiques} {10|et} {11|la sécurité nationale}.",
+          "native": "{1|The Gitex Summit} {2|2026} {3|will start} {4|in Dubai} {5|on December 7}, {6|focusing} {7|on} {8|AI}, {9|technology investment} {10|and} {11|national security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cet événement} {2|réunira} des {3|experts}, {4|des investisseurs} {5|et} {6|des représentants} {7|du gouvernement} {8|afin de discuter de} {9|la concurrence croissante pour} {10|la suprématie technologique}.",
+          "native": "{1|It} {2|will bring together} {3|experts}, {4|investors} {5|and} {7|government} {6|officials} {8|to discuss} {9|the growing competition for} {10|technological leadership}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'événement} {2|se déroulera} {3|au Dubai World Trade Centre}.",
+          "native": "{1|The event} {2|will take place} {3|at Dubai World Trade Centre}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lors} {2|de ce sommet}, les {3|dirigeants} {4|discuteront} {5|des} {6|effets économiques et politiques de} l'intelligence {7|artificielle}, {8|notamment} de {9|la concurrence pour} {10|les infrastructures essentielles} {11|et de} la {12|manière dont les nouvelles technologies} {13|affectent} {14|la sécurité mondiale}.",
+          "native": "{1|During} {2|the summit}, {3|leaders} {4|will talk} {5|about} the {6|economic and political effects of} {7|AI}, {8|including} {9|competition for} {10|critical infrastructure} {11|and} {12|how emerging technologies} {13|affect} {14|global security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les discussions} {2|se poursuivront} {3|lors de la conférence Gitex Global}, qui se tiendra {4|du 8 au 11 décembre}.",
+          "native": "{1|Discussions} {2|will continue} {3|at the wider Gitex Global conference} {4|from December 8 to 11}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les conférenciers} {2|comprendront} {3|Marc Ganzi}, {4|qui} {5|abordera} les {6|défis} liés {7|à l'expansion} {8|des infrastructures d'intelligence artificielle}, {9|et} {10|Nina Schick}, {11|qui} {12|analysera} {13|comment} {14|l'IA} {15|transforme} les rapports {16|de force} {17|et} {18|la confiance} à {19|l'échelle mondiale}.",
+          "native": "{1|Speakers} {2|will include} {3|Marc Ganzi}, {4|who} {5|will talk about} {6|challenges} {7|in expanding} {8|AI infrastructure}, {9|and} {10|Nina Schick}, {11|who} {12|will examine} {13|how} {14|AI} {15|is changing} {19|global} {16|power} {17|and} {18|trust}.",
+          "notes": []
+        },
+        {
+          "target": "{1|D'autres sujets} abordés {2|comprendront} {3|la recherche} sur {4|la longévité} {5|et} {6|la cybersécurité}.",
+          "native": "{1|Other topics} {2|will cover} {4|longevity} {3|research} {5|and} {6|cybersecurity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'événement} {2|comptera} {3|également} {2|la participation} de {4|représentants des autorités} {5|des Émirats arabes} unis {6|et} de {7|chefs d'entreprise}.",
+          "native": "{1|The event} {2|will} {3|also} {2|feature} {5|UAE} {4|officials} {6|and} {7|business leaders}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T16:00:00+00:00",
+  "id": "2026-12-07-fr-b2-gitex-summit-2026-to-discuss-ai-security-and-global-tech-tre",
+  "date": "2026-12-07",
+  "published": "2026-12-07T02:14:02+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Gitex Summit 2026 to discuss AI, security and global tech trends",
+    "url": "https://tradearabia.com:443/News/490892/Gitex-Dubai-summit-to-focus-on-AI-race-infrastructure-and-global-security",
+    "publisher": "tradearabia.com, pressnote.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tradearabia.com",
+        "url": "https://tradearabia.com:443/News/490892/Gitex-Dubai-summit-to-focus-on-AI-race-infrastructure-and-global-security",
+        "title": "Gitex Dubai summit to focus on AI race, infrastructure and global security"
+      },
+      {
+        "outlet": "pressnote.in",
+        "url": "https://pressnote.in/gitexsummit2026toconveneglobaltechnologyleadersasraceforartificialin_546909.html",
+        "title": "GITEX SUMMIT 2026 to convene global technology leaders as race for Artificial Intelligence (AI) leadership intensifies"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,93 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Il quarterback} {2|si è infortunato} {3|di nuovo}, {4|dopo che} {5|un compagno di squadra} gli {6|ha calpestato} {7|il piede}.",
+    "native": "{1|Quarterback} {2|injured} {3|again} {4|after} {5|teammate} {6|steps on} {7|foot}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il quarterback} dei {2|Washington Commanders}, {3|Jayden} {4|Daniels}, {5|non} ha {6|potuto} {7|giocare} {8|contro i Titans} a {9|causa} {10|di un} {11|infortunio} {12|alla caviglia}.",
+          "native": "{2|Washington Commanders} {1|quarterback} {3|Jayden} {4|Daniels} {6|could} {5|not} {7|play} {8|against the Titans} {9|because} {10|of an} {12|ankle} {11|injury}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È} {2|stato portato} {3|negli spogliatoi} {4|all'inizio} {5|del primo quarto}, {6|dopo che} {7|il suo piede sinistro} {8|era stato calpestato} {9|dal} {10|compagno di squadra Brandon Coleman}.",
+          "native": "{1|He} {2|was taken} {3|to the locker room} {4|early in} {5|the first quarter} {6|after} {7|his left leg} {8|was stepped on} {9|by} {10|teammate Brandon Coleman}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Daniels} {2|è rientrato} {3|in campo}, {4|ma} {5|è uscito} {6|di nuovo} {7|prima dell'intervallo}.",
+          "native": "{1|Daniels} {2|returned} {3|to the game} {4|but} {5|left} {6|again} {7|before halftime}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È} {2|stato escluso} dalla formazione {3|per la partita}.",
+          "native": "{1|He} {2|was ruled out} {3|for the game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Coleman} {2|ha calpestato} la {3|caviglia sinistra di Daniels} {4|dopo che} {5|quest'ultimo} {6|aveva lanciato} {7|un passaggio}.",
+          "native": "{1|Coleman} {2|stepped} {3|on Daniels}' {3|left ankle} {4|after} {5|Daniels} {6|threw} {7|a pass}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questa} {2|è} {3|la seconda volta} {4|che} {5|Daniels} {6|si} {7|infortuna} {8|a causa di} {9|un compagno di squadra} che {10|gli} {11|calpesta} {12|il piede}.",
+          "native": "{1|This} {2|is} {3|the second time} {5|Daniels} {4|has} {6|been} {7|injured} {8|when} {9|a teammate} {11|stepped} on {10|his} {12|foot}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Daniels} {2|ha utilizzato} {3|una fasciatura per} {4|il gomito sinistro} {5|e} {6|ha disputato} {7|otto partite consecutive}.",
+          "native": "{1|Daniels} {2|has used} {3|a brace for} {4|his left elbow} {5|and} {6|started} {7|eight straight games}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Marcus Mariota} {2|ha sostituito} {3|Daniels} {4|nella partita di domenica}.",
+          "native": "{1|Marcus Mariota} {2|replaced} {3|Daniels} {4|in Sunday's game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mariota} {2|lo} {3|aveva sostituito} {4|anche} {5|all'inizio} {6|di questa} {7|stagione}, {8|ma} {9|era dovuto andare via} {10|prematuramente} {11|a causa} {12|di un} {13|infortunio} {14|al ginocchio}.",
+          "native": "{1|Mariota} {4|also} {3|replaced} {2|him} {5|earlier} {6|this} {7|season} {8|but} {9|left} {10|early} {11|due} {12|to a} {14|knee} {13|injury}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T20:45:00+00:00",
+  "id": "2026-12-07-it-b1-quarterback-injured-again-after-teammate-steps-on-foot",
+  "date": "2026-12-07",
+  "published": "2026-12-07T02:36:17+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Quarterback injured again after teammate steps on foot",
+    "url": "https://www.tsn.ca/nfl/article/commanders-daniels-unable-to-return-against-titans-due-to-ankle-injury-n1-50705257/",
+    "publisher": "tsn.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/commanders-daniels-unable-to-return-against-titans-due-to-ankle-injury-n1-50705257/",
+        "title": "Washington Commanders' Jayden Daniels unable to return against Titans due to ankle injury"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

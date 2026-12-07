@@ -1,0 +1,117 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Un {1|pilota} {2|statunitense} {3|è stato espulso} dal suo aereo {4|dopo} {5|un errore di puntamento} {6|vicino} allo {7|Stretto} {8|di Hormuz}.",
+    "native": "{2|U}.{2|S}. {1|Pilot} {3|Ejected} {4|After} {5|Mistaken Targeting} {6|Near} {7|Strait} {8|of Hormuz}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un pilota statunitense} {2|è stato espulso} {3|dal} {4|suo} {5|aereo} da combattimento {6|F-16} {7|nei pressi dello Stretto di Hormuz} {8|ed} {9|è stato soccorso} {10|nelle vicinanze dell'Oman}.",
+          "native": "{1|A U}.{1|S}. {1|pilot} {2|ejected} {3|from} {4|his} {6|F-16} {5|jet} {7|near the Strait of Hormuz} {8|and} {9|was rescued} {10|near Oman}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il comando CENTCOM} {2|ha dichiarato} che {3|il pilota} {4|sta} {5|bene} {6|dopo} {7|l'emergenza} che ha portato {8|all'espulsione} dal velivolo.",
+          "native": "{1|CENTCOM} {2|said} {3|the pilot} {4|was doing} {5|well} {6|after} {7|the emergency} {8|ejection}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incidente} {2|si è verificato} {3|dopo che} {4|un altro} {5|aereo} {6|statunitense} aveva {7|erroneamente} {8|preso di mira} {9|il jet}.",
+          "native": "{1|The incident} {2|happened} {3|after} {4|another} {6|U}.{6|S}. {5|aircraft} {7|incorrectly} {8|targeted} {9|the jet}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|CENTCOM} {2|ha dichiarato} che {3|l'incidente} è avvenuto {4|in seguito} agli {5|attacchi iraniani} {6|contro} {7|navi mercantili} {8|e} {9|forze} {10|statunitensi} {11|nella zona}.",
+          "native": "{1|CENTCOM} {2|said} {3|the event} {4|followed} {5|Iranian attacks} {6|on} {7|commercial ships} {8|and} {10|U}.{10|S}. {9|forces} {11|in the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il comando} {2|ha dichiarato} che {3|la situazione} {4|è} {5|ancora} {6|poco chiara} {7|e che} {8|sono} {9|in corso} {10|approfondite} {11|indagini}.",
+          "native": "{1|The command} {2|said} {3|the situation} {4|is} {5|still} {6|unclear} {7|and} a {10|full} {11|investigation} {8|is} {9|ongoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una} {2|imbarcazione} {3|di soccorso}, {4|forse} {5|un drone}, {6|ha contribuito} a {7|recuperare} {8|il pilota} nelle {9|vicinanze della costa omanita}.",
+          "native": "{1|A} {3|rescue} {2|boat}, {4|possibly} {5|a drone} {2|vessel}, {6|helped} {7|recover} {8|the pilot} {9|near the Omani coast}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il pilota} {2|si trova} {3|in buone condizioni}, {4|ma} {5|la causa esatta} {6|dell'espulsione} {7|è} {8|ancora} {9|in fase di} {10|accertamento}.",
+          "native": "{1|The pilot} {2|is} {3|in good condition}, {4|but} {5|the exact cause} {6|of the ejection} {7|is} {8|still} {9|under} {10|review}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli Stati Uniti} {2|mantengono} in vigore {3|le sanzioni} {4|e} {5|il blocco navale}, {6|mentre} {7|il Qatar} {8|e} {9|l'Oman} continuano a {10|mantenere} {11|relazioni diplomatiche} {12|con l'Iran}.",
+          "native": "{1|Washington} {2|continues} {3|sanctions} {4|and} {5|a naval blockade}, {6|while} {7|Qatar} {8|and} {9|Oman} {10|maintain} {11|diplomatic ties} {12|with Iran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incidente} {2|mette in luce} {3|le tensioni} {4|persistenti} {5|nella regione}.",
+          "native": "{1|The incident} {2|highlights} {4|ongoing} {3|tensions} {5|in the region}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il procuratore generale Todd Blanche} {2|ha dichiarato} di {3|non credere} {4|che l'amministratore delegato} {5|di Nvidia}, {6|Jensen} {7|Huang}, {8|abbia violato} {9|alcuna legge}.",
+          "native": "{1|Attorney General Todd Blanche} {2|said} he {3|does not believe} {5|Nvidia} {4|CEO} {6|Jensen} {7|Huang} {8|broke} {9|any laws}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|dichiarato} che {3|il} {4|Dipartimento} {5|di Giustizia} {6|sta indagando} {7|su} {8|come} {9|le aziende} {10|trasferiscono} {11|i prodotti Nvidia} {12|in Cina}, {13|ma} {14|non} sulla {15|stessa} {16|Nvidia}.",
+          "native": "{1|He} {2|said} {3|the} {5|Justice} {4|Department} {6|is looking} {7|into} {8|how} {9|companies} {10|move} {11|Nvidia products} {12|to China}, {13|but} {14|not} {16|Nvidia} {15|itself}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il Congresso} {2|sta indagando} su {3|possibili} {4|violazioni} delle {5|normative} {6|sull'esportazione}.",
+          "native": "{1|Congress} {2|is investigating} {3|potential} {6|export} {5|control} {4|violations}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T13:15:00+00:00",
+  "id": "2026-12-07-it-b2-u-s-pilot-ejected-after-mistaken-targeting-near-strait-of-ho",
+  "date": "2026-12-07",
+  "published": "2026-12-07T01:28:44+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Pilot Ejected After Mistaken Targeting Near Strait of Hormuz",
+    "url": "https://econotimes.com/CENTCOM-Says-Pilot-Ejected-After-Incorrect-Targeting-Near-Strait-of-Hormuz-1783997",
+    "publisher": "econotimes.com, iheart.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/CENTCOM-Says-Pilot-Ejected-After-Incorrect-Targeting-Near-Strait-of-Hormuz-1783997",
+        "title": "CENTCOM Says Pilot Ejected After Incorrect Targeting Near Strait of Hormuz"
+      },
+      {
+        "outlet": "iheart.com",
+        "url": "https://wonw1280.iheart.com/content/2026-12-06-ag-blanche-says-he-doesnt-think-huang-broke-any-laws/",
+        "title": "AG Blanche Says He Doesn't Think Huang Broke Any Laws"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

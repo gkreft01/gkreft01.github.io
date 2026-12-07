@@ -1,0 +1,98 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Republikanische Kandidaten} {2|überdenken} ihre Ambitionen für {3|die Wahl von 2028} {4|nach} {5|den Wahlniederlagen} bei {6|den Zwischenwahlen}.",
+    "native": "{1|Republican Candidates} {2|Reconsider} {3|2028 Race} {4|After} {6|Midterm} {5|Losses}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nachdem} {2|die Republikaner} {3|bei den Zwischenwahlen} {4|viele Sitze} {5|verloren haben}, {6|erwägen} {7|einige führende Politiker}, {8|2028} {9|für} {10|das Präsidentenamt} {11|zu} {12|kandidieren}.",
+          "native": "{1|After} {2|the Republicans} {5|lost} {4|many seats} {3|in the midterms}, {7|some top leaders} {11|are} {6|thinking about} {12|running} {9|for} {10|president} {8|in 2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|JD Vance}, {2|der} {3|einst} {4|als ein aussichtsreicher Kandidat} {5|galt}, {6|scheint} {7|nun} {8|weniger wahrscheinlich} {9|die erste Wahl} {10|zu sein}.",
+          "native": "{1|JD Vance}, {2|who} {5|was} {3|once} {5|seen} {4|as a strong candidate}, {6|is} {7|now} {8|less certain} {10|to be} {9|the main choice}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politische Experten} {2|sagen}, {2|dass} {3|die Verluste der Partei} {4|neue Chancen} {5|eröffnet}, {6|aber} {7|auch} {8|Risiken} {9|für zukünftige Kandidaten} {10|schaffen}.",
+          "native": "{1|Political experts} {2|say} {3|the party’s losses} {5|have opened} {4|new chances} {6|but} {7|also} {10|created} {8|risks} {9|for future candidates}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Mehrere prominente Republikaner}, {2|darunter Josh Hawley und Glenn Youngkin}, {3|prüfen} {4|derzeit} {5|ihre Möglichkeiten}.",
+          "native": "{1|Several high-profile Republicans}, {2|including Josh Hawley and Glenn Youngkin}, are {4|now} {3|considering} {5|their options}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige} {2|arbeiten} {3|an Büchern} {4|oder} {5|reisen}, {6|um} {7|Unterstützung} {6|zu} {8|gewinnen}, {9|was} {10|übliche Schritte} {11|sind}, die {12|vor einer Kampagne} unternommen {11|werden}.",
+          "native": "{1|Some} {2|are working} {3|on books} {4|or} {5|traveling} {6|to} {8|build} {7|support}, {9|which} {11|are} {10|common steps} {12|before a campaign}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Andere}, {2|wie Sarah Huckabee Sanders und Ron DeSantis}, {3|sprechen} {4|darüber}, {5|was} {6|sie} {7|möglicherweise} {8|anders} {9|machen} {7|würden}, {10|falls} {11|sie} {12|erneut} {13|kandidieren}.",
+          "native": "{1|Others}, {2|like Sarah Huckabee Sanders and Ron DeSantis}, {3|are talking} {4|about} {5|what} {6|they} {7|might} {9|do} {8|differently} {10|if} {11|they} {13|run} {12|again}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Politische Strategen} {2|sagen}, {2|dass} {3|die aktuelle Situation} {4|unklar} {5|sei}.",
+          "native": "{1|Political strategists} {2|say} {3|the current situation} {5|is} {4|unclear}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige} {2|glauben}, {2|dass} {3|die Partei} {4|möglicherweise Schwierigkeiten haben könnte}, bei {5|den Wahlen} im {6|Jahr 2028} {7|zu} {5|gewinnen}, {8|während} {9|andere} {10|hoffen}, {10|dass die} {11|neue} {12|Mehrheit} {13|der Demokraten} {14|im Kongress} {15|den Republikanern} {16|möglicherweise helfen könnte}.",
+          "native": "{1|Some} {2|believe} {3|the party} {4|might struggle} {7|to} {5|win} {6|in 2028}, {8|while} {9|others} {10|hope the} {13|Democrats}’ {11|new} {12|control} {14|of Congress} {16|could help} {15|Republicans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Kandidaten} {2|warten noch} mit {3|ihrer Entscheidung}, {4|wobei einige}, {5|wie beispielsweise Ted Cruz}, {6|möglicherweise} {7|erst später} {8|im Jahr 2027} {9|eine Entscheidung} {10|treffen werden}.",
+          "native": "{1|Many candidates} {2|are waiting} {3|to decide}, {4|with some}, {5|like Ted Cruz}, {6|possibly} {10|making} {9|a decision} {7|later} {8|in 2027}.",
+          "notes": []
+        },
+        {
+          "target": "In {1|den Bundesstaaten}, in denen {2|die Vorwahlen} {3|stattfinden}, {4|ist} {5|die Wahlbeteiligung geringer} {6|als} {7|erwartet}.",
+          "native": "{3|Early} {2|voting} {1|states} {4|are seeing} {5|less activity} {6|than} {7|expected}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T14:00:00+00:00",
+  "id": "2026-12-07-de-b2-republican-candidates-reconsider-2028-race-after-midterm-los",
+  "date": "2026-12-07",
+  "published": "2026-12-07T01:42:23+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Republican Candidates Reconsider 2028 Race After Midterm Losses",
+    "url": "https://www.mysuncoast.com/2026/12/06/republican-midterm-losses-mean-new-openings-risks-potential-2028-presidential-candidates/",
+    "publisher": "mysuncoast.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "mysuncoast.com",
+        "url": "https://www.mysuncoast.com/2026/12/06/republican-midterm-losses-mean-new-openings-risks-potential-2028-presidential-candidates/",
+        "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

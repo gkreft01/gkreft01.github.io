@@ -1,0 +1,117 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Piloto} {2|estadounidense} {3|eyectado} {4|tras} {5|un error} {6|de identificación} {7|cerca} del {8|Estrecho} {9|de Ormuz}.",
+    "native": "{2|U}.{2|S}. {1|Pilot} {3|Ejected} {4|After} {5|Mistaken} {6|Targeting} {7|Near} {8|Strait} {9|of Hormuz}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un piloto estadounidense} {2|se eyectó} {3|de su} {4|avión de} combate {5|F-16} {6|cerca del Estrecho de Ormuz} {7|y} {8|fue rescatado} {9|cerca de Omán}.",
+          "native": "{1|A U}.{1|S}. {1|pilot} {2|ejected} {3|from his} {5|F-16} {4|jet} {6|near the Strait of Hormuz} {7|and} {8|was rescued} {9|near Oman}.",
+          "notes": []
+        },
+        {
+          "target": "{1|CENTCOM} {2|informó que} {3|el piloto} {4|se encontraba} {5|bien} {6|después del lanzamiento de emergencia}.",
+          "native": "{1|CENTCOM} {2|said} {3|the pilot} {4|was doing} {5|well} {6|after the emergency ejection}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El incidente} {2|ocurrió} {3|después de} que {4|otra} {5|aeronave} {6|estadounidense} {7|identificara} {8|erróneamente} {9|el avión} {7|como un objetivo}.",
+          "native": "{1|The incident} {2|happened} {3|after} {4|another} {6|U}.{6|S}. {5|aircraft} {8|incorrectly} {7|targeted} {9|the jet}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|CENTCOM} {2|declaró que} {3|el incidente} se produjo {4|después de} {5|los ataques iraníes} {6|contra} {7|buques mercantes} {8|y} {9|fuerzas} {10|estadounidenses} {11|en la zona}.",
+          "native": "{1|CENTCOM} {2|said} {3|the event} {4|followed} {5|Iranian attacks} {6|on} {7|commercial ships} {8|and} {10|U}.{10|S}. {9|forces} {11|in the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El mando} {2|ha declarado} que {3|la situación} {4|sigue} {5|siendo} {6|confusa} {7|y que} {8|se está} {9|llevando} a cabo {10|una investigación exhaustiva}.",
+          "native": "{1|The command} {2|said} {3|the situation} {5|is} {4|still} {6|unclear} {7|and} {10|a full investigation} {8|is} {9|ongoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una embarcación de rescate}, {2|posiblemente un vehículo no tripulado}, {3|ayudó} a {4|recuperar} {5|al piloto} {6|cerca de la costa de Omán}.",
+          "native": "{1|A rescue boat}, {2|possibly a drone vessel}, {3|helped} {4|recover} {5|the pilot} {6|near the Omani coast}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El piloto} {2|se encuentra} {3|en buen estado}, {4|pero} {5|la causa exacta} {6|de la expulsión} {7|aún} {8|está} {9|siendo investigada}.",
+          "native": "{1|The pilot} {2|is} {3|in good condition}, {4|but} {5|the exact cause} {6|of the ejection} {8|is} {7|still} {9|under review}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Washington} {2|continúa} aplicando {3|sanciones} {4|y} {5|un bloqueo naval}, {6|mientras} que {7|Qatar} {8|y} {9|Omán} {10|mantienen} {11|relaciones diplomáticas} {12|con Irán}.",
+          "native": "{1|Washington} {2|continues} {3|sanctions} {4|and} {5|a naval blockade}, {6|while} {7|Qatar} {8|and} {9|Oman} {10|maintain} {11|diplomatic ties} {12|with Iran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El incidente} {2|pone de manifiesto} {3|las tensiones} {4|existentes} {5|en la región}.",
+          "native": "{1|The incident} {2|highlights} {4|ongoing} {3|tensions} {5|in the region}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El fiscal general}, {1|Todd Blanche}, {2|afirmó} {3|que} {4|no cree} que {5|el director ejecutivo de Nvidia}, {5|Jensen Huang}, {6|haya infringido} {7|ninguna ley}.",
+          "native": "{1|Attorney General Todd Blanche} {2|said} {3|he} {4|does not believe} {5|Nvidia CEO Jensen Huang} {6|broke} {7|any laws}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el Departamento de Justicia} {3|está} {4|investigando} {5|cómo} {6|las empresas} {7|trasladan} {8|productos de Nvidia} {9|a China}, {10|pero} {11|no} a {12|la propia} {13|empresa Nvidia}.",
+          "native": "{1|He said} {2|the Justice Department} {3|is} {4|looking into} {5|how} {6|companies} {7|move} {8|Nvidia products} {9|to China}, {10|but} {11|not} {13|Nvidia} {12|itself}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Congreso} {2|está investigando} {3|posibles} {4|infracciones} de las normas de {5|control} {6|de exportaciones}.",
+          "native": "{1|Congress} {2|is investigating} {3|potential} {6|export} {5|control} {4|violations}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T13:15:00+00:00",
+  "id": "2026-12-07-es-b2-u-s-pilot-ejected-after-mistaken-targeting-near-strait-of-ho",
+  "date": "2026-12-07",
+  "published": "2026-12-07T01:33:18+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Pilot Ejected After Mistaken Targeting Near Strait of Hormuz",
+    "url": "https://econotimes.com/CENTCOM-Says-Pilot-Ejected-After-Incorrect-Targeting-Near-Strait-of-Hormuz-1783997",
+    "publisher": "econotimes.com, iheart.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/CENTCOM-Says-Pilot-Ejected-After-Incorrect-Targeting-Near-Strait-of-Hormuz-1783997",
+        "title": "CENTCOM Says Pilot Ejected After Incorrect Targeting Near Strait of Hormuz"
+      },
+      {
+        "outlet": "iheart.com",
+        "url": "https://wonw1280.iheart.com/content/2026-12-06-ag-blanche-says-he-doesnt-think-huang-broke-any-laws/",
+        "title": "AG Blanche Says He Doesn't Think Huang Broke Any Laws"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
