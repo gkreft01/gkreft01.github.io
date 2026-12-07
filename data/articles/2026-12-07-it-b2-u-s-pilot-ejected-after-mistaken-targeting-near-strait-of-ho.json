@@ -62,25 +62,6 @@
           "notes": []
         }
       ]
-    },
-    {
-      "sentences": [
-        {
-          "target": "{1|Il procuratore generale Todd Blanche} {2|ha dichiarato} di {3|non credere} {4|che l'amministratore delegato} {5|di Nvidia}, {6|Jensen} {7|Huang}, {8|abbia violato} {9|alcuna legge}.",
-          "native": "{1|Attorney General Todd Blanche} {2|said} he {3|does not believe} {5|Nvidia} {4|CEO} {6|Jensen} {7|Huang} {8|broke} {9|any laws}.",
-          "notes": []
-        },
-        {
-          "target": "{1|Ha} {2|dichiarato} che {3|il} {4|Dipartimento} {5|di Giustizia} {6|sta indagando} {7|su} {8|come} {9|le aziende} {10|trasferiscono} {11|i prodotti Nvidia} {12|in Cina}, {13|ma} {14|non} sulla {15|stessa} {16|Nvidia}.",
-          "native": "{1|He} {2|said} {3|the} {5|Justice} {4|Department} {6|is looking} {7|into} {8|how} {9|companies} {10|move} {11|Nvidia products} {12|to China}, {13|but} {14|not} {16|Nvidia} {15|itself}.",
-          "notes": []
-        },
-        {
-          "target": "{1|Il Congresso} {2|sta indagando} su {3|possibili} {4|violazioni} delle {5|normative} {6|sull'esportazione}.",
-          "native": "{1|Congress} {2|is investigating} {3|potential} {6|export} {5|control} {4|violations}.",
-          "notes": []
-        }
-      ]
     }
   ],
   "vocabulary": [],
@@ -94,7 +75,7 @@
   "source": {
     "title": "U.S. Pilot Ejected After Mistaken Targeting Near Strait of Hormuz",
     "url": "https://econotimes.com/CENTCOM-Says-Pilot-Ejected-After-Incorrect-Targeting-Near-Strait-of-Hormuz-1783997",
-    "publisher": "econotimes.com, iheart.com",
+    "publisher": "econotimes.com",
     "license": null,
     "license_url": null,
     "sources": [
@@ -102,11 +83,6 @@
         "outlet": "econotimes.com",
         "url": "https://econotimes.com/CENTCOM-Says-Pilot-Ejected-After-Incorrect-Targeting-Near-Strait-of-Hormuz-1783997",
         "title": "CENTCOM Says Pilot Ejected After Incorrect Targeting Near Strait of Hormuz"
-      },
-      {
-        "outlet": "iheart.com",
-        "url": "https://wonw1280.iheart.com/content/2026-12-06-ag-blanche-says-he-doesnt-think-huang-broke-any-laws/",
-        "title": "AG Blanche Says He Doesn't Think Huang Broke Any Laws"
       }
     ],
     "found_with": "GDELT",

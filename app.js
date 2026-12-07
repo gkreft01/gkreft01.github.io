@@ -400,11 +400,18 @@ function colophon(art) {
   }
   if (art.source.sources) {
     const link = (text, href) => { const a = el('a', null, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
-    src.append(`Written by a language model for ${art.level} learners, from facts reported by `);
-    art.source.sources.forEach((s, i) => {
-      if (i) src.append(i === art.source.sources.length - 1 ? ' and ' : ', ');
-      src.append(link(s.outlet, s.url));
-    });
+    // credit the outlets that reported the story, not only the two texts the model happened to read
+    const cov = art.source.coverage || [];
+    src.append(`Written by a language model for ${art.level} learners from news reports`);
+    if (cov.length) {
+      const more = Math.max(0, (art.source.outlets || 0) - cov.length);
+      src.append('. The story was reported by ');
+      cov.forEach((s, i) => {
+        if (i) src.append(i === cov.length - 1 && !more ? ' and ' : ', ');
+        src.append(link(s.outlet, s.url));
+      });
+      if (more) src.append(` and ${more} more outlet${more > 1 ? 's' : ''}`);
+    }
     if (art.source.found_with) src.append('. Story found with ', link(art.source.found_with, art.source.found_with_url));
     src.append('. Translated and colour-matched by machine, so a phrase may be paired or translated wrongly.');
     return src;
