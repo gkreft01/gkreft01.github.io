@@ -1,0 +1,112 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "El {1|Primer Ministro} {2|Modi} {3|inaugura} la {4|India} {5|Biennale} '{6|26}, {7|buscando} {8|el reconocimiento global}.",
+    "native": "{1|PM} {2|Modi} {3|Launches} {4|India} {5|Biennale} '{6|26}, {7|Seeks} {8|Global Recognition}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Primer Ministro Narendra Modi} {2|inauguró} {3|la India Biennale} '{4|26} {5|en Nueva Delhi}, {6|expresando} su deseo de que {7|este evento} {8|se convierta} {9|en} {10|una cita artística de renombre} {11|a nivel mundial}.",
+          "native": "{1|Prime Minister Narendra Modi} {2|started} {3|the India Biennale} '{4|26} {5|in New Delhi}, {6|saying} {7|it} {8|should} {9|become} {10|a well-known art event} {11|worldwide}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El} {2|evento}, {3|que durará 108 días}, {4|mostrará} {5|la historia} {6|de la India} {7|junto con} su {8|creatividad moderna}.",
+          "native": "{1|The} {3|108-day} {2|event} {4|shows} {6|India's} {5|history} {7|and} {8|modern creativity} {7|together}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Modi} {2|espera} que {3|esto} {4|atraiga} a {5|amantes del arte} {6|de todo el mundo}.",
+          "native": "{1|Modi} {2|hopes} {3|it} {4|will attract} {5|art lovers} {6|from around the world}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Modi} {2|afirmó que} {3|este evento} {4|reúne} {5|arte antiguo y arte contemporáneo}, {6|mostrando} {7|cómo} {8|el pasado} {9|y} {10|el presente} {11|de la India} {12|están interconectados}.",
+          "native": "{1|Modi} {2|said} {3|the event} {4|brings together} {5|old and new art}, {6|showing} {7|how} {11|India's} {8|past} {9|and} {10|present} {12|connect}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mencionó} {2|ejemplos} {3|como el} {4|carro} del {5|Señor} {6|Jagannath} {7|y} {8|un extenso rollo} {9|del Mahabharata}.",
+          "native": "He {1|mentioned} {2|examples} {3|like the} {5|Lord} {6|Jagannath} {4|chariot} {7|and} {8|a long scroll} {9|of the Mahabharata}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|habló} {3|sobre} {4|objetos antiguos} {5|que} {6|fueron sacados} {7|del país} {8|y posteriormente} {9|devueltos} {10|a la India}.",
+          "native": "{1|He also} {2|talked} {3|about} {4|ancient artefacts} {5|that} {6|were taken} {7|abroad} {8|and} {9|returned} {10|to India}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Bienal} {2|se} {3|celebra} {4|en diversos lugares} {5|de Delhi}, {6|incluyendo museos y sitios históricos}.",
+          "native": "{1|The Biennale} {2|takes} {3|place} {4|in many places} {5|across Delhi}, {6|including museums and historic sites}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Modi} {2|elogió} {3|el trabajo de} {4|los artesanos tradicionales}, {5|afirmando} que {6|sus nombres} {7|ahora} {8|forman} {9|parte} {10|de un panel digital} {11|en el} {12|nuevo} {13|edificio} {14|del Parlamento}.",
+          "native": "{1|Modi} {2|praised} {3|the work of} {4|traditional artisans}, {5|saying} {6|their names} {8|are} {7|now} {9|part} {10|of a digital panel} {11|in the} {12|new} {14|Parliament} {13|building}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|relacionó} {3|este evento de 108 días} {4|con números importantes en la cultura india}.",
+          "native": "{1|He also} {2|linked} {3|the 108-day event} {4|to important numbers in Indian culture}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Modi} {2|destacó} {3|la creciente presencia de la India} {4|en eventos artísticos internacionales}, {5|como} {6|la Exposición Mundial} {7|de Osaka} {8|y} {9|la Bienal de Arte de Venecia}.",
+          "native": "{1|Modi} {2|highlighted} {3|India's growing presence} {4|in global art events}, {5|like} {6|the World Expo} {7|in Osaka} {8|and} {9|the Venice Art Biennale}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|estos logros} {3|demuestran} {4|cómo} {5|la cultura} {6|de la India} {7|está siendo reconocida} {8|en todo el mundo}.",
+          "native": "{1|He said} {2|these achievements} {3|show} {4|how} {6|India's} {5|culture} {7|is being recognized} {8|around the world}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T06:15:00+00:00",
+  "id": "2026-12-07-es-b2-pm-modi-launches-india-biennale-26-seeks-global-recognition",
+  "date": "2026-12-07",
+  "published": "2026-12-07T18:23:39+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "PM Modi Launches India Biennale '26, Seeks Global Recognition",
+    "url": "https://www.prokerala.com/news/articles/a1845987.html",
+    "publisher": "prokerala.com, openthemagazine.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1845987.html",
+        "title": "PM Modi inaugurates India Biennale '26, says it should become a global art landmark"
+      },
+      {
+        "outlet": "openthemagazine.com",
+        "url": "https://openthemagazine.com/india/indias-growing-global-role-in-art-and-culture-pm-modi-hails-india-biennale-26",
+        "title": "India Biennale '26: PM Modi Highlights India's Global Role in Art and Culture"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

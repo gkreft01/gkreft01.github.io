@@ -1,0 +1,118 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Les Detroit Lions} {2|modifient} {3|la composition} de leur équipe {4|suite} à {5|la blessure} {6|de Sewell}.",
+    "native": "{1|Detroit Lions} {2|Adjust} {3|Lineup} {4|After} {6|Sewell} {5|Injury}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les Detroit Lions} {2|ont dû} {3|modifier} {4|leur ligne offensive} {5|après que} le {6|joueur} {7|Penei} {8|Sewell}, qui occupe le poste de {6|défenseur} {9|gauche}, {10|ait quitté} {11|le terrain} {12|en raison d'une blessure au genou droit}.",
+          "native": "{1|The Detroit Lions} {2|had to} {3|change} {4|their offensive line} {5|after} {9|left} {6|tackle} {7|Penei} {8|Sewell} {10|left} {11|the game} {12|with a right knee injury}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a été transporté} {3|hors du terrain} {4|en chariot} {5|pendant le premier quart-temps}.",
+          "native": "{1|He} {2|was taken} {3|off the field} {4|on a cart} {5|during the first quarter}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La blessure} {2|s'est produite} {3|lorsque} {4|son pied} {5|s'est coincé} {6|sous} {7|le corps} {8|d'un coéquipier} qui {9|tombait} {10|lors d'une action de blocage}.",
+          "native": "{1|The injury} {2|happened} {3|when} {4|his foot} {5|got stuck} {6|under} {8|a teammate’s} {9|falling} {7|body} {10|during a blocking play}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sewell} {2|avait été mentionné} {3|comme} {4|incertain}, {5|avant d'être finalement déclaré forfait}.",
+          "native": "{1|Sewell} {2|was listed} {3|as} {4|questionable} {5|before being ruled out}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Larry Borom}, {2|un nouveau} {3|joueur de ligne} {4|offensive} {5|recruté} lors de {6|cette} {7|période de transition}, {8|a disputé} {9|la plupart} {10|des matchs} {11|lorsque} {12|Sewell} {13|était} {14|absent}.",
+          "native": "{1|Larry Borom}, {2|a new} {4|offensive} {3|lineman} {5|signed} {6|this} {7|offseason}, {8|played} {9|most} {10|of the snaps} {11|when} {12|Sewell} {13|was} {14|out}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a remplacé} {3|Sewell} {4|pendant le match}.",
+          "native": "{1|He} {2|took over for} {3|Sewell} {4|in the game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Devin White}, {2|un joueur de ligne défensive} {3|de retour} {4|après} {5|une fracture} de {6|l'avant-bras}, {7|a disputé} de {8|nombreux} {9|temps} de jeu {10|en défense} {11|et} {12|a été salué} {13|par l'entraîneur principal}.",
+          "native": "{1|Devin White}, {2|a linebacker} {3|returning} {4|from} {5|a broken} {6|forearm}, {7|played} {8|many} {10|defensive} {9|snaps} {11|and} {12|was praised} {13|by the head coach}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette} {2|semaine}, {3|le rôle} {4|de K}.{4|J}. {5|Britt} {6|a été limité} {7|aux équipes spéciales}.",
+          "native": "{4|K}.{4|J}. {5|Britt’s} {3|role} {6|was reduced} {7|to special teams} {1|this} {2|week}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'équipe des Lions} {2|a} été {3|confrontée} {4|à plusieurs blessures importantes} {5|cette} {6|saison}.",
+          "native": "{1|The Lions} {2|have} {3|faced} {4|several key injuries} {5|this} {6|season}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sewell} {2|est considéré comme} {3|l'un} des {4|meilleurs} {5|joueurs de ligne} {6|offensive} {7|de} {8|la} {7|NFL}.",
+          "native": "{1|Sewell} {2|is considered} {3|one of} {8|the} {7|NFL’s} {4|best} {6|offensive} {5|linemen}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette} {2|année}, {3|il} {4|a changé} de poste, passant {5|de} défenseur {6|droit à} {7|défenseur} {8|gauche}, {9|et} il {10|a} très {11|bien} {12|réussi}.",
+          "native": "{3|He} {4|moved} {5|from} {6|right to} {8|left} {7|tackle} {1|this} {2|year} {9|and} {10|has} {12|performed} {11|well}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Parmi les autres blessures}, on peut {2|citer} celles {3|du linebacker Jack Campbell} {4|et du joueur} {5|défensif} {6|Aidan} {7|Hutchinson}.",
+          "native": "{1|Other injuries} {2|include} {3|linebacker Jack Campbell} {4|and} {5|edge rusher} {6|Aidan} {7|Hutchinson}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'équipe} {2|manque de} {3|plusieurs joueurs importants} {4|cette} {5|saison}.",
+          "native": "{1|The team} {2|is missing} {3|several important players} {4|this} {5|season}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-06T20:45:00+00:00",
+  "id": "2026-12-07-fr-b1-detroit-lions-adjust-lineup-after-sewell-injury",
+  "date": "2026-12-07",
+  "published": "2026-12-07T18:28:32+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Detroit Lions Adjust Lineup After Sewell Injury",
+    "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-13-snap-counts-reveal-how-penei-sewell-injury-managed",
+    "publisher": "si.com, tsn.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-13-snap-counts-reveal-how-penei-sewell-injury-managed",
+        "title": "Detroit Lions Week 13 Snap Counts Reveal How Penei Sewell Injury Managed"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/lions-all-pro-ot-sewell-carted-off-field-with-knee-injury-n1-50704855/",
+        "title": "Detroit Lions All-Pro OT Penei Sewell carted off field with knee injury"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/"
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
