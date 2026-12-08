@@ -1,0 +1,151 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Ein Anwalt} von {2|Nvidia} {3|erklärte}, {4|er} {5|wisse nicht}, {6|was} {7|Jensen Huang} {8|gedacht habe}.",
+    "native": "{2|Nvidia} {1|Lawyer} {3|Says} {4|He} {5|Didn’t Know} {6|What} {7|Jensen Huang} {8|Was Thinking}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Chefjurist von Nvidia}, {2|Tim Teter}, {3|sagte} vor {4|den Gesetzgebern}, {5|er} {6|wisse nicht}, {7|was} {8|der CEO Jensen Huang} {9|bezüglich} {10|der Mitnahme} {11|seiner persönlichen Geräte} {12|nach China} {13|denke}.",
+          "native": "{1|Nvidia’s top lawyer}, {2|Tim Teter}, {3|told} {4|lawmakers} {5|he} {6|didn’t know} {7|what} {8|CEO Jensen Huang} {13|was thinking} {9|about} {10|taking} {11|his personal devices} {12|to China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Während einer nicht-öffentlichen Anhörung} {2|sagte} {3|Teter}, {4|er} {5|sei} {6|überrascht} {5|gewesen}, {7|zu erfahren}, {7|dass} {8|Huang} {9|sein Smartphone} {10|und} {11|seinen} {12|Computer} {13|bei Geschäftsreisen nach China} {14|mitgenommen} hatte.",
+          "native": "{1|During a closed-door hearing}, {3|Teter} {2|said} {4|he} {5|was} {6|surprised} {7|to learn} {8|Huang} {14|brought} {11|his} {9|smartphone} {10|and} {12|computer} {13|on business trips to China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|fügte hinzu}, {3|dass} {4|viele Mitarbeiter von Nvidia} {5|keine} {6|persönlichen elektronischen Geräte} {7|mitnehmen}, {8|wenn} sie {9|dienstlich} {10|nach China} {11|reisen}.",
+          "native": "{1|He} {2|added} {3|that} {4|many Nvidia employees} {5|don’t} {7|bring} {6|personal tech} {8|when} {11|traveling} {10|to China} {9|for work}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Teter} {2|sagte} {3|außerdem}, {4|er} {5|wisse nicht}, {6|ob} {7|Huangs Handlungen} {8|im Zusammenhang} {9|mit nationalen Sicherheitsrisiken} stünden.",
+          "native": "{1|Teter} {3|also} {2|said} {4|he} {5|didn’t know} {6|if} {7|Huang’s actions} {8|were related} {9|to national security risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|erwähnte}, {3|dass} {4|das Unternehmen} {5|ein} {6|starkes} {7|Programm} zur {8|Cybersicherheit} habe, {9|räumte} {10|aber} {9|ein}, {11|dass} {12|es} {13|nur} {14|wenige Schulungen zu} {15|Risiken} im Bereich {16|der Gegenspionage} {13|gebe}.",
+          "native": "{1|He} {2|mentioned} {3|that} {4|the company’s} {8|cybersecurity} {7|program} {5|is} {6|strong}, {10|but} {11|he} {9|admitted} {12|there} {13|wasn’t} {14|much training on} {16|counterintelligence} {15|risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Abgeordnete} {2|fragten}, {3|ob} {4|eine} {5|Affäre} {6|mit einer Person} aus {7|chinesischen} {8|Geheimdiensten} {9|eine} {10|Frage} der {11|inneren} {12|Sicherheit} {13|darstellt}.",
+          "native": "{1|Lawmakers} {2|asked} {3|if} {5|having} {4|an} {5|affair} {6|with a} {7|Chinese} {8|intelligence asset} {13|was} {9|an} {11|internal} {12|security} {10|issue}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Teter} {2|sagte}, {3|das} {4|sei} {5|keine} {6|gute} {7|Sache}, {8|aber} {9|er} {10|wisse nicht}, {11|ob} {12|Huang} {13|in dieser Beziehung} {14|eine bestimmte Rolle gespielt} {15|habe}.",
+          "native": "{1|Teter} {2|said} {3|it} {4|was} {5|not a} {6|good} {7|thing}, {8|but} {9|he} {10|didn’t know} {11|if} {12|Huang} {15|was} {14|targeted} {13|in the relationship}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Anhörung} {2|konzentrierte sich} {3|darauf}, {4|ob} {5|Nvidia} {6|die Exportbestimmungen} {7|einhielt}, {8|um zu verhindern}, {9|dass} {10|leistungsstarke Chips} {11|nach China} {12|gelangen}.",
+          "native": "{1|The hearing} {2|focused} {3|on} {4|whether} {5|Nvidia} {7|followed} {6|export rules} {8|to stop} {10|powerful chips} {9|from} {12|going} {11|to China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Teter} {2|sagte}, {3|er} {4|habe nicht} {5|an} {6|der Überprüfung} von {7|Megaspeed} {8|mitgewirkt}, {9|einem Unternehmen}, {10|das angeblich} {11|Nvidia-Chips} {12|nach} {13|China} {14|geschickt} hat.",
+          "native": "{1|Teter} {2|said} {3|he} {4|wasn’t} {8|involved} {5|in} {6|checking} {7|Megaspeed}, {9|a company} {10|that allegedly} {14|sent} {11|Nvidia chips} {12|to} {13|China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte} {3|außerdem}, {4|er} habe {5|sich} {6|an US-Behörden} {5|gewandt}, {7|nachdem} {4|er} {8|von} {9|Alice Huang} {10|erfahren hatte}, von der {11|vermutet} {12|wird}, dass {13|sie} {14|eine} {15|Agentin} des {16|chinesischen} {15|Geheimdienstes} {17|ist}.",
+          "native": "{1|He} {3|also} {2|said} {4|he} {5|reached out} {6|to US authorities} {7|after} {10|learning} {8|about} {9|Alice Huang}, {13|who} {12|is} {11|believed to} {17|be} {14|a} {16|Chinese} {15|intelligence asset}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gesetzgeber} {2|erklärten}, dass {3|sie} {4|die Untersuchungen} zu {5|den Aktivitäten} von {6|Nvidia} {7|und} von {8|Herrn Huang} {9|fortsetzen} {10|wollen}.",
+          "native": "{1|Lawmakers} {2|said} {3|they} {10|want} {9|to continue} {4|investigating} {6|Nvidia} {7|and} {8|Huang’s} {5|actions}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T01:30:00+00:00",
+  "id": "2026-12-08-de-b2-nvidia-lawyer-says-he-didn-t-know-what-jensen-huang-was-thin",
+  "date": "2026-12-08",
+  "published": "2026-12-08T13:28:42+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Nvidia Lawyer Says He Didn’t Know What Jensen Huang Was Thinking",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/08/teter-transcript-testimony-nvidia/",
+    "publisher": "thenationalnews.com, nbcmiami.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thenationalnews.com",
+        "url": "https://www.thenationalnews.com/future/technology/2026/12/08/teter-transcript-testimony-nvidia/",
+        "title": "Nvidia's chief lawyer 'didn't know what Jensen Huang was thinking', transcript reveals"
+      },
+      {
+        "outlet": "nbcmiami.com",
+        "url": "https://www.nbcmiami.com/news/national-international/nvidia-lawyer-jensen-huang-china/3897319/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "nbcphiladelphia.com",
+        "url": "https://www.nbcphiladelphia.com/news/national-international/nvidia-lawyer-jensen-huang-china/4508845/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      },
+      {
+        "outlet": "nbclosangeles.com",
+        "url": "https://www.nbclosangeles.com/news/national-international/nvidia-lawyer-jensen-huang-china/3979846/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      },
+      {
+        "outlet": "nbcwashington.com",
+        "url": "https://www.nbcwashington.com/news/national-international/nvidia-lawyer-jensen-huang-china/4192920/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      },
+      {
+        "outlet": "nbcconnecticut.com",
+        "url": "https://www.nbcconnecticut.com/news/national-international/nvidia-lawyer-jensen-huang-china/3803386/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      },
+      {
+        "outlet": "nbcnewyork.com",
+        "url": "https://www.nbcnewyork.com/news/national-international/nvidia-lawyer-jensen-huang-china/6580738/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      },
+      {
+        "outlet": "nbcsandiego.com",
+        "url": "https://www.nbcsandiego.com/news/national-international/nvidia-lawyer-jensen-huang-china/4111208/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      },
+      {
+        "outlet": "nbcdfw.com",
+        "url": "https://www.nbcdfw.com/news/national-international/nvidia-lawyer-jensen-huang-china/4115358/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking' – NBC 5 Dallas-Fort Worth"
+      },
+      {
+        "outlet": "nbcmiami.com",
+        "url": "https://www.nbcmiami.com/news/national-international/nvidia-lawyer-jensen-huang-china/3897319/",
+        "title": "Nvidia's top lawyer didn't 'know what Jensen was thinking'"
+      }
+    ],
+    "outlets": 9
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

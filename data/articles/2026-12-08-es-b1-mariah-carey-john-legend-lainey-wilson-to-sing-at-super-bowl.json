@@ -1,0 +1,166 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Mariah Carey}, {2|John Legend} y {3|Lainey Wilson} {4|cantarán} {5|en el Super Bowl}.",
+    "native": "{1|Mariah Carey}, {2|John Legend}, {3|Lainey Wilson} {4|to sing} {5|at Super Bowl}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Mariah Carey} {2|interpretará} el {3|himno} {4|nacional} {5|de Estados Unidos} {6|en el Super Bowl}, {7|25 años después de su última actuación}.",
+          "native": "{1|Mariah Carey} {2|will sing} the {5|US} {4|national} {3|anthem} {6|at the Super Bowl}, {7|25 years after her last performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|estará acompañada} {3|por John Legend} {4|y} {5|Lainey Wilson}.",
+          "native": "{1|She} {2|will be joined} {3|by John Legend} {4|and} {5|Lainey Wilson}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La NFL} {2|y} {3|Roc Nation} {4|hicieron} {5|el anuncio}.",
+          "native": "{1|The NFL} {2|and} {3|Roc Nation} {4|made} {5|the announcement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El evento} {2|se llevará} {3|a cabo en} {4|el estadio SoFi}, {5|en California}, {6|el 14 de febrero}.",
+          "native": "{1|The event} {2|will take} {3|place at} {4|SoFi Stadium} {5|in California} {6|on February 14}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Carey} {2|interpretará} el himno nacional estadounidense, \"{3|The Star-Spangled Banner}\".",
+          "native": "{1|Carey} {2|will perform} '{3|The Star-Spangled Banner}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Legend} {2|interpretará} \"{3|Lift} {4|Every Voice} {5|and} {6|Sing}\", {7|conocida} {8|como el himno nacional afroamericano}.",
+          "native": "{1|Legend} {2|will sing} '{3|Lift} {4|Every Voice} {5|and} {6|Sing}', {7|known} {8|as the Black national anthem}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wilson} {2|interpretará} la canción \"{3|America} {4|the Beautiful}\".",
+          "native": "{1|Wilson} {2|will perform} '{3|America} {4|the Beautiful}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Legend} {2|ha actuado} {3|en eventos anteriores del Super Bowl}.",
+          "native": "{1|Legend} {2|has performed} {3|at previous Super Bowl events}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wilson} {2|ganó un premio} {3|Grammy} {4|por su} {5|álbum} {6|de música country} {7|en 2024}.",
+          "native": "{1|Wilson} {2|won a} {3|Grammy} {4|for her} {6|country} {5|album} {7|in 2024}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Jay-Z} {2|será} el {3|artista principal} {4|del espectáculo de medio tiempo}.",
+          "native": "{1|Jay-Z} {2|will} {3|headline} {4|the halftime show}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alicia Keys} {2|actuará} {3|durante la} {4|ceremonia} {5|de inauguración}.",
+          "native": "{1|Alicia Keys} {2|will perform} {3|during the} {5|opening} {4|ceremony}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Roc Nation} {2|es} la empresa encargada de {3|producir} {4|el espectáculo de medio tiempo}.",
+          "native": "{1|Roc Nation} {2|is} {3|producing} {4|the halftime show}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Super Bowl} {2|se transmitirá} {3|en varios} {4|canales} {5|de televisión}.",
+          "native": "{1|The Super Bowl} {2|will be broadcast} {3|on several} {5|TV} {4|channels}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|se incluirán} {3|actuaciones} en {4|lengua} de {5|señas} {6|en el evento}.",
+          "native": "{5|Sign} {4|language} {3|performances} {2|will} {1|also} {2|be included} {6|in the event}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T03:45:00+00:00",
+  "id": "2026-12-08-es-b1-mariah-carey-john-legend-lainey-wilson-to-sing-at-super-bowl",
+  "date": "2026-12-08",
+  "published": "2026-12-08T13:18:12+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Mariah Carey, John Legend, Lainey Wilson to sing at Super Bowl",
+    "url": "https://www.ky3.com/2026/12/08/mariah-carey-will-sing-national-anthem-super-bowl-lxi/",
+    "publisher": "ky3.com, bignewsnetwork.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ky3.com",
+        "url": "https://www.ky3.com/2026/12/08/mariah-carey-will-sing-national-anthem-super-bowl-lxi/",
+        "title": "Mariah Carey, John Legend, Lainey Wilson to perform at Super Bowl"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279490337/mariah-carey-to-sing-national-anthem-at-2027-super-bowl-marking-return-after-25-years",
+        "title": "Mariah Carey to sing national anthem at 2027 Super Bowl, marking return after 25 years"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "variety.com",
+        "url": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
+        "title": "Mariah Carey to Sing National Anthem at Super Bowl LXI"
+      },
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/entertainment/2026/12/08/super-bowl-2027-mariah-carey-to-sing-national-anthem-john-legend-and-lainey-wilson-to-join-pregame/",
+        "title": "Super Bowl 2027: Mariah Carey to sing national anthem, John Legend and Lainey Wilson to join pregame"
+      },
+      {
+        "outlet": "latimes.com",
+        "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-07/mariah-carey-national-anthem-super-bowl-sofi-stadium",
+        "title": "Mariah Carey will sing the national anthem at Super Bowl LXI"
+      },
+      {
+        "outlet": "goshennews.com",
+        "url": "https://www.goshennews.com/news/national_news/super-bowl-2027-mariah-carey-to-sing-national-anthem-john-legend-and-lainey-wilson-to/article_3e28fe2a-5ecd-52ff-a09b-15cca688b5ce.html",
+        "title": "Super Bowl 2027: Mariah Carey to sing national anthem, John Legend and Lainey Wilson to join pregame"
+      },
+      {
+        "outlet": "journalgazette.net",
+        "url": "https://www.journalgazette.net/living/entertainment/super-bowl-2027-mariah-carey-to-sing-national-anthem-john-legend-and-lainey-wilson-to/article_a8d69ef1-b696-5214-97da-5a85e7227ac9.html",
+        "title": "Super Bowl 2027: Mariah Carey to sing national anthem, John Legend and Lainey Wilson to join pregame"
+      },
+      {
+        "outlet": "deadline.com",
+        "url": "https://deadline.com/2026/12/super-bowl-lxi-mariah-carey-national-anthem-lainey-wilson-john-legend-1237243873/",
+        "title": "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/31635-super-bowl-2027-mariah-carey-to-sing-national-anthem-john-legend-and-lainey-wilson-to-join-pregame/",
+        "title": "Super Bowl 2027: Mariah Carey to sing national anthem, John Legend and Lainey Wilson to join pregame"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/mariah-carey-sing-super-bowl-033520000.html",
+        "title": "Mariah Carey to sing Super Bowl 61 national anthem as star-studded lineup revealed"
+      }
+    ],
+    "outlets": 59
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
