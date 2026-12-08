@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "La {1|deuda} {2|global} {3|alcanza} {4|un récord} de {5|372} {6|billones de dólares}, {7|mientras que} la {8|inteligencia artificial} y {9|los gobiernos} {10|compiten} {11|por los recursos financieros}.",
+    "native": "{2|Global} {1|debt} {3|hits} {4|record} ${5|372} {6|trillion} {7|as} {8|AI}, {9|sovereigns} {10|compete} {11|for cash}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Según datos recientes}, {2|la deuda global} {3|ha alcanzado} {4|la cifra récord} de {5|372} {6|billones de dólares}.",
+          "native": "{2|Global debt} {3|has reached} {4|a record} ${5|372} {6|trillion}, {1|according to new data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los gobiernos} {2|y} {3|las empresas} que {4|trabajan} {5|en inteligencia artificial} {6|están} {7|recurriendo} cada vez {8|más} {7|a préstamos}, {9|ya que} {10|las tasas} {11|de interés} {12|se mantienen} {13|elevadas}.",
+          "native": "{1|Governments} {2|and} {3|companies} {4|working} {5|on AI} {6|are} {7|borrowing} {8|more} {9|as} {11|interest} {10|rates} {12|stay} {13|high}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Este aumento} {2|forma} {3|parte} {4|de una tendencia más amplia} {5|que} {6|se ha mantenido} {7|desde mediados de 2023}.",
+          "native": "{1|This increase} {2|is} {3|part} {4|of a bigger trend} {5|that} {6|has continued} {7|since mid-2023}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La cantidad} {2|de deuda} {3|ha aumentado} {4|en más de 16 billones de dólares} {5|desde principios de año}, {6|principalmente debido} {7|a los préstamos} obtenidos {8|en China} {9|y} en {10|Estados Unidos}.",
+          "native": "{1|The amount} {2|of debt} {3|has gone up} {4|by over} ${4|16 trillion} {5|since the start of the year}, {6|mostly due} {7|to borrowing} {8|in China} {9|and} {10|the US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los expertos} {2|señalan} que {3|la competencia por} obtener {4|financiación} {5|se} {6|está} {5|intensificando} {7|a medida} que {8|aumenta} {9|el costo de} {10|los préstamos}.",
+          "native": "{1|Experts} {2|say} {3|the competition for} {4|money} {6|is getting} {5|stronger} {7|as} it {8|becomes} {9|more expensive to} {10|borrow}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|podría} {3|generar} {4|mayores riesgos} {5|si} {6|la deuda} {7|se} {8|refinancia} {9|a tasas más elevadas}.",
+          "native": "{1|This} {2|could} {3|lead to} {4|more risks} {5|if} {6|debt} {7|is} {8|refinance} {9|at higher rates}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La deuda pública} {2|ahora} {3|representa} el {4|95},{5|1}% {5|del} Producto Interno {6|Bruto} ({6|PIB}) {6|mundial}, lo que supone {7|un aumento} {8|desde el 93},{9|6}% registrado {10|hace} {11|un año}.",
+          "native": "{1|Government debt} {2|now} {3|makes up} {4|95}.{5|1}% {5|of} {6|global GDP}, {7|up} {8|from 93}.{9|6}% {11|a year} {10|ago}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos países}, {2|como Francia y Noruega}, {3|han experimentado} {4|un aumento} en {5|sus} {6|ratios} {7|de deuda}, {8|mientras que} el de {9|Japón} {10|ha disminuido}.",
+          "native": "{1|Some countries}, {2|like France and Norway}, {3|have seen} {5|their} {7|debt} {6|ratios} {4|rise}, {8|while} {9|Japan's} {10|has dropped}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El rendimiento} de {2|los bonos del Tesoro} {3|estadounidense} {4|a 10 años} {5|se encuentra} {6|cerca del} {7|5}%, lo que es {8|más alto} {9|que} {10|a principios} de {11|este} {12|año}.",
+          "native": "The {3|US} {4|10-year} {2|Treasury} {1|yield} {5|is} {6|near} {7|5}%, {8|higher} {9|than} {10|earlier} {11|this} {12|year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los expertos} {2|advierten} {3|que} {4|es} {5|probable} {6|que} {7|las tasas} {8|de interés elevadas} {9|permanezcan} así {10|durante mucho tiempo}.",
+          "native": "{1|Experts} {2|warn} {3|that} {8|higher} {7|rates} {4|are} {5|likely} {6|to} {9|stay} {10|for a long time}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T06:15:00+00:00",
+  "id": "2026-12-08-es-b2-global-debt-hits-record-372-trillion-as-ai-sovereigns-compet",
+  "date": "2026-12-08",
+  "published": "2026-12-08T18:46:26+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+    "url": "https://economictimes.indiatimes.com/news/international/world-news/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash/articleshow/136567145.cms",
+    "publisher": "indiatimes.com, aol.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash/articleshow/136567145.cms",
+        "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/global-debt-hits-record-372-153312000.html",
+        "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "examiner.com.au",
+        "url": "https://www.examiner.com.au/story/9405379/chinas-trade-surplus-hits-record-us116-trillion/",
+        "title": "China's trade surplus hits record $US1.16 trillion"
+      },
+      {
+        "outlet": "businesstimes.com.sg",
+        "url": "https://www.businesstimes.com.sg/international/chinas-trade-surplus-edges-closer-2025s-record-november-exports-soar",
+        "title": "China's trade surplus edges closer to 2025's record as November exports soar"
+      },
+      {
+        "outlet": "actionforex.com",
+        "url": "https://www.actionforex.com/live-comments/663413-china-trade-surplus-hits-record-as-tech-exports-surge-and-asia-outpaces-us-eu/",
+        "title": "China Trade Surplus Hits Record as Tech Exports Surge and Asia Outpaces US, EU"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/china-on-cusp-of-record-trade-surplus-as-latest-data-top-forecasts",
+        "title": "China on cusp of record trade surplus as latest data top forecasts"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-hong-kong-stocks-rise-on-politburos-market-stability-pledge-trade-surplus-boost/articleshow/136549643.cms",
+        "title": "China, Hong Kong stocks rise on Politburo's market stability pledge, trade surplus boost"
+      },
+      {
+        "outlet": "shanghainews.net",
+        "url": "http://www.shanghainews.net/news/279489866/china-foreign-trade-expands-208-in-first-11-months",
+        "title": "China's foreign trade expands 20.8% in first 11 months"
+      },
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/world/china-s-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/article_12b13b53-1f33-534c-8420-a377377d5805.html",
+        "title": "China's trade surplus is on track for a record year as November exports soar"
+      },
+      {
+        "outlet": "rockymounttelegram.com",
+        "url": "http://www.rockymounttelegram.com/news/world/china-s-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/article_8bba5fdf-7cbc-58c9-a544-4ac7a782f010.html",
+        "title": "China's trade surplus is on track for a record year as November exports soar"
+      }
+    ],
+    "outlets": 36
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

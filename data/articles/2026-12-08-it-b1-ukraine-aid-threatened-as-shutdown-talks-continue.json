@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|L'aiuto} {2|all'Ucraina} è {3|a rischio} {4|a causa} della {5|prosecuzione} dei {6|negoziati} {7|sulla chiusura del governo}.",
+    "native": "{2|Ukraine} {1|Aid} {3|Threatened} {4|as} {7|Shutdown} {6|Talks} {5|Continue}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Secondo} {2|alcune fonti}, {3|l'aiuto all'Ucraina} {4|potrebbe} essere {5|interrotto} {6|se} {7|si verificasse} {8|una chiusura del governo}.",
+          "native": "{3|Ukraine aid} {4|may} {5|stop} {6|if} {8|a government shutdown} {7|happens}, {2|reports} {1|say}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo} {2|una bozza} {3|di un documento interno}, {4|il segretario} {5|alla Difesa}, {6|Pete} {7|Hegseth}, {8|sta preparando} {9|un ordine} {10|per interrompere} {11|l'invio} di {12|aiuti} {13|all'Ucraina}.",
+          "native": "{5|Defense} {4|Secretary} {6|Pete} {7|Hegseth} {8|is preparing} {9|an order} {10|to stop} {11|sending} {12|help} {13|to Ukraine}, {1|according to} a {2|draft} {3|memo}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo annuncio} {2|fa} {3|seguito} {4|all'avvertimento} del {5|presidente Trump}, {6|secondo cui} {7|una sospensione} dei lavori governativi {8|obbligherebbe} {9|gli Stati Uniti} {10|a ridurre} {11|gli aiuti} {12|e} a {13|ritirare} {14|truppe} {15|dall'Europa} {16|e} da {17|altre regioni}.",
+          "native": "{1|This} {2|comes} {3|after} {5|President Trump} {4|warned} {6|that} {7|a shutdown} {8|would force} {9|the US} {10|to cut} {11|aid} {12|and} {13|move} {14|troops} {15|from Europe} {16|and} {17|other regions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Un} {2|esponente} {3|del partito Repubblicano}, {4|Brian Fitzpatrick}, {5|ha affermato} che {6|escludere} {7|la Russia} {8|dall'economia globale} {9|sarebbe} {10|un modo più efficace} {11|per porre fine} {12|alla guerra}.",
+          "native": "{1|A} {3|Republican} {2|lawmaker}, {4|Brian Fitzpatrick}, {5|said} {6|cutting} {7|Russia} {8|from the global economy} {9|would be} {10|a better way} {11|to stop} {12|the war}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|chiesto} {3|che} {4|la Russia} {5|venga isolata} {6|in caso} {7|di} {8|interruzione} della fornitura.",
+          "native": "{1|He} {2|called} {3|for} {4|Russia} {5|to be cut off} {6|if} {8|a shutdown} {7|happens}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fitzpatrick} {2|ha affermato} che {3|la Russia} {4|ha iniziato} {5|la guerra} {6|e} che {7|dovrebbe} essere lei a {8|porvi} {9|fine}.",
+          "native": "{1|Fitzpatrick} {2|said} {3|Russia} {4|started} {5|the war} {6|and} {7|should} {9|end} {8|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Non ha specificato} {2|come} {3|isolare} {4|la Russia} {5|o} {6|quando} {7|farlo}.",
+          "native": "He {1|did not say} {2|how to} {3|cut} {4|Russia} {3|off} {5|or} {6|when} {7|to do it}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I membri del parlamento} {2|stanno cercando} {3|di evitare} {4|la chiusura} del governo.",
+          "native": "{1|Lawmakers} {2|are trying} {3|to avoid} {4|a shutdown}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Entrambe} le {2|parti} {3|stanno lavorando per} raggiungere {4|un accordo} {5|sulle spese}.",
+          "native": "{1|Both} {2|parties} {3|are working to} {4|agree} {5|on spending}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I Democratici} {2|desiderano} {3|maggiori aiuti} {4|per l'Ucraina} {5|e} {6|sanzioni più severe} {7|nei confronti della Russia}.",
+          "native": "{1|Democrats} {2|want} {3|more aid} {4|for Ukraine} {5|and} {6|stronger sanctions} {7|on Russia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I Repubblicani} {2|controllano} {3|il Congresso}, {4|ma} {5|necessitano} del {6|sostegno} {7|dei Democratici} {8|per approvare} {9|le leggi}.",
+          "native": "{1|Republicans} {2|control} {3|Congress} {4|but} {5|need} {7|Democratic} {6|support} {8|to pass} {9|bills}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo} {2|il senatore Chuck Grassley}, {3|una sospensione} delle attività {4|comporterebbe} {5|costi} {6|e} {7|danneggerebbe} {8|il paese}.",
+          "native": "{3|A shutdown} {4|would cost} {5|money} {6|and} {7|hurt} {8|the country}, {1|said} {2|Senator Chuck Grassley}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T06:15:00+00:00",
+  "id": "2026-12-08-it-b1-ukraine-aid-threatened-as-shutdown-talks-continue",
+  "date": "2026-12-08",
+  "published": "2026-12-08T18:24:09+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Ukraine Aid Threatened as Shutdown Talks Continue",
+    "url": "https://weartv.com/news/nation-world/hegseth-prepares-to-halt-aid-to-ukraine-amid-potential-government-shutdown-report-asia-nato-africa-congress-democrats-republicans-rrt",
+    "publisher": "weartv.com, kyivpost.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "weartv.com",
+        "url": "https://weartv.com/news/nation-world/hegseth-prepares-to-halt-aid-to-ukraine-amid-potential-government-shutdown-report-asia-nato-africa-congress-democrats-republicans-rrt",
+        "title": "Hegseth prepares to halt aid to Ukraine amid potential government shutdown: report"
+      },
+      {
+        "outlet": "kyivpost.com",
+        "url": "https://www.kyivpost.com/post/92385",
+        "title": "Republican Lawmaker Counters Trump, Pentagon Threat to Cut Off Ukraine Aid – 'Better Idea': Cut Russia Out of Global Economy"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://powertalk1360.iheart.com/content/2026-12-08-hegseth-to-remove-ukraine-support-amid-govt-shutdown/",
+        "title": "Hegseth To Remove Ukraine Support Amid Govt' Shutdown"
+      },
+      {
+        "outlet": "dw.com",
+        "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841",
+        "title": "Trump threatens Ukraine aid cuts if US government shuts down"
+      },
+      {
+        "outlet": "i24news.tv",
+        "url": "https://www.i24news.tv/en/news/international/americas/artc-def-sec-hegseth-drafts-order-to-halt-all-ukraine-aid-and-pull-us-troops-from-europe-if-government-shuts-down",
+        "title": "Def. Sec. Hegseth Drafts Order To Halt All Ukraine Aid And Pull US Troops From Europe If Government Shuts Down"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16353001/Hegseth-troops-Europe-Ukraine-funding-Trump.html",
+        "title": "Hegseth prepares to pull troops from Europe and withdraw funding for Ukraine as shutdown looms and Democrats scramble to strike a deal"
+      },
+      {
+        "outlet": "dailytimes.com.pk",
+        "url": "https://dailytimes.com.pk/1592975/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-government-shutdown/",
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if government shutdown"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/08/Hegseth_holds_Ukraine_aid_troops_in_Europe_hostage_as_fundin/",
+        "title": "Hegseth holds Ukraine aid, troops in Europe hostage as funding bill on the line"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/hegseth-memo-ukraine-aid-shutdown-europe-troops/",
+        "title": "Hegseth memo would halt Ukraine aid in government shutdown"
+      },
+      {
+        "outlet": "dailycaller.com",
+        "url": "https://dailycaller.com/2026/12/07/donald-trump-threatens-cut-ukraine-aid-global-troop-withdrawal-government-shutdown/",
+        "title": "Trump Threatens To Cut Ukraine Aid, Pull Troops From NATO Countries If Congress Allows Gov't Shutdown"
+      }
+    ],
+    "outlets": 51
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
