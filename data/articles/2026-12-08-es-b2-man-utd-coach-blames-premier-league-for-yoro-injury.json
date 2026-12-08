@@ -1,0 +1,121 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|El entrenador} {2|del} {3|Manchester} {2|United} {4|culpa a} {5|la} {6|Premier} {5|League por} {7|la lesión} {8|de Yoro}.",
+    "native": "{3|Man} {2|Utd} {1|Coach} {4|Blames} {6|Premier} {5|League for} {8|Yoro} {7|Injury}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El entrenador del Manchester United}, {2|Mauricio Pochettino}, {3|afirmó que} {4|la Premier League} {5|debería haber dado} {6|más tiempo} {7|a los jugadores para} que {8|se prepararan} {9|antes} del {10|partido} {11|del sábado} {12|contra el Coventry}.",
+          "native": "{1|Manchester United's coach}, {2|Mauricio Pochettino}, {3|said} {4|the Premier League} {5|should have given} {6|more time} {7|for players to} {8|prepare} {9|before} {11|Saturday's} {10|match} {12|against Coventry}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El defensor Leny Yoro} {2|abandonó} {3|el partido} {4|temprano} {5|debido} a {6|una lesión muscular}, lo {7|que} {8|podría} {9|mantenerlo} {10|fuera} de los terrenos de juego {11|durante} {12|varias semanas}.",
+          "native": "{1|Defender Leny Yoro} {2|left} {3|the game} {4|early} {5|with} {6|a muscle injury}, {7|which} {8|could} {9|keep him} {10|out} {11|for} {12|weeks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pochettino} {2|afirmó que} {3|la falta de} {4|tiempo} {5|de calentamiento} {6|podría haber sido la causa} {7|de la lesión}.",
+          "native": "{1|Pochettino} {2|said} {3|the lack of} {5|warm-up} {4|time} {6|may have caused} {7|the injury}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El partido} {2|comenzó con} {3|95 minutos de retraso}, {4|después de} que {5|los aficionados} {6|bloquearan} {7|la salida del equipo} {8|de sus instalaciones de entrenamiento}.",
+          "native": "{1|The match} {2|started} {3|95 minutes late} {4|after} {5|fans} {6|blocked} {7|the team's exit} {8|from their training ground}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los jugadores} {2|y} {3|el personal} {4|tuvieron} {5|que esperar} {6|a que} {7|la policía} {8|despejara} {9|la zona}.",
+          "native": "{1|Players} {2|and} {3|staff} {4|had} {5|to wait} {6|for} {7|police} {8|to clear} {9|the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pochettino} {2|afirmó} que {3|los jugadores} {4|no son} {5|máquinas} {6|y} que {7|necesitan} {8|una preparación adecuada}.",
+          "native": "{1|Pochettino} {2|said} {3|the players} {4|were not} {5|machines} {6|and} {7|needed} {8|proper preparation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Instó a} que {2|el personal médico} {3|participara en} las {4|decisiones} {5|relacionadas} con los {6|partidos} que {7|se retrasan}.",
+          "native": "{1|He called for} {2|medical staff} {3|to be involved in} {4|decisions} {5|about} {7|delayed} {6|games}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Pochettino} {2|afirmó que} {3|las normas} de {4|la Premier} {5|League} {6|no permiten} {7|suficiente tiempo} {8|para que} {9|los jugadores} {10|puedan comer} {11|y} {12|prepararse} {13|adecuadamente}.",
+          "native": "{1|Pochettino} {2|said} {4|the Premier} {5|League's} {3|rules} {6|do not allow} {7|enough time} {8|for} {9|players} {10|to eat} {11|and} {12|prepare} {13|properly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el equipo} {3|intentó} {4|llegar} {5|a tiempo}, {6|pero} {7|no se les dio} {8|suficiente tiempo} {9|para adaptarse}.",
+          "native": "{1|He said} {2|the team} {3|tried to} {4|arrive} {5|on time} {6|but} {7|were not given} {8|enough time} {9|to adjust}.",
+          "notes": []
+        },
+        {
+          "target": "{1|A pesar} de {2|la victoria}, {3|el club} {4|sigue} {5|en la zona de descenso}.",
+          "native": "{3|The club} {4|remains} {5|in the relegation zone} {1|after} {2|the win}.",
+          "notes": []
+        },
+        {
+          "target": "{1|No} {2|se} {3|realizaron} {4|cambios en} {5|su rutina habitual} {6|después del incidente}.",
+          "native": "{1|No} {3|plans} {4|to change} {5|their routine} {2|were} {3|made} {6|after the event}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T18:30:00+00:00",
+  "id": "2026-12-08-es-b2-man-utd-coach-blames-premier-league-for-yoro-injury",
+  "date": "2026-12-08",
+  "published": "2026-12-08T02:48:34+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Man Utd Coach Blames Premier League for Yoro Injury",
+    "url": "https://english.aawsat.com/sports/5350169-man-utd%E2%80%99s-pochettino-blames-premier-league-over-yoro-injury",
+    "publisher": "aawsat.com, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5350169-man-utd%E2%80%99s-pochettino-blames-premier-league-over-yoro-injury",
+        "title": "Man Utd's Pochettino Blames Premier League Over Yoro Injury"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o",
+        "title": "Man Utd boss Pochettino criticises Premier League over Yoro injury"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o",
+        "title": "Man Utd boss Pochettino criticises Premier League over Yoro injury"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5350169-man-utd%E2%80%99s-pochettino-blames-premier-league-over-yoro-injury",
+        "title": "Man Utd's Pochettino Blames Premier League Over Yoro Injury"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Un {1|détenu} {2|échange de} {3|vêtements} {4|avec sa fille} {5|pour s'évader} {6|d'une prison} {7|en Belgique}.",
+    "native": "{1|Prisoner} {2|swaps} {3|clothes} {4|with daughter} {5|to escape} {7|Belgium} {6|prison}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Une femme} {2|en Belgique} s'est {3|échappée} {4|d'une prison à haute sécurité} {5|en échangeant de} {6|vêtements} {7|avec sa fille} {8|lors d'une visite}.",
+          "native": "{1|A woman} {2|in Belgium} {3|escaped} {4|from a high-security prison} {5|by swapping} {6|clothes} {7|with her daughter} {8|during a visit}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La police} {2|a déclaré} {3|qu'elle} {4|avait quitté} {5|la prison} {6|en portant les vêtements de sa fille} {3|et qu'elle} {7|était} {8|sortie} {7|à pied}.",
+          "native": "{1|Police} {2|said} {3|she} {4|left} {5|the prison} {6|in her daughter’s clothes} {3|and} {7|walked} {8|out}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sa fille} {2|est restée} {3|à l'intérieur}.",
+          "native": "{1|Her daughter} {2|stayed} {3|inside}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Jessica Lancini}, âgée {2|de 44 ans}, {3|a été reconnue coupable} {4|de meurtre} {5|en 2019} {6|et} {7|condamnée} {8|à 30 ans de prison}.",
+          "native": "{1|Jessica Lancini}, {2|44}, {3|was convicted} {4|of murder} {5|in 2019} {6|and} {7|sentenced} {8|to 30 years in prison}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|est partie} {3|avec son} petit {4|ami} {5|et} {6|une autre fille}.",
+          "native": "{1|She} {2|left} {3|with her} {4|boyfriend} {5|and} {6|another daughter}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les autorités} {2|la} {3|recherchent} {4|et} {5|n'ont pas précisé} {6|où} {7|se trouve} {8|sa fille de 15 ans}.",
+          "native": "{1|Authorities} {3|are searching} {2|for her} {4|and} {5|have not said} {6|where} {8|her 15-year-old daughter} {7|is}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|C'est} {2|la deuxième fois}, {3|ces dernières semaines}, {4|qu'une personne} {5|s'évade de} {6|la prison} {7|de Haren}.",
+          "native": "{1|This is} {2|the second time} {4|someone} {5|has escaped from} {7|Haren} {6|Prison} {3|in recent weeks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La prison}, {2|ouverte} {3|en 2022}, {4|dispose de} {5|plus de 1 000 places} {6|et} {7|est située} {8|à proximité} {9|d'un aéroport important} {10|et} {11|des bureaux} {12|de l'OTAN}.",
+          "native": "{1|The prison}, {2|opened} {3|in 2022}, {4|has} {5|over 1},{5|000 beds} {6|and} {7|is} {8|near} {9|a major airport} {10|and} {12|NATO} {11|offices}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La police} {2|collabore} {3|avec d'autres pays} {4|pour retrouver} {5|Lancini}.",
+          "native": "{1|Police} {2|are working} {3|with other countries} {4|to find} {5|Lancini}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T14:00:00+00:00",
+  "id": "2026-12-08-fr-b1-prisoner-swaps-clothes-with-daughter-to-escape-belgium-priso",
+  "date": "2026-12-08",
+  "published": "2026-12-08T01:22:25+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Prisoner swaps clothes with daughter to escape Belgium prison",
+    "url": "https://www.foxla.com/news/convicted-murderer-swaps-places-daughter-escape-prison",
+    "publisher": "foxla.com, nbcchicago.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "foxla.com",
+        "url": "https://www.foxla.com/news/convicted-murderer-swaps-places-daughter-escape-prison",
+        "title": "Convicted murderer swaps places with daughter to escape prison"
+      },
+      {
+        "outlet": "nbcchicago.com",
+        "url": "https://www.nbcchicago.com/news/national-international/convict-murderer-escapes-belgium-prison-teen-daughter-swap/4025910/",
+        "title": "Prisoner escapes Belgian prison by swapping places with daughter"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "gdnonline.com",
+        "url": "https://www.gdnonline.com:443/Details/1415136/Mother-swaps-with-15-year-old-daughter-in-Belgian-prison-escape,-media-reports",
+        "title": "World News: Mother swaps with 15-year-old daughter in Belgian prison escape, media reports"
+      },
+      {
+        "outlet": "cyprus-mail.com",
+        "url": "https://cyprus-mail.com/2026/12/07/mother-swaps-with-15-year-old-daughter-in-belgian-prison-escape-media-reports",
+        "title": "Mother swaps with 15-year-old daughter in Belgian prison escape, media reports"
+      },
+      {
+        "outlet": "nypost.com",
+        "url": "https://nypost.com/2026/12/07/world-news/mother-swaps-with-15-year-old-daughter-in-belgian-prison-escape-reports/",
+        "title": "Mother swaps with 15-year-old daughter in Belgian prison escape: reports"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/07/convicted-murderer-swaps-places-with-daughter-to-escape-belgian-prison",
+        "title": "Convicted murderer swaps places with daughter to escape Belgian prison"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16351275/Woman-murdered-ex-husband-escapes-Belgian-prison-swapping-places-daughter-15.html",
+        "title": "Woman who murdered ex-husband escapes from Belgian prison after swapping places with daughter, 15"
+      },
+      {
+        "outlet": "abc7news.com",
+        "url": "https://abc7news.com/post/convicted-murderer-jessica-lancini-swaps-places-daughter-escape-belgian-prison-haren/20128062/",
+        "title": "Convicted murderer Jessica Lancini swaps places with daughter to escape Belgian prison in Haren"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
+        "title": "Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium"
+      },
+      {
+        "outlet": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/12/07/world/americas-emea/belgian-prisoner-escapes-by-swapping-clothes-with-teenage-daughter/2485109",
+        "title": "Belgian prisoner escapes by swapping clothes with teenage daughter"
+      }
+    ],
+    "outlets": 53
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

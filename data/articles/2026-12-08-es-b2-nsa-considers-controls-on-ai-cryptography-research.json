@@ -1,0 +1,155 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "La Agencia {1|de Seguridad Nacional} ({1|NSA}) {2|está considerando} la implementación de {3|controles} {4|sobre} {5|la investigación} en {6|criptografía} basada {7|en inteligencia artificial}.",
+    "native": "{1|NSA} {2|Considers} {3|Controls} {4|on} {7|AI} {6|Cryptography} {5|Research}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|Agencia} de {3|Seguridad} {4|Nacional} {5|de Estados Unidos} ({6|NSA}) {7|está considerando} {8|nuevas normas} {9|que} {10|podrían exigir} {11|autorizaciones} de {12|seguridad} {13|para} {14|investigaciones} {15|en criptografía} que {16|utilizan inteligencia artificial}.",
+          "native": "{1|The} {5|US} {4|National} {3|Security} {2|Agency} ({6|NSA}) {7|is considering} {8|new rules} {9|that} {10|could require} {12|security} {11|clearances} {13|for} {16|AI-powered} {15|cryptography} {14|research}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Estas normas} {2|también} {3|podrían limitar} {4|la cantidad} {5|de análisis} que {6|los usuarios} {7|comerciales} {8|pueden realizar} {9|sobre los sistemas criptográficos para} identificar {10|posibles vulnerabilidades}.",
+          "native": "{1|These rules} {3|might} {2|also} {3|limit} {4|how much} {7|commercial} {6|users} {8|can} {5|examine} {9|cryptographic systems for} {10|weaknesses}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según} la agencia {2|Reuters}, {3|la NSA} ({3|Agencia} de Seguridad Nacional de Estados Unidos) {4|busca} {5|tener acceso} {6|temprano} {7|a} los {8|principales} {9|avances en el descifrado} {10|de códigos} que {11|utilizan inteligencia artificial}.",
+          "native": "{3|The NSA} {4|wants} {6|early} {5|access} {7|to} {8|major} {11|AI-assisted} {10|code-breaking} {9|discoveries}, {1|according to} {2|Reuters}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI}, {2|Anthropic} {3|y} {4|Google} {5|han suspendido temporalmente} {6|algunas} {7|de sus} {8|investigaciones} en el campo {9|de la criptografía} {10|a} {11|petición} de {12|la} Agencia {13|de Seguridad Nacional} ({13|NSA}).",
+          "native": "{1|OpenAI}, {2|Anthropic}, {3|and} {4|Google} {5|have paused} {6|some} {7|of their} {9|cryptography} {8|research} {10|at} {12|the} {13|NSA’s} {11|request}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las empresas} {2|afirman} {3|que} {4|están limitando} {5|el acceso} {6|a información confidencial} {7|e} {8|implementando} {9|medidas de seguridad adicionales}.",
+          "native": "{1|The companies} {2|say} {3|they} {4|are limiting} {5|access} {6|to sensitive findings} {7|and} {8|adding} {9|extra security measures}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El CEO de OpenAI}, {2|Sam Altman}, se pronunció {3|a favor} de la {4|supervisión gubernamental}, {5|calificando} {6|la investigación} {7|en materia de cifrado} {8|como un} \"{8|tema crucial de seguridad nacional}\".",
+          "native": "{1|OpenAI’s CEO}, {2|Sam Altman}, {3|supported} {4|government oversight}, {5|calling} {7|encryption} {6|research} {8|a} ‘{8|huge national security issue}.’",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Algunos expertos} {2|advierten} {3|que} {4|restringir} la actividad {5|de los investigadores estadounidenses} {6|no impedirá} que {7|laboratorios extranjeros} {8|realicen trabajos similares}.",
+          "native": "{1|Some experts} {2|warn} {3|that} {4|restricting} {5|US researchers} {6|won’t stop} {7|foreign labs} {8|from doing similar work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Christopher Soghoian}, {1|un} {2|experto} {3|en ciberseguridad}, {4|afirmó que} {5|el plan de la NSA} {6|podría ralentizar} {7|investigaciones importantes} {8|y} {9|generar} {10|problemas} {11|para equipos internacionales}.",
+          "native": "{1|Christopher Soghoian}, {1|a} {3|cybersecurity} {2|expert}, {4|said} {5|the NSA’s plan} {6|could slow down} {7|important research} {8|and} {9|create} {10|problems} {11|for international teams}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según una fuente}, {2|esta pausa} {3|ya} {4|ha costado} {5|a Anthropic} {6|casi} {7|dos} {8|meses}.",
+          "native": "{2|The pause} {4|has} {3|already} {4|cost} {5|Anthropic} {6|nearly} {7|two} {8|months}, {1|according to one source}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las propuestas de la NSA} {2|podrían ser los} {3|controles} {4|más estrictos} que {5|Estados Unidos} ha impuesto {6|sobre el cifrado} {7|desde la década} {8|de 1990}.",
+          "native": "{1|The NSA’s proposals} {2|could be the} {4|strictest} {5|US} {3|controls} {6|on encryption} {7|since the} {8|1990s}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las empresas} {2|están adoptando} medidas {3|para actualizar} {4|sus métodos de encriptación} {5|antes de} que {6|las vulnerabilidades} {7|se conviertan en} {8|amenazas reales}.",
+          "native": "{1|Companies} {2|are moving} {3|to update} {4|their encryption methods} {5|before} {6|vulnerabilities} {7|become} {8|real threats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Por el momento}, {2|la principal preocupación} {3|es} {4|si} los sistemas {5|de cifrado actuales} {6|pueden} {7|mantenerse} {8|al día con} {9|los} {10|potentes} {9|sistemas} {11|de inteligencia artificial}.",
+          "native": "{1|For now}, {2|the main concern} {3|is} {4|whether} {5|current encryption} {6|can} {7|keep} {8|up with} {10|powerful} {11|AI} {9|systems}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-07T13:30:00+00:00",
+  "id": "2026-12-08-es-b2-nsa-considers-controls-on-ai-cryptography-research",
+  "date": "2026-12-08",
+  "published": "2026-12-08T02:30:42+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "NSA Considers Controls on AI Cryptography Research",
+    "url": "https://www.esecurityplanet.com/artificial-intelligence/news-nsa-ai-cryptography-research-restrictions/",
+    "publisher": "esecurityplanet.com, thenextweb.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "esecurityplanet.com",
+        "url": "https://www.esecurityplanet.com/artificial-intelligence/news-nsa-ai-cryptography-research-restrictions/",
+        "title": "NSA Weighs Limits on AI Cryptography Research"
+      },
+      {
+        "outlet": "thenextweb.com",
+        "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters",
+        "title": "NSA weighs security clearances for AI cryptography work, Reuters reports"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newstribune.com",
+        "url": "https://www.newstribune.com/news/2026/dec/07/nsa-weighing-restrictions-on-ai-powered-cryptography-work/",
+        "title": "NSA weighing restrictions on AI-powered cryptography work"
+      },
+      {
+        "outlet": "crowdfundinsider.com",
+        "url": "https://www.crowdfundinsider.com/2026/12/328100-google-openai-and-anthropic-freeze-ai-encryption-research-as-nsa-considers-tougher-security-restrictions/",
+        "title": "Google, OpenAI And Anthropic Freeze AI Encryption Research As NSA Considers Tougher Security Restrictions"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1426712-us-nsa-weighs-sweeping-curbs-on-ai-powered-cryptography-research-report",
+        "title": "US NSA weighs sweeping curbs on AI-powered cryptography research: Report"
+      },
+      {
+        "outlet": "finchannel.com",
+        "url": "https://finchannel.com/nsa-weighs-cryptography-restrictions-for-ai-research-reuters-reports/144364/americas/america/2026/12/",
+        "title": "NSA weighs cryptography restrictions for AI research, Reuters reports"
+      },
+      {
+        "outlet": "thenextweb.com",
+        "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters",
+        "title": "NSA weighs security clearances for AI cryptography work, Reuters reports"
+      },
+      {
+        "outlet": "mvariety.com",
+        "url": "https://www.mvariety.com/business/business_news/nsa-weighing-restrictions-on-ai-powered-cryptography-work/article_bcc27443-0d99-4860-b3d6-b354db5f7a20.html",
+        "title": "NSA weighing restrictions on AI-powered cryptography work"
+      },
+      {
+        "outlet": "esecurityplanet.com",
+        "url": "https://www.esecurityplanet.com/artificial-intelligence/news-nsa-ai-cryptography-research-restrictions/",
+        "title": "NSA Weighs Limits on AI Cryptography Research"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
