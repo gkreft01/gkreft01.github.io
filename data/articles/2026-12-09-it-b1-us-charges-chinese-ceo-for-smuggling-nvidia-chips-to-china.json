@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Gli Stati Uniti} {2|accusano} {3|l'amministratore delegato} {4|cinese} {5|di} {6|aver contrabbandato} {7|chip} {8|Nvidia} {9|in Cina}.",
+    "native": "{1|US} {2|Charges} {4|Chinese} {3|CEO} {5|for} {6|Smuggling} {8|Nvidia} {7|Chips} {9|to China}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il} {2|Dipartimento} {3|di Giustizia} {4|degli Stati Uniti} {5|ha accusato} {6|l'amministratore delegato} {7|di un'azienda cinese} {8|per} {9|aver contribuito} al {10|contrabbando di chip Nvidia} {11|in Cina}.",
+          "native": "{1|The} {4|U}.{4|S}. {3|Justice} {2|Department} {5|has charged} {6|a} {7|Chinese} {6|CEO} {8|for} {9|helping} {10|smuggle Nvidia chips} {11|to China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'amministratore delegato}, {2|Shuwei} \"{2|Sam}\" {2|Shao}, {3|è accusato di} {4|aver collaborato} {5|con altri} {6|per inviare} {7|server ad alte prestazioni} dotati {8|di tecnologia Nvidia} {9|in Cina}, {10|a una società chiamata Megaspeed}.",
+          "native": "{1|The CEO}, {2|Shuwei} '{2|Sam}' {2|Shao}, {3|is accused of} {4|working} {5|with others} {6|to send} {7|high-performance servers} {8|with Nvidia technology} {9|to China} {10|for a company called Megaspeed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questa azione} {2|ha violato} {3|le normative statunitensi sull'esportazione}.",
+          "native": "{1|This action} {2|broke} {3|U}.{3|S}. {3|export rules}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Shao} {2|ha utilizzato} {3|le sue aziende} {4|come copertura} {5|per nascondere} {6|i veri acquirenti} {7|dei server}.",
+          "native": "{1|Shao} {2|used} {3|his companies} {4|as a cover} {5|to hide} {6|the real buyers} {7|of the servers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È} {2|un latitante} {3|e} {4|possiede} {5|aziende} {6|che} {7|producono} {8|componenti} {9|per sistemi missilistici e radar cinesi}.",
+          "native": "He {1|is} {2|a fugitive} {3|and} {4|owns} {5|firms} {6|that} {7|make} {8|parts} {9|for Chinese missile and radar systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il caso} {2|coinvolge} {3|due} {4|ex} {5|dirigenti} di {6|Super} {7|Micro} {8|che} erano {9|già} {10|stati accusati} {11|a marzo}.",
+          "native": "{1|The case} {2|includes} {3|two} {4|former} {6|Super} {7|Micro} {5|leaders} {8|who} {10|were} {9|already} {10|charged} {11|in March}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'atto d'accusa} {2|afferma che} {3|Shao} {4|e} {5|altri individui} {6|hanno creato} {7|server} {8|falsi} {9|per ingannare} {10|le ispezioni statunitensi}.",
+          "native": "{1|The indictment} {2|says} {3|Shao} {4|and} {5|others} {6|created} {8|fake} {7|servers} {9|to trick} {10|U}.{10|S}. {10|inspections}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|anche} {3|inviato} {4|server fisici} {5|in Cina} {6|senza} {7|le autorizzazioni necessarie}.",
+          "native": "{1|They} {2|also} {3|sent} {4|real servers} {5|to China} {6|without} {7|proper permission}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli Stati Uniti} {2|affermano} che {3|queste azioni} {4|rappresentano una minaccia} {5|alla sicurezza nazionale}.",
+          "native": "{1|The U}.{1|S}. {2|says} {3|these actions} {4|threaten} {5|national security}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T16:45:00+00:00",
+  "id": "2026-12-09-it-b1-us-charges-chinese-ceo-for-smuggling-nvidia-chips-to-china",
+  "date": "2026-12-09",
+  "published": "2026-12-09T01:36:47+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "US Charges Chinese CEO for Smuggling Nvidia Chips to China",
+    "url": "https://cbs2iowa.com/news/nation-world/doj-charges-chinese-ceo-for-conspiring-to-smuggle-nvidia-chips-to-china-for-megaspeed-fbi-commerce-department-doj-jensen-huang-rrt",
+    "publisher": "cbs2iowa.com, sbs.com.au",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "cbs2iowa.com",
+        "url": "https://cbs2iowa.com/news/nation-world/doj-charges-chinese-ceo-for-conspiring-to-smuggle-nvidia-chips-to-china-for-megaspeed-fbi-commerce-department-doj-jensen-huang-rrt",
+        "title": "DOJ charges Chinese CEO for conspiring to smuggle Nvidia chips to China for Megaspeed"
+      },
+      {
+        "outlet": "sbs.com.au",
+        "url": "https://www.sbs.com.au/news/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/9cvg3x0xs",
+        "title": "Chinese CEO helped import Nvidia tech, US justice department says"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "advocate-news.com",
+        "url": "https://www.advocate-news.com/2026/12/08/megaspeed-nvidia-ai-chips-china/",
+        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges"
+      },
+      {
+        "outlet": "ksat.com",
+        "url": "https://www.ksat.com/business/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/08/business/megaspeed-ceo-diverted-nvidia-ai-chips-china/",
+        "title": "Megaspeed CEO diverted Nvidia AI chips to China, indictment says"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1255225/us-justice-department-indicts-ceo-alleged-megaspeed/",
+        "title": "US Justice Department indicts CEO over alleged Megaspeed chip smuggling"
+      },
+      {
+        "outlet": "breitbart.com",
+        "url": "https://www.breitbart.com/economy/2026/12/08/ap-chinese-executive-accused-of-helping-megaspeed-divert-nvidia-chips-to-china/",
+        "title": "U.S. Charges Chinese Executive with Helping Megaspeed Divert Nvidia Chips to China"
+      },
+      {
+        "outlet": "fox21online.com",
+        "url": "https://www.fox21online.com/news/us-world/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment/article_1456d9a4-4d3d-5c0c-bc47-82c4bcc405db.html",
+        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges"
+      },
+      {
+        "outlet": "union-bulletin.com",
+        "url": "https://www.union-bulletin.com/news/national/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment/article_056e6ae7-0f16-5155-9a18-2ca7d5dcac44.html",
+        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/national/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment/article_175df426-c524-5357-97af-4ae973740807.html",
+        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges"
+      }
+    ],
+    "outlets": 85
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
