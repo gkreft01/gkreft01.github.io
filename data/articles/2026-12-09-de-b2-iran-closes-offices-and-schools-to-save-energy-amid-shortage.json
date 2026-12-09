@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Iran} {2|schließt} {3|Büros} {4|und} {5|Schulen}, {6|um} {7|Energie} {6|zu} {8|sparen} {9|angesichts} von {10|Engpässen}.",
+    "native": "{1|Iran} {2|Closes} {3|Offices} {4|and} {5|Schools} {6|to} {8|Save} {7|Energy} {9|Amid} {10|Shortages}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Iran} {2|schloss} {3|am 9}. {3|Dezember} {4|Regierungsbüros}, {5|Schulen} {6|und} {7|einige Sportstätten}, {8|um} {9|Energie} {8|zu} {10|sparen}, {11|aufgrund von Engpässen}.",
+          "native": "{1|Iran} {2|closed} {4|government offices}, {5|schools}, {6|and} {7|some sports venues} {3|on December 9} {8|to} {10|save} {9|energy} {11|due to shortages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|gaben an}, dass {3|der Krieg} {4|mit den USA und Israel} {5|die Situation} {6|verschärft habe}.",
+          "native": "{1|Officials} {2|said} {3|the war} {4|with the US and Israel} {6|has worsened} {5|the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Land} {2|hat} {3|zudem} mit {4|einem Grippeausbruch} {5|und} {6|einem Mangel} {7|an Medikamenten} {8|zu kämpfen}.",
+          "native": "{1|The country} {2|is} {3|also} {8|facing} {4|a flu outbreak} {5|and} {6|a lack} {7|of medicines}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Regierung} {2|hat} {3|in der Vergangenheit} bereits {4|öffentliche Einrichtungen} {5|geschlossen}, {6|aber} {7|die aktuelle Krise} {8|ist} {9|gravierender}.",
+          "native": "{1|The government} {2|has} {5|shut} down {4|public places} {3|before}, {6|but} {7|this year’s crisis} {8|is} {9|more serious}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Energieexperten} {2|haben erklärt}, dass {3|der Iran} {4|seinen Erdgasverbrauch} {5|um 10 Prozent} {6|senken} {7|muss}.",
+          "native": "{1|Energy experts} {2|said} {3|Iran} {7|needs} {6|to cut} {4|gas use} {5|by 10 percent}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Erdgas} {2|macht} den {3|größten} {4|Teil} {5|der Energieversorgung des Landes} {2|aus}, {6|aber} {7|die Produktion} {8|ist} {9|aufgrund von Schäden durch kürzliche Angriffe} {10|gesunken}.",
+          "native": "{1|Gas} {2|makes up} {3|most} {4|of} {5|the country’s energy supply}, {6|but} {7|production} {8|is} {10|down} {9|because of damage from recent attacks}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|US-Beamte} {2|warnten}, {3|dass} {4|Sanktionen} {5|und} {6|militärische Maßnahmen} {7|den Iran} {8|in eine Krise} {9|treiben}.",
+          "native": "{1|US officials} {2|warned} {3|that} {4|sanctions} {5|and} {6|military actions} {9|are pushing} {7|Iran} {8|toward a crisis}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Iran} {2|versucht}, {3|die Abfahrt} von {4|Öltankern aus} {5|einer wichtigen Wasserstraße} {6|zu verhindern}.",
+          "native": "{1|Iran} {2|is trying} {6|to stop} {4|oil tankers from} {3|leaving} {5|a key waterway}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Führer des Landes} {2|forderte} {3|die Bevölkerung} {2|auf}, {4|zusammenzuhalten}, {5|da} {6|die Spannungen} {7|mit den Nachbarländern und den USA} {8|zunehmen}.",
+          "native": "{1|The country’s leader} {2|urged} {3|people} {4|to stay united}, {5|as} {6|tensions} {8|rise} {7|with its neighbors and the US}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T08:15:00+00:00",
+  "id": "2026-12-09-de-b2-iran-closes-offices-and-schools-to-save-energy-amid-shortage",
+  "date": "2026-12-09",
+  "published": "2026-12-09T18:32:49+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Iran Closes Offices and Schools to Save Energy Amid Shortages",
+    "url": "http://www.iranherald.com/news/279493158/iran-shuts-down-offices-schools-for-a-day-amid-energy-shortages",
+    "publisher": "iranherald.com, irishexaminer.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iranherald.com",
+        "url": "http://www.iranherald.com/news/279493158/iran-shuts-down-offices-schools-for-a-day-amid-energy-shortages",
+        "title": "Iran Shuts Down Offices, Schools For A Day Amid Energy Shortages"
+      },
+      {
+        "outlet": "irishexaminer.com",
+        "url": "https://www.irishexaminer.com/world/arid-41948326.html",
+        "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "surinametimes.com",
+        "url": "https://www.surinametimes.com/artikel/iran-declares-wednesday-public-holiday-to-conserve-fuel",
+        "title": "Iran declares Wednesday public holiday to conserve fuel"
+      },
+      {
+        "outlet": "breakingnews.ie",
+        "url": "https://www.breakingnews.ie/world/iran-declares-public-holiday-amid-gas-shortages-exacerbated-by-war-with-us-1062798718.html",
+        "title": "Iran declares 'public holiday' amid gas shortages exacerbated by war with US"
+      },
+      {
+        "outlet": "thearabianpost.com",
+        "url": "https://thearabianpost.com/iran-schedules-national-holiday-amid-winter-fuel-shortages/",
+        "title": "Iran schedules national holiday amid winter fuel shortages"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16355987/Iran-declares-emergency-one-day-national-shutdown-save-fuel-Trumps-blockade-hits-regime.html",
+        "title": "Iran declares emergency one-day national shutdown to save fuel"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+        "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies"
+      },
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/",
+        "title": "Public shutdown in Iran over fuel shortages, flu outbreak"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/Iran-Announces-One-Day-Nationwide-Shutdown-Amid-Flu-Fuel-Shortages-1784853",
+        "title": "Iran Announces One-Day Nationwide Shutdown Amid Flu, Fuel Shortages"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/09/Iran_announces_shutdown_amid_energy_woes_but_why_is_an_oilri/",
+        "title": "Iran announces shutdown amid energy woes, but why is an oil-rich country facing a fuel..."
+      }
+    ],
+    "outlets": 44
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

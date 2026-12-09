@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Le Parlement israélien} {2|doit voter} {3|sur la formation} {4|d'un nouveau gouvernement} {5|dirigé} {6|par Eisenkot}.",
+    "native": "{1|Israeli Parliament} {2|to Vote} {3|on} {4|New Government} {5|Led} {6|by Eisenkot}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le parlement israélien} {2|votera} {3|jeudi} {4|sur} {5|un nouveau gouvernement} {6|dirigé} {7|par Gadi Eisenkot}.",
+          "native": "{1|Israeli parliament} {2|will vote} {3|Thursday} {4|on} {5|a new government} {6|led} {7|by Gadi Eisenkot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot}, {2|un ancien général}, {3|ambitionne} {4|de mettre fin} au {5|long} {6|règne} {7|de} {8|Benjamin} {7|Netanyahu}.",
+          "native": "{1|Eisenkot}, {2|a former general}, {3|aims} {4|to end} {8|Benjamin} {7|Netanyahu's} {5|long} {6|rule}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a obtenu} {3|le soutien} {4|d'un} {5|parti} {6|ultra-orthodoxe}, {7|ce qui} {8|a contribué} à {9|assurer} le succès {10|de sa candidature}.",
+          "native": "{1|He} {2|has won} {3|support} {4|from an} {6|ultra-Orthodox} {5|party}, {7|which} {8|helped} {9|secure} {10|his bid}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le groupe d'Eisenkot} {2|prévoit} {3|de revenir sur} les {4|récentes} {5|modifications} apportées au {6|système judiciaire} {7|par Netanyahu}.",
+          "native": "{1|Eisenkot's group} {2|plans} {3|to remove} {7|Netanyahu's} {4|recent} {6|judicial} {5|changes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} que {3|cette mesure} {4|visait à} provoquer {5|un} \"{5|changement}\" {6|et} {7|à protéger} {8|Israël}.",
+          "native": "{1|He} {2|said} {3|the move} {4|is for} '{5|change}' {6|and} {7|to protect} {8|Israel}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Netanyahu}, {2|qui} {3|dirige} {4|le pays} {5|depuis} {6|des décennies}, {7|s'opposera} {8|au vote}.",
+          "native": "{1|Netanyahu}, {2|who} {3|has led} {4|the country} {5|for} {6|decades}, {7|will oppose} {8|the vote}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|prévoit} {3|de manifester} {4|devant le parlement}.",
+          "native": "{1|He} {2|plans} {3|to protest} {4|outside parliament}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le gouvernement d'Eisenkot} {2|a besoin} de {3|plus} {4|de voix} {5|que} {6|celui de Netanyahu pour} faire {7|adopter} ses propositions.",
+          "native": "{1|Eisenkot's government} {2|needs} {3|more} {4|votes} {5|than} {6|Netanyahu to} {7|pass}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a fait} de {3|la réforme} {4|du service militaire} {5|une promesse essentielle}.",
+          "native": "{1|He} {2|has made} {4|military service} {3|changes} {5|a key promise}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains membres} {2|de son groupe} {3|parlementaire}, {4|ainsi que} {5|le parti ultra-orthodoxe}, {6|ne partagent pas} ce point de vue.",
+          "native": "{1|Some} {3|lawmakers} {2|in his group} {4|and} {5|the ultra-Orthodox party} {6|disagree}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cependant}, {2|il} {3|estime} {4|qu'il} {5|dispose de} {6|suffisamment de soutien} {7|pour remporter} la victoire.",
+          "native": "{1|However}, {2|he} {3|believes} {4|he} {5|has} {6|enough support} {7|to win}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T07:30:00+00:00",
+  "id": "2026-12-09-fr-b1-israeli-parliament-to-vote-on-new-government-led-by-eisenkot",
+  "date": "2026-12-09",
+  "published": "2026-12-09T18:09:37+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli Parliament to Vote on New Government Led by Eisenkot",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-parliament-vote-thursday-eisenkot-govt-end-netanyahu-reign",
+    "publisher": "al-monitor.com, nationalpost.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/israeli-parliament-vote-thursday-eisenkot-govt-end-netanyahu-reign",
+        "title": "Israeli parliament to vote Thursday on Eisenkot govt to end Netanyahu reign"
+      },
+      {
+        "outlet": "nationalpost.com",
+        "url": "https://nationalpost.com/news/world/israel-middle-east/knesset-vote-minority-government/",
+        "title": "Knesset vote set for Eisenkot's minority government"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/middle-east/yashar-party-lawmaker-resigns-from-israeli-knesset-ahead-of-confidence-vote/4152556",
+        "title": "Yashar party lawmaker resigns from Israeli Knesset ahead of confidence vote"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/world/5350705-netanyahu-calls-protests-eisenkot-nears-vote-new-govt",
+        "title": "Netanyahu Calls for Protests as Eisenkot Nears Vote on New Govt"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/israel-s-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-article-14099734.html",
+        "title": "Israel's Knesset set to hold confidence vote on new Eisenkot government"
+      },
+      {
+        "outlet": "cyprus-mail.com",
+        "url": "https://cyprus-mail.com/2026/12/09/gadi-eisenkot-faces-knife-edge-vote-to-replace-netanyahu-as-israels-prime-minister",
+        "title": "Eisenkot faces vote to replace Netanyahu as Israel PM"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/world/middle-east/m4e95lzrjq",
+        "title": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday",
+        "title": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/eisenkots-government-to-face-confidence-vote-in-israel-parliament-on-december-10/articleshow/136584907.cms",
+        "title": "Eisenkot's government to face confidence vote in Israel parliament on December 10"
+      },
+      {
+        "outlet": "hurriyetdailynews.com",
+        "url": "https://www.hurriyetdailynews.com/yashar-party-lawmaker-resigns-from-israeli-knesset-ahead-of-confidence-vote-230325",
+        "title": "Yashar party lawmaker resigns from Israeli Knesset ahead of confidence vote"
+      }
+    ],
+    "outlets": 108
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
