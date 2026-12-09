@@ -1,8 +1,8 @@
 {
   "topic": "world",
   "title": {
-    "target": "{1|Storbritannia anklager} {2|iransk statsborger} {3|for spionasje mot ansatte i utenriksdepartementet}.",
-    "native": "{1|UK Charges} {2|Iranian National} {3|With Spying on Foreign Office Staff}",
+    "target": "{1|Storbritannia} {2|anklager} {3|iransk statsborger} {4|for spionasje mot ansatte i utenriksdepartementet}.",
+    "native": "{1|UK} {2|Charges} {3|Iranian National} {4|With Spying on Foreign Office Staff}",
     "notes": []
   },
   "paragraphs": [
@@ -14,7 +14,7 @@
           "notes": []
         },
         {
-          "target": "{1|Politiet} {2|opplyser at} {3|han} {4|er anklaget for} å ha {5|bistått} {6|en utenlandsk etterretningstjeneste} {7|i perioden fra} {8|mai} {9|til} {10|mars} {11|neste} {12|år}.",
+          "target": "{1|Politiet} {2|opplyser at} {3|han} {4|er anklaget for} å {5|ha bistått} {6|en utenlandsk etterretningstjeneste} {7|i perioden fra} {8|mai} {9|til} {10|mars} {11|neste} {12|år}.",
           "native": "{1|Police} {2|say} {3|he} {4|is accused of} {5|helping} {6|a foreign spy agency} {7|between} {8|May} {9|and} {10|March} {11|next} {12|year}.",
           "notes": []
         },
@@ -28,7 +28,7 @@
     {
       "sentences": [
         {
-          "target": "Den {1|britiske utenriksministeren}, {1|Ed Miliband}, {2|beskrev} {3|saken} som \"{4|avskyelig}\" {5|og} {6|beordret} at {7|den iranske ambassadøren} {8|skulle innkalles}.",
+          "target": "{1|Den britiske utenriksministeren}, {1|Ed Miliband}, {2|beskrev} {3|saken} som \"{4|avskyelig}\" {5|og} {6|beordret} at {7|den iranske ambassadøren} {8|skulle innkalles}.",
           "native": "{1|UK Foreign Minister Ed Miliband} {2|called} {3|the case} '{4|appalling}' {5|and} {6|ordered} {7|the Iranian ambassador} {8|to be summoned}.",
           "notes": []
         },
@@ -71,7 +71,7 @@
     {
       "sentences": [
         {
-          "target": "{1|Denne saken} {2|er} {3|en del} {4|av} {5|en rekke} {6|sikkerhetsundersøkelser i Storbritannia} som er {7|knyttet} {8|til Iran}.",
+          "target": "{1|Denne saken} {2|er} {3|en del} {4|av} {5|en rekke} {6|sikkerhetsundersøkelser i Storbritannia} som {7|er knyttet} {8|til Iran}.",
           "native": "{1|This case} {2|is} {3|part} {4|of} {5|a series of} {6|UK security investigations} {7|linked} {8|to Iran}.",
           "notes": []
         },

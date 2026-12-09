@@ -1,8 +1,8 @@
 {
   "topic": "technology",
   "title": {
-    "target": "{1|Google lanserer Nano Banana} {2|3} {3|med nye AI-baserte bildeverktøy}.",
-    "native": "{1|Google Launches Nano Banana} {2|3} {3|with New AI Image Tools}",
+    "target": "{1|Google} {2|lanserer} {3|Nano} {4|Banana} {5|3} {6|med nye AI-baserte bildeverktøy}.",
+    "native": "{1|Google} {2|Launches} {3|Nano} {4|Banana} {5|3} {6|with New AI Image Tools}",
     "notes": []
   },
   "paragraphs": [
@@ -19,7 +19,7 @@
           "notes": []
         },
         {
-          "target": "{1|Brukere} {2|kan} {3|nå} {4|isolere} {5|deler} {6|av et bilde} {7|eller} {8|dele} {9|det} {10|opp i lag} {11|for separat redigering}.",
+          "target": "{1|Brukere} {2|kan} {3|nå} {4|isolere} {5|deler} {6|av et bilde} {7|eller} {8|dele} {9|det} {8|opp} {10|i lag} {11|for separat redigering}.",
           "native": "{1|Users} {2|can} {3|now} {4|isolate} {5|parts} {6|of an image} {7|or} {8|split} {9|it} {10|into layers} {11|for separate editing}.",
           "notes": []
         },
@@ -33,7 +33,7 @@
     {
       "sentences": [
         {
-          "target": "{1|Nano Banana} {2|3} {3|lar} {4|brukerne} {5|anvende} {6|lagrede stiler} {7|ved hjelp} av {8|enkle kommandoer} {9|som} \"@{10|stylename}\".",
+          "target": "{1|Nano Banana} {2|3} {3|lar} {4|brukerne} {5|anvende} {6|lagrede stiler} {7|ved hjelp} {8|av enkle kommandoer} {9|som} \"@{10|stylename}\".",
           "native": "{1|Nano Banana} {2|3} {3|lets} {4|users} {5|apply} {6|saved styles} {7|with} {8|simple commands} {9|like} @{10|stylename}.",
           "notes": []
         },
@@ -57,12 +57,12 @@
     {
       "sentences": [
         {
-          "target": "{1|Google} {2|opplyser at} {3|alle} {4|bilder} som er {5|generert av kunstig} intelligens {6|vil ha} {7|et} \"{7|SynthID}\"-{7|vannmerke} {8|for å vise at} {9|de} {10|er laget} {11|av} {12|AI}.",
-          "native": "{1|Google} {2|says} {3|all} {5|AI-generated} {4|images} {6|will have} {7|a SynthID watermark} {8|to show} {9|they} {10|were created} {11|by} {12|AI}.",
+          "target": "{1|Google} {2|opplyser at} {3|alle} {4|bilder} som {5|er generert av kunstig intelligens} {6|vil ha} {7|et} \"{8|SynthID}\"-{9|vannmerke} {10|for å vise at} {11|de} {12|er laget} {13|av} {14|AI}.",
+          "native": "{1|Google} {2|says} {3|all} {5|AI-generated} {4|images} {6|will have} {7|a} {8|SynthID} {9|watermark} {10|to show} {11|they} {12|were created} {13|by} {14|AI}.",
           "notes": []
         },
         {
-          "target": "{1|Selskapet} {2|har} lagt inn {3|vannmerker} {4|på over 130 milliarder enheter} {5|av innhold}.",
+          "target": "{1|Selskapet} {2|har lagt inn} {3|vannmerker} {4|på over 130 milliarder enheter} {5|av innhold}.",
           "native": "{1|The company} {2|has} {3|watermarked} {4|over 130 billion pieces} {5|of content}.",
           "notes": []
         },

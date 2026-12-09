@@ -1,7 +1,7 @@
 {
   "topic": "usa",
   "title": {
-    "target": "{1|Få kvinner} deltar i det {2|amerikanske} {3|presidentvalget} i {4|2028}.",
+    "target": "{1|Få kvinner} deltar i det {2|amerikanske} {3|presidentvalget} {4|i 2028}.",
     "native": "{1|Few Women} in {4|2028} {2|US} {3|Presidential Race}",
     "notes": []
   },
@@ -14,12 +14,12 @@
           "notes": []
         },
         {
-          "target": "{1|Alexandria Ocasio-Cortez}, {2|en fremtredende demokratisk politiker}, {3|vil} i {4|stedet} {5|stille} som kandidat {6|til Senatet}.",
+          "target": "{1|Alexandria Ocasio-Cortez}, {2|en fremtredende demokratisk politiker}, {3|vil} {4|i stedet} {5|stille} som kandidat {6|til Senatet}.",
           "native": "{1|Alexandria Ocasio-Cortez}, {2|a leading Democratic figure}, {3|will} {4|instead} {5|run} {6|for Senate}.",
           "notes": []
         },
         {
-          "target": "{1|Dette} {2|betyr} at {3|det} {2|er} {4|flere mannlige} {5|enn kvinnelige} kandidater som {6|stiller} til {7|presidentvalget}, noe som {6|reiser} {8|spørsmål} {9|om partiets fremtidige retning}.",
+          "target": "{1|Dette} {2|betyr} at {3|det} {2|er} {4|flere mannlige} {5|enn kvinnelige} kandidater som {6|stiller} {7|til presidentvalget}, noe som {6|reiser} {8|spørsmål} {9|om partiets fremtidige retning}.",
           "native": "{1|This} {2|leaves} {7|the presidential field} {3|with} {4|more men} {5|than women}, {6|raising} {8|questions} {9|about the party’s future direction}.",
           "notes": []
         }
@@ -47,13 +47,13 @@
     {
       "sentences": [
         {
-          "target": "{1|På den demokratiske siden} {2|blir} {3|nå} {4|mannlige guvernører} {5|og} {6|senatorer} {7|sett} på {8|som mulige kandidater}.",
+          "target": "{1|På den demokratiske siden} {2|blir} {3|nå} {4|mannlige guvernører} {5|og} {6|senatorer} {7|sett på} {8|som mulige kandidater}.",
           "native": "{1|On the Democratic side}, {4|male governors} {5|and} {6|senators} {2|are} {3|now} {7|seen} {8|as possible candidates}.",
           "notes": []
         },
         {
-          "target": "{1|Andre}, {2|som for eksempel} {3|tidligere visepresident Kamala Harris}, {4|kan} {5|fortsatt} {6|melde} seg {7|på} i {8|løpet}.",
-          "native": "{1|Others}, {2|like} {3|former Vice President Kamala Harris}, {4|may} {5|still} {6|enter} {7|the} {8|race}.",
+          "target": "{1|Andre}, {2|som for eksempel} {3|tidligere visepresident Kamala Harris}, {4|kan} {5|fortsatt} {6|melde seg på} {7|i løpet}.",
+          "native": "{1|Others}, {2|like} {3|former Vice President Kamala Harris}, {4|may} {5|still} {6|enter} {7|the race}.",
           "notes": []
         },
         {
@@ -66,12 +66,12 @@
     {
       "sentences": [
         {
-          "target": "{1|Eksperter} {2|sier at} {3|det} {4|er} {5|for} {6|tidlig} å si noe om {7|valget}, {8|og at} {9|ingen} {10|kan være} {11|sikre på} {12|hvem som} {13|vil} {14|stille som kandidater}.",
+          "target": "{1|Eksperter} {2|sier at} {3|det} {4|er} {5|for} {6|tidlig} å si noe {7|om valget}, {8|og at} {9|ingen} {10|kan være} {11|sikre på} {12|hvem som} {13|vil} {14|stille som kandidater}.",
           "native": "{1|Experts} {2|say} {3|the} {7|race} {4|is} {5|still} {6|early} {8|and} {9|no one} {10|can be} {11|sure} {12|who} {13|will} {14|run}.",
           "notes": []
         },
         {
-          "target": "{1|Selv om} {2|noen kvinner} {3|fortsatt} {4|er} {5|aktuelle}, {6|forventes} det at {5|listen} over kandidater til {7|valget i 2028} vil {8|inneholde} {9|færre kvinnelige kandidater} {10|enn tidligere}.",
+          "target": "{1|Selv om} {2|noen kvinner} {3|fortsatt} {4|er} {5|aktuelle}, {6|forventes} det at {5|listen} over kandidater {7|til valget i 2028} {8|vil inneholde} {9|færre kvinnelige kandidater} {10|enn tidligere}.",
           "native": "{1|While} {2|some women} {4|are} {3|still} {5|in the mix}, {7|the 2028 field} {6|is expected} {8|to have} {9|fewer female candidates} {10|than before}.",
           "notes": []
         }

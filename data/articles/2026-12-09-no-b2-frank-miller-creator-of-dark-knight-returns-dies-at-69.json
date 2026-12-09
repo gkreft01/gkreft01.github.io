@@ -38,7 +38,7 @@
           "notes": []
         },
         {
-          "target": "{1|Hans arbeid} {2|bidro} til å {3|endre} {4|måten} {5|tegneserier} {6|blir laget} på, og {7|gjorde} {8|dem} {9|mørkere} {10|og} {11|mer komplekse}.",
+          "target": "{1|Hans arbeid} {2|bidro} til å {3|endre} {4|måten} {5|tegneserier} {6|blir laget på}, og {7|gjorde} {8|dem} {9|mørkere} {10|og} {11|mer komplekse}.",
           "native": "{1|His work} {2|helped} {3|change} {4|how} {5|comic books} {6|are made}, {7|making} {8|them} {9|darker} {10|and} {11|more complex}.",
           "notes": []
         }
@@ -47,12 +47,12 @@
     {
       "sentences": [
         {
-          "target": "{1|Hans historie} \"{1|Dark Knight Returns}\" {2|gjorde} {3|Batman} {2|til} {4|en mer alvorlig} {5|karakter}, og den har hatt {6|innflytelse} på {7|filmer} {8|som} {9|Christopher} {10|Nolans} \"The {11|Dark} {12|Knight}\"-{13|trilogi}.",
+          "target": "{1|Hans historie} \"{1|Dark Knight Returns}\" {2|gjorde} {3|Batman} {2|til} {4|en mer alvorlig} {5|karakter}, og den har hatt {6|innflytelse} {7|på filmer} {8|som} {9|Christopher} {10|Nolans} \"The {11|Dark} {12|Knight}\"-{13|trilogi}.",
           "native": "{1|His} '{1|Dark Knight Returns}' {1|story} {2|made} {3|Batman} {4|a more serious} {5|character}, {6|influencing} {7|movies} {8|like} {9|Christopher} {10|Nolan’s} '{11|Dark} {12|Knight}' {13|trilogy}.",
           "notes": []
         },
         {
-          "target": "{1|Miller} {2|skapte} {3|også} {4|karakterer} {5|som} {6|Elektra} {7|og} {8|The Hand}, {9|som} {10|dukket} opp {11|i filmer og TV-serier}.",
+          "target": "{1|Miller} {2|skapte} {3|også} {4|karakterer} {5|som} {6|Elektra} {7|og} {8|The Hand}, {9|som} {10|dukket opp} {11|i filmer og TV-serier}.",
           "native": "{1|Miller} {3|also} {2|created} {4|characters} {5|like} {6|Elektra} {7|and} {8|The Hand}, {9|which} {10|appeared} {11|in films and TV shows}.",
           "notes": []
         },

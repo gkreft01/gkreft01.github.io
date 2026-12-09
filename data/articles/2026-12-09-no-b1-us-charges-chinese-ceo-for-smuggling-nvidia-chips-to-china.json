@@ -1,20 +1,20 @@
 {
   "topic": "world",
   "title": {
-    "target": "{1|USA anklager} {2|kinesisk administrerende direktør for} å ha {3|smuglet Nvidia-brikker} {4|til Kina}.",
-    "native": "{1|US Charges} {2|Chinese CEO for} {3|Smuggling Nvidia Chips} {4|to China}",
+    "target": "{1|USA} {2|anklager} {3|kinesisk administrerende direktør for} å {4|ha smuglet} {5|Nvidia-brikker} {6|til Kina}.",
+    "native": "{1|US} {2|Charges} {3|Chinese CEO for} {4|Smuggling} {5|Nvidia Chips} {6|to China}",
     "notes": []
   },
   "paragraphs": [
     {
       "sentences": [
         {
-          "target": "{1|Det amerikanske} {2|justisdepartementet} {3|har tiltalt} {4|en kinesisk administrerende direktør} {5|for å} ha {6|bistått} med {7|smugling av Nvidia-brikker} {8|til Kina}.",
+          "target": "{1|Det amerikanske} {2|justisdepartementet} {3|har tiltalt} {4|en kinesisk administrerende direktør} {5|for å} {6|ha bistått} {7|med smugling av Nvidia-brikker} {8|til Kina}.",
           "native": "{1|The U}.{1|S}. {2|Justice Department} {3|has charged} {4|a Chinese CEO} {5|for} {6|helping} {7|smuggle Nvidia chips} {8|to China}.",
           "notes": []
         },
         {
-          "target": "{1|Administrerende direktør}, {2|Shuwei} \"{2|Sam}\" {2|Shao}, {3|er anklaget for} å ha {4|samarbeidet} {5|med andre} {6|for å sende} {7|servere} {8|med} {9|høy ytelse} og {10|Nvidia-teknologi} {11|til Kina}, {12|til et selskap som heter Megaspeed}.",
+          "target": "{1|Administrerende direktør}, {2|Shuwei} \"{2|Sam}\" {2|Shao}, {3|er anklaget for} å {4|ha samarbeidet} {5|med andre} {6|for å sende} {7|servere} {8|med} {9|høy ytelse} og {10|Nvidia-teknologi} {11|til Kina}, {12|til et selskap som heter Megaspeed}.",
           "native": "{1|The CEO}, {2|Shuwei} '{2|Sam}' {2|Shao}, {3|is accused of} {4|working} {5|with others} {6|to send} {9|high-performance} {7|servers} {8|with} {10|Nvidia technology} {11|to China} {12|for a company called Megaspeed}.",
           "notes": []
         },

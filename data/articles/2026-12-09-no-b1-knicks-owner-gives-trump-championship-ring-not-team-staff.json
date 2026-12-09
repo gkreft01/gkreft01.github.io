@@ -1,7 +1,7 @@
 {
   "topic": "sport",
   "title": {
-    "target": "{1|Eieren} av {2|Knicks-laget} {3|gir} {4|Donald Trump} en {5|mesterskapsring}, {6|ikke til} {7|lagets ansatte}.",
+    "target": "{1|Eieren} {2|av Knicks-laget} {3|gir} {4|Donald Trump} en {5|mesterskapsring}, {6|ikke til} {7|lagets ansatte}.",
     "native": "{2|Knicks} {1|Owner} {3|Gives} {4|Trump} {5|Championship Ring}, {6|Not} {7|Team Staff}",
     "notes": []
   },
@@ -29,7 +29,7 @@
           "notes": []
         },
         {
-          "target": "{1|Teammedlemmene} {2|skulle} {3|få} {4|en enklere} type {5|ring}, {6|men} {7|noen} {8|har} {9|ennå} {8|ikke} {10|mottatt} {11|sin}.",
+          "target": "{1|Teammedlemmene} {2|skulle} {3|få} {4|en enklere type} {5|ring}, {6|men} {7|noen} {8|har} {9|ennå} {8|ikke} {10|mottatt} {11|sin}.",
           "native": "{1|Team staff} {2|were supposed} {3|to get} {4|a simpler} {5|ring}, {6|but} {7|some} {8|haven’t} {10|received} {11|theirs} {9|yet}.",
           "notes": []
         },
@@ -69,7 +69,7 @@
           "notes": []
         },
         {
-          "target": "{1|Dolan sin oppførsel} {2|har forårsaket} {3|en del kritikk}, og {4|laget} har {5|forklart} {6|reaksjonene} {7|med} at de {5|skyldes} {8|partipolitikk}.",
+          "target": "{1|Dolan sin oppførsel} {2|har forårsaket} {3|en del kritikk}, og {4|laget} {5|har forklart} {6|reaksjonene} {7|med} at de {5|skyldes} {8|partipolitikk}.",
           "native": "{1|Dolan’s actions} {2|have caused} {3|some criticism}, {7|with} {4|the team} {5|blaming} {8|partisan politics} {6|for the backlash}.",
           "notes": []
         }

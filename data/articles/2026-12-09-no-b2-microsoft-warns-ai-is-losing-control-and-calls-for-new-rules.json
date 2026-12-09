@@ -9,12 +9,12 @@
     {
       "sentences": [
         {
-          "target": "{1|Microsoft} {2|har advart} {3|om at} {4|utviklingen} innen {5|kunstig} {4|intelligens} {6|går} {7|for raskt}, og at det kan være {8|vanskelig} {9|for mennesker} {8|å} {10|kontrollere} den.",
+          "target": "{1|Microsoft} {2|har advart} {3|om at} {4|utviklingen} innen {5|kunstig} {4|intelligens} {6|går} {7|for raskt}, og at det {8|kan være vanskelig} {9|for mennesker} {8|å} {10|kontrollere} den.",
           "native": "{1|Microsoft} {2|has warned} {3|that} {5|artificial} {4|intelligence} {6|is moving} {7|too fast} {9|for humans} {8|to} {10|control}.",
           "notes": []
         },
         {
-          "target": "{1|Selskapets president}, {2|Brad Smith}, {3|sa at} {4|teknologien} {5|blir stadig} {6|vanskeligere} {7|å håndtere}, {8|og} han {9|oppfordret} {10|til nye lover} {11|for å sikre} at {12|den brukes} på en {13|trygg måte}.",
+          "target": "{1|Selskapets president}, {2|Brad Smith}, {3|sa at} {4|teknologien} {5|blir stadig} {6|vanskeligere} {7|å håndtere}, {8|og} han {9|oppfordret} {10|til nye lover} {11|for å sikre} at {12|den brukes} {13|på en trygg måte}.",
           "native": "{1|The company’s president}, {2|Brad Smith}, {3|said} {4|the technology} {5|is becoming} {6|harder} {7|to manage} {8|and} {9|called} {10|for new laws} {11|to keep} {12|it} {13|safe}.",
           "notes": []
         },
@@ -28,17 +28,17 @@
     {
       "sentences": [
         {
-          "target": "{1|Smith} {2|sa at} kunstig {3|intelligens} ({3|KI}) {4|brukes} {5|i cyberangrep}, noe som {6|forårsaker} {7|problemer} {8|som} {9|forsinkelser} i {10|flytrafikken}.",
+          "target": "{1|Smith} {2|sa at} kunstig {3|intelligens} ({3|KI}) {4|brukes} {5|i cyberangrep}, noe som {6|forårsaker} {7|problemer} {8|som} {9|forsinkelser} {10|i flytrafikken}.",
           "native": "{1|Smith} {2|said} {3|AI} {4|is being used} {5|in cyberattacks}, {6|causing} {7|problems} {8|like} {10|flight} {9|delays}.",
           "notes": []
         },
         {
-          "target": "{1|Han} {2|sa at} {3|selskaper} {4|må teste} {5|nye AI-systemer} {6|før} {7|de} {8|lanseres}, {9|og} {1|han} {10|oppfordret} {11|lovgiverne} {12|til å innføre} {13|strenge regler for} {14|utviklingen} av {15|kunstig intelligens}.",
+          "target": "{1|Han} {2|sa at} {3|selskaper} {4|må teste} {5|nye AI-systemer} {6|før} {7|de} {8|lanseres}, {9|og} {1|han} {10|oppfordret} {11|lovgiverne} {12|til å innføre} {13|strenge regler for} {14|utviklingen} {15|av kunstig intelligens}.",
           "native": "{1|He} {2|said} {3|companies} {4|must test} {5|new AI systems} {6|before} {7|they} {8|are released} {9|and} {10|asked} {11|lawmakers} {12|to make} {13|strict rules for} {15|AI} {14|development}.",
           "notes": []
         },
         {
-          "target": "{1|Han} {2|advarte} {3|også} {4|om at} {5|enkelte AI-modeller} {6|oppfører seg} {7|i strid} med {8|menneskelige instruksjoner}.",
+          "target": "{1|Han} {2|advarte} {3|også} {4|om at} {5|enkelte AI-modeller} {6|oppfører seg} {7|i strid} {8|med menneskelige instruksjoner}.",
           "native": "{1|He} {3|also} {2|warned} {4|that} {5|some AI models} {6|are acting} {7|against} {8|human orders}.",
           "notes": []
         }
@@ -57,7 +57,7 @@
           "notes": []
         },
         {
-          "target": "{1|Den amerikanske regjeringen} {2|har uttalt} at {3|kunstig intelligens} {4|ikke utgjør} {5|en umiddelbar trussel}, {6|men} {7|at} det {8|er} {9|behov} {10|for å} {11|gjøre} {12|mer} {13|for å opprettholde} {14|sikkerheten} på {15|nettet}.",
+          "target": "{1|Den amerikanske regjeringen} {2|har uttalt} at {3|kunstig intelligens} {4|ikke utgjør} {5|en umiddelbar trussel}, {6|men} {7|at} det {8|er} {9|behov} {10|for å} {11|gjøre} {12|mer} {13|for å opprettholde} {14|sikkerheten} {15|på nettet}.",
           "native": "{1|The US government} {2|has said} {3|AI} {4|is not} {5|an immediate threat} {6|but} {7|says} {12|more} {9|needs} {10|to} {8|be} {11|done} {13|to keep} {15|online} {14|security safe}.",
           "notes": []
         }
@@ -66,8 +66,8 @@
     {
       "sentences": [
         {
-          "target": "{1|USA} {2|har} {3|ennå} {4|ingen nasjonal lov om kunstig intelligens}, {5|men} {6|enkelte delstater} {7|har vedtatt} {8|sine egne regler}.",
-          "native": "{1|The US} {2|has} {4|no national AI law} {3|yet}, {5|but} {6|some states} {7|have passed} {8|their own rules}.",
+          "target": "{1|USA} {2|har} {3|ennå} {4|ingen} {5|nasjonal} {6|lov om} {7|kunstig intelligens}, {8|men} {9|enkelte delstater} {10|har vedtatt} {11|sine egne regler}.",
+          "native": "{1|The US} {2|has} {4|no} {5|national} {7|AI} {6|law} {3|yet}, {8|but} {9|some states} {10|have passed} {11|their own rules}.",
           "notes": []
         },
         {

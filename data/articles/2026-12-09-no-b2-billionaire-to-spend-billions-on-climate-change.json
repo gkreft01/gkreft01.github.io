@@ -9,13 +9,13 @@
     {
       "sentences": [
         {
-          "target": "{1|Laurene Powell Jobs}, {2|en velstående kvinne} {3|og} {4|enke} etter en av {5|grunnleggerne av Apple}, {6|planlegger} {7|å investere} {8|over} {9|3},{10|4} {11|milliarder dollar} {12|i tiltak mot} {13|klimaendringer} {14|i løpet} av {15|de neste 10 årene}.",
+          "target": "{1|Laurene Powell Jobs}, {2|en velstående kvinne} {3|og} {4|enke} etter en {5|av grunnleggerne av Apple}, {6|planlegger} {7|å investere} {8|over} {9|3},{10|4} {11|milliarder dollar} {12|i tiltak mot} {13|klimaendringer} {14|i løpet} av {15|de neste 10 årene}.",
           "native": "{1|Laurene Powell Jobs}, {2|a wealthy woman} {3|and} {4|widow} {5|of Apple’s co-founder}, {6|plans} {7|to spend} {8|over} ${9|3}.{10|4} {11|billion} {12|on} {13|climate change} {14|over} {15|the next 10 years}.",
           "notes": []
         },
         {
-          "target": "{1|Hun} {2|etablerte} {3|Waverley Street Foundation} {4|i 2021} {5|med en kapital på} {6|3},{7|5} {8|milliarder dollar}, {9|og} {10|har} {11|så langt} {12|gitt} {13|bort} {14|omtrent} {15|1} {16|milliard dollar}.",
-          "native": "{1|She} {2|started} {3|the Waverley Street Foundation} {4|in 2021} {5|with} ${6|3}.{7|5} {8|billion} {9|and} {10|has} {12|given} {13|away} {14|about} ${15|1} {16|billion} {11|so far}.",
+          "target": "{1|Hun} {2|etablerte} {3|Waverley Street Foundation} {4|i 2021} {5|med en kapital på} {6|3},{7|5} {8|milliarder dollar}, {9|og} {10|har} {11|så langt} {12|gitt bort} {13|omtrent} {14|1} {15|milliard dollar}.",
+          "native": "{1|She} {2|started} {3|the Waverley Street Foundation} {4|in 2021} {5|with} ${6|3}.{7|5} {8|billion} {9|and} {10|has} {12|given} away {13|about} ${14|1} {15|billion} {11|so far}.",
           "notes": []
         },
         {
@@ -24,7 +24,7 @@
           "notes": []
         },
         {
-          "target": "{1|Hun} {2|sa} at {3|hun} {4|er} {5|klar} over {6|at enkelte andre velstående givere} {7|nylig} {8|har trukket} seg {9|tilbake} {10|fra} engasjement i {11|klimaspørsmål}.",
+          "target": "{1|Hun} {2|sa} at {3|hun} {4|er} {5|klar} over {6|at enkelte andre velstående givere} {7|nylig} {8|har trukket} seg {9|tilbake} {10|fra} engasjement {11|i klimaspørsmål}.",
           "native": "{1|She} {2|said} {3|she} {4|is} {5|aware} {6|that some other wealthy donors} {8|have stepped} {9|back} {10|from} {11|climate issues} {7|recently}.",
           "notes": []
         }
@@ -33,7 +33,7 @@
     {
       "sentences": [
         {
-          "target": "{1|Hun} {2|har ansatt} {3|Lisa Jackson}, {4|som} {5|var} {6|leder} for {7|EPA} (Environmental Protection {8|Agency}) {9|under president Obama}, {10|for å lede} {11|stiftelsen}.",
+          "target": "{1|Hun} {2|har ansatt} {3|Lisa Jackson}, {4|som} {5|var} {6|leder} {7|for EPA} (Environmental Protection {8|Agency}) {9|under president Obama}, {10|for å lede} {11|stiftelsen}.",
           "native": "{1|She} {2|has hired} {3|Lisa Jackson}, {4|who} {5|was} {8|the} {7|EPA} {6|chief} {9|under President Obama}, {10|to lead} {11|the foundation}.",
           "notes": []
         },
@@ -43,13 +43,13 @@
           "notes": []
         },
         {
-          "target": "{1|Stiftelsen} {2|delte} {3|ut} {4|282} {5|millioner dollar} {6|i 2024}, {7|inkludert} {8|en gave på 20 millioner dollar} {9|til} {10|en organisasjon} {11|som} {12|støtter} {13|aktivister}, {14|samt} {15|mindre beløp} {16|til} {17|prosjekter} som {16|omhandler} {18|avskoging} {19|og} {20|landbruk}.",
-          "native": "{1|The foundation} {2|gave} {3|away} ${4|282} {5|million} {6|in 2024}, {7|including} {8|a} ${8|20 million grant} {9|to} {10|a group} {11|that} {12|supports} {13|activists} {14|and} {15|smaller grants} {16|for} {18|deforestation} {19|and} {20|farming} {17|projects}.",
+          "target": "{1|Stiftelsen} {2|delte ut} {3|282} {4|millioner dollar} {5|i 2024}, {6|inkludert} {7|en gave på 20 millioner dollar} {8|til} {9|en organisasjon} {10|som} {11|støtter} {12|aktivister}, {13|samt} {14|mindre beløp} {15|til} {16|prosjekter} som {15|omhandler} {17|avskoging} {18|og} {19|landbruk}.",
+          "native": "{1|The foundation} {2|gave} away ${3|282} {4|million} {5|in 2024}, {6|including} {7|a} ${7|20 million grant} {8|to} {9|a group} {10|that} {11|supports} {12|activists} {13|and} {14|smaller grants} {15|for} {17|deforestation} {18|and} {19|farming} {16|projects}.",
           "notes": []
         },
         {
-          "target": "{1|Powell Jobs} {2|sa at} {3|hun} {4|ønsker} {5|å fortsette} å {6|jobbe} {7|for klimatiltak}, {8|selv om} {9|noen andre} har {10|trukket} seg {11|tilbake}.",
-          "native": "{1|Powell Jobs} {2|said} {3|she} {4|wants} {5|to keep} {6|pushing} {7|for climate action} {8|despite} {9|some others} {10|pulling} {11|back}.",
+          "target": "{1|Powell Jobs} {2|sa at} {3|hun} {4|ønsker} {5|å fortsette} å {6|jobbe} {7|for klimatiltak}, {8|selv om} {9|noen andre} har {10|trukket seg tilbake}.",
+          "native": "{1|Powell Jobs} {2|said} {3|she} {4|wants} {5|to keep} {6|pushing} {7|for climate action} {8|despite} {9|some others} {10|pulling} back.",
           "notes": []
         }
       ]
@@ -67,7 +67,7 @@
           "notes": []
         },
         {
-          "target": "{1|Powell Jobs} {2|sa at} {3|hun} {4|håper at} {5|andre} {6|vil} {7|engasjere seg igjen i} {8|arbeidet} med {9|klimaendringer}.",
+          "target": "{1|Powell Jobs} {2|sa at} {3|hun} {4|håper at} {5|andre} {6|vil} {7|engasjere seg igjen i} {8|arbeidet} {9|med klimaendringer}.",
           "native": "{1|Powell Jobs} {2|said} {3|she} {4|hopes} {5|others} {6|will} {7|return to} {9|climate} {8|efforts}.",
           "notes": []
         },
@@ -86,7 +86,7 @@
           "notes": []
         },
         {
-          "target": "{1|Andre velstående givere}, {2|som MacKenzie Scott}, {3|har gitt bort} {4|milliarder av dollar} i løpet av {5|kort tid}.",
+          "target": "{1|Andre velstående givere}, {2|som MacKenzie Scott}, {3|har gitt bort} {4|milliarder av dollar} i løpet {5|av kort tid}.",
           "native": "{1|Other wealthy donors}, {2|like MacKenzie Scott}, {3|have given away} {4|billions} {5|quickly}.",
           "notes": []
         },
