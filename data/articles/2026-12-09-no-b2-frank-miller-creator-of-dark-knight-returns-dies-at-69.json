@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Frank Miller}, {2|skaperen} {3|av} \"{3|The Dark Knight Returns}\", {4|er} {5|død}, {6|69 år} gammel.",
+    "native": "{1|Frank Miller}, {2|Creator} {3|of} '{3|Dark Knight Returns},' {5|Dies} {4|at} {6|69}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Frank Miller}, {2|kjent} {3|for sine tegneserieverk som} \"{3|Batman}: {4|The Dark Knight Returns}\" {5|og} \"{6|Sin City}\", {7|er død}, {8|69 år gammel}.",
+          "native": "{1|Frank Miller}, {2|known} {3|for his comic book work} '{3|Batman}: {4|The Dark Knight Returns}' {5|and} '{6|Sin City},' {7|has died} {8|at 69}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Brødren hans}, {2|Steve Miller}, {3|bekreftet} {4|dødsfallet}, {5|som} {6|skyldtes} {7|aterosklerotisk} hjerte- og {8|karsykdom}.",
+          "native": "{1|His brother} {2|Steve Miller} {3|confirmed} {4|the death}, {5|which} {6|was caused by} {7|atherosclerotic} {8|cardiovascular disease}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Miller} {2|døde} {3|på} {4|et} {5|sykehus} i {6|New} {7|York}.",
+          "native": "{1|Miller} {2|passed away} {3|in} {4|a} {6|New} {7|York} {5|hospital}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Miller}, {2|som} {3|vokste opp} {4|i Vermont}, {5|begynte å} {6|jobbe} {7|med tegneserier} {8|allerede som tenåring}.",
+          "native": "{1|Miller}, {2|who} {3|grew up} {4|in Vermont}, {5|began} {6|working} {7|in comics} {8|as a teenager}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|ble} {3|kjent for} å {4|kombinere} elementer fra {5|film noir} {6|og} {7|manga-stilen}.",
+          "native": "{1|He} {2|became} {3|famous for} {4|blending} {5|film noir} {6|and} {7|manga styles}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hans arbeid} {2|bidro} til å {3|endre} {4|måten} {5|tegneserier} {6|blir laget} på, og {7|gjorde} {8|dem} {9|mørkere} {10|og} {11|mer komplekse}.",
+          "native": "{1|His work} {2|helped} {3|change} {4|how} {5|comic books} {6|are made}, {7|making} {8|them} {9|darker} {10|and} {11|more complex}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Hans historie} \"{1|Dark Knight Returns}\" {2|gjorde} {3|Batman} {2|til} {4|en mer alvorlig} {5|karakter}, og den har hatt {6|innflytelse} på {7|filmer} {8|som} {9|Christopher} {10|Nolans} \"The {11|Dark} {12|Knight}\"-{13|trilogi}.",
+          "native": "{1|His} '{1|Dark Knight Returns}' {1|story} {2|made} {3|Batman} {4|a more serious} {5|character}, {6|influencing} {7|movies} {8|like} {9|Christopher} {10|Nolan’s} '{11|Dark} {12|Knight}' {13|trilogy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Miller} {2|skapte} {3|også} {4|karakterer} {5|som} {6|Elektra} {7|og} {8|The Hand}, {9|som} {10|dukket} opp {11|i filmer og TV-serier}.",
+          "native": "{1|Miller} {3|also} {2|created} {4|characters} {5|like} {6|Elektra} {7|and} {8|The Hand}, {9|which} {10|appeared} {11|in films and TV shows}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|fortsatte å} {3|jobbe} {4|frem til} {5|sin død}, og {6|ga} {7|blant annet} {6|ut} {8|sin selvbiografi} {9|i juli}.",
+          "native": "{1|He} {2|continued} {3|working} {4|until} {5|his death}, {7|including} {6|publishing} {8|his autobiography} {9|in July}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T16:45:00+00:00",
+  "id": "2026-12-09-no-b2-frank-miller-creator-of-dark-knight-returns-dies-at-69",
+  "date": "2026-12-09",
+  "published": "2026-12-09T16:07:33+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Frank Miller, Creator of 'Dark Knight Returns,' Dies at 69",
+    "url": "https://www.taylorvilledailynews.com/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/",
+    "publisher": "taylorvilledailynews.com, abc17news.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "taylorvilledailynews.com",
+        "url": "https://www.taylorvilledailynews.com/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/",
+        "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69"
+      },
+      {
+        "outlet": "abc17news.com",
+        "url": "https://abc17news.com/entertainment/cnn-entertainment/2026/12/08/frank-miller-comics-visionary-behind-the-dark-knight-returns-and-300-dies/",
+        "title": "Frank Miller, comics visionary behind 'The Dark Knight Returns' and '300,' dies"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hollywoodreporter.com",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+        "title": "Frank Miller Dead: 'Dark Knight Returns,' 'Sin City' Creator Was 69"
+      },
+      {
+        "outlet": "variety.com",
+        "url": "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+        "title": "Frank Miller Dead: Comic Book Icon Behind 'Sin City' and '300' Dies"
+      },
+      {
+        "outlet": "laughingplace.com",
+        "url": "https://www.laughingplace.com/disney-entertainment/frank-miller-obituary-daredevil/",
+        "title": "Frank Miller, Daredevil and Batman Comics Legend, Dies"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/frank-miller-dead-batman-legend-163300000.html",
+        "title": "Frank Miller dead: Batman legend dies aged 69 as tributes pour in"
+      },
+      {
+        "outlet": "screencrush.com",
+        "url": "https://screencrush.com/frank-miller-dies/",
+        "title": "Frank Miller, Legendary Comic Creator, Dies at 69"
+      },
+      {
+        "outlet": "gizmodo.com",
+        "url": "https://gizmodo.com/frank-miller-batman-and-daredevil-comics-legend-dies-at-69-2000850295",
+        "title": "Frank Miller, Comics Legend, Dies at 69: Obituary"
+      },
+      {
+        "outlet": "kotaku.com",
+        "url": "https://kotaku.com/frank-miller-dies-dead-cause-of-death-300-sin-city-batman-2001006208",
+        "title": "Frank Miller, Influential Comic Creator Behind 300, Sin City, And Several Marvel And DC Projects, Dies At 69"
+      },
+      {
+        "outlet": "wapt.com",
+        "url": "https://www.wapt.com/article/frank-miller-coming-book-legend/74640936",
+        "title": "Frank Miller, comic book legend behind 'The Dark Knight Returns' and 'Sin City,' dead at 69"
+      }
+    ],
+    "outlets": 135
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,10 +1,10 @@
 'use strict';
 
 const LANGS = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', it: 'Italiano', sl: 'Slovenščina',
-  hr: 'Hrvatski', nl: 'Nederlands', pt: 'Português', pl: 'Polski' };
+  hr: 'Hrvatski', nl: 'Nederlands', pt: 'Português', pl: 'Polski', no: 'Norsk' };
 const VOICE = { de: 'de-DE', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', sl: 'sl-SI', hr: 'hr-HR',
-  nl: 'nl-NL', pt: 'pt-PT', pl: 'pl-PL' };
-const EDITION_ORDER = ['fr', 'de', 'it', 'es'];
+  nl: 'nl-NL', pt: 'pt-PT', pl: 'pl-PL', no: 'nb-NO' };
+const EDITION_ORDER = ['fr', 'de', 'it', 'es', 'no'];
 const HUES = 4;
 const DAY = 86400000;
 const GROUP_RE = /\{(\d+)\|([^{}|]*)\}/g;

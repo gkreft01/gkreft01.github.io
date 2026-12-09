@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google lanserer Nano Banana} {2|3} {3|med nye AI-baserte bildeverktøy}.",
+    "native": "{1|Google Launches Nano Banana} {2|3} {3|with New AI Image Tools}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|har lansert} {3|Nano Banana} {4|3}, {5|deres} {6|nyeste} {7|AI-modell} {8|for} {9|bildegenerering}, {8|i} {10|Gemini-appen} {11|og} {12|andre verktøy}.",
+          "native": "{1|Google} {2|has released} {3|Nano Banana} {4|3}, {5|its} {6|latest} {7|AI} {9|image} {7|model}, {8|in} {10|the Gemini app} {11|and} {12|other tools}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Oppdateringen} {2|inkluderer} {3|funksjoner} {4|som} {5|lagredigering} {6|og} muligheten til å lage {7|egendefinerte stiler}.",
+          "native": "{1|The update} {2|adds} {3|features} {4|like} {5|layer editing} {6|and} {7|custom styles}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Brukere} {2|kan} {3|nå} {4|isolere} {5|deler} {6|av et bilde} {7|eller} {8|dele} {9|det} {10|opp i lag} {11|for separat redigering}.",
+          "native": "{1|Users} {2|can} {3|now} {4|isolate} {5|parts} {6|of an image} {7|or} {8|split} {9|it} {10|into layers} {11|for separate editing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|sier} at {3|dette} {4|gjør} {5|bildegenereringen} {6|mer presis} {7|og} {8|fleksibel}.",
+          "native": "{1|Google} {2|says} {3|this} {4|makes} {5|image creation} {6|more precise} {7|and} {8|flexible}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Nano Banana} {2|3} {3|lar} {4|brukerne} {5|anvende} {6|lagrede stiler} {7|ved hjelp} av {8|enkle kommandoer} {9|som} \"@{10|stylename}\".",
+          "native": "{1|Nano Banana} {2|3} {3|lets} {4|users} {5|apply} {6|saved styles} {7|with} {8|simple commands} {9|like} @{10|stylename}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|inkluderer} {3|også} {4|verktøy} {5|for designere}, {6|som for eksempel} {7|objektgjenkjenning} {8|og} {9|bedre konsistens} {10|når} {11|man gjør} {12|endringer}.",
+          "native": "{1|It} {3|also} {2|includes} {4|tools} {5|for designers}, {6|such as} {7|object detection} {8|and} {9|better consistency} {10|when} {11|making} {12|changes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Modellen} {2|er} {3|tilgjengelig} {4|globalt} {5|og} {6|kan brukes} {7|i Google Flow}, {8|Antigravity} {9|og} via {10|API-et}.",
+          "native": "{1|The model} {2|is} {3|available} {4|globally} {5|and} {6|can be used} {7|in Google Flow}, {8|Antigravity}, {9|and} {10|the API}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Høyere bruksgrenser} {2|tilbys} for {3|brukere} som {4|betaler} for tjenesten.",
+          "native": "{1|Higher usage limits} {2|are offered} for {4|paying} {3|users}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|opplyser at} {3|alle} {4|bilder} som er {5|generert av kunstig} intelligens {6|vil ha} {7|et} \"{7|SynthID}\"-{7|vannmerke} {8|for å vise at} {9|de} {10|er laget} {11|av} {12|AI}.",
+          "native": "{1|Google} {2|says} {3|all} {5|AI-generated} {4|images} {6|will have} {7|a SynthID watermark} {8|to show} {9|they} {10|were created} {11|by} {12|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|har} lagt inn {3|vannmerker} {4|på over 130 milliarder enheter} {5|av innhold}.",
+          "native": "{1|The company} {2|has} {3|watermarked} {4|over 130 billion pieces} {5|of content}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nicole Brichtova}, {2|en produktleder hos Google}, {3|sa at} {4|vannmerkene} {5|hjelper} {6|brukerne} med {7|å vite} {8|om} et {9|medieinnhold} {10|er} {11|generert av kunstig intelligens}.",
+          "native": "{1|Nicole Brichtova}, {2|a Google product director}, {3|said} {4|the watermarks} {5|help} {6|users} {7|know} {8|if} {9|media} {10|is} {11|AI-generated}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eksperter} {2|advarer} {3|imidlertid} {4|om at} {5|falske videoer} {6|og} {7|innhold} {8|fortsatt er} {9|et økende problem}.",
+          "native": "{3|However}, {1|experts} {2|warn} {4|that} {5|deepfakes} {6|and} {5|fake} {7|content} {8|remain} {9|a growing problem}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-08T18:00:00+00:00",
+  "id": "2026-12-09-no-b1-google-launches-nano-banana-3-with-new-ai-image-tools",
+  "date": "2026-12-09",
+  "published": "2026-12-09T16:12:26+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Google Launches Nano Banana 3 with New AI Image Tools",
+    "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced",
+    "publisher": "androidcentral.com, cnet.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "androidcentral.com",
+        "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced",
+        "title": "Goin' bananas again—Nano Banana 3 covers Google's ecosystem with AI layer editing, 'custom styles'"
+      },
+      {
+        "outlet": "cnet.com",
+        "url": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
+        "title": "Google's Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "zdnet.com",
+        "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+        "title": "Google's new Nano Banana 3 could be a Photoshop killer"
+      },
+      {
+        "outlet": "theverge.com",
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "title": "Google's Nano Banana 3 AI image generator can match your custom style"
+      },
+      {
+        "outlet": "cnet.com",
+        "url": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
+        "title": "Google's Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse"
+      },
+      {
+        "outlet": "lifehacker.com",
+        "url": "https://lifehacker.com/tech/what-is-coming-in-nano-banana-3",
+        "title": "Nano Banana 3 Is Coming After Photoshop"
+      },
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/tech/c0b73img",
+        "title": "Google's Nano Banana 3 promises image edits without the collateral damage · Digg"
+      },
+      {
+        "outlet": "androidcentral.com",
+        "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced",
+        "title": "Goin' bananas again—Nano Banana 3 covers Google's ecosystem with AI layer editing, 'custom styles'"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
