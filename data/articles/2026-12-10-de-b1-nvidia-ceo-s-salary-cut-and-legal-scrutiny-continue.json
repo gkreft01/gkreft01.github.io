@@ -1,0 +1,166 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Die Gehaltskürzung} {2|des CEO} von {3|Nvidia} {4|und} die {5|anhaltende} {6|rechtliche Überprüfung}.",
+    "native": "{3|Nvidia} {2|CEO's} {1|Salary Cut} {4|and} {6|Legal Scrutiny} {5|Continue}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Vorstandsvorsitzende von Nvidia}, {2|Jensen Huang}, {3|erhielt} {4|nach} {5|einem Skandal} {6|im Zusammenhang mit} {7|persönlichen Beziehungen} {8|lediglich} eine {9|jährliche} {10|Gehaltszahlung} von {11|einem Dollar}.",
+          "native": "{1|Nvidia's chief executive}, {2|Jensen Huang}, {3|has} been {10|paid} {8|just} ${11|1} {9|annually} {4|after} {5|a scandal} {6|involving} {7|personal relationships}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Änderung} {2|wurde} {3|im Dezember} {4|genehmigt} {5|und} {6|gilt} {7|bis zum Jahr 2028}.",
+          "native": "{1|The change} {2|was} {4|approved} {3|in December} {5|and} {6|will last} {7|until 2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gehaltskürzung} {2|ist} {3|im Vergleich} {4|zu seinem Vermögen}, {5|das} {6|Forbes} {7|auf 116},{8|3} {9|Milliarden Dollar} {10|schätzt}, {11|gering}.",
+          "native": "{1|The pay cut} {2|is} {11|small} {3|compared} {4|to his wealth}, {5|which} {6|Forbes} {10|estimates} {7|at} ${7|116}.{8|3} {9|billion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Huang} {2|wird} {3|in der nächsten Runde der Gehaltsentscheidungen} {4|ebenfalls} {2|keine} {5|neuen Boni} {6|oder} {7|Aktienoptionen} {8|erhalten}.",
+          "native": "{1|Huang} {4|also} {2|won't} {8|get} {5|new bonuses} {6|or} {7|stock awards} {3|in the next round of pay decisions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Gehaltskürzung} erfolgt im {2|Anschluss an} {3|seinen Rücktritt} {4|im November} {5|aufgrund von Verhaltensproblemen}.",
+          "native": "{1|The salary cut} {2|follows} {3|his resignation} {4|in November} {5|over conduct issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|verlor} {3|bei} {4|seinem} {5|Rücktritt} {6|etwa} {7|189} {8|Millionen Dollar} {9|an Wert seines Aktienbesitzes}.",
+          "native": "{1|He} {2|lost} {6|about} ${7|189} {8|million} {9|in stock value} {3|when} {4|he} {5|stepped down}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sein Gesamtvermögen} {2|ist} {3|seit} {4|Beginn} {5|des Skandals} {6|um etwa 46 Milliarden Dollar} {7|gesunken}.",
+          "native": "{1|His total wealth} {2|has} {7|dropped} {6|by around} ${6|46 billion} {3|since} {5|the scandal} {4|began}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Huangs} {2|Vermögen} {3|stammt} {4|hauptsächlich} {5|aus seinen Anteilen} {6|an Nvidia}, {6|das er 1993 mitgegründet} hat.",
+          "native": "{1|Huang's} {2|fortune} {3|is} {4|mostly} {5|from his shares} {6|in Nvidia}, {6|which he co-founded in 1993}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|kontrolliert} {3|immer noch} {4|etwa 3},{4|58} % {5|der Aktien des Unternehmens}.",
+          "native": "{1|He} {3|still} {2|controls} {4|about 3}.{4|58}% {5|of the company's shares}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|US-amerikanische} {2|Gesetzgeber} {3|befragen} {4|Huang} {5|bezüglich möglicher Verbindungen zu chinesischen Geheimdiensten}.",
+          "native": "{1|U}.{1|S}. {2|lawmakers} {3|are questioning} {4|Huang} {5|about possible ties to Chinese intelligence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|sagte}, {3|Huang} {4|solle} wieder {5|an} {6|ihren Arbeitsplatz} {7|zurückkehren} {8|und} {9|sich} {10|auf} {11|die Entwicklung neuer Chips} {9|konzentrieren}.",
+          "native": "{1|Trump} {2|said} {3|Huang} {4|should} {7|return} {5|to} {6|work} {8|and} {9|focus} {10|on} {11|new chip development}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gesetzgeber} {2|möchten} {3|wissen}, {4|ob} {5|Huang} {6|Informationen} {7|mit Alice Huang} {8|geteilt} hat, {9|einer Frau}, die {10|mit chinesischen Geheimdiensten} {11|in Verbindung} steht.",
+          "native": "{1|Lawmakers} {2|want to} {3|know} {4|if} {5|Huang} {8|shared} {6|any information} {7|with Alice Huang}, {9|a woman} {11|linked} {10|to Chinese intelligence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|möchten} {3|auch} {4|überprüfen}, {5|ob} {6|sie} {7|möglicherweise} {8|Zugriff auf} {9|seine Geräte} gehabt {10|hat}.",
+          "native": "{1|They} {3|also} {2|want to} {4|check} {5|if} {6|she} {7|could} {10|have} {8|accessed} {9|his devices}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der} {2|Geheimdienstaususschuss} {3|des Repräsentantenhauses} {4|wird} {5|Huang} {6|in einer nicht-öffentlichen Sitzung zu diesen Bedenken} {7|befragen}.",
+          "native": "{1|The} {3|House} {2|Intelligence Committee} {4|will} {7|ask} {5|Huang} {6|about these concerns in a closed-door meeting}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T06:15:00+00:00",
+  "id": "2026-12-10-de-b1-nvidia-ceo-s-salary-cut-and-legal-scrutiny-continue",
+  "date": "2026-12-10",
+  "published": "2026-12-10T18:21:34+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Nvidia CEO's Salary Cut and Legal Scrutiny Continue",
+    "url": "https://www.newsweek.com/how-jensen-huangs-1-nvidia-salary-affects-his-net-worth-12812123",
+    "publisher": "newsweek.com, webindia123.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "newsweek.com",
+        "url": "https://www.newsweek.com/how-jensen-huangs-1-nvidia-salary-affects-his-net-worth-12812123",
+        "title": "How Jensen Huang's $1 Nvidia Salary Affects His Net Worth"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/World/20261210/4531092.html",
+        "title": "\"There are always limits\": Trump backs Jensen Huang ahead of closed-door Intel Committee session"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/nvidia-ceo-jensen-huang-s-salary-slashed-to-1-what-happens-to-the-189-million-in-shares-he-forfeited-article-14100479.html",
+        "title": "Nvidia CEO Jensen Huang's salary slashed to $1: What happens to the $189 million in shares he forfeited?"
+      },
+      {
+        "outlet": "theregister.com",
+        "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+        "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return"
+      },
+      {
+        "outlet": "oneindia.com",
+        "url": "https://www.oneindia.com/international/nvidia-ceo-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock-awards-8284731.html",
+        "title": "Nvidia CEO Jensen Huang Agrees To $1 Salary, Forfeits $189 Million In Stock Awards"
+      },
+      {
+        "outlet": "punchng.com",
+        "url": "https://punchng.com/nvidia-ceo-accepts-1-annual-salary-forfeits-189m-in-stock-awards/",
+        "title": "Nvidia CEO Jensen Huang accepts $1 salary, forfeits $189m"
+      },
+      {
+        "outlet": "sanantoniopost.com",
+        "url": "http://www.sanantoniopost.com/news/279494655/jensen-huang-to-appear-before-house-intel-committee-today-lawmakers-to-press-on-link-to-alleged-py",
+        "title": "Jensen Huang to appear before House Intel Committee today, lawmakers to press on link to alleged 'spy'"
+      },
+      {
+        "outlet": "933thedrive.com",
+        "url": "https://www.933thedrive.com/2026/12/09/morning-bid-nvidia-to-jensen-huang-bah-humbug/",
+        "title": "Morning Bid: Nvidia to Jensen Huang: 'Bah, humbug!'"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-cuts-jensen-huang-s-annual-base-salary-to-1-ceo-forfeits-189-million-in-stock-awards-101796854852346.html",
+        "title": "Nvidia cuts Jensen Huang's annual base salary to $1; CEO forfeits $189 million in stock awards"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/10/nvidia-slashes-jensen-huangs-salary-to-1/",
+        "title": "Nvidia slashes Jensen Huang's salary to $1"
+      }
+    ],
+    "outlets": 99
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

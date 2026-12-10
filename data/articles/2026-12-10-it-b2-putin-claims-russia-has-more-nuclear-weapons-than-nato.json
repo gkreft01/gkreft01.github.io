@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Putin} {2|afferma che} {3|la Russia} {4|possiede} {5|più armi nucleari} {6|della NATO}.",
+    "native": "{1|Putin} {2|Claims} {3|Russia} {4|Has} {5|More Nuclear Weapons} {6|Than NATO}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il presidente Vladimir Putin} {2|ha dichiarato}, {3|durante una conferenza stampa televisiva}, che {4|la Russia} {5|dispone di} un numero {6|maggiore} {7|di armi nucleari} {8|sul campo di battaglia} {9|rispetto alla NATO}.",
+          "native": "{1|President Vladimir Putin} {2|said} {4|Russia} {5|has} {6|more} {8|battlefield} {7|nuclear weapons} {9|than NATO} {3|during a televised news conference}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|inoltre} {3|affermato} che {4|le forze russe} {5|stanno ottenendo} {6|progressi} {7|in Ucraina}, {8|nonostante} {9|la guerra}, {10|che dura} {11|quasi} {12|cinque} {13|anni}, {14|stia danneggiando} {15|l'economia russa}.",
+          "native": "{1|He} {2|also} {3|said} {4|Russian forces} {5|are making} {6|progress} {7|in Ukraine}, {8|even though} {9|the war} {10|has lasted} {11|nearly} {12|five} {13|years} and {14|is hurting} {15|Russia's economy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Putin} {2|ha utilizzato} {3|l'occasione} {4|per parlare} {5|sia} {6|di} {7|questioni} {8|interne} {9|che} di {10|affari internazionali}, {11|tra cui la guerra in Ucraina}.",
+          "native": "{1|Putin} {2|used} {3|the event} {4|to talk} {6|about} {5|both} {8|domestic} {7|issues} {9|and} {10|international affairs}, {11|including the war in Ukraine}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Putin} {2|ha menzionato} {3|una presunta conversazione} {4|tra} i {5|leader francese e britannico} {6|riguardo} {7|al prolungamento} {8|del conflitto}.",
+          "native": "{1|Putin} {2|mentioned} {3|a supposed conversation} {4|between} {5|French and British leaders} {6|about} {7|prolonging} {8|the war}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|definito} {3|la trascrizione un} \"{4|tentativo} {5|grossolano} {6|di} diffondere {7|disinformazione}\". {8|Funzionari francesi e britannici} {9|hanno negato} che {10|la conversazione} {11|avesse mai avuto} luogo.",
+          "native": "{1|He} {2|called} {3|the transcript a} '{5|crude} {4|attempt} {6|at} {7|disinformation}.' {8|French and British officials} {9|denied} {10|the conversation} {11|existed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Putin} {2|ha dichiarato} che {3|la Russia} {4|rafforzerà} {5|le sue forze} {6|nella regione del Baltico} {7|per proteggere} {8|il suo territorio}.",
+          "native": "{1|Putin} {2|said} {3|Russia} {4|would strengthen} {5|its forces} {6|in the Baltic region} {7|to protect} {8|its territory}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ha} {2|inoltre} {1|parlato} {3|dei} {4|danni} {5|subiti} {6|dal ponte di Kerch}, {7|un collegamento fondamentale} {8|con la Crimea}.",
+          "native": "He {2|also} {1|talked} {3|about} {4|the damage} {5|to} {6|the Kerch Bridge}, {7|a key link} {8|to Crimea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Putin} {2|ha dichiarato} che {3|le forniture} {4|alla Crimea} {5|non risentiranno} di questa situazione.",
+          "native": "{1|Putin} {2|said} {3|supplies} {4|to Crimea} {5|would not be affected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|aggiunto che} {3|la Russia} {4|cercherà} {5|di conquistare} {6|ulteriori territori} {7|nel sud-est dell'Ucraina} {8|per proteggere} {9|la Crimea}.",
+          "native": "{1|He} {2|added} {3|Russia} {4|would try} {5|to gain} {6|more land} {7|in southeastern Ukraine} {8|to protect} {9|Crimea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Putin} {2|ha sottolineato} {3|che} {4|la Russia} {5|deve prendere} {6|il controllo} {7|di tutta la regione} {8|del Donbass} {9|prima che} {10|possano iniziare} {11|i negoziati di pace}.",
+          "native": "{1|Putin} {2|stressed} {3|that} {4|Russia} {5|must take} {6|control} {7|of all of} {8|Donbas} {9|before} {11|peace talks} {10|can begin}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T06:15:00+00:00",
+  "id": "2026-12-10-it-b2-putin-claims-russia-has-more-nuclear-weapons-than-nato",
+  "date": "2026-12-10",
+  "published": "2026-12-10T18:50:26+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Putin Claims Russia Has More Nuclear Weapons Than NATO",
+    "url": "https://knpr.org/npr/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+    "publisher": "knpr.org, themoscowtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "knpr.org",
+        "url": "https://knpr.org/npr/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+        "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference"
+      },
+      {
+        "outlet": "themoscowtimes.com",
+        "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
+        "title": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/national/putin-is-set-to-hold-his-annual-year-end-news-conference/article_5f90d97f-19b9-5ad7-b445-988ba2a71f2f.html",
+        "title": "Putin is set to hold his annual year-end news conference"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261210/d23c29b0d6564398bc1a51c382c7fa39",
+        "title": "Putin is set to hold his annual year-end news conference"
+      },
+      {
+        "outlet": "cecildaily.com",
+        "url": "http://www.cecildaily.com/ap/world/putin-is-set-to-hold-his-annual-year-end-news-conference/article_5727e39e-ffb7-5a93-95e6-303e4026a6df.html",
+        "title": "Putin is set to hold his annual year-end news conference"
+      },
+      {
+        "outlet": "kyivpost.com",
+        "url": "https://www.kyivpost.com/post/92543",
+        "title": "Putin Holds Year-End Q&A as Russian War Deaths Mount"
+      },
+      {
+        "outlet": "winknews.com",
+        "url": "https://www.winknews.com/news/international/putin-is-set-to-hold-his-annual-year-end-news-conference/article_2ef473c1-1b5f-5597-bf67-a11b5b779819.html",
+        "title": "Putin is set to hold his annual year-end news conference"
+      },
+      {
+        "outlet": "heraldbulletin.com",
+        "url": "https://www.heraldbulletin.com/news/nation_world/putin-is-set-to-hold-his-annual-year-end-news-conference/article_832dc162-acf4-52aa-936e-1f91f3138462.html",
+        "title": "Putin is set to hold his annual year-end news conference"
+      },
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/putin-is-set-to-hold-his-annual-year-end-news-conference,192101",
+        "title": "Putin is set to hold his annual year-end news conference"
+      },
+      {
+        "outlet": "krmg.com",
+        "url": "https://krmg.com/2026/12/09/putin-is-set-to-hold-his-annual-year-end-news-conference/",
+        "title": "Putin is set to hold his annual year-end news conference"
+      }
+    ],
+    "outlets": 73
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
