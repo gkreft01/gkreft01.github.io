@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Bancos} {2|y} {3|compañías de seguros} {4|australianas} {5|se reúnen} {6|para abordar} las {7|amenazas} {8|cibernéticas}.",
+    "native": "{4|Australian} {1|Banks} {2|and} {3|Insurers} {5|Meet} {6|Over} {8|Cyber} {7|Threats}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Los bancos}, {2|las compañías} de seguros {3|y} {4|los fondos de pensiones} {5|australianos} {6|se reunieron} {7|hoy} {8|en una sesión de emergencia} {9|para discutir} {10|el aumento} {11|de los ciberataques}.",
+          "native": "{5|Australian} {1|banks}, {2|insurers}, {3|and} {4|super funds} {6|met} {7|today} {8|for an emergency meeting} {9|to discuss} {10|growing} {11|cyber attacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La reunión} {2|fue convocada} {3|por los reguladores financieros} {4|y} {5|la Dirección de Señales de Australia}.",
+          "native": "{1|The meeting} {2|was called} {3|by financial regulators} {4|and} {5|the Australian Signals Directorate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Empresas} {2|como NAB y Woolworths} {3|han informado} {4|recientemente} {5|de incidentes de seguridad}, {6|y} {7|el grupo} {8|está} {9|buscando} {10|formas} {11|de mejorar} {12|la protección} de {13|los datos} {14|de los clientes}.",
+          "native": "{1|Companies} {2|like NAB and Woolworths} {3|reported} {4|recent} {5|breaches}, {6|and} {7|the group} {8|is} {9|looking for} {10|ways} {11|to better} {12|protect} {14|customer} {13|data}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|NAB} {2|anunció que} {3|sus servicios en línea} {4|fueron objeto} {5|de un ciberataque} {6|anoche}.",
+          "native": "{1|NAB} {2|said} {3|its online services} {4|were hit} {5|by a cyber attack} {6|last night}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El banco} {2|confirmó que} {3|la interrupción} del servicio {4|se debió} {5|a un ataque DDoS}, {6|que} {7|es} {8|un tipo} {9|de ciberataque que satura un sitio web}.",
+          "native": "{1|The bank} {2|confirmed} {3|the outage} {4|was caused} {5|by a DDoS attack}, {6|which} {7|is} {8|a type} {9|of cyber attack that overwhelms a website}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NAB} {2|afirmó que} {3|no} {4|se robó} {5|ningún dato} {6|de los clientes} {7|y que}, {8|en su mayor parte}, {9|los servicios} {10|ya} {11|han} {12|vuelto a} {13|la normalidad}.",
+          "native": "{1|NAB} {2|said} {3|no} {6|customer} {5|data} {4|was stolen} {7|and} {9|services} {11|are} {10|now} {8|mostly} {12|back to} {13|normal}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los expertos} {2|afirman} que {3|la} {4|nueva} {3|tecnología} {5|de inteligencia artificial} {6|está haciendo que} {7|los ciberataques} sean {8|más} {9|rápidos} {10|y} {11|peligrosos}.",
+          "native": "{1|Experts} {2|say} {4|new} {5|AI} {3|technology} {6|is making} {7|cyber attacks} {9|faster} {10|and} {8|more} {11|dangerous}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La reunión} {2|forma} {3|parte} {4|de un esfuerzo más amplio} {5|para mejorar} {6|la seguridad} {7|en todos los sectores}.",
+          "native": "{1|The meeting} {2|is} {3|part} {4|of a bigger effort} {5|to improve} {6|security} {7|across all industries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos trabajadores} de los sectores {2|de tecnología de la información} {3|y} {4|gestión de riesgos} {5|están abandonando} {6|las grandes empresas}, {7|lo que} {8|preocupa} {9|a los líderes} {10|por} {11|las posibles amenazas} {12|futuras}.",
+          "native": "{1|Some workers} {2|in IT} {3|and} {4|risk management} {5|are leaving} {6|big companies}, {7|which} {8|worries} {9|leaders} {10|about} {12|future} {11|threats}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T03:45:00+00:00",
+  "id": "2026-12-10-es-b2-australian-banks-and-insurers-meet-over-cyber-threats",
+  "date": "2026-12-10",
+  "published": "2026-12-10T13:38:57+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Australian Banks and Insurers Meet Over Cyber Threats",
+    "url": "https://home.nzcity.co.nz/news/article.aspx?id=459663",
+    "publisher": "nzcity.co.nz, insurancebusinessmag.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=459663",
+        "title": "Banks, super funds and insurers called to emergency briefing on cyber attacks - 10-Dec-2026"
+      },
+      {
+        "outlet": "insurancebusinessmag.com",
+        "url": "https://www.insurancebusinessmag.com/au/news/cyber/aussie-insurers-called-in-for-emergency-cyber-briefing-from-regulators-600585.aspx",
+        "title": "Aussie insurers called in for emergency cyber briefing from regulators"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newstalkzb.co.nz",
+        "url": "https://www.newstalkzb.co.nz/news/national/public-sector-bosses-called-to-emergency-briefing-over-growing-cyber-threats/",
+        "title": "Public sector bosses called to emergency briefing over growing cyber threats"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1261981/banks-super-funds-insurers-called-emergency-cyber/",
+        "title": "Banks, super funds and insurers called to emergency cyber attack briefing"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+        "title": "Banks, super funds and insurers called to emergency briefing on cyber attacks"
+      },
+      {
+        "outlet": "insurancebusinessmag.com",
+        "url": "https://www.insurancebusinessmag.com/au/news/cyber/aussie-insurers-called-in-for-emergency-cyber-briefing-from-regulators-600585.aspx",
+        "title": "Aussie insurers called in for emergency cyber briefing from regulators"
+      },
+      {
+        "outlet": "nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=459663&fm=psp,tsf",
+        "title": "Banks, super funds and insurers called to emergency briefing on cyber attacks - 10-Dec-2026"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

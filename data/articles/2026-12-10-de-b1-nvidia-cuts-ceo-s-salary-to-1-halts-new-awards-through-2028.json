@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Nvidia} {2|senkt} {3|das Gehalt} {4|des CEO} {5|auf 1 Dollar} und {6|setzt} {7|alle neuen Gehaltszulagen} {8|bis 2028} {6|aus}.",
+    "native": "{1|Nvidia} {2|cuts} {4|CEO's} {3|salary} {5|to} ${5|1}, {6|halts} {7|new awards} {8|through 2028}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nvidia} {2|hat} {3|das Grundgehalt} {4|seines CEO}, {5|Jensen Huang}, {5|auf} {6|1 Dollar} {7|gesenkt} {8|und} hat {9|beschlossen}, {10|ihm} {11|bis 2028} {9|keine} {12|weiteren Vergütungen} {13|zu gewähren}.",
+          "native": "{1|Nvidia} {2|has} {7|reduced} {4|its CEO}, {5|Jensen Huang}, {5|to} {3|a base salary} {6|of} ${6|1} {8|and} {9|stopped} {13|giving} {10|him} {12|new rewards} {11|through 2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Unternehmen} {2|gab an}, dass {3|diese Änderung} {4|stattfand}, {5|nachdem} {6|Huang} {7|weniger} {8|als} {9|zwei} {10|Wochen} {11|nach} {12|seinem Rücktritt} {13|als CEO} {14|erneut sein Amt angetreten} hatte.",
+          "native": "{1|The company} {2|said} {3|this change} {4|happened} {5|after} {6|Huang} {14|returned} {13|as CEO} {7|less} {8|than} {9|two} {10|weeks} {11|after} {12|resigning}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Huang} {2|verließ} {3|das Unternehmen} {4|im November 2026}, nachdem er {5|gegen Unternehmensrichtlinien verstoßen} hatte.",
+          "native": "{1|Huang} {2|left} {3|the company} {4|in November 2026} {5|over breaking company rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|verzichtete} auf {3|rund} {4|189} {5|Millionen Dollar an} {6|noch nicht fälligen Aktien}.",
+          "native": "{1|He} {2|gave up} {3|about} ${4|189} {5|million in} {6|unvested stock}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|wird} {3|erst ab} {4|2028} {5|Boni} {6|oder} {7|neue Aktien} {8|erhalten}.",
+          "native": "{1|He} {2|will} {3|not} {8|get} {5|bonuses} {6|or} {7|new stock} {3|until} {4|2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Unternehmen} {2|erklärte} {3|außerdem}, dass {4|es} {5|möglicherweise} {6|rechtliche Probleme} {7|bekommen} könnte, {8|wenn} {9|es} gegen {10|Exportbestimmungen} {11|verstoßen} sollte.",
+          "native": "{1|The company} {3|also} {2|said} {4|it} {5|might} {7|face} {6|legal issues} {8|if} {9|it} {11|broke} {10|export rules}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Huang} {2|gehört} {3|weiterhin} {4|zu} {5|den wohlhabendsten Menschen} {6|der Welt}.",
+          "native": "{1|Huang} {2|is} {3|still} {4|one of} {5|the richest people} {6|in the world}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|wird erwartet}, {3|dass} {1|er} {4|mit} {5|den Gesetzgebern} {6|über die aktuelle Situation} {7|sprechen} wird.",
+          "native": "{1|He} {2|is expected} {3|to} {7|talk} {4|to} {5|lawmakers} {6|about the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Unternehmen} {2|hat} {3|auch} {4|anderen Führungskräften} {5|Aktien} {6|im Wert} von {7|15} {8|Millionen} {7|Dollar} {2|ausgegeben}, {9|die} {10|über} einen Zeitraum von {11|zwei Jahren} {12|ausgezahlt werden}.",
+          "native": "{1|The company} {3|also} {2|gave} {4|other top bosses} {5|stock} {6|worth} ${7|15} {8|million}, {9|which} {12|will be given} {10|over} {11|two years}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T00:45:00+00:00",
+  "id": "2026-12-10-de-b1-nvidia-cuts-ceo-s-salary-to-1-halts-new-awards-through-2028",
+  "date": "2026-12-10",
+  "published": "2026-12-10T12:46:15+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Nvidia cuts CEO's salary to $1, halts new awards through 2028",
+    "url": "https://www.ghanamma.com/2026/12/10/nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties/",
+    "publisher": "ghanamma.com, tribune.com.pk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/10/nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties/",
+        "title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2644882/nvidia-cuts-ceo-jensen-huangs-salary-to-1-bars-new-awards-through-fiscal-2028",
+        "title": "Nvidia cuts CEO Jensen Huang's salary to $1, bars new awards through fiscal 2028"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "northernpublicradio.org",
+        "url": "https://www.northernpublicradio.org/2026-12-09/nvidia-cuts-jensen-huangs-pay-to-1-after-affair-and-return-to-ai-chipmaker",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker"
+      },
+      {
+        "outlet": "bordermail.com.au",
+        "url": "https://www.bordermail.com.au/story/9406417/nvidia-chief-huangs-base-salary-slashed-to-1-a-year/",
+        "title": "Nvidia chief Huang's base salary slashed to $1 a year"
+      },
+      {
+        "outlet": "businessinsider.com",
+        "url": "https://www.businessinsider.com/nvidia-analysts-warn-export-probes-jensen-huang-turmoil-2026-12",
+        "title": "Nvidia Analysts Warn Export Probes and Jensen Huang Turmoil Could Bite"
+      },
+      {
+        "outlet": "thedailybeast.com",
+        "url": "https://www.thedailybeast.com/sex-mad-ceo-jensen-huangs-hair-evolution-in-photos",
+        "title": "Sex-Mad CEO Jensen Huang's Hair Evolution in Photos"
+      },
+      {
+        "outlet": "reporteri.net",
+        "url": "https://reporteri.net/business/nvidia-cuts-jensen-huang-pay/",
+        "title": "Nvidia Cuts Jensen Huang's Pay to $1 a Year"
+      },
+      {
+        "outlet": "straitstimes.com",
+        "url": "https://www.straitstimes.com/world/united-states/nvidia-boss-jensen-huang-agrees-to-us1-salary-forfeits-us189-million-in-stock",
+        "title": "Nvidia boss Jensen Huang agrees to US$1 annual salary"
+      },
+      {
+        "outlet": "deccanherald.com",
+        "url": "https://www.deccanherald.com/business/companies/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-4248651",
+        "title": "Nvidia quarterly report: Chipmaker files delayed SEC filing amid probes"
+      },
+      {
+        "outlet": "businesstimes.com.sg",
+        "url": "https://www.businesstimes.com.sg/companies-markets/nvidia-files-latest-quarterly-report-final-sec-deadline-cuts-jensen-huangs-salary-us1",
+        "title": "Nvidia files latest quarterly report before final SEC deadline, cuts Jensen Huang's salary to US$1"
+      }
+    ],
+    "outlets": 87
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

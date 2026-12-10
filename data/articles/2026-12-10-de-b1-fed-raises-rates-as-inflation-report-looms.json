@@ -1,0 +1,161 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Die US-Notenbank} {2|erhöht} {3|die Zinsen} {4|im} {5|Vorfeld} {6|eines Berichtes} zur {7|Inflation}.",
+    "native": "{1|Fed} {2|Raises} {3|Rates} {4|as} {7|Inflation} {6|Report} {5|Looms}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die US-Notenbank} {2|Federal Reserve} hat {3|am Mittwoch} {4|die Zinssätze} {5|erhöht}, {6|um} {7|der hohen Inflation} {8|entgegenzuwirken}.",
+          "native": "{1|The U}.{1|S}. {2|Federal Reserve} {5|raised} {4|interest rates} {3|on Wednesday} {6|to} {8|fight} {7|high inflation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Diese Entscheidung} {2|erfolgt} {3|einen Tag} {4|vor} {5|der Veröffentlichung} {6|eines Inflationsberichts}, {7|der} {8|zeigen soll}, {9|wie stark die Preise} {10|im vergangenen Jahr} {11|gestiegen sind}.",
+          "native": "{1|This move} {2|comes} {3|a day} {4|before} {6|an inflation report} {7|is} {5|expected} {8|to show} {9|how much prices} {11|have gone up} {10|over the past year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wirtschaftswissenschaftler} {2|gehen davon aus}, dass {3|die Preise} {4|im November} {5|um 3},{5|7} % {6|gestiegen sind}, {7|was} {8|bedeuten würde}, dass {9|die Inflationsrate} {10|gleich} {11|geblieben ist} {12|wie im September}.",
+          "native": "{1|Economists} {2|think} {3|prices} {6|rose} {5|by 3}.{5|7}% {4|in November}, {7|which} {8|would mean} {9|inflation} {11|stayed} {10|the same} {12|as in September}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die US-Notenbank} {2|strebt} {3|eine Inflationsrate} {4|von} {5|etwa 2} % {2|an}.",
+          "native": "{1|The Fed} {2|wants} {3|inflation} {4|to be} {5|around 2}%.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Vorsitzende} {2|der Federal Reserve}, {3|Kevin} {4|Warsh}, {5|sagte}, {5|dass} {6|die Inflation} {7|immer noch} {8|zu hoch} {9|sei} {10|und} {11|schnell} {12|sinken} {13|müsse}.",
+          "native": "{2|Fed} {1|Chair} {3|Kevin} {4|Warsh} {5|said} {6|inflation} {9|is} {7|still} {8|too high} {10|and} {13|needs to} {12|go down} {11|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|warnte davor}, {2|dass} {3|hohe Preise} {4|die Menschen} {5|verletzen} {6|und} {7|das Gefühl} von {8|Gerechtigkeit} beeinträchtigen.",
+          "native": "{1|He} {2|warned that} {3|high prices} {5|hurt} {4|people's} {7|feelings} {6|and} {8|fairness}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die US-Notenbank} {2|hat} {3|in den} letzten {4|drei Monaten} {5|zweimal} {6|die Zinssätze} {7|erhöht}, {8|was zeigt}, dass {9|sie} {10|versucht}, {11|die steigenden Preise} {12|einzudämmen}.",
+          "native": "{1|The Fed} {2|has} {7|raised} {6|rates} {5|twice} {3|in} {4|three months}, {8|showing} {9|it} {10|is trying} {12|to slow down} {11|price increases}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Höhere Zinsen} {2|könnten} {3|es} {4|für Unternehmen} {5|jedoch} {6|schwieriger} {7|machen}, {8|Mitarbeiter} {9|einzustellen}.",
+          "native": "{5|However}, {1|higher rates} {2|might} {7|make} {3|it} {6|harder} {4|for companies} {9|to hire} {8|workers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Entscheidung der Federal Reserve} {2|fiel}, {3|obwohl} {4|die Wirtschaft} {5|ein} {6|starkes} {7|Wachstum} {8|verzeichnet}.",
+          "native": "{1|The Fed’s decision} {2|came} {3|even though} {4|the economy} {8|has} {5|been} {7|growing} {6|strongly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Im vergangenen} {2|Monat} wurden {3|in den USA} {4|viele neue Arbeitsplätze} {5|geschaffen}, {6|und} {7|die Wirtschaft} {8|wuchs} {9|schneller} {10|als} {11|erwartet}.",
+          "native": "{1|Last} {2|month}, {3|the U}.{3|S}. {5|added} {4|many jobs} {6|and} {7|the economy} {8|grew} {9|faster} {10|than} {11|expected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die US-Notenbank} ({1|Fed}) {2|erklärt}, dass {3|sie} {4|die Zinssätze} {5|weiterhin} {6|erhöhen} {7|muss}, {8|um} {9|die Inflation} {10|zu senken}.",
+          "native": "But {1|the Fed} {2|says} {3|it} {7|needs to} {5|keep} {6|raising} {4|rates} {8|to} {10|bring} {9|inflation} {10|down}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die nächste} {2|Entscheidung} über {3|die Zinssätze} {4|ist} {5|für Januar 2027} {6|geplant}.",
+          "native": "{1|The next} {3|rate} {2|decision} {4|is} {6|planned} {5|for January 2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Inflationsbericht} {2|wird} {3|weitere Hinweise} {4|darauf} {5|geben}, {6|wie} {7|sich} {8|die Wirtschaft} {9|entwickelt}.",
+          "native": "{1|The inflation report} {2|will} {5|give} {3|more clues} {4|about} {6|how} {8|the economy} {7|is} {9|doing}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T00:45:00+00:00",
+  "id": "2026-12-10-de-b1-fed-raises-rates-as-inflation-report-looms",
+  "date": "2026-12-10",
+  "published": "2026-12-10T13:07:51+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Fed Raises Rates as Inflation Report Looms",
+    "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
+    "publisher": "abcnews.com, en.people.cn",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
+        "title": "Inflation report will land a day after Fed hikes rates"
+      },
+      {
+        "outlet": "en.people.cn",
+        "url": "https://en.people.cn/n3/2026/1210/c90000-20527860.html",
+        "title": "U.S. Fed hikes interest rate to tame persistent inflation"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wccbcharlotte.com",
+        "url": "https://www.wccbcharlotte.com/2026/12/09/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/",
+        "title": "Fed rate hike will hit those with credit card debt hardest"
+      },
+      {
+        "outlet": "taiwansun.com",
+        "url": "http://www.taiwansun.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
+        "title": "Trump slams Fed rate hike, says"
+      },
+      {
+        "outlet": "ottumwacourier.com",
+        "url": "https://www.ottumwacourier.com/news/ap_lifestyles/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/article_caab3021-1033-5a21-87be-7ffb7f998c02.html",
+        "title": "Fed rate hike will hit those with credit card debt hardest"
+      },
+      {
+        "outlet": "41nbc.com",
+        "url": "https://www.41nbc.com/fed-rate-hike-credit-card-debt-americans/",
+        "title": "Fed rate hike could increase credit card costs for millions of Americans"
+      },
+      {
+        "outlet": "bransontrilakesnews.com",
+        "url": "https://www.bransontrilakesnews.com/news/national/article_6b2a196d-2e63-5538-bbee-bc9862d4dca5.html",
+        "title": "Fed closes out year with quarter-point rate hike, projects further increases"
+      },
+      {
+        "outlet": "afghanistannews.net",
+        "url": "http://www.afghanistannews.net/news/279493907/update-us-fed-hikes-interest-rate-to-tame-persistent-inflation",
+        "title": "Update: U.S. Fed hikes interest rate to tame persistent inflation"
+      },
+      {
+        "outlet": "myleaderpaper.com",
+        "url": "https://www.myleaderpaper.com/news/national/fed-closes-out-year-with-quarter-point-rate-hike-projects-further-increases/article_2bd96606-2bdd-5413-8026-8c87796ada8d.html",
+        "title": "Fed closes out year with quarter-point rate hike, projects further increases"
+      },
+      {
+        "outlet": "journalgazette.net",
+        "url": "https://www.journalgazette.net/ap/business/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/article_4641c197-4d46-57bc-9ef0-26def1387627.html",
+        "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure"
+      }
+    ],
+    "outlets": 59
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
