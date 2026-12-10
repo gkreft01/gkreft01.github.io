@@ -158,12 +158,14 @@ async function showHome() {
     const eds = el('div', 'seg langs'); eds.setAttribute('role', 'group'); eds.setAttribute('aria-label', 'Language');
     for (const l of langs) {
       const b = el('button');
-      b.append(LANGS[l] || l);
-      b.lang = l; b.setAttribute('aria-pressed', l === prefs.ed);
+      // the full name, and a two-letter code shown instead when the names don't fit on one line
+      b.append(el('span', 'full', LANGS[l] || l), el('span', 'code', l.toUpperCase()));
+      b.lang = l; b.setAttribute('aria-pressed', l === prefs.ed); b.setAttribute('aria-label', LANGS[l] || l);
       b.onclick = () => { prefs.ed = l; savePrefs(); showHome(); };
       eds.append(b);
     }
     home.append(eds);
+    fitLangs(eds);
   }
   app.append(home);
 
@@ -541,6 +543,24 @@ function grade(key, days) {
   const it = saved.find(x => x.key === key);
   it.ivl = days; it.due = Date.now() + (days ? days * DAY : 10 * 60000);
   store.set('saved', saved); refreshHeader(); showGlossary();
+}
+
+/* ---------- language bar ---------- */
+// Full language names when they fit on one line, two-letter codes when they don't (narrow phones,
+// large text sizes, more languages). Measured, not guessed, so it holds for any number of languages.
+let langsObserver = null;
+function fitLangs(bar) {
+  const fit = () => {
+    bar.classList.remove('compact');
+    // the buttons can push into the bar's padding before anything scrolls, so compare with the inner edge
+    const last = bar.lastElementChild, inner = bar.getBoundingClientRect().right - parseFloat(getComputedStyle(bar).paddingRight);
+    if (last && last.getBoundingClientRect().right > inner + 0.5) bar.classList.add('compact');
+  };
+  fit();
+  langsObserver?.disconnect();
+  langsObserver = new ResizeObserver(fit);
+  langsObserver.observe(bar.parentElement);
+  document.fonts?.ready.then(fit);
 }
 
 /* ---------- speech ---------- */

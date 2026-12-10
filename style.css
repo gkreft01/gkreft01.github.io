@@ -100,6 +100,10 @@ main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter) 
 .dateline { font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .dateline:empty, .streak:empty { display: none; }
 .langs { margin: 8px 0 4px; }
+.langs .code { display: none; }
+.langs.compact button { min-width: 0; padding: 0 4px; letter-spacing: .04em; }
+.langs.compact .full { display: none; }
+.langs.compact .code { display: inline; }
 .lead { display: block; padding: 22px 0 22px; border-bottom: 1px solid var(--rule); text-decoration: none; }
 .lead .spot { float: right; width: min(34%, 180px); margin: 2px 0 8px 18px; border-radius: 10px; }
 .lead h2 { margin: 0; font-size: clamp(27px, 6.4vw, 38px); line-height: 1.08; font-weight: 800; letter-spacing: -.022em; text-wrap: balance; }
