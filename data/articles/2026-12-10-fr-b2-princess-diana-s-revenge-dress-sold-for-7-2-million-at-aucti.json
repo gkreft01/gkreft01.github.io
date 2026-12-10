@@ -1,0 +1,175 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|La robe} de {2|la princesse} {3|Diana}, surnommée \"la robe {4|de la vengeance}\", {5|a été vendue} {6|aux enchères} {7|pour 7},{8|2} {9|millions de dollars}.",
+    "native": "{2|Princess} {3|Diana's} '{4|Revenge} {1|Dress}' {5|Sold} {7|for} ${7|7}.{8|2} {9|Million} {6|at Auction}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La célèbre} {2|robe}, {2|surnommée} \"{2|la robe} {3|de vengeance}\", que {4|portait} {5|la princesse Diana}, {6|a été vendue} {7|pour 7},{7|2 millions de dollars} {8|lors d'une} {9|vente aux enchères} {10|de Sotheby's} {11|à New York}.",
+          "native": "{1|The iconic} '{3|revenge} {2|dress}' {4|worn} by {5|Princess Diana} {6|sold} {7|for} ${7|7}.{7|2 million} {8|at a} {10|Sotheby's} {9|auction} {11|in New York}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La robe noire}, {2|portée} {3|en 1994}, {4|est devenue} {5|célèbre} {6|après que} {7|son mari}, {8|aujourd'hui} {9|le roi Charles}, {10|ait avoué} publiquement, {11|en direct à la télévision}, {12|une liaison}.",
+          "native": "{1|The black dress}, {2|worn} {3|in 1994}, {4|became} {5|famous} {6|after} {7|her husband}, {8|now} {9|King Charles}, {10|admitted to} {12|an affair} {11|on live TV}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le prix final} {2|comprenait} {3|une commission} {4|pour l'acheteur}, {5|ce} {6|qui en} {5|a fait} {7|le plus élevé} jamais atteint {8|pour} {9|un vêtement} {10|associé} {11|à Diana}.",
+          "native": "{1|The final price} {2|included} {4|a buyer's} {3|premium}, {5|making} {6|it} {7|the highest} {8|for} {9|any clothing item} {10|linked} {11|to Diana}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La robe}, {2|conçue} {3|par Christina Stambolian}, {4|était} {5|estimée} {6|se} {7|vendre} {8|entre} {9|150} {10|000} {11|et} {12|300} {13|000} dollars.",
+          "native": "{1|The dress}, {2|designed} {3|by Christina Stambolian}, {4|was} {5|expected to} {7|sell} {6|for} {8|between} ${9|150},{10|000} {11|and} ${12|300},{13|000}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cependant}, {2|une compétition} {3|acharnée} entre les acheteurs {4|a fait grimper} {5|le prix} {6|jusqu'à 5},{7|8} {8|millions de dollars} {9|avant la vente finale}.",
+          "native": "{1|However}, {3|intense} {2|bidding} {4|pushed} {5|the price} {6|to} ${6|5}.{7|8} {8|million} {9|before the final sale}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une institution} {2|a remporté} {3|la vente} de {4|cette} {3|robe} {5|après qu'une} {6|dizaine} {7|de personnes} {8|aient tenté} {9|de l'acheter}.",
+          "native": "{1|An institution} {2|won} {4|the} {3|dress} {5|after more than} {6|10} {7|people} {8|tried} {9|to buy it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'acheteur} a {2|l'intention} {3|de préserver} {4|l'histoire de cette robe}.",
+          "native": "{1|The buyer} {2|plans} {3|to keep} {4|the dress's history} {3|safe}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cette vente} {2|contribue} {3|également} aux {4|œuvres caritatives du NHS Lothian} {5|et} de {6|l'hôpital} {7|royal} {8|d'Édimbourg}.",
+          "native": "{1|The sale} {3|also} {2|helps} {4|the NHS Lothian Charity} {5|and} the {7|Royal} {8|Edinburgh} {6|Hospital}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une partie} {2|des fonds} {3|sera allouée} {4|au soutien} {5|des patients} {6|et} {7|du personnel}.",
+          "native": "{1|Part} {2|of the money} {3|will} {4|support} {5|patients} {6|and} {7|staff}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette robe} {2|reste} {3|un symbole} {4|de l'héritage de Diana et de} {5|son utilisation} {6|de la mode} {7|pour transmettre} {8|des messages forts}.",
+          "native": "{1|The dress} {2|remains} {3|a symbol} {4|of Diana's legacy and} {5|her use} {6|of fashion} {7|to send} {8|strong messages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sotheby's} {2|a déclaré} que {3|cette robe} {4|a changé} {5|la façon} dont {6|les gens} {7|perçoivent} {8|le potentiel} {9|de} {10|la mode}.",
+          "native": "{1|Sotheby's} {2|said} {3|the dress} {4|changed} {5|how} {6|people} {7|see} {9|what} {10|fashion} {8|can do}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La robe} {2|a été vendue} pour {3|la dernière fois} {4|en 1997}, {5|pour environ 64} {6|000} dollars.",
+          "native": "{1|The dress} {2|was} {3|last} {2|sold} {4|in 1997} {5|for around} ${5|64},{6|000}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sa valeur} {2|a augmenté} {3|d'environ} {4|90} {5|fois} {6|depuis lors}.",
+          "native": "{1|Its value} {2|has grown} {3|about} {4|90} {5|times} {6|since then}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selon} {2|les experts}, {3|il} {4|s'agit de} {5|l'une} {6|des robes noires les plus célèbres} {7|au monde}.",
+          "native": "{2|Experts} {1|say} {3|it} {4|is} {5|one} {6|of the most famous black dresses} {7|in the world}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette vente} {2|s'inscrit} {3|dans} {4|une tendance} {5|où} {6|les objets rares}, {7|comme} {8|les œuvres d'art et les voitures anciennes}, {9|prennent} de {10|plus en plus} {11|de valeur}.",
+          "native": "{1|The sale} {2|is part} {3|of} {4|a trend} {5|where} {6|rare items}, {7|like} {8|art and vintage cars}, {9|are becoming} {10|more} {11|valuable}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T13:30:00+00:00",
+  "id": "2026-12-10-fr-b2-princess-diana-s-revenge-dress-sold-for-7-2-million-at-aucti",
+  "date": "2026-12-10",
+  "published": "2026-12-10T01:23:34+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Princess Diana's 'Revenge Dress' Sold for $7.2 Million at Auction",
+    "url": "https://943wsc.iheart.com/content/2026-12-09-dianas-revenge-dress-sells-at-auction-for-72m/",
+    "publisher": "iheart.com, fortune.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://943wsc.iheart.com/content/2026-12-09-dianas-revenge-dress-sells-at-auction-for-72m/",
+        "title": "Diana's \"Revenge Dress\" Sells At Auction For $7.2M"
+      },
+      {
+        "outlet": "fortune.com",
+        "url": "https://fortune.com/2026/12/09/how-much-did-princess-diana-revenge-dress-sell-for-at-auction-alternative-assets/",
+        "title": "Princess Diana's 'revenge dress' sold for $64,000 in 1997. It just fetched $5.8 million at auction"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "abc7news.com",
+        "url": "https://abc7news.com/story/princess-dianas-revenge-dress-going-auction-what-know/20136521/",
+        "title": "Princess Diana's 'revenge dress' going up for auction: What to know"
+      },
+      {
+        "outlet": "metro.co.uk",
+        "url": "https://metro.co.uk/2026/12/09/story-behind-dianas-revenge-dress-infamous-29842026/",
+        "title": "The story behind Diana's 'revenge dress' - and why it's so infamous"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16357345/Princess-Diana-revenge-dress-auction.html",
+        "title": "Princess Diana's iconic 'revenge dress' goes up for auction"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/diana-revenge-dress-sold-york-163216000.html",
+        "title": "Diana's 'revenge dress' sold at New York auction for a record $5.8m"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction",
+        "title": "Diana's 'revenge dress' sold at New York auction for a record $5.8m"
+      },
+      {
+        "outlet": "lbc.co.uk",
+        "url": "https://www.lbc.co.uk/article/princess-diana-1994-revenge-dress-auction-5HjdpDY_2/",
+        "title": "Princess Diana's 1994 'revenge dress' could fetch £220k at auction"
+      },
+      {
+        "outlet": "cbc.ca",
+        "url": "https://www.cbc.ca/news/entertainment/diana-revenge-dress-auction-sold-9.7453345",
+        "title": "Princess Diana's 'revenge dress' sells for staggering $7.196M US at auction"
+      },
+      {
+        "outlet": "pagesix.com",
+        "url": "https://pagesix.com/2026/12/09/style/princess-dianas-revenge-dress-sells-at-auction-for-nearly-6m/",
+        "title": "Princess Diana's revenge dress sells at auction for nearly $6M"
+      }
+    ],
+    "outlets": 108
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

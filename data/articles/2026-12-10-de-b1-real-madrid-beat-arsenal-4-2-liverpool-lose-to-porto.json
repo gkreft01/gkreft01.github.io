@@ -1,0 +1,130 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Real} {2|Madrid} {3|besiegt} {4|Arsenal} mit {5|4}:{5|2}, {6|Liverpool} {7|verliert} {8|gegen Porto}.",
+    "native": "{1|Real} {2|Madrid} {3|Beat} {4|Arsenal} {5|4-2}, {6|Liverpool} {7|Lose} {8|to Porto}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Real Madrid} {2|besiegte} {3|Arsenal} mit {4|4}:{4|2} {5|in einem wichtigen Champions-League-Spiel}.",
+          "native": "{1|Real Madrid} {2|beat} {3|Arsenal} {4|4-2} {5|in a key Champions League match}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Liverpool} hat {2|zu Hause} {3|gegen Porto} mit {4|2}:{4|1} {5|verloren}.",
+          "native": "{1|Liverpool} {5|lost} {4|2-1} {3|to Porto} {2|at home}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beide Spiele} fanden {2|am Mittwoch} {3|statt}.",
+          "native": "{1|Both games} {3|happened} {2|on Wednesday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Madrid profitierte von ihrem} {2|starken} {3|Angriff}, der {4|ihnen} {5|den Sieg} {6|gegen} {7|Arsenal} {8|ermöglichte}. {9|Arsenal} {10|erzielte} zwar {11|zwei Tore}, {12|hatte} {13|aber} {12|große Schwierigkeiten}.",
+          "native": "{1|Madrid’s} {2|strong} {3|attack} {8|helped} {4|them} {5|win} {6|against} {7|Arsenal}, {9|who} {10|scored} {11|two goals} {13|but} {12|struggled}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Spiel} {2|fand} {3|im Stadion von Arsenal} {2|statt}.",
+          "native": "{1|The match} {2|was} {3|at Arsenal’s stadium}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Niederlage von Liverpool} {2|bedeutet}, {2|dass} {3|das Team} {4|in seinen} bisherigen {5|drei} {6|Spielen} {7|der Gruppenphase} {8|keinen Sieg} {9|errungen} {10|hat}.",
+          "native": "{1|Liverpool’s defeat} {2|means} {3|they} {10|have} {8|not} {9|won} any {4|of their} {5|three} {7|league-phase} {6|games}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "In {1|anderen Spielen} {2|besiegte} {3|Borussia Dortmund} {4|Inter} {5|Mailand} mit {6|2}:{6|1}. {7|Auch} {8|Lens} {9|und} {10|Shakhtar Donezk} {11|gewannen} {12|deutlich}.",
+          "native": "{1|Other matches} {2|saw} {3|Borussia Dortmund} {2|beat} {4|Inter} {5|Milan} {6|2-1}. {8|Lens} {9|and} {10|Shakhtar Donetsk} {7|also} {11|won} {12|big}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Spiele} {2|endeten} {3|unentschieden}, {4|wie beispielsweise} {5|das Spiel} {6|zwischen PSV Eindhoven und Atlético Madrid}.",
+          "native": "{1|Some games} {2|ended} {3|in draws}, {4|like} {5|the match} {6|between PSV Eindhoven and Atletico Madrid}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Spiel} {2|zwischen Real Madrid und Arsenal} {3|war} {4|besonders}, {5|da} {6|beide Mannschaften} zu {7|den Top-Favoriten} {8|gehören}.",
+          "native": "{1|The match} {2|between Real Madrid and Arsenal} {3|was} {4|special} {5|because} {6|both teams} {8|are} {7|top favorites}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Declan Rice} {2|und} {3|Jude Bellingham}, {4|zwei herausragende Mittelfeldspieler}, {5|werden} {6|für gegnerische Mannschaften} {7|spielen}.",
+          "native": "{1|Declan Rice} {2|and} {3|Jude Bellingham}, {4|two top midfielders}, {5|will} {7|play} {6|for opposite teams}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T20:30:00+00:00",
+  "id": "2026-12-10-de-b1-real-madrid-beat-arsenal-4-2-liverpool-lose-to-porto",
+  "date": "2026-12-10",
+  "published": "2026-12-10T03:07:01+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Real Madrid Beat Arsenal 4-2, Liverpool Lose to Porto",
+    "url": "https://leadership.ng/champions-league-real-madrid-thrash-arsenal-4-2-as-liverpool-fall-to-porto/",
+    "publisher": "leadership.ng, aawsat.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "leadership.ng",
+        "url": "https://leadership.ng/champions-league-real-madrid-thrash-arsenal-4-2-as-liverpool-fall-to-porto/",
+        "title": "Champions League: Real Madrid Thrash Arsenal 4-2 As Liverpool Fall To Porto"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5350757-champions-league-declan-rice-and-jude-bellingham-go-head-head-arsenal-plays-real",
+        "title": "Champions League: Declan Rice and Jude Bellingham Go Head-to-Head as Arsenal Plays Real Madrid"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5350757-champions-league-declan-rice-and-jude-bellingham-go-head-head-arsenal-plays-real",
+        "title": "Champions League: Declan Rice and Jude Bellingham Go Head-to-Head as Arsenal Plays Real Madrid"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://www.el-balad.com/17074037",
+        "title": "Arsenal Vs Real Madrid: official lineups published for Champions League clash"
+      },
+      {
+        "outlet": "leadership.ng",
+        "url": "https://leadership.ng/champions-league-real-madrid-thrash-arsenal-4-2-as-liverpool-fall-to-porto/",
+        "title": "Champions League: Real Madrid Thrash Arsenal 4-2 As Liverpool Fall To Porto"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
+        "title": "Champions League: Arsenal v Real Madrid"
+      }
+    ],
+    "outlets": 4
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

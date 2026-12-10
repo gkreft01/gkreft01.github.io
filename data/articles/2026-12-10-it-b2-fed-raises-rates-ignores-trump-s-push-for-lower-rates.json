@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|La Federal Reserve} {2|aumenta} {3|i tassi} di interesse, {4|ignorando} {5|le pressioni} {6|di Trump} {7|per una riduzione}.",
+    "native": "{1|Fed} {2|raises} {3|rates}, {4|ignores} {6|Trump's} {5|push} {7|for lower rates}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Federal Reserve} {2|ha aumentato} {3|i tassi} {4|di interesse} {5|mercoledì}, {6|nonostante} {7|le pressioni} {8|esercitate dal presidente Trump} {9|per una} {10|loro} {11|riduzione}.",
+          "native": "{1|The Federal Reserve} {2|increased} {4|interest} {3|rates} {5|Wednesday}, {6|despite} {7|pressure} {8|from President Trump} {9|to} {11|lower} {10|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|comitato} responsabile della {3|definizione dei tassi di interesse} {4|ha votato} {5|per aumentare il} {6|tasso} {7|di riferimento} {8|sui prestiti} {9|di un} {10|quarto} di {11|punto} {10|percentuale}, {12|portandolo} {13|in un intervallo compreso} {14|tra il 4}% {14|e il 4},{14|25}%.",
+          "native": "{1|The} {3|rate-setting} {2|committee} {4|voted} {5|to raise the} {7|main} {8|borrowing} {6|rate} {9|by a} {10|quarter} {11|point}, {12|bringing it} {13|to a range} {14|between 4 and 4}.{14|25}%.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'obiettivo} {2|è quello} {3|di rallentare} {4|la spesa} {5|e} {6|contribuire} a {7|controllare} {8|i prezzi}.",
+          "native": "{1|This} {2|is} {1|meant} {3|to slow} {4|spending} {5|and} {6|help} {7|control} {8|prices}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I} {2|funzionari} {3|della Federal Reserve} {4|prevedono} {5|ulteriori} {6|aumenti} {7|dei tassi di interesse} {8|nel 2027}, in misura {9|maggiore} {10|rispetto a} quanto {11|stimato} {12|in precedenza}.",
+          "native": "{3|Fed} {2|officials} {4|expect} {5|more} {7|rate} {6|increases} {8|in 2027}, {9|more} {10|than} {1|they} {11|thought} {12|earlier}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|affermato} che {3|l'inflazione} {4|rimane} {5|elevata} {6|e} {7|hanno respinto} {8|l'affermazione} {9|di Trump} {10|secondo cui} {11|non} {12|esiste} {13|una} {14|vera} {13|inflazione}.",
+          "native": "{1|They} {2|said} {3|inflation} {4|is still} {5|high}, {6|and} {7|rejected} {9|Trump's} {8|claim} {10|that} {12|there is} {11|no} {14|real} {13|inflation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|ha sostenuto} {3|sui social media} {4|che} {5|tassi} di interesse {6|più elevati} {7|danneggiano} {8|l'economia}, {9|ma} {10|la Federal Reserve} {11|ha dichiarato} di {12|essere concentrata} {13|sul contenimento dell'inflazione}.",
+          "native": "{1|Trump} {2|argued} {3|on social media} {4|that} {6|higher} {5|rates} {7|hurt} {8|the economy}, {9|but} {10|the Fed} {11|said} it {12|is focused} {13|on keeping prices down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Alcuni} {2|funzionari} {3|della Federal Reserve} {4|ritengono} che {5|il tasso} di interesse {6|potrebbe raggiungere} {7|il 4},{8|6}% {9|entro il prossimo anno}, {10|il che} {11|implicherebbe} {12|almeno altri due aumenti}.",
+          "native": "{1|Some} {3|Fed} {2|officials} {4|think} {5|the rate} {6|could reach} {7|4}.{8|6}% {9|by next year}, {10|which} {11|would mean} {12|at least two more increases}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'assistente di Trump} {2|ha inviato} {3|un'e-mail} {4|ai} {5|governatori} {6|della Federal Reserve}, {7|chiedendo} {8|una riduzione} {9|dei tassi di interesse}, {10|ma} {11|i} {12|funzionari} {13|hanno dichiarato} di {14|non aver modificato} {15|i loro piani}.",
+          "native": "{1|Trump's aide} {2|sent} {3|an email} {4|to} {6|Fed} {5|governors} {7|asking for} {8|lower} {9|rates}, {10|but} {12|officials} {13|said} {11|they} {14|did not change} {15|their plans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Federal Reserve} {2|ha dichiarato} di {3|essere impegnata} {4|a preservare} {5|la capacità delle persone} {6|di acquistare} {7|beni e servizi}.",
+          "native": "{1|The Fed} {2|said} it {3|is working} {4|to protect} {5|people's ability} {6|to buy} {7|things}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T15:00:00+00:00",
+  "id": "2026-12-10-it-b2-fed-raises-rates-ignores-trump-s-push-for-lower-rates",
+  "date": "2026-12-10",
+  "published": "2026-12-10T02:03:15+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Fed raises rates, ignores Trump's push for lower rates",
+    "url": "https://www.wemu.org/npr-national-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+    "publisher": "wemu.org, myfox28columbus.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wemu.org",
+        "url": "https://www.wemu.org/npr-national-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
+      },
+      {
+        "outlet": "myfox28columbus.com",
+        "url": "https://myfox28columbus.com/news/nation-world/fed-raises-rates-predicts-additional-increases-despite-pressure-to-lower-rates-by-trump-intrerest-kevin-warsh-federal-reserve-economy-borrowing-tariffs-central-bank",
+        "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cnbc.com",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "title": "Fed's Kevin Warsh set to defy Donald Trump on interest rates again"
+      },
+      {
+        "outlet": "investorideas.com",
+        "url": "https://www.investorideas.com/news/2026/main/12091-trumps-fed-pressure-is-dangerous-and-so-are-more-rate-hikes.asp",
+        "title": "Trump's Fed Pressure Is Dangerous, and So Are More Rate Hikes"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258",
+        "title": "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say"
+      },
+      {
+        "outlet": "maravipost.com",
+        "url": "https://www.maravipost.com/president-donald-trumps-fed-pressure-is-dangerous-and-so-are-more-rate-hikes/",
+        "title": "President Donald Trump's Fed pressure is dangerous, and so are more rate hikes"
+      },
+      {
+        "outlet": "iowapublicradio.org",
+        "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
+      },
+      {
+        "outlet": "cp24.com",
+        "url": "https://www.cp24.com/news/money/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
+        "title": "Fed lifts key interest rate and signals more hikes to come"
+      },
+      {
+        "outlet": "wach.com",
+        "url": "https://wach.com/news/nation-world/fed-raises-rates-predicts-additional-increases-despite-pressure-to-lower-rates-by-trump-intrerest-kevin-warsh-federal-reserve-economy-borrowing-tariffs-central-bank",
+        "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump"
+      },
+      {
+        "outlet": "smh.com.au",
+        "url": "https://www.smh.com.au/business/the-economy/trump-demands-rate-cut-in-email-to-fed-governors-20261210-p61l99.html",
+        "title": "Federal Reserve raises rates, Trump demanded cut in email to governors"
+      }
+    ],
+    "outlets": 84
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,151 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Le MIT} {2|accueillera} {3|le système de calcul quantique de Google} {4|sur son campus}.",
+    "native": "{1|MIT} {2|to host} {3|Google’s quantum computing system} {4|on campus}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le MIT} {2|accueillera} {3|le premier système de calcul quantique de Google} {4|sur} {5|son campus}, {6|dans le cadre} {7|d'un} {8|nouvel} {9|accord} {10|entre l'université et Google Quantum AI}.",
+          "native": "{1|MIT} {2|will host} {3|Google’s first quantum computing system} {4|on} {5|its campus}, {6|part} {7|of a} {8|new} {9|agreement} {10|between the university and Google Quantum AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le système} {2|sera} {3|disponible} {4|en 2028 au} {5|laboratoire} de {6|systèmes} {7|quantiques} {8|du MIT}.",
+          "native": "{1|The system} {2|will be} {3|available} {4|in 2028 at} {8|MIT’s} {7|Quantum} {6|Systems} {5|Laboratory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|concevra}, {3|exploitera} {4|et} {5|maintiendra} {6|le système}, {7|qui} {8|utilisera} {9|son processeur supraconducteur de dernière génération}.",
+          "native": "{1|Google} {2|will build}, {3|operate}, {4|and} {5|support} {6|the system}, {7|which} {8|will use} {9|its latest superconducting processor}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ce système} {2|permettra} {3|aux chercheurs} {4|d'étudier} des {5|systèmes quantiques complexes} {6|et} {7|de développer} {8|de nouveaux} {9|algorithmes} {10|ainsi que} des {11|méthodes} {12|de correction} {13|d'erreurs}.",
+          "native": "{1|The system} {2|will allow} {3|researchers} {4|to study} {5|complex quantum systems} {6|and} {7|develop} {8|new} {9|algorithms} {10|and} {13|error} {12|correction} {11|methods}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cette collaboration} {2|vise} {3|à créer un} {4|environnement} de {5|recherche} {6|commun} {7|pour} {8|les scientifiques} {9|et} {10|les ingénieurs}.",
+          "native": "{1|The collaboration} {2|aims} {3|to create a} {6|shared} {5|research} {4|environment} {7|for} {8|scientists} {9|and} {10|engineers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le vice-président du MIT}, {1|Ian Waitz}, {2|a déclaré} que {3|ce système} {4|permettra de faciliter} {5|les collaborations} entre {6|les chercheurs} {7|et les partenaires industriels et gouvernementaux}, {8|contribuant} ainsi au {9|développement} {10|du domaine du calcul quantique}.",
+          "native": "{1|MIT Vice President Ian Waitz} {2|said} {3|the system} {4|will help} {5|connect} {6|researchers} {7|with industry and government partners} {8|to} {9|grow} {10|the quantum computing field}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le vice-président de Google}, {1|James Manyika}, {2|a déclaré} que {3|cet accord} {4|rapproche} {5|l'informatique quantique} {6|de} {7|son application concrète}, {8|ouvrant} la voie {9|à des avancées majeures} {10|dans} les domaines de {11|la science} {12|et} {13|de la technologie}.",
+          "native": "{1|Google’s Senior Vice President James Manyika} {2|said} {3|the agreement} {4|brings} {5|quantum computing} closer {6|to} {7|real-world use}, {8|enabling} {9|breakthroughs} {10|in} {11|science} {12|and} {13|technology}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le système} {2|offrira} {3|également} {4|aux étudiants} des {5|opportunités} {6|d'apprentissage pratiques}.",
+          "native": "{1|The system} {2|will} {3|also} {2|offer} {4|students} {6|hands-on learning} {5|opportunities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le MIT} {2|a annoncé} que {3|cet ordinateur quantique} {4|sera utilisé} {5|pour des expériences} {6|en physique}, {6|en} {7|chimie} {8|et} {9|en science des matériaux}.",
+          "native": "{1|MIT} {2|said} {3|the quantum computer} {4|will be used} {5|for experiments} {6|in physics}, {7|chemistry}, {8|and} {9|materials science}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le PDG de Google}, {1|Sundar Pichai}, {2|a qualifié} {3|cet accord} {4|de} {5|mesure essentielle} {6|pour} l'avènement {7|de l'informatique quantique commerciale}.",
+          "native": "{1|Google CEO Sundar Pichai} {2|praised} {3|the agreement} {4|as} {5|a key step} {6|toward} {7|commercial quantum computing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le système} {2|devrait} {3|permettre} {4|des recherches} {5|dans} des {6|domaines} {7|tels} que {8|la dynamique moléculaire} {9|et} {10|la correction} {11|quantique} {12|des erreurs}.",
+          "native": "{1|The system} {2|is expected} {3|to support} {4|research} {5|in} {6|areas} {7|like} {8|molecular dynamics} {9|and} {11|quantum} {12|error} {10|correction}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T13:30:00+00:00",
+  "id": "2026-12-10-fr-b2-mit-to-host-google-s-quantum-computing-system-on-campus",
+  "date": "2026-12-10",
+  "published": "2026-12-10T02:39:51+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "MIT to host Google’s quantum computing system on campus",
+    "url": "https://www.bostonglobe.com/2026/12/09/business/mit-lab-google-computing-system/",
+    "publisher": "bostonglobe.com, bostonstar.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/09/business/mit-lab-google-computing-system/",
+        "title": "MIT lab will host next-level Google computing system"
+      },
+      {
+        "outlet": "bostonstar.com",
+        "url": "http://www.bostonstar.com/news/279493500/google-signs-first-commercial-quantum-computing-deal-with-mit-to-deploy-on-campus-system",
+        "title": "Google signs first commercial quantum computing deal with MIT, to deploy on-campus system"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/technology/google-to-install-first-quantum-computing-system-outside-its-campuses-at-mit-research-lab-to-open-in-2028-article-14100029.html",
+        "title": "Google to install first quantum computing system outside its campuses at MIT, research lab to open in 2028"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1426984-google-to-deploy-its-first-on-site-quantum-computer-at-mit-what-to-know",
+        "title": "Google to deploy its first on-site quantum computer at MIT: what to know"
+      },
+      {
+        "outlet": "wcvb.com",
+        "url": "https://www.wcvb.com/article/mit-lab-will-host-next-level-google-computing-system/74650095",
+        "title": "MIT lab will host next-level Google computing system"
+      },
+      {
+        "outlet": "investors.com",
+        "url": "https://www.investors.com/news/technology/google-stock-mit-quantum-computing-research-lab-2027/",
+        "title": "Google Stock: MIT To Install First Google On-Premise Quantum Computing System"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/Business/20261209/4530585.html",
+        "title": "Google signs first commercial quantum computing deal with MIT, to deploy on-campus system"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/tech/technology/google-signs-first-commercial-quantum-computing-deal-with-mit-to-deploy-on-campus-system/articleshow/136598476.cms",
+        "title": "Google signs first commercial quantum computing deal with MIT, to deploy on-campus system"
+      },
+      {
+        "outlet": "wbur.org",
+        "url": "https://www.wbur.org/news/2026/12/09/mit-lab-quantum-computing-qsl",
+        "title": "MIT lab will host next-level Google quantum computing system"
+      },
+      {
+        "outlet": "massachusettssun.com",
+        "url": "http://www.massachusettssun.com/news/279493500/google-signs-first-commercial-quantum-computing-deal-with-mit-to-deploy-on-campus-system",
+        "title": "Google signs first commercial quantum computing deal with MIT, to deploy on-campus system"
+      }
+    ],
+    "outlets": 10
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

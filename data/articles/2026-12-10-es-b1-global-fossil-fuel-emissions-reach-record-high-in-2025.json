@@ -1,0 +1,141 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "Las {1|emisiones} {2|globales} de {3|combustibles} {4|fósiles} {5|alcanzan} un {6|nivel} {7|récord} {8|en 2025}.",
+    "native": "{2|Global} {4|fossil} {3|fuel} {1|emissions} {5|reach} {7|record} {6|high} {8|in 2025}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Según} los {2|datos} más {3|recientes}, {4|las emisiones} de {5|combustibles} {6|fósiles} {7|alcanzaron} {8|un récord} {9|en 2025}.",
+          "native": "{6|Fossil} {5|fuel} {4|emissions} {7|hit} {8|a record high} {9|in 2025}, {1|according to} {3|new} {2|data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las emisiones} generadas {2|por} la {3|quema} {4|y} {5|producción de} {6|gas} {7|aumentaron} {8|en más de un 10}% {9|desde 2015}.",
+          "native": "{1|Emissions} {2|from} {3|burning} {4|and} {5|producing} {6|gas} {7|rose} {8|by more than 10}% {9|since 2015}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El consumo} {2|de carbón} {3|también} {4|aumentó}, lo que {5|contribuyó} {6|al} {5|aumento} {7|general}.",
+          "native": "{2|Coal} {1|use} {3|also} {4|increased}, {5|adding} {6|to} {7|the total}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los datos} {2|indican} {3|que} {4|las emisiones} {5|alcanzaron} {6|los 35 gigatoneladas} {7|de dióxido de carbono} {8|el} {9|año} {8|pasado}.",
+          "native": "{1|The data} {2|shows} {3|that} {4|emissions} {5|reached} {6|35 gigatonnes} {7|of carbon dioxide} {8|last} {9|year}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las emisiones de gas natural} {2|experimentaron} {3|el mayor} {2|aumento}, {4|con un incremento del 10},{5|5}% {6|desde 2015}.",
+          "native": "{1|Natural gas emissions} {2|grew} {3|the most}, {4|up 10}.{5|5}% {6|since 2015}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las emisiones} {2|de carbón} {3|aumentaron} un {4|7}%, {5|mientras} que {6|las emisiones} {7|de petróleo} {8|disminuyeron} {9|ligeramente}.",
+          "native": "{2|Coal} {1|emissions} {3|rose} {4|7}%, {5|while} {7|oil} {6|emissions} {8|fell} {9|slightly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Europa} {2|fue} {3|la única región} {4|que registró una disminución en las emisiones}, {5|con una reducción} del {6|1},{7|3}% {8|en comparación con} {9|el año anterior}.",
+          "native": "{1|Europe} {2|was} {3|the only region} {4|with a decrease in emissions}, {5|down} {6|1}.{7|3}% {8|from} {9|the previous year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En América del Norte}, {2|se registró} {3|un aumento} {4|del 3},{4|9}%.",
+          "native": "{1|North America} {2|saw} {3|a rise} {4|of 3}.{4|9}%.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El informe} {2|destaca} {3|que} {4|un pequeño número} {5|de empresas} {6|son} {7|responsables de} {8|la mayor parte} {9|de las emisiones}.",
+          "native": "{1|The report} {2|highlights} {3|that} {4|a small number} {5|of companies} {6|are} {7|responsible for} {8|most} {9|emissions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las empresas estatales} {2|representaron} el {3|53},{4|3}% {5|de las emisiones globales}.",
+          "native": "{1|State-owned companies} {2|made up} {3|53}.{4|3}% {5|of global emissions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Saudi Aramco} {2|fue la} empresa que {3|más} {4|emisiones} generó, {5|seguida} {6|por Coal India} {7|y} {8|CHN Energy}.",
+          "native": "{1|Saudi Aramco} {2|was the} {3|largest} {4|emitter}, {5|followed} {6|by Coal India} {7|and} {8|CHN Energy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los datos} {2|no incluyen} {3|los cambios recientes} {4|causados por} {5|la guerra} {6|en Irán}.",
+          "native": "{1|The data} {2|does not include} {3|recent changes} {4|due to} {5|the war} {6|in Iran}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T12:30:00+00:00",
+  "id": "2026-12-10-es-b1-global-fossil-fuel-emissions-reach-record-high-in-2025",
+  "date": "2026-12-10",
+  "published": "2026-12-10T02:30:16+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Global fossil fuel emissions reach record high in 2025",
+    "url": "https://www.irishexaminer.com/world/arid-41948338.html",
+    "publisher": "irishexaminer.com, aa.com.tr",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "irishexaminer.com",
+        "url": "https://www.irishexaminer.com/world/arid-41948338.html",
+        "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/economy/global-fossil-fuel-emissions-hit-record-high-in-2025-data-show/4153297",
+        "title": "Global fossil fuel emissions hit record high in 2025, data show"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+        "title": "Carbon emissions hit record high last year, new data shows"
+      },
+      {
+        "outlet": "hellenicshippingnews.com",
+        "url": "https://www.hellenicshippingnews.com/record-emissions-from-worlds-largest-fossil-fuel-producers-in-2025-with-gas-up-11-since-paris-agreement/",
+        "title": "Record Emissions From World's Largest Fossil Fuel Producers in 2025, With Gas Up 11% Since Paris Agreement"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/economy/global-fossil-fuel-emissions-hit-record-high-in-2025-data-show/4153297",
+        "title": "Global fossil fuel emissions hit record high in 2025, data show"
+      },
+      {
+        "outlet": "breakingnews.ie",
+        "url": "https://www.breakingnews.ie/world/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows-1835680002.html",
+        "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows"
+      },
+      {
+        "outlet": "irishexaminer.com",
+        "url": "https://www.irishexaminer.com/world/arid-41948338.html",
+        "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,130 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|El Real} {2|Madrid} {3|derrota} {4|al Arsenal} {5|por 4-2}, mientras que {6|el Liverpool} {7|pierde} {8|contra el Porto}.",
+    "native": "{1|Real} {2|Madrid} {3|Beat} {4|Arsenal} {5|4-2}, {6|Liverpool} {7|Lose} {8|to Porto}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Real Madrid} {2|derrotó} {3|al Arsenal} {4|por 4-2} {5|en un} {6|partido} {7|crucial} de la {8|Liga} {9|de Campeones}.",
+          "native": "{1|Real Madrid} {2|beat} {3|Arsenal} {4|4-2} {5|in a} {7|key} {9|Champions} {8|League} {6|match}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Liverpool} {2|perdió} {3|2-1} {4|contra} {5|el Porto en} {6|su propio estadio}.",
+          "native": "{1|Liverpool} {2|lost} {3|2-1} {4|to} {5|Porto at} {6|home}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ambos partidos} {2|se jugaron} {3|el miércoles}.",
+          "native": "{1|Both games} {2|happened} {3|on Wednesday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El potente ataque del Real Madrid} {2|fue clave para} {3|su} {4|victoria} {5|contra} {6|el Arsenal}, {7|que} {8|marcó} {9|dos goles} {10|pero} {11|tuvo dificultades}.",
+          "native": "{1|Madrid’s strong attack} {2|helped} {3|them} {4|win} {5|against} {6|Arsenal}, {7|who} {8|scored} {9|two goals} {10|but} {11|struggled}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El partido} {2|se jugó en} {3|el estadio del Arsenal}.",
+          "native": "{1|The match} {2|was at} {3|Arsenal’s stadium}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La derrota del Liverpool} {2|significa que} {3|no ha ganado} {4|ninguno} {5|de sus} {6|tres} {7|partidos} {8|de la fase de liga}.",
+          "native": "{1|Liverpool’s defeat} {2|means} they {3|have not won} {4|any} {5|of their} {6|three} {8|league-phase} {7|games}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En otros partidos}, {2|el} {3|Borussia Dortmund} {4|derrotó} {5|al Inter} {6|de Milán} {7|por 2-1}. {8|El Lens} {9|y} {10|el Shakhtar Donetsk} {11|también} {12|lograron} {13|importantes victorias}.",
+          "native": "{1|Other matches} {2|saw} {3|Borussia Dortmund} {4|beat} {5|Inter} {6|Milan} {7|2-1}. {8|Lens} {9|and} {10|Shakhtar Donetsk} {11|also} {12|won} {13|big}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos partidos} {2|terminaron} {3|en empate}, {4|como} {5|el encuentro} {6|entre} el {7|PSV Eindhoven} {8|y} el {9|Atlético} {10|de Madrid}.",
+          "native": "{1|Some games} {2|ended} {3|in draws}, {4|like} {5|the match} {6|between} {7|PSV Eindhoven} {8|and} {9|Atletico} {10|Madrid}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El partido} {2|entre} {3|el Real Madrid} {4|y} {5|el Arsenal} {6|fue} {7|especial} {8|porque} {9|ambos equipos} {10|son} de los {11|grandes favoritos}.",
+          "native": "{1|The match} {2|between} {3|Real Madrid} {4|and} {5|Arsenal} {6|was} {7|special} {8|because} {9|both teams} {10|are} {11|top favorites}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Declan Rice} {2|y} {3|Jude Bellingham}, {4|dos} {5|mediocampistas} {6|de primer nivel}, {7|jugarán} {8|en equipos rivales}.",
+          "native": "{1|Declan Rice} {2|and} {3|Jude Bellingham}, {4|two} {6|top} {5|midfielders}, {7|will play} {8|for opposite teams}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-09T20:30:00+00:00",
+  "id": "2026-12-10-es-b1-real-madrid-beat-arsenal-4-2-liverpool-lose-to-porto",
+  "date": "2026-12-10",
+  "published": "2026-12-10T03:14:36+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Real Madrid Beat Arsenal 4-2, Liverpool Lose to Porto",
+    "url": "https://leadership.ng/champions-league-real-madrid-thrash-arsenal-4-2-as-liverpool-fall-to-porto/",
+    "publisher": "leadership.ng, aawsat.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "leadership.ng",
+        "url": "https://leadership.ng/champions-league-real-madrid-thrash-arsenal-4-2-as-liverpool-fall-to-porto/",
+        "title": "Champions League: Real Madrid Thrash Arsenal 4-2 As Liverpool Fall To Porto"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5350757-champions-league-declan-rice-and-jude-bellingham-go-head-head-arsenal-plays-real",
+        "title": "Champions League: Declan Rice and Jude Bellingham Go Head-to-Head as Arsenal Plays Real Madrid"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5350757-champions-league-declan-rice-and-jude-bellingham-go-head-head-arsenal-plays-real",
+        "title": "Champions League: Declan Rice and Jude Bellingham Go Head-to-Head as Arsenal Plays Real Madrid"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://www.el-balad.com/17074037",
+        "title": "Arsenal Vs Real Madrid: official lineups published for Champions League clash"
+      },
+      {
+        "outlet": "leadership.ng",
+        "url": "https://leadership.ng/champions-league-real-madrid-thrash-arsenal-4-2-as-liverpool-fall-to-porto/",
+        "title": "Champions League: Real Madrid Thrash Arsenal 4-2 As Liverpool Fall To Porto"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
+        "title": "Champions League: Arsenal v Real Madrid"
+      }
+    ],
+    "outlets": 4
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
