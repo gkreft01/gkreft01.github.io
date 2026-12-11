@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Le {1|nouveau Premier ministre israélien} {2|a prêté} {3|serment} {4|après le vote} qui l'a désigné.",
+    "native": "{1|New Israeli Prime Minister} {2|Sworn} {3|In} {4|After Vote}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gadi Eisenkot} {2|est devenu} {3|le nouveau Premier ministre d'Israël} {4|après} {5|avoir remporté} {6|un vote de confiance} {7|au Parlement}.",
+          "native": "{1|Gadi Eisenkot} {2|has become} {3|Israel's new prime minister} {4|after} {5|winning} {6|a confidence vote} {7|in parliament}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|remplace} {3|Benjamin Netanyahu}, {4|qui} {5|siège} {6|désormais} {7|dans l'opposition}.",
+          "native": "{1|He} {2|replaces} {3|Benjamin Netanyahu}, {4|who} {5|is} {6|now} {7|in the opposition}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement d'Eisenkot} {2|a recueilli} {3|58 voix} {4|favorables}, {5|50 voix} {6|contre} {7|et} {8|11} {9|abstentions}.",
+          "native": "{1|Eisenkot's government} {2|received} {3|58 votes} {4|in favor}, {5|50} {6|against}, {7|and} {8|11} {9|abstentions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La coalition d'Eisenkot} {2|comprend} des {3|partis} {4|issus de différents groupes politiques}.",
+          "native": "{1|Eisenkot's coalition} {2|includes} {3|parties} {4|from different political groups}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'objectif est} {2|de favoriser} {3|l'unité} {4|en Israël} {5|après la période de pouvoir de Netanyahu}.",
+          "native": "{1|It aims} {2|to bring} {3|unity} {4|to Israel} {5|after Netanyahu's time in power}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le nouveau gouvernement} {2|est composé} de {3|partis de droite et de gauche}.",
+          "native": "{1|The new government} {2|includes} both {3|right-wing and left-wing parties}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot} {2|a promis} {3|d'examiner} {4|les failles de sécurité} qui {5|ont précédé les} {6|attaques} {7|du Hamas} du {8|7} {9|octobre} {10|2023}.",
+          "native": "{1|Eisenkot} {2|promised} {3|to look into} {4|security failures} {5|before the} {9|October} {8|7}, {10|2023}, {7|Hamas} {6|attacks}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Eisenkot} {2|a déclaré} {3|qu'il} {4|collaborerait} {5|avec des partenaires internationaux} {6|pour garantir} {7|la sécurité d'Israël}.",
+          "native": "{1|Eisenkot} {2|said} {3|he} {4|would work} {5|with international partners} {6|to ensure} {7|Israel's security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a critiqué} {3|le gouvernement de Netanyahu}, {4|le} {5|qualifiant} de {6|composé} {7|de personnes} {8|qui} {9|ne souhaitent} qu'une chose : {10|rester} {11|au pouvoir}.",
+          "native": "{1|He} {2|criticized} {3|Netanyahu's government}, {5|calling} {4|it} {6|full} {7|of people} {8|who} {9|wanted to} {10|stay} {11|in power}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Netanyahu}, {2|qui} {3|a dirigé} {4|Israël} {5|pendant de nombreuses années}, {6|a déclaré} {7|qu'il} {8|allait tenter} {9|de renverser} {10|le gouvernement d'Eisenkot}.",
+          "native": "{1|Netanyahu}, {2|who} {3|led} {4|Israel} {5|for many years}, {6|said} {7|he} {8|would try} {9|to bring down} {10|Eisenkot's government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement d'Eisenkot} {2|est confronté} à {3|de nombreux défis}, {4|notamment} des {5|désaccords internes} {6|et} {7|le soutien} {8|de partis arabes}.",
+          "native": "{1|Eisenkot's government} {2|faces} {3|challenges}, {4|including} {5|internal disagreements} {6|and} {7|support} {8|from Arab parties}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T13:15:00+00:00",
+  "id": "2026-12-11-fr-b1-new-israeli-prime-minister-sworn-in-after-vote",
+  "date": "2026-12-11",
+  "published": "2026-12-11T01:27:03+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "New Israeli Prime Minister Sworn In After Vote",
+    "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-10-netanyahu-out-as-israels-prime-minister/",
+    "publisher": "iheart.com, dunfermlinepress.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-10-netanyahu-out-as-israels-prime-minister/",
+        "title": "Netanyahu Out As Israel's Prime Minister"
+      },
+      {
+        "outlet": "dunfermlinepress.com",
+        "url": "https://www.dunfermlinepress.com/news/national/26808714.gadi-eisenkot-wins-vote-become-israels-prime-minister/",
+        "title": "Gadi Eisenkot wins vote to become Israel's prime minister"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "durangoherald.com",
+        "url": "https://www.durangoherald.com/articles/associated-press/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government/",
+        "title": "Israel will have a new prime minister if parliament backs Eisenkot's government"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+        "title": "Eisenkot on course to become Israel PM, ousting Netanyahu"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/israel-government-formation-voting-live-updates-gadi-eisenkot-knesset-vote-netanyahu-united-torah-judaism-latest-news-101796898236423.html",
+        "title": "Israel government formation voting LIVE updates: Eisenkot's bid to replace Netanyahu faces crucial Knesset vote tonight"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/1c3b9-israeli-parliament-set-to-vote-on-eisenkot-coalition-government-and-other-mideast-news/",
+        "title": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917762",
+        "title": "Benjamin Netanyahu enlists bereaved families to pressure MKs ahead of Gadi Eisenkot gov't vote"
+      },
+      {
+        "outlet": "dailyexcelsior.com",
+        "url": "https://www.dailyexcelsior.com/what-to-know-as-israels-parliament-is-set-to-vote-on-new-government-that-would-replace-netanyahu/",
+        "title": "What to know as Israel's parliament is set to vote on new government that would replace Netanyahu"
+      },
+      {
+        "outlet": "hawaiitribune-herald.com",
+        "url": "https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/israels-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party/",
+        "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party"
+      },
+      {
+        "outlet": "sun-sentinel.com",
+        "url": "https://www.sun-sentinel.com/2026/12/09/what-to-know-as-israels-parliament-is-set-to-vote-on-a-new-government-that-would-replace-netanyahu/",
+        "title": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu"
+      }
+    ],
+    "outlets": 235
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

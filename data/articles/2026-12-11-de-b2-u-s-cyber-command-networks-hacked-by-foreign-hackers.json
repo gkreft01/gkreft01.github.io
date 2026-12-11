@@ -1,0 +1,151 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Netzwerke} {2|des US-Cyberkommandos} wurden {3|von ausländischen Hackern} {4|gehackt}.",
+    "native": "{2|U}.{2|S}. {2|Cyber Command} {1|Networks} {4|Hacked} {3|by Foreign Hackers}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ausländische Hacker} {2|haben sich} {3|in zwei interne Netzwerke des U}.{4|S}. {4|Cyber Command} {5|gehackt}, {6|einer militärischen Einheit}, {6|die} {7|die Systeme des Pentagon} {8|schützt}.",
+          "native": "{1|Foreign hackers} {2|have} {5|broken} {3|into two internal networks at U}.{4|S}. {4|Cyber Command}, {6|a military unit that} {8|protects} {7|Pentagon systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NBC News} {2|berichtete} über {3|den Sicherheitsvorfall} und {4|berief sich} dabei auf {5|zwei Personen}, die {6|mit dem Vorfall} {7|vertraut sind}.",
+          "native": "{1|NBC News} {2|reported} {3|the breach}, {4|citing} {5|two people} {7|familiar} {6|with the incident}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|haben} noch {3|keine} {4|Angaben dazu gemacht}, {5|welches Land} {6|hinter dem Angriff} {7|steckt} {8|oder} {9|welche Informationen} {10|gestohlen wurden}.",
+          "native": "{1|Officials} {2|have} {3|not} {4|said} {5|which country} {7|was} {6|behind the attack} {8|or} {9|what information} {10|was taken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Cyber-Kommando} hat {2|Fragen} {3|an das Pentagon} {4|geschickt}, {5|das} {6|mitteilte}, dass {7|das Ministerium} {8|weiterhin} {9|voll funktionsfähig} {8|ist} {10|und} {11|von} {12|den jüngsten Ausfällen} {13|nicht betroffen ist}.",
+          "native": "{1|Cyber Command} {4|sent} {2|questions} {3|to the Pentagon}, {5|which} {6|said} {7|the department} {8|remains} {9|fully operational} {10|and} {13|unaffected} {11|by} {12|recent outages}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Pentagon} {2|hat} {3|auch} {4|die Arbeit} an {5|seinen} {6|Softwareprojekten} {7|eingestellt} {8|und} {9|unter} {10|Quarantäne} {2|gestellt}, {11|nachdem} {12|ein kommerzieller Lieferant} {13|gewarnt} hatte, {14|dass} {15|jemand} {16|den Quellcode} {17|verändert habe}.",
+          "native": "{1|The Pentagon} {3|also} {2|ordered} {5|its} {6|software development} {4|work} {9|to} {7|stop} {8|and} {10|isolate} {11|after} {12|a commercial supplier} {13|warned} {14|that} {15|someone} {17|had changed} {16|its source code}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Name des Lieferanten} {2|wurde nicht genannt}.",
+          "native": "{1|The supplier’s name} {2|was not given}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Stilllegung} {2|wird} {3|voraussichtlich} {4|bis} zur {5|Veröffentlichung} {6|neuer Sicherheitsrichtlinien} {7|andauern}.",
+          "native": "{1|The shutdown} {2|is} {3|expected to} {7|last} {4|until} {6|new security rules} {5|are published}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Versicherer} {2|waren bereits} {3|zuvor} {4|ähnlichen Angriffen} {5|ausgesetzt}, {6|wie beispielsweise im} {7|Vorfall} von {8|SolarWinds} im {9|Jahr 2020}, {10|bei dem} {11|russische Hacker} {12|eine Hintertür} {13|in Software-Updates} {14|versteckt} hatten.",
+          "native": "{1|Insurers} {2|have} {5|faced} {4|similar attacks} {3|before}, {6|like the} {9|2020} {8|SolarWinds} {7|incident}, {10|where} {11|Russian hackers} {14|hid} {12|a backdoor} {13|in software updates}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Zu den {1|weiteren} {2|kürzlich} aufgedeckten {3|Sicherheitslücken} {4|gehörte} {5|das Defense Manpower Data Center}, {6|bei dem} {7|persönliche Daten} {8|von Millionen von Menschen} {9|kompromittiert} wurden.",
+          "native": "{1|Other} {2|recent} {3|breaches} {4|included} {5|the Defense Manpower Data Center}, {6|which} {9|exposed} {7|personal records} {8|of millions of people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bei einigen dieser Angriffe} {2|gab} es {3|den Verdacht}, dass {4|Hacker} mit {5|Verbindungen} {6|zu China} beteiligt {2|waren}, die {7|KI-Tools} {8|nutzten}, {9|um} {10|Schwachstellen} in {11|Software} {12|zu finden}.",
+          "native": "{4|Hackers} {5|linked} {6|to China} {2|were} {3|suspected} {1|in some of these attacks}, {8|using} {7|AI tools} {9|to} {12|find} {11|software} {10|weaknesses}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Pentagon} {2|arbeitet} {3|derzeit} {4|daran}, {5|die Sicherheitsmaßnahmen} {6|zu verbessern}, {7|und} {8|das Weiße Haus} {9|ermutigt} {10|Unternehmen}, {11|Cybervorfälle} {12|zu melden}, {13|ohne} {14|im ersten Jahr} {15|mit} {16|Strafen} {15|rechnen zu müssen}.",
+          "native": "{1|The Pentagon} {2|is} {3|now} {2|working} {4|to} {6|improve} {5|security}, {7|and} {8|the White House} {9|is encouraging} {10|companies} {12|to report} {11|cyber issues} {13|without} {15|facing} {16|penalties} {14|for the first year}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T18:00:00+00:00",
+  "id": "2026-12-11-de-b2-u-s-cyber-command-networks-hacked-by-foreign-hackers",
+  "date": "2026-12-11",
+  "published": "2026-12-11T02:45:57+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Cyber Command Networks Hacked by Foreign Hackers",
+    "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/foreign-hackers-breach-two-us-cyber-command-networks--pentagon-isolates-software-600712.aspx",
+    "publisher": "insurancebusinessmag.com, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "insurancebusinessmag.com",
+        "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/foreign-hackers-breach-two-us-cyber-command-networks--pentagon-isolates-software-600712.aspx",
+        "title": "Foreign hackers breach two US Cyber Command networks"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/foreign-adversary-breached-us-cyber-command-networks-3810752",
+        "title": "The U.S. Cyber Command is Responsible For Defending the Pentagon. It Reportedly Got Hacked By a Foreign Adversary."
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1265150/foreign-hackers-breach-two-u-s-cyber-command-networks/",
+        "title": "Foreign hackers breach two U.S. Cyber Command networks"
+      },
+      {
+        "outlet": "zerohedge.com",
+        "url": "https://www.zerohedge.com/technology/us-cyber-command-hacked-foreign-adversary-nbc",
+        "title": "US Cyber Command Hacked By Foreign Adversary: NBC"
+      },
+      {
+        "outlet": "news24.com",
+        "url": "https://www.news24.com/business/tech/foreign-adversary-hacked-two-us-cyber-command-networks-20261210/",
+        "title": "Foreign adversary hacked two US Cyber Command networks"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/americas/us-cyber-command-networks-hit-by-foreign-hackers-pentagon-software-platforms-targeted-report/4155000",
+        "title": "US Cyber Command networks hit by foreign hackers, Pentagon software platforms targeted: Report"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "http://www.jpost.com/international/article-917816",
+        "title": "Foreign hackers reportedly breach US Cyber Command networks"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1427188-foreign-adversary-hacked-two-us-cyber-command-networks-report",
+        "title": "Foreign adversary hacked two US Cyber Command networks: report"
+      },
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/tech/j8frmt9m",
+        "title": "U.S. Cyber Command reportedly hacked. The damage is still unclear. · Digg"
+      },
+      {
+        "outlet": "jamaicaobserver.com",
+        "url": "https://www.jamaicaobserver.com/2026/12/10/us-cyber-command-hacked-foreign-adversary-us-media/",
+        "title": "US Cyber Command hacked by foreign adversary"
+      }
+    ],
+    "outlets": 12
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

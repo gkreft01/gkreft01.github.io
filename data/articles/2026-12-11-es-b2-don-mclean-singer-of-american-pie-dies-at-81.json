@@ -1,0 +1,131 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Don McLean}, el {2|cantante} {3|de} \"{3|American Pie}\", {4|fallece a} {5|los 81 años}.",
+    "native": "{1|Don McLean}, {2|Singer} {3|of} '{3|American Pie},' {4|Dies at} {5|81}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Don McLean}, {2|el cantante} y {3|compositor} {4|de} {5|la famosa canción} \"{6|American Pie}\", {7|ha fallecido a} {8|los 81 años}.",
+          "native": "{1|Don McLean}, {2|the singer} {4|who} {3|wrote} {5|the famous song} '{6|American Pie},' {7|has died at} {8|81}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Falleció} {2|en un hospital de California} {3|a causa de} {4|un problema cardíaco}.",
+          "native": "He {1|passed away} {2|in a hospital in California} {3|after} {4|a heart problem}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su gerente} {2|dijo} que {3|falleció} a causa {4|de un paro cardíaco} {5|provocado} {6|por una enfermedad del corazón}.",
+          "native": "{1|His manager} {2|said} he {3|died} {4|from cardiac arrest} {5|caused} {6|by heart disease}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La canción} \"{2|American Pie}\" {3|de McLean} {4|se convirtió} {5|en un gran éxito} {6|y} {7|es conocida} {8|por conmemorar} {9|el accidente aéreo de 1959} {10|que} causó {11|la muerte} {12|de Buddy Holly}, {13|Ritchie Valens} {14|y} {15|J}.{16|P}. {17|Richardson}.",
+          "native": "{3|McLean's} {1|song} '{2|American Pie}' {4|became} {5|a big hit} {6|and} {7|is known} {8|for remembering} {9|the 1959 plane crash} {10|that} {11|killed} {12|Buddy Holly}, {13|Ritchie Valens}, {14|and} {15|J}.{16|P}. {17|Richardson}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La canción} {2|es} {3|muy} {4|popular} {5|y} {6|ha sido reproducida} {7|millones} {8|de veces} {9|en línea}.",
+          "native": "{1|The song} {2|is} {4|loved} by {3|many} {5|and} {6|has been played} {7|millions} {8|of times} {9|online}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|McLean} {2|también} {3|era conocido} {4|por otras canciones} {5|como} \"{5|Vincent}\" {5|y} \"{5|Castles in the Air}\". {6|Fue} {7|incluido} {8|en} {9|varios salones} de {10|la fama} {11|de la música} {12|y} {13|tuvo} {14|una larga trayectoria profesional}.",
+          "native": "{1|McLean} {3|was} {2|also} {3|known} {4|for other songs} {5|like} '{5|Vincent}' {5|and} '{5|Castles in the Air}.' {6|He was} {7|inducted} {8|into} {11|music} {9|halls} {10|of fame} {12|and} {13|had} {14|a long career}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Compartió} {2|su vida en} {3|las redes sociales} {4|hasta que} {5|su salud} {6|comenzó} {7|a deteriorarse}.",
+          "native": "He {1|shared} {2|his life on} {3|social media} {4|until} {5|his health} {6|started} {7|to get worse}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-10T21:45:00+00:00",
+  "id": "2026-12-11-es-b2-don-mclean-singer-of-american-pie-dies-at-81",
+  "date": "2026-12-11",
+  "published": "2026-12-11T01:57:09+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Don McLean, Singer of 'American Pie,' Dies at 81",
+    "url": "https://www.nbclosangeles.com/news/local/american-pie-and-vincent-singer-songwriter-don-mclean-dies-at-81/3981551/",
+    "publisher": "nbclosangeles.com, 41nbc.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbclosangeles.com",
+        "url": "https://www.nbclosangeles.com/news/local/american-pie-and-vincent-singer-songwriter-don-mclean-dies-at-81/3981551/",
+        "title": "'American Pie' and 'Vincent' Singer-Songwriter Don McLean dies"
+      },
+      {
+        "outlet": "41nbc.com",
+        "url": "https://www.41nbc.com/don-mclean-masterpiece-eulogy-american-pie/",
+        "title": "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/don-mclean-singer-american-pie-211321000.html",
+        "title": "Don McLean, singer of 'American Pie' and 'Vincent,' dies at 81"
+      },
+      {
+        "outlet": "wpbf.com",
+        "url": "https://www.wpbf.com/article/don-mclean-american-pie-dead/74668092",
+        "title": "Don McLean, singer-songwriter known for 'American Pie,' dies"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/entertainment/don-mclean-dead-american-pie-i96955",
+        "title": "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1266045/don-mclean-american-pie-singer-songwriter-dies-at-81/",
+        "title": "Don McLean, 'American Pie' singer-songwriter, dies at 81"
+      },
+      {
+        "outlet": "glidemagazine.com",
+        "url": "https://glidemagazine.com/333886/singer-songwriter-don-mclean-of-american-pie-dies-at-81/",
+        "title": "Singer-Songwriter Don McLean of \"American Pie\" Dies at 81"
+      },
+      {
+        "outlet": "tmz.com",
+        "url": "https://www.tmz.com/2026/12/10/don-mclean-dead/",
+        "title": "'American Pie' Singer Don McLean Dead at 81"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/10/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81",
+        "title": "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+      },
+      {
+        "outlet": "thetimes-tribune.com",
+        "url": "https://www.thetimes-tribune.com/2026/12/10/obit-don-mclean/",
+        "title": "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+      }
+    ],
+    "outlets": 116
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
