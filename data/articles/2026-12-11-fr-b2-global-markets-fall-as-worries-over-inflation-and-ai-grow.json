@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Les marchés mondiaux} {2|sont en baisse}, {3|en raison} des {4|inquiétudes} croissantes {5|concernant l'inflation et l'intelligence} {6|artificielle}.",
+    "native": "{1|Global markets} {2|fall} {3|as} {4|worries} {5|over inflation and AI} {6|grow}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les marchés boursiers mondiaux} {2|ont chuté} {3|vendredi}, {4|en} raison des {5|inquiétudes croissantes} {6|concernant l'inflation et l'avenir de l'intelligence} {7|artificielle}.",
+          "native": "{1|Global stock markets} {2|fell} {3|on Friday} {4|as} {5|worries} {6|over inflation and the future of AI} {7|grew}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En Asie}, {2|les cours des actions} {3|ont chuté} {4|fortement} {5|après} {6|que} {7|les États-Unis} {8|ont annoncé} {9|une hausse} {10|des prix} de {11|3},{12|7} % {13|en novembre}, {14|par rapport à l'année précédente}.",
+          "native": "{1|In Asia}, {2|shares} {3|dropped} {4|sharply} {5|after} {7|the US} {8|reported} {6|that} {10|prices} {9|rose} {11|3}.{12|7}% {13|in November} {14|compared to a year earlier}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cela} {2|a suscité} des {3|inquiétudes} {4|quant au fait que} {5|la Réserve fédérale} {6|pourrait devoir} {7|augmenter} {8|à nouveau} {9|les taux d'intérêt} {10|afin de maîtriser} {11|l'inflation}.",
+          "native": "{1|This} {2|raised} {3|fears} {4|that} {5|the Federal Reserve} {6|may need} {7|to raise} {9|interest rates} {8|again} {10|to control} {11|inflation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les actions technologiques} {2|ont été} {3|fortement} {4|touchées}, {5|avec} {6|une baisse} de {7|3},{8|8} % pour {9|le Nikkei de Tokyo} {10|et} de {11|5},{12|4} % pour {13|le Kospi de Corée du Sud}.",
+          "native": "{1|Tech stocks} {2|were} {4|hit} {3|hard}, {5|with} {9|Tokyo’s Nikkei} {6|falling} {7|3}.{8|8}% {10|and} {13|South Korea’s Kospi} dropping {11|5}.{12|4}%.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les investisseurs} {2|s'inquiètent} {3|désormais} {4|de} {5|savoir si} {6|les entreprises} {7|ont les moyens} {8|de construire} {9|les infrastructures nécessaires} {10|à l'intelligence artificielle}.",
+          "native": "{1|Investors} {2|are} {3|now} {2|worried} {4|about} {5|whether} {6|companies} {7|can afford} {8|to build} {10|AI} {9|infrastructure}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banque Mizuho} {2|a déclaré} que {3|cette incertitude} {4|avait entraîné} {5|une augmentation} {6|des ventes}.",
+          "native": "{1|Mizuho Bank} {2|said} {3|this uncertainty} {4|led to} {5|more} {6|selling}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En Europe}, les {2|principaux indices boursiers} ont {3|également} {4|reculé}, avec {5|une baisse} {6|de 2} % {7|pour le DAX} {8|et} {9|une perte} de {10|1},{11|5} % pour {12|le CAC} {13|40}.",
+          "native": "{1|In Europe}, {2|major stock indexes} {3|also} {4|fell}, {7|with the DAX} {5|down} {6|2}% {8|and} {12|the CAC} {13|40} {9|losing} {10|1}.{11|5}%.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les prix} {2|du pétrole} {3|ont} {4|également} {3|baissé}, {5|avec} {6|une chute} {7|d'environ} {8|5} % {9|du brut} {10|de Brent} {11|au début} {12|des échanges}.",
+          "native": "{2|Oil} {1|prices} {3|dropped} {4|too}, {5|with} {10|Brent} {9|crude} {6|falling} {7|about} {8|5}% {11|in early} {12|trading}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Des {1|taux d'intérêt} {2|plus élevés} {3|pourraient ralentir} {4|l'économie} {5|et entraîner} {6|une baisse des cours des actions}.",
+          "native": "{2|Higher} {1|interest rates} {3|could slow} {4|the economy} {5|and} {6|lower stock prices}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les actions} des entreprises {2|du secteur du logement} {3|ont baissé}, les investisseurs {4|craignant} {5|que} {6|les taux} {7|des prêts hypothécaires} {8|restent} {9|élevés}.",
+          "native": "{2|Housing-related} {1|shares} {3|fell} as {4|fears} grew {5|that} {7|mortgage} {6|rates} {8|would stay} {9|high}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le fabricant de semi-conducteurs} {2|Broadcom} a {3|légèrement} {4|augmenté} {5|après} la publication de {6|résultats} {7|meilleurs que prévu}, {8|mais} {9|Nvidia} {10|a chuté} {11|de 5},{12|5} %, {13|en raison} des {14|inquiétudes} {15|concernant} la possibilité que {16|ses} {17|puces} {18|d'intelligence artificielle} {19|se retrouvent} {20|en Chine}.",
+          "native": "{1|Chipmaker} {2|Broadcom} {4|rose} {3|slightly} {5|after} {7|better-than-expected} {6|results}, {8|but} {9|Nvidia} {10|fell} {11|5}.{12|5}% {13|amid} {14|concerns} {15|about} {16|its} {18|AI} {17|chips} {19|ending up} {20|in China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le dollar américain} s'est {2|affaibli} {3|par rapport au yen et à l'euro}, {4|tandis} que {5|le bitcoin} {6|a chuté} de {7|3},{8|5} %.",
+          "native": "{1|The US dollar} {2|weakened} {3|against the yen and euro}, {4|while} {5|bitcoin} {6|dropped} {7|3}.{8|5}%.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T08:45:00+00:00",
+  "id": "2026-12-11-fr-b2-global-markets-fall-as-worries-over-inflation-and-ai-grow",
+  "date": "2026-12-11",
+  "published": "2026-12-11T13:43:05+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Global markets fall as worries over inflation and AI grow",
+    "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033",
+    "publisher": "nbcnews.com, euronews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033",
+        "title": "Market sell-off in Asia as anxiety grows over inflation report and AI"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/further-sell-off-tech-stocks-071853000.html",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033",
+        "title": "Market sell-off in Asia as anxiety grows over inflation report and AI"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

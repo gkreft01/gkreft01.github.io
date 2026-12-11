@@ -1,0 +1,200 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "Das {1|bundesweite} {2|Verbot} von {3|THC} in {4|Hanfprodukten} {5|tritt} {6|am Freitag} in Kraft und führt {7|zum Ende vieler Produkte}.",
+    "native": "{1|Federal} {4|Hemp} {3|THC} {2|Ban} {5|Starts} {6|Friday}, {7|Ending Many Products}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein bundesweites Verbot} {2|von Hanfprodukten mit hohem THC-Gehalt} {3|tritt} am {4|Freitag} in Kraft.",
+          "native": "{1|A federal ban} {2|on hemp products with high THC levels} {3|starts} {4|Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Geschäfte} {2|werden} {3|den Verkauf} von {4|Produkten} {5|wie THC-Gummibärchen und} -{5|Getränken} {6|einstellen}.",
+          "native": "{1|Many stores} {2|will} {6|stop} {3|selling} {4|items} {5|like THC gummies and drinks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die neue Regelung} {2|besagt}, dass {3|Produkte} {4|maximal} {5|0},{5|4 Milligramm} {6|THC} {7|enthalten dürfen}.",
+          "native": "{1|The new rule} {2|says} {3|products} {7|can only have} {5|0}.{5|4 milligrams} {6|of THC} {4|in total}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das bedeutet}, dass {2|viele beliebte Produkte}, {3|die} {4|oft} {5|einen höheren THC-Gehalt} {6|aufweisen}, in Zukunft {7|nicht} {8|mehr} {9|erhältlich sein werden}.",
+          "native": "{1|This means} {2|many popular products}, {3|which} {4|often} {6|have} {5|more THC}, {9|will} {7|no} {8|longer} {9|be allowed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Geschäfte} {2|werden angewiesen}, {3|diese Artikel} aus dem Sortiment {4|zu nehmen}, {5|um} {6|die gesetzlichen Bestimmungen} {7|einzuhalten}.",
+          "native": "{1|Stores} {2|are being told} {4|to remove} {3|these items} {5|to} {7|follow} {6|the law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Verbot} {2|hat} {3|bei Unternehmen und Kunden} {4|Besorgnis} {5|ausgelöst}.",
+          "native": "{1|The ban} {2|has} {5|caused} {4|worry} {3|for businesses and customers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Geschäfte}, {2|wie beispielsweise Total Wine} & {2|More}, {3|versuchen}, {4|Kunden} dabei {5|zu helfen}, {6|ihre Einkäufe} {7|vor} Inkrafttreten {8|des Verbots} zu tätigen.",
+          "native": "{1|Some stores}, {2|like Total Wine} & {2|More}, {3|are trying} {5|to help} {4|people} {6|buy} {7|before} {8|the ban}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige} {2|Filialen} {3|haben verlängerte Öffnungszeiten}, {4|um} {5|Kunden} {6|eine letzte Gelegenheit} {7|zu bieten}, sie zu besuchen.",
+          "native": "{2|They} {3|are closing} {1|some} {2|locations} late {4|to} {7|give} {5|customers} {6|a final chance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Unternehmen} {2|bieten} {3|auch} {4|online} {5|Rabatte} {2|an}, {6|um} {7|Produkte} {8|schnell} {9|zu verkaufen}.",
+          "native": "{1|Companies} {2|are} {3|also} {2|offering} {5|discounts} {4|online} {6|to} {9|sell} {7|products} {8|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Unternehmen} {2|sagen}, dass {3|dies} {4|ein großer Verlust} {5|für ihre Kunden und ihren Umsatz} {6|darstellt}.",
+          "native": "{1|Many businesses} {2|say} {3|this} {6|is} {4|a big loss} {5|for their customers and their sales}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Einzelhandelsgeschäfte} {2|wie} der \"{3|Ozone Smoke Shop}\" {4|in Florida} {5|bereiten sich darauf vor}, {6|bestimmte Produkte} aus ihrem Sortiment {7|zu nehmen}.",
+          "native": "{1|Retailers} {2|like} {3|Ozone Smoke Shop} {4|in Florida} {5|are preparing} {7|to remove} {6|products}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Filialleiter James Hughes} {2|sagt}, {3|er} {4|müsse} {5|sich} an {6|die Gesetze} {5|halten}, {7|auch} {8|wenn} {9|dies} {10|seinem Geschäft} {11|schaden könnte}.",
+          "native": "{1|Store manager James Hughes} {2|says} {3|he} {4|has to} {5|follow} {6|the law}, {7|even} {8|if} {9|it} {11|hurts} {10|his business}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|macht sich Sorgen} {3|um} {4|die Kunden}, {5|die} {6|sich} {7|auf diese Produkte} {6|verlassen}, {8|und} um {9|die Beziehungen}, die {10|sie} {11|aufgebaut} {10|haben}.",
+          "native": "{1|He} {2|worries} {3|about} {4|customers} {5|who} {6|rely} {7|on these products} {8|and} {9|the relationships} {10|they’ve} {11|built}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|hofft} {3|auf eine Lösung}, {3|die} {4|allen} {5|zugutekommt}, {6|nicht} {7|nur} {8|großen Unternehmen}.",
+          "native": "{1|He} {2|hopes} {3|for a solution that} {5|helps} {4|everyone}, {6|not} {7|just} {8|big companies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Anwender} von {2|medizinischem} {3|Cannabis} {4|können} {5|ihre Produkte} {6|weiterhin} {7|über lizenzierte Apotheken} {8|beziehen}.",
+          "native": "{2|Medical} {3|marijuana} {1|users} {4|can} {6|still} {8|get} {5|their products} {7|through licensed dispensaries}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Hanfindustrie} {2|ist} {3|über das Verbot} {4|verärgert}.",
+          "native": "{1|The hemp industry} {2|is} {4|upset} {3|about the ban}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Man} {2|sagt}, {2|dass} {3|dies} {4|möglicherweise} {5|auch} {6|viele nicht-alkoholische Produkte} {7|betreffen} {4|könnte}.",
+          "native": "{1|They} {2|say} {3|it} {4|could} {7|affect} {6|many non-intoxicating products} {5|too}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Unternehmen} {2|haben} {3|bereits} {4|Stellen} {5|abgebaut} {6|oder} {7|ihre Produkte} {8|verändert}.",
+          "native": "{1|Some companies} {2|are} {3|already} {5|cutting} {4|jobs} {6|or} {8|changing} {7|their products}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Verbot} {2|wird} {3|von einigen Gesetzgebern} {4|und} {5|Organisationen} {6|unterstützt}, {7|jedoch} {8|nicht von der Hanfindustrie}.",
+          "native": "{1|The ban} {2|is} {6|supported} {3|by some lawmakers} {4|and} {5|groups}, {7|but} {8|not by the hemp industry}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mit dem sich nähernden Abgabetermin} {2|bleibt} {3|die Zukunft} {4|dieser Produkte} {5|ungewiss}.",
+          "native": "{1|With the deadline approaching}, {3|the future} {4|of these products} {2|remains} {5|uncertain}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T01:30:00+00:00",
+  "id": "2026-12-11-de-b1-federal-hemp-thc-ban-starts-friday-ending-many-products",
+  "date": "2026-12-11",
+  "published": "2026-12-11T13:15:36+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Federal Hemp THC Ban Starts Friday, Ending Many Products",
+    "url": "https://www.wowt.com/2026/12/11/hemp-industry-calls-ban-that-takes-effect-friday-devastating-hope-dims-last-minute-deal/",
+    "publisher": "wowt.com, news4jax.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wowt.com",
+        "url": "https://www.wowt.com/2026/12/11/hemp-industry-calls-ban-that-takes-effect-friday-devastating-hope-dims-last-minute-deal/",
+        "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for last-minute deal"
+      },
+      {
+        "outlet": "news4jax.com",
+        "url": "https://www.news4jax.com/news/local/2026/12/11/federal-hemp-thc-ban-takes-effect-requiring-florida-retailers-to-pull-noncompliant-products/",
+        "title": "Federal hemp THC ban takes effect, requiring Florida retailers to pull noncompliant products"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "carolinajournal.com",
+        "url": "https://www.carolinajournal.com/federal-hemp-ban-set-to-limit-legal-products-in-nc/",
+        "title": "Federal hemp ban set to limit legal products in NC"
+      },
+      {
+        "outlet": "wilx.com",
+        "url": "https://www.wilx.com/2026/12/11/federal-hemp-product-limit-set-take-effect-midnight/",
+        "title": "Federal hemp product limit set to take effect at midnight"
+      },
+      {
+        "outlet": "weau.com",
+        "url": "https://www.weau.com/2026/12/10/federal-thc-restrictions-take-effect-causing-downtown-eau-claire-hemp-shop-close/",
+        "title": "Federal THC restrictions to take effect, causing Downtown Eau Claire hemp shop to close"
+      },
+      {
+        "outlet": "wtvm.com",
+        "url": "https://www.wtvm.com/2026/12/11/new-federal-hemp-definition-set-take-effect-friday-unless-congress-acts/",
+        "title": "New federal hemp definition set to take effect Friday unless Congress acts"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/2026/12/11/hemp-industry-calls-ban-that-takes-effect-friday-devastating-as-hope-dims-for-a-last-minute-deal",
+        "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal"
+      },
+      {
+        "outlet": "bozemandailychronicle.com",
+        "url": "http://www.bozemandailychronicle.com/wire/news/hemp-industry-calls-ban-that-takes-effect-friday-devastating-as-hope-dims-for-a-last/article_17623d00-866d-5c4c-96f1-6e55f0fc1e62.html",
+        "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal"
+      },
+      {
+        "outlet": "mankatofreepress.com",
+        "url": "https://www.mankatofreepress.com/news/state_national_news/hemp-industry-calls-ban-that-takes-effect-friday-devastating-as-hope-dims-for-a-last/article_96eecbd6-0092-59ae-837a-baed6e5c5c2c.html",
+        "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal"
+      },
+      {
+        "outlet": "nbcphiladelphia.com",
+        "url": "https://www.nbcphiladelphia.com/news/local/when-will-federal-ban-thc-drinks-removed-from-liquor-stores/4506372/",
+        "title": "Federal THC drink ban takes effect Dec. 11"
+      }
+    ],
+    "outlets": 38
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

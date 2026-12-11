@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|El mono} \"{2|Punch} the {1|Monkey}\" {3|muere} {4|en Japón} {5|a} los {6|16} {7|meses de edad}.",
+    "native": "{2|Punch} the {1|Monkey} {3|Dies} {5|at} {6|16} {7|Months} {4|in Japan}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Punch}, {2|un macaco japonés} {3|conocido} {4|por su vínculo} {5|con un} {6|peluche} {7|de orangután}, {8|ha fallecido a} los {9|16} {10|meses} {11|de edad}.",
+          "native": "{1|Punch}, {2|a Japanese macaque} {3|known} {4|for his bond} {5|with a} {6|stuffed} {7|orangutan}, {8|has died at} {9|16} {10|months} {11|old}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El zoológico de} {2|la ciudad} {3|de Ichikawa}, {4|cerca} {5|de Tokio}, {6|hizo público} {7|el anuncio} {8|el viernes}.",
+          "native": "{1|The zoo in} {3|Ichikawa} {2|City} {4|near} {5|Tokyo} {6|shared} {7|the news} {8|on Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La causa} {2|de su muerte} {3|aún} {4|está siendo investigada}, {5|aunque} {6|los análisis} {7|sugieren} {8|que} {9|podría haber sufrido} {10|una infección parasitaria}.",
+          "native": "{1|The reason} {2|for his death} {4|is} {3|still} {4|being checked}, {5|though} {6|tests} {7|suggested} {8|he} {9|may have had} {10|a parasitic infection}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Punch} {2|quedó} {3|solo} {4|después de} que {5|su madre} {6|lo} {7|abandonara} {8|en julio de 2025}.",
+          "native": "{1|Punch} {2|was left} {3|alone} {4|after} {5|his mother} {7|abandoned} {6|him} {8|in July 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los cuidadores del zoológico} {2|se encargaron} {3|de él} {4|y} {5|le} {6|dieron} {7|un juguete} {8|para} {9|ayudarle} {8|a} {10|desarrollarse}.",
+          "native": "{1|Zookeepers} {2|looked} {3|after him} {4|and} {6|gave} {5|him} {7|the toy} {8|to} {9|help him} {10|grow}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fue trasladado} {2|a una zona apartada} {3|en diciembre}, {4|después de} {5|que} {6|dejara} de {7|comer} {8|y} empezara a {9|mostrar} signos {10|de malestar}.",
+          "native": "He {1|was moved} {2|behind the scenes} {3|in December} {4|after} {5|he} {6|stopped} {7|eating} {8|and} {9|looked} {10|unwell}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su historia} {2|atrajo} {3|a muchos visitantes} {4|al zoológico} {5|y generó apoyo} {6|de personas} {7|de todo el mundo}.",
+          "native": "{1|His story} {2|brought} {3|many visitors} {4|to the zoo} {5|and support} {6|from people} {7|worldwide}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El zoológico} {2|organizará} {3|un evento de despedida} {4|para recordar} {5|a Punch}.",
+          "native": "{1|The zoo} {2|will hold} {3|a farewell event} {4|to remember} {5|Punch}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su historia} {2|inspiró} {3|un libro para niños} {4|y} {5|se hizo} {6|muy popular} {7|en internet}.",
+          "native": "{1|His story} {2|inspired} {3|a children's book} {4|and} {5|became} {6|very popular} {7|online}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La gente} {2|expresó} {3|su tristeza en} {4|las redes sociales}, {5|mostrando} {6|cuánto} {7|afecto} {8|sentían} {9|por el pequeño mono}.",
+          "native": "{1|People} {2|shared} {3|their sadness on} {4|social media}, {5|showing} {6|how much} {8|they} {7|cared} {9|for the little monkey}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T02:30:00+00:00",
+  "id": "2026-12-11-es-b1-punch-the-monkey-dies-at-16-months-in-japan",
+  "date": "2026-12-11",
+  "published": "2026-12-11T12:57:01+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Punch the Monkey Dies at 16 Months in Japan",
+    "url": "https://knst.iheart.com/content/2026-12-11-punch-the-monkey-dies-at-16-months-in-japan/",
+    "publisher": "iheart.com, gdnonline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://knst.iheart.com/content/2026-12-11-punch-the-monkey-dies-at-16-months-in-japan/",
+        "title": "Punch The Monkey Dies At 16 Months In Japan"
+      },
+      {
+        "outlet": "gdnonline.com",
+        "url": "https://www.gdnonline.com:443/Details/1415601/Punch-the-snow-monkey-dies-in-Japan",
+        "title": "World News: Punch the snow monkey dies in Japan"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
+        "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/beloved-viral-monkey-punch-passes-away-in-japan/articleshow/136649064.cms",
+        "title": "Beloved viral monkey Punch passes away in Japan"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16362109/Punch-monkey-dies-Japanese-zoo.html",
+        "title": "Punch the monkey who went viral after his mother rejected him dies in Japanese zoo"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/news/trends/punch-viral-japanese-macaque-who-found-comfort-in-stuffed-orangutan-toy-dies-aged-one-14101840.html",
+        "title": "Punch, viral Japanese macaque who found comfort in stuffed orangutan toy, dies aged one"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1427260-viral-monkey-punch-dies-cause-of-death-revealed",
+        "title": "Viral monkey Punch dies: Cause of death revealed"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/11/punch_the_monkey_dies_japan_aposs_ichikawa_zoo_announces/",
+        "title": "Punch the monkey dies, Japan's Ichikawa zoo announces"
+      },
+      {
+        "outlet": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-11-live-blog-punch-6708241",
+        "title": "CNA Now: Japan's beloved baby monkey Punch dies, and other news as it happens"
+      },
+      {
+        "outlet": "933thedrive.com",
+        "url": "https://www.933thedrive.com/2026/12/11/punch-the-monkey-dies-japans-ichikawa-zoo-says/",
+        "title": "Punch the monkey dies, Japan's Ichikawa zoo says"
+      }
+    ],
+    "outlets": 59
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

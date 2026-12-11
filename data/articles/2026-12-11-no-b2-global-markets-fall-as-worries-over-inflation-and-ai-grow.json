@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Globale markeder} {2|faller} {3|ettersom} {4|bekymringene} {5|rundt inflasjon og kunstig intelligens} {6|øker}.",
+    "native": "{1|Global markets} {2|fall} {3|as} {4|worries} {5|over inflation and AI} {6|grow}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Globale aksjemarkeder} {2|falt} {3|fredag} {4|ettersom} {5|bekymringene} {6|rundt inflasjon og fremtiden til kunstig intelligens} {7|økte}.",
+          "native": "{1|Global stock markets} {2|fell} {3|on Friday} {4|as} {5|worries} {6|over inflation and the future of AI} {7|grew}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I Asia} {2|falt} {3|aksjekursene} {4|kraftig} {5|etter at} {6|USA} {7|rapporterte} {8|at prisene} {9|steg} {10|3},{11|7} % {12|i november} {13|sammenlignet} {14|med} {15|samme} periode {16|året} {17|før}.",
+          "native": "{1|In Asia}, {3|shares} {2|dropped} {4|sharply} {5|after} {6|the US} {7|reported} {8|that prices} {9|rose} {10|3}.{11|7}% {12|in November} {13|compared} {14|to} {15|a} {16|year} {17|earlier}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|har skapt} {3|bekymring} for {4|at Federal Reserve} {5|kanskje} {6|må} {7|øke} {8|renten} {9|igjen} {10|for å kontrollere} {11|inflasjonen}.",
+          "native": "{1|This} {2|raised} {3|fears} {4|that the Federal Reserve} {5|may} {6|need to} {7|raise} {8|interest rates} {9|again} {10|to control} {11|inflation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Teknologisasjer} {2|ble} {3|hardt} {4|rammet}, {5|med} {6|et fall} {7|på 3},{8|8} % {9|for Nikkei-indeksen i Tokyo} {10|og} et {11|fall på} {12|5},{13|4} % {14|for Kospi-indeksen i Sør-Korea}.",
+          "native": "{1|Tech stocks} {2|were} {4|hit} {3|hard}, {5|with} {9|Tokyo’s Nikkei} {6|falling} {7|3}.{8|8}% {10|and} {14|South Korea’s Kospi} {11|dropping} {12|5}.{13|4}%.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Investorer} {2|er} {3|nå} {4|bekymret} {5|for} {6|om} {7|selskapene} {8|har råd} {9|til å bygge} den nødvendige {10|infrastrukturen} {11|for kunstig intelligens}.",
+          "native": "{1|Investors} {2|are} {3|now} {4|worried} {5|about} {6|whether} {7|companies} {8|can afford} {9|to build} {11|AI} {10|infrastructure}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mizuho Bank} {2|sa at} {3|denne usikkerheten} {4|førte} {5|til økt salg}.",
+          "native": "{1|Mizuho Bank} {2|said} {3|this uncertainty} {4|led} {5|to more selling}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I Europa} {2|falt} {3|også} {4|de store aksjeindeksene}, {5|der DAX} {6|sank} {7|med} {8|2} % {9|og} {10|CAC} {11|40} {12|tapte} {13|1},{14|5} %.",
+          "native": "{1|In Europe}, {4|major stock indexes} {3|also} {2|fell}, {7|with} {5|the DAX} {6|down} {8|2}% {9|and} {10|the CAC} {11|40} {12|losing} {13|1}.{14|5}%.",
+          "notes": []
+        },
+        {
+          "target": "{1|Oljeprisene} {2|falt} {3|også}, {4|og} {5|Brent-oljen} {6|sank} {7|omtrent} {8|5} % {8|i} den {9|tidlige handelen}.",
+          "native": "{1|Oil prices} {2|dropped} {3|too}, {4|with} {5|Brent crude} {6|falling} {7|about} {8|5}% {8|in} {9|early trading}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Høyere renter} {2|kan dempe} {3|økonomisk vekst} {4|og} føre {5|til lavere aksjekurser}.",
+          "native": "{1|Higher interest rates} {2|could slow} {3|the economy} {4|and} {5|lower stock prices}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Aksjer} {2|relatert til boligmarkedet} {3|falt} {4|ettersom} {5|frykten} {6|vokste} for {7|at} {8|rentene} {9|på boliglån} {10|ville forbli} {11|høye}.",
+          "native": "{2|Housing-related} {1|shares} {3|fell} {4|as} {5|fears} {6|grew} {7|that} {9|mortgage} {8|rates} {10|would stay} {11|high}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Chipprodusenten Broadcom} {2|steg} {3|litt} {4|etter} {5|resultater} som {6|var bedre enn forventet}, {7|men} {8|Nvidia} {9|falt} {10|5},{11|5} % {12|på grunn} av {13|bekymringer} {14|om} at {15|selskapets AI-brikker} {16|kan ende opp} {17|i Kina}.",
+          "native": "{1|Chipmaker Broadcom} {2|rose} {3|slightly} {4|after} {6|better-than-expected} {5|results}, {7|but} {8|Nvidia} {9|fell} {10|5}.{11|5}% {12|amid} {13|concerns} {14|about} {15|its AI chips} {16|ending up} {17|in China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den amerikanske dollaren} {2|svekket seg} i {3|forhold til yen og euro}, {4|mens} {5|bitcoin} {6|falt med} {7|3},{8|5} %.",
+          "native": "{1|The US dollar} {2|weakened} {3|against the yen and euro}, {4|while} {5|bitcoin} {6|dropped} {7|3}.{8|5}%.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T08:45:00+00:00",
+  "id": "2026-12-11-no-b2-global-markets-fall-as-worries-over-inflation-and-ai-grow",
+  "date": "2026-12-11",
+  "published": "2026-12-11T14:04:58+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Global markets fall as worries over inflation and AI grow",
+    "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033",
+    "publisher": "nbcnews.com, euronews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033",
+        "title": "Market sell-off in Asia as anxiety grows over inflation report and AI"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/further-sell-off-tech-stocks-071853000.html",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033",
+        "title": "Market sell-off in Asia as anxiety grows over inflation report and AI"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
