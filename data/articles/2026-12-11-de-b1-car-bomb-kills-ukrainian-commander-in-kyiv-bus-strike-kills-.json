@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ein Autobombenanschlag} {2|tötet} {3|einen ukrainischen Kommandeur} {4|in Kiew}; {5|ein Busunglück} fordert {6|20} {7|Todesopfer}.",
+    "native": "{1|Car bomb} {2|kills} {3|Ukrainian commander} {4|in Kyiv}; {5|bus strike} {7|kills} {6|20}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Laut offiziellen Angaben} hat {2|eine Autobombe} {3|in Kiew} {4|einen hochrangigen ukrainischen Militärkommandeur} {5|und} {6|drei weitere Personen} {7|getötet}.",
+          "native": "{2|A car bomb} {3|in Kyiv} {7|killed} {4|a senior Ukrainian military commander} {5|and} {6|three others}, {1|according to officials}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Angriff} {2|ereignete sich} {3|am Freitag} {4|im Zentrum} von {5|Kiew}.",
+          "native": "{1|The attack} {2|happened} {4|in central} {5|Kyiv} {3|on Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russland} {2|erklärte}, {3|der Angriff} {4|sei} {5|eine längst überfällige Reaktion} {6|auf ukrainische Angriffe auf russische Militärziele}.",
+          "native": "{1|Russia} {2|claimed} {3|the strike} {4|was} {5|a long-overdue response} {6|to Ukrainian attacks on Russian military targets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der ukrainische Sicherheitsdienst} machte {2|Russland} {3|für} {4|die Detonation} {5|verantwortlich und beschuldigte} {2|das Land}, {6|Versuche} zu unternehmen, {7|die Stabilität} {8|des Landes} {7|zu untergraben}.",
+          "native": "{1|Ukraine’s security service} {5|blamed} {4|the bombing} {3|on} {2|Russia’s} {6|efforts} {7|to destabilize} {8|the country}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein separater russischer Raketenangriff} {2|auf einen Bus im Südosten der Ukraine} hat {3|20 Menschen} {4|getötet} {5|und} {6|11} {7|verletzt}, {8|darunter ein Kind}.",
+          "native": "{1|A separate Russian missile strike} {2|on a bus in southeastern Ukraine} {4|killed} {3|20 people} {5|and} {7|injured} {6|11}, {8|including a child}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Angriff} {2|ereignete sich} {3|in Zaporischschja}.",
+          "native": "{1|The attack} {2|happened} {3|in Zaporizhzhia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der ukrainische Präsident Selenskyj} {2|bezeichnete} {3|den Angriff} als \"{4|absolut wahnsinnig}\". {5|Russische Streitkräfte} {6|setzten} {7|ihre Angriffe} in {8|der Nähe des Tatorts} {6|fort}, {9|während} {10|Rettungskräfte} {11|den Verletzten} {12|halfen}.",
+          "native": "{1|Ukrainian President Zelenskyy} {2|called} {3|the strike} ‘{4|absolutely insane}.’ {5|Russian forces} {6|continued} {7|attacks} {8|near the scene} {9|as} {10|emergency workers} {12|helped} {11|victims}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Staatsanwälte der Ukraine} {2|bezeichneten} {3|die Autobombe} als {4|einen} {5|Terroranschlag} {6|und} {7|leiteten} {8|eine Untersuchung} {7|ein}.",
+          "native": "{1|Ukraine’s prosecutors} {2|called} {3|the car bombing} {4|an act} {5|of terrorism} {6|and} {7|started} {8|an investigation}.",
+          "notes": []
+        },
+        {
+          "target": "Zu {1|den Opfern} {2|gehörte} {3|Generalmajor Serhij Sirtsenko}, {4|der} {5|seit 2014} {6|in der Ukraine} {7|gekämpft hatte} {8|und} mit {9|der höchsten ukrainischen Auszeichnung} {10|geehrt wurde}.",
+          "native": "{1|The victims} {2|included} {3|Brigadier General Serhii Sirchenko}, {4|who} {7|had fought} {6|in Ukraine} {5|since 2014} {8|and} {10|was awarded} {9|Ukraine’s highest honor}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der} ukrainische {2|Sicherheitsdienst} {3|SBU} {4|erklärte}, dass {5|Russland} {6|hinter dem Angriff} {7|stehe}.",
+          "native": "{1|The} {3|SBU} {2|security service} {4|said} {5|Russia} {7|was} {6|behind the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russische Beamte} {2|haben} {3|sich} {4|zu der Bombardierung} {5|nicht} {3|geäußert}.",
+          "native": "{1|Russian officials} {2|did} {5|not} {3|comment} {4|on the bombing}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T10:45:00+00:00",
+  "id": "2026-12-11-de-b1-car-bomb-kills-ukrainian-commander-in-kyiv-bus-strike-kills-",
+  "date": "2026-12-11",
+  "published": "2026-12-11T18:42:07+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Car bomb kills Ukrainian commander in Kyiv; bus strike kills 20",
+    "url": "https://www.newsday.com/news/nation/russia-ukraine-war-kyiv-embassy-ballistic-missiles-g82797",
+    "publisher": "newsday.com, brisbanetimes.com.au",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/russia-ukraine-war-kyiv-embassy-ballistic-missiles-g82797",
+        "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was overdue"
+      },
+      {
+        "outlet": "brisbanetimes.com.au",
+        "url": "https://www.brisbanetimes.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html",
+        "title": "Russia-Ukraine war: At least 20 people killed in Russian strike on bus; Ukrainian military commander dies in Kyiv car bombing"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/europe/four-killed-in-kyiv-explosion-ukrainian-army-denies-reports-of-brigade-commanders-death-updated-1-541628",
+        "title": "Four killed in Kyiv explosion, Ukrainian army denies reports of brigade commander's death"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/four-killed-in-kyiv-car-blast-police-say/",
+        "title": "Four killed in Kyiv car blast, police say"
+      },
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/20261211/d5d3763f2b9e403189a31ae95f156ae9/c.html",
+        "title": "Urgent: Car explosion kills 4 in central Kiev -- media-Xinhua"
+      },
+      {
+        "outlet": "kyivpost.com",
+        "url": "https://www.kyivpost.com/post/92685",
+        "title": "Four Killed in Kyiv Car Blast; AFU Denies Reports of Brigade Commander's Death"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16362263/Huge-car-explosion-kills-four-people-Kyiv.html",
+        "title": "Huge car explosion kills four people in Kyiv"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
+        "title": "Four dead after 'car explosion' and fire in central Kyiv, police say"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/world-news/car-bomb-kyiv-ukraine-russia-37967502",
+        "title": "Huge explosion kills four people in Kyiv car bomb"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/world/5351558-four-killed-kyiv-car-blast-russian-strikes-hit-ukraine-power-grid",
+        "title": "Four Killed in Kyiv Car Blast, Russian Strikes Hit Ukraine Power Grid"
+      }
+    ],
+    "outlets": 82
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

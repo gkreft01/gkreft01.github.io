@@ -1,0 +1,166 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Le {1|nouveau} {2|Premier} {3|ministre} {4|israélien} {5|promet} {6|de changer} {7|la direction} {8|du pays}.",
+    "native": "{1|New} {4|Israeli} {2|Prime} {3|Minister} {5|Vows} {6|to Change} {8|Country's} {7|Course}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gadi Eisenkot} {2|est devenu} {3|le nouveau Premier ministre d'Israël} {4|après} {5|avoir remporté} {6|une élection serrée}.",
+          "native": "{1|Gadi Eisenkot} {2|has become} {3|Israel’s new prime minister} {4|after} {5|winning} {6|a narrow vote}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a promis} {3|de changer} {4|la politique du pays} {5|et} de {6|mettre fin} {7|aux divisions}.",
+          "native": "{1|He} {2|promised} {3|to change} {4|the country’s direction} {5|and} {6|end} {7|divisions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot}, {2|un ancien} {3|général} {4|de l'armée}, {5|a déclaré} {6|qu'Israël} {7|doit} {8|passer} {9|d'un état} {10|de conflit à} un état {11|de paix}.",
+          "native": "{1|Eisenkot}, {2|a former} {4|army} {3|general}, {5|said} {6|Israel} {7|needs to} {8|move} {9|from} {10|conflict to} {11|peace}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|prévoit} {3|également} {4|d'enquêter} sur {5|les défaillances de sécurité} {6|qui} {7|ont conduit} {8|à l'attaque du Hamas en octobre 2023}.",
+          "native": "{1|He} {3|also} {2|plans} {4|to investigate} {5|security failures} {6|that} {7|led} {8|to Hamas’s attack in October 2023}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les dirigeants mondiaux}, {2|y compris le président américain}, {3|ont salué} {4|son accession} {5|au pouvoir}.",
+          "native": "{1|World leaders}, {2|including the US president}, {3|have welcomed} {4|his rise} {5|to power}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Eisenkot} {2|a rencontré} {3|l'ancien} {4|dirigeant} {5|Benjamin} {6|Netanyahu pour} lui {7|transmettre} {8|le pouvoir}.",
+          "native": "{1|Eisenkot} {2|met with} {3|former} {4|leader} {5|Benjamin} {6|Netanyahu to} {7|hand over} {8|power}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Netanyahu} {2|a exhorté} {3|ses partisans} {4|à manifester} {5|contre le nouveau gouvernement}.",
+          "native": "{1|Netanyahu} {2|urged} {3|his supporters} {4|to protest} {5|against the new government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot} {2|a déclaré} que {3|le temps} {4|des discussions} {5|est} {6|révolu} {7|et} {8|qu'il est nécessaire} {9|d'agir}.",
+          "native": "{1|Eisenkot} {2|said} {3|the time} {4|for discussion} {5|is} {6|over} {7|and} {9|action} {8|is needed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|souhaite} {3|améliorer} {4|les relations avec} {5|les alliés} {6|et} {7|aborder} {8|des questions} {9|telles} que la {10|violence} {11|des colons} {12|en Cisjordanie}.",
+          "native": "{1|He} {2|wants to} {3|improve} {4|relations with} {5|allies} {6|and} {7|address} {8|issues} {9|like} {11|settler} {10|violence} {12|in the West Bank}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cependant}, {2|il} {3|n'a pas} {4|déclaré qu'il} {5|allait cesser} de {6|construire} {7|des colonies} {8|dans les zones sous contrôle israélien}.",
+          "native": "{1|However}, {2|he} {3|has not} {4|said he} {5|will stop} {6|building} {7|settlements} {8|in areas under Israeli control}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|De nombreux dirigeants} {2|du monde entier} {3|ont salué} {4|l'élection} {5|d'Eisenkot}.",
+          "native": "{1|Many leaders} {2|around the world} {3|have praised} {5|Eisenkot’s} {4|election}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains}, {2|comme l'Iran et le Hamas}, {3|ont critiqué} {4|le départ de Netanyahu}, {5|mais} {6|n'ont pas manifesté} {7|d'intérêt} {8|à améliorer les relations}.",
+          "native": "{1|Some}, {2|like Iran and Hamas}, {3|have criticized} {4|Netanyahu’s departure} {5|but} {6|not shown} {7|interest} {8|in improving relations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement d'Eisenkot} {2|bénéficie} {3|du} {4|soutien} {3|de} {5|certains parlementaires}, {6|mais} {7|pas de la majorité}.",
+          "native": "{1|Eisenkot’s government} {2|has} {4|support} {3|from} {5|some lawmakers} {6|but} {7|not a majority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|est confronté} à {3|des difficultés} {4|pour concilier} {5|les différentes opinions} {6|au sein} {7|de sa coalition} {8|et} {9|pour} {10|gérer} {11|les critiques internationales} {12|concernant} {13|les actions d'Israël}.",
+          "native": "{1|He} {2|faces} {3|challenges} {4|in balancing} {5|different views} {6|within} {7|his coalition} {8|and} {10|dealing} {9|with} {11|international criticism} {12|of} {13|Israel’s actions}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T06:15:00+00:00",
+  "id": "2026-12-11-fr-b1-new-israeli-prime-minister-vows-to-change-country-s-course",
+  "date": "2026-12-11",
+  "published": "2026-12-11T18:11:52+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "New Israeli Prime Minister Vows to Change Country's Course",
+    "url": "https://www.andoveradvertiser.co.uk/news/national/26810848.new-premier-gadi-eisenkot-vows-change-course-israel/",
+    "publisher": "andoveradvertiser.co.uk, philstar.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "andoveradvertiser.co.uk",
+        "url": "https://www.andoveradvertiser.co.uk/news/national/26810848.new-premier-gadi-eisenkot-vows-change-course-israel/",
+        "title": "New premier Gadi Eisenkot vows to 'change the course' of Israel"
+      },
+      {
+        "outlet": "philstar.com",
+        "url": "https://www.philstar.com/headlines/2026/12/12/2576252/eisenkot-ousts-netanyahu-promises-new-chapter-israel",
+        "title": "Eisenkot ousts Netanyahu, promises new chapter for Israel"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newsitem.com",
+        "url": "https://www.newsitem.com/ap/international/gadi-eisenkot-becomes-israel-s-prime-minister-after-narrow-confidence-vote/article_b00a2c8b-aaaf-50fd-943d-eb182c174857.html",
+        "title": "Gadi Eisenkot becomes Israel's prime minister after narrow confidence vote"
+      },
+      {
+        "outlet": "the-star.co.ke",
+        "url": "https://www.the-star.co.ke/news/world/2026-12-11-israeli-new-pm-gadi-eisenkot-chairs-first-cabinet",
+        "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu"
+      },
+      {
+        "outlet": "thejakartapost.com",
+        "url": "http://www.thejakartapost.com/world/2026/12/11/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel",
+        "title": "Eisenkot ousts Netanyahu as PM, promising 'new chapter' for Israel"
+      },
+      {
+        "outlet": "erienewsnow.com",
+        "url": "https://www.erienewsnow.com/news/international/gadi-eisenkot-becomes-israel-s-prime-minister-after-narrow-confidence-vote/article_15f9219c-9fe1-51d5-9556-2eef32ff76ea.html",
+        "title": "Gadi Eisenkot becomes Israel's prime minister after narrow confidence vote"
+      },
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/world-news/israel-pm-gadi-eisenkot-vows-to-work-for-all-citizens-pledges-reforms-126121100083_1.html",
+        "title": "Israel PM Gadi Eisenkot vows to work for all citizens, pledges reforms"
+      },
+      {
+        "outlet": "record-eagle.com",
+        "url": "https://www.record-eagle.com/ap/international/gadi-eisenkot-becomes-israel-s-prime-minister-after-narrow-confidence-vote/article_4e197e7b-0ae4-5ed2-897b-ab5884bb1bb1.html",
+        "title": "Gadi Eisenkot becomes Israel's prime minister after narrow confidence vote"
+      },
+      {
+        "outlet": "tert.am",
+        "url": "https://tert.am/en/news/2026/12/11/Gadi%20Eisenkot/4293512",
+        "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu"
+      },
+      {
+        "outlet": "cphpost.dk",
+        "url": "https://cphpost.dk/2026-12-11/global/gadi-eisenkot-sworn-in-as-israels-new-prime-minister-bringing-an-end-to-netanyahus-third-term/",
+        "title": "Gadi Eisenkot sworn in as Israel's new prime minister, bringing an end to Netanyahu's third term"
+      }
+    ],
+    "outlets": 130
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
