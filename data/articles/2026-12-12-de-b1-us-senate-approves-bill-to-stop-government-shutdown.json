@@ -1,0 +1,150 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Der US-Senat} {2|hat} {3|ein Gesetzgebungsentwurf} {2|verabschiedet}, {4|um} {5|eine Stilllegung} {6|der Regierung} {7|zu verhindern}.",
+    "native": "{1|US Senate} {2|approves} {3|bill} {4|to} {7|stop} {6|government} {5|shutdown}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der US-Senat} {2|hat} {3|ein Gesetz} {2|verabschiedet}, {4|um} {5|eine} {6|Stilllegung} {7|der Regierung} {8|zu verhindern}, {9|und} {10|es} {11|an Präsident Trump} {12|weitergeleitet}.",
+          "native": "{1|The US Senate} {2|passed} {3|a bill} {4|to} {8|stop} {5|a} {7|government} {6|shutdown} {9|and} {12|sent} {10|it} {11|to President Trump}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Gesetzentwurf} {2|erhielt} {3|82} {4|Ja-Stimmen} {5|und} {6|14} {7|Nein-Stimmen}.",
+          "native": "{1|The bill} {2|got} {3|82} {4|votes for} {5|and} {6|14} {7|against}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|stellt} {3|die Finanzierung} {4|der Bundesbehörden} {5|bis zum 19}. {5|März} sicher.",
+          "native": "{1|It} {2|will keep} {4|federal agencies} {3|funded} {5|until March 19}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Gesetzentwurf} {2|behält} {3|die derzeitigen Finanzierungsniveaus} {2|bei}, {4|fügt} {5|aber} {6|Mittel} für {7|Schiffe der Marine} {8|sowie} für {9|militärische Projekte} {10|im} {11|Bereich} {12|Cyber-Sicherheit} {13|und} {14|künstliche Intelligenz} {4|hinzu}.",
+          "native": "{1|The bill} {2|keeps} {3|current funding levels} {5|but} {4|adds} {6|money} for {7|Navy ships} {8|and} {9|military projects} {10|related} {11|to} {12|cyber} {13|and} {14|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|gibt} {3|Trump} {4|außerdem} {5|die Kontrolle} {6|über} {7|das US-amerikanische Urheberrechtsamt}, {8|was} {9|Unternehmen} im Bereich {10|der künstlichen Intelligenz} {11|unterstützt}.",
+          "native": "{1|It} {4|also} {2|gives} {3|Trump} {5|control} {6|over} {7|the US Copyright Office}, {8|which} {11|helps} {10|AI} {9|companies}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der republikanische Senator Rick Scott} {2|versuchte}, {3|ein Gesetz} zur {4|Sommerzeit} {5|einzuführen}, {6|scheiterte} {7|jedoch}.",
+          "native": "{1|Republican Senator Rick Scott} {2|tried to} {5|add} {3|a law} {4|about daylight saving time} {7|but} {6|failed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gesetzgeber} {2|wollten} {3|einen Stillstand der Regierung} {4|vermeiden}, {5|obwohl} {6|sie} {7|in anderen Fragen} {8|unterschiedlicher Meinung} waren.",
+          "native": "{1|Lawmakers} {2|wanted to} {4|avoid} {3|a shutdown}, {5|even though} {6|they} {8|disagreed} {7|on other issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Kongress} {2|wurde} {3|seitdem}, {4|wie} {5|Donald Trump} {6|Präsident} {2|wurde}, bereits {7|dreimal} wegen {8|Haushaltsstreitigkeiten geschlossen}.",
+          "native": "{1|Congress} {2|has} {8|shut down} {7|three times} {3|since} {5|Trump} {4|became} {6|president}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dieser Gesetzentwurf} {2|verhindert} {3|einen Stillstand der Regierung} {4|kurz} {5|vor} {6|Ablauf} {7|der} {6|Frist} um {8|Mitternacht}.",
+          "native": "{1|This bill} {2|avoids} {3|a shutdown} {4|just} {5|before} {7|a} {8|midnight} {6|deadline}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gesetzgeber} {2|bereiten sich} {3|auf ein neues Kongress}, das am {4|3}. {5|Januar} {6|beginnt}. {7|Beide Parteien} {8|arbeiten} {9|an weiteren Gesetzesentwürfen}, die voraussichtlich noch {10|vor} {11|Jahresende} verabschiedet werden sollen.",
+          "native": "{1|Lawmakers} {2|are preparing} {3|for a new Congress} {6|starting} {5|January} {4|3}. {7|Both parties} {8|are working} {9|on other bills} {10|before} {11|the year ends}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T02:45:00+00:00",
+  "id": "2026-12-12-de-b1-us-senate-approves-bill-to-stop-government-shutdown",
+  "date": "2026-12-12",
+  "published": "2026-12-12T13:35:00+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "US Senate approves bill to stop government shutdown",
+    "url": "https://tert.am/en/news/2026/12/12/US%20Senate/4293687",
+    "publisher": "tert.am, aljazeera.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tert.am",
+        "url": "https://tert.am/en/news/2026/12/12/US%20Senate/4293687",
+        "title": "US Senate passes bill to avert government shutdown, sending it to Trump"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+        "title": "US Senate passes bill to avert government shutdown, sending it to Trump"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/article_84a0ce86-be5b-59e5-8010-096a48aa0de8.html",
+        "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/f9c60-senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown/",
+        "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+      },
+      {
+        "outlet": "lancasteronline.com",
+        "url": "https://lancasteronline.com/news/national/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/article_69c796e4-cd0a-5fcf-974c-ccaa9b77d46b.html",
+        "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+      },
+      {
+        "outlet": "boston.com",
+        "url": "https://www.boston.com/news/politics/2026/12/11/senate-passes-stopgap-bill-to-keep-government-open/",
+        "title": "Senate passes stopgap bill to keep government open"
+      },
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/us/senate-passes-house-passed-bill-to-avert-government-shutdown-sending-it-to-trump-6135623",
+        "title": "Senate Passes House-Passed Bill to Avert Government Shutdown, Sending It to Trump"
+      },
+      {
+        "outlet": "winknews.com",
+        "url": "https://www.winknews.com/news/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/article_efeb4282-b65a-46ee-9376-6ca949dea947.html",
+        "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+      },
+      {
+        "outlet": "ktbb.com",
+        "url": "https://ktbb.com/post/?p=1568658",
+        "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+      },
+      {
+        "outlet": "wtop.com",
+        "url": "https://wtop.com/national/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown/",
+        "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+      }
+    ],
+    "outlets": 32
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

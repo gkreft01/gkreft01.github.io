@@ -1,0 +1,165 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|L'Ukraine} {2|et} la {3|Russie} {4|conviennent} {5|de cessez-le-feu pour les jours fériés}.",
+    "native": "{1|Ukraine} {2|and} {3|Russia} {4|Agree} {5|on Holiday Ceasefires}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'Ukraine} {2|et} la {3|Russie} {4|ont convenu} {5|de deux} {6|trêves} {7|de courte durée}, prévues en {8|décembre} {9|et} {10|en janvier}, pour les jours fériés.",
+          "native": "{1|Ukraine} {2|and} {3|Russia} {4|have agreed} {5|on two} {7|short} holiday {6|ceasefires} in {8|December} {9|and} {10|January}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le président américain Donald Trump} {2|a déclaré} que le {3|dirigeant} {4|russe} {5|Vladimir} {6|Poutine} {7|avait approuvé} {8|ces pauses}, {9|qui} {10|mettront fin} {11|aux combats} {12|pendant} {13|quelques jours} {14|autour} {15|du Nouvel An} {16|et} {17|de Noël} {18|orthodoxe}.",
+          "native": "{1|US President Donald Trump} {2|said} {4|Russian} {3|leader} {5|Vladimir} {6|Putin} {7|approved} {8|the pauses}, {9|which} {10|will stop} {11|fighting} {12|for} {13|a few days} {14|around} {15|New Year} {16|and} {18|Orthodox} {17|Christmas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le cessez-le-feu} {2|entrera en vigueur} {3|une minute après minuit}, {4|aux dates indiquées}.",
+          "native": "{1|The truce} {2|will start} {3|one minute after midnight} {4|on those dates}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le président ukrainien Volodymyr Zelensky} {2|a confirmé} {3|l'accord} {4|et} {5|a déclaré} que {6|l'Ukraine} {7|soutient} {8|cette pause}.",
+          "native": "{1|Ukrainian President Volodymyr Zelenskyy} {2|confirmed} {3|the agreement} {4|and} {5|said} {6|Ukraine} {7|supports} {8|the pause}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} a {2|également} {3|invité} {4|Trump} {5|à visiter} {6|l'Ukraine}, dans {7|l'espoir} {8|de constater} {9|la situation} {10|de visu}.",
+          "native": "{1|He} {2|also} {3|invited} {4|Trump} {5|to visit} {6|Ukraine}, {7|hoping} {8|to see} {9|the situation} {10|firsthand}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'appel} téléphonique {2|entre} {1|Trump} {2|et} {3|Poutine} {4|a conduit} {5|à des plans} {6|pour un} {7|vaste} {8|échange} de {9|prisonniers}, {10|permettant à} {11|des milliers} {12|de soldats} {13|de rentrer} {14|chez} eux {15|de part et d'autre}.",
+          "native": "{1|Trump’s call} {2|with} {3|Putin} {4|led} {5|to plans} {6|for a} {7|large} {9|prisoner} {8|exchange}, {10|with} {11|thousands} {12|of soldiers} {13|returning} {14|home} {15|from both sides}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le cessez-le-feu} {2|couvrira} {3|certaines zones de} {4|la région touchée} {5|par le conflit}, {6|mais} {7|pas toutes}.",
+          "native": "{1|The ceasefire} {2|will cover} {3|parts of} the {5|war} {4|zone}, {6|but} {7|not all areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certaines} {2|dates}, {3|comme} celles {4|du 24} {5|au 26} {6|décembre}, {7|font} {8|encore} l'objet {9|de discussions}.",
+          "native": "{1|Some} {2|days}, {3|like} {6|December} {4|24} {5|to 26}, {7|are} {8|still} being {9|discussed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Des responsables russes} {2|ont déclaré} que {3|Poutine} {4|avait proposé} {5|cette pause}, {6|et} {7|que} {8|Trump} {9|avait soutenu} {10|cette idée}.",
+          "native": "{1|Russian officials} {2|said} {3|Putin} {4|proposed} {5|the pause} {6|and} {7|that} {8|Trump} {9|supported} {10|the idea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le cessez-le-feu} {2|fait suite à un} précédent accord {3|de suspension des combats}, conclu plus {4|tôt} {5|cette} {6|année} {7|dans une} {8|ville} {9|occupée par les Russes}.",
+          "native": "{1|The truce} {2|follows a} smaller {3|ceasefire} {7|in a} {9|Russian-occupied} {8|town} {4|earlier} {5|this} {6|year}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les violences} {2|ont continué} {3|le} {4|jour} même où {5|le cessez-le-feu} {6|a été annoncé}.",
+          "native": "{1|Violence} {2|continued} {3|on the} {4|day} {5|the ceasefire} {6|was announced}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une frappe russe} {2|sur un bus à Zaporijjia} {3|a fait} {4|de nombreuses} {3|victimes}, {5|et} {6|une voiture} {7|piégée} {8|à Kiev} {9|a tué} {10|un haut responsable militaire}.",
+          "native": "{1|A Russian strike} {2|on a bus in Zaporizhzhia} {3|killed} {4|many} {3|people}, {5|and} {6|a car} {7|bomb} {8|in Kyiv} {9|killed} {10|a top military officer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Volodymyr Zelensky} {2|a qualifié} {3|l'attaque} contre {4|le bus} de \"{5|folie} {6|pure}\" {7|et} {8|a affirmé} que {9|la cible} {10|n'avait pas été choisie} {11|par erreur}.",
+          "native": "{1|Zelenskyy} {2|called} {4|the bus} {3|attack} ‘{6|absolutely} {5|insane}’ {7|and} {8|said} {9|the target} {10|was not} {11|mistaken}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T01:45:00+00:00",
+  "id": "2026-12-12-fr-b2-ukraine-and-russia-agree-on-holiday-ceasefires",
+  "date": "2026-12-12",
+  "published": "2026-12-12T13:04:59+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Ukraine and Russia Agree on Holiday Ceasefires",
+    "url": "https://dailypioneer.com/world/putin-agrees-to-two-holiday-ceasefires-in-ukraine-and-prisoner-swap-after-trump-call",
+    "publisher": "dailypioneer.com, thehindubusinessline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/world/putin-agrees-to-two-holiday-ceasefires-in-ukraine-and-prisoner-swap-after-trump-call",
+        "title": "Putin agrees to Ukraine holiday ceasefires after Trump call"
+      },
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/world/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-set/article71807425.ece",
+        "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires set"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "kake.com",
+        "url": "https://www.kake.com/news/trump-says-putin-has-agreed-to-two-temporary-ceasefires-in-ukraine-war-over-the-holidays/article_5f737b85-a693-5f93-b3a9-574783b47533.html",
+        "title": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays"
+      },
+      {
+        "outlet": "ironmountaindailynews.com",
+        "url": "https://www.ironmountaindailynews.com/news/2026/12/trump-says-putin-agrees-to-2-holiday-ceasefires/",
+        "title": "Trump says Putin agrees to 2 holiday ceasefires"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms",
+        "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange"
+      },
+      {
+        "outlet": "en.ce.cn",
+        "url": "http://en.ce.cn/main/latest/202612/t20261212_3328089.shtml",
+        "title": "Putin, Trump hold phone talks on Ukraine crisis, holiday ceasefires--China Economic Net"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/trump-says-putin-agrees-to-holiday-ceasefire-in-ukraine-after-phone-call-article-14102088.html",
+        "title": "Trump says Putin agrees to holiday ceasefire in Ukraine after phone call"
+      },
+      {
+        "outlet": "coloradohometownweekly.com",
+        "url": "https://www.coloradohometownweekly.com/2026/12/11/trump-putin-agreed-holiday-ceasefires-russia-ukraine/",
+        "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine"
+      },
+      {
+        "outlet": "wttf.com",
+        "url": "https://wttf.com/uncategorized/trump-putin-agreed-to-holiday-ceasefires-with-ukraine-finalized-prisoner-exchange/",
+        "title": "Trump: Putin agreed to holiday ceasefires with Ukraine, finalized prisoner exchange"
+      },
+      {
+        "outlet": "dailytimes.com.pk",
+        "url": "https://dailytimes.com.pk/1594841/trump-says-putin-has-agreed-to-holiday-ceasefires-in-ukraine/",
+        "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine"
+      }
+    ],
+    "outlets": 57
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

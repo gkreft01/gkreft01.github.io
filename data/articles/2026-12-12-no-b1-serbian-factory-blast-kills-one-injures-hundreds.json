@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Eksplosjon i en serbisk fabrikk} {2|drepte} {3|én} person og {4|skadet} {5|hundrevis}.",
+    "native": "{1|Serbian factory blast} {2|kills} {3|one}, {4|injures} {5|hundreds}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En stor eksplosjon} {2|ved en fabrikk i Serbia} {3|har drept} {4|minst én person} {5|og} forårsaket {6|skader} {7|på hundrevis}.",
+          "native": "{1|A big explosion} {2|at a factory in Serbia} {3|killed} {4|at least one person} {5|and} {6|hurt} {7|hundreds}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eksplosjonen} {2|skjedde} {3|tidlig} {4|lørdag} {5|på} {6|et sted} {7|som heter} {8|Prva Iskra Baric}, {9|nær hovedstaden Beograd}.",
+          "native": "{1|The blast} {2|happened} {3|early} {4|on Saturday} {5|at} {6|a place} {7|called} {8|Prva Iskra Baric}, {9|near the capital Belgrade}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mange hus} {2|ble skadet}, {3|og} {4|folk} {5|måtte} {6|forlate} {7|sine hjem}.",
+          "native": "{1|Many houses} {2|were damaged}, {3|and} {4|people} {5|had to} {6|leave} {7|their homes}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Tjenestemenn} {2|opplyste} at {3|eksplosjonen} {4|og} de {5|mindre detonasjonene} {6|forårsaket} {7|en stor brann}.",
+          "native": "{1|Officials} {2|said} {3|the explosion} {4|and} {5|smaller blasts} {6|caused} {7|a big fire}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Redningsmannskapene} {2|opplyste} at {3|nesten hvert eneste hus} {4|i byen} {5|var skadet}.",
+          "native": "{1|Emergency workers} {2|said} {3|almost every house} {4|in the town} {5|was damaged}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En lege} {2|i Beograd} {3|sa at} {4|hundrevis} {5|av mennesker} {6|oppsøkte} {7|sykehuset} {8|for å} få {9|hjelp}.",
+          "native": "{1|A doctor} {2|in Belgrade} {3|said} {4|hundreds} {5|of people} {6|went to} {7|the hospital} {8|for} {9|help}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen barn} {2|ble} {3|også} {4|skadet}.",
+          "native": "{1|Some children} {2|were} {3|also} {4|hurt}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Fabrikksjefen} {2|sa at} {3|den første eksplosjonen} {4|skjedde} {5|der} det {6|var lagret} {7|store mengder} {8|sprengstoff}, noe som {9|forårsaket} {10|en kjedereaksjon}.",
+          "native": "{1|The factory manager} {2|said} {3|the first explosion} {4|happened} {5|where} {7|a lot} {8|of explosives} {6|were stored}, {9|causing} {10|a chain reaction}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En lokal innbygger} {2|sa} at {3|det} {4|så ut} {5|som en} {6|scene} fra en {7|film}, {8|med} {9|knuste} {10|vinduer} {11|og} {12|folk} som {13|løp ut}.",
+          "native": "{1|A local} {2|said} {3|it} {4|looked} {5|like a} {7|movie} {6|scene} {8|with} {10|windows} {9|broken} {11|and} {12|people} {13|running out}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Brannmannskaper} {2|hindret} {3|brannen i} å {4|spre seg}, {5|men} {6|vannet} {7|i området} {8|er} {9|ikke trygt} {10|å drikke}.",
+          "native": "{1|Firefighters} {2|stopped} {3|the fire from} {4|spreading}, {5|but} {6|water} {7|in the area} {8|is} {9|unsafe} {10|to drink}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T07:00:00+00:00",
+  "id": "2026-12-12-no-b1-serbian-factory-blast-kills-one-injures-hundreds",
+  "date": "2026-12-12",
+  "published": "2026-12-12T12:59:36+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbian factory blast kills one, injures hundreds",
+    "url": "https://www.keighleynews.co.uk/news/national/26812569.blast-explosives-factory-leaves-least-one-dead-hundreds-injured/",
+    "publisher": "keighleynews.co.uk, houstonpublicmedia.org",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "keighleynews.co.uk",
+        "url": "https://www.keighleynews.co.uk/news/national/26812569.blast-explosives-factory-leaves-least-one-dead-hundreds-injured/",
+        "title": "Blast at explosives factory leaves at least one dead and hundreds injured"
+      },
+      {
+        "outlet": "houstonpublicmedia.org",
+        "url": "https://www.houstonpublicmedia.org/npr/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds/",
+        "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "rferl.org",
+        "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html",
+        "title": "Powerful Blasts At Serbian Explosives Factory Prompt Evacuations Near Belgrade"
+      },
+      {
+        "outlet": "winknews.com",
+        "url": "https://www.winknews.com/news/international/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/article_269edbbb-48f9-562a-9b5c-df6078205ae1.html",
+        "title": "A huge blast at a Serbian explosives factory injures many, forcing evacuations"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1272199/powerful-blasts-serbian-explosives-factory-prompt-evacuations/",
+        "title": "Powerful Blasts At Serbian Explosives Factory Prompt Evacuations Near Belgrade"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/12/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations",
+        "title": "A huge blast at a Serbian explosives factory injures many, forcing evacuations"
+      },
+      {
+        "outlet": "santamariatimes.com",
+        "url": "https://santamariatimes.com/ap/international/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/article_e2bd760e-36d2-5ca9-90ef-13c6ea63108f.html",
+        "title": "A huge blast at a Serbian explosives factory injures many, forcing evacuations"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/serbia-explosion-arms-factory-baric-s64079",
+        "title": "A huge blast at a Serbian explosives factory injures many, forcing evacuations"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
+        "title": "Huge blast at Serbian explosives factory injures many, forcing evacuations"
+      },
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/europe/20261212/b6c785fec21446ccacfca930d4250bda/c.html",
+        "title": "300 injured in explosions in Serbian capital's suburbs-Xinhua"
+      }
+    ],
+    "outlets": 104
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
