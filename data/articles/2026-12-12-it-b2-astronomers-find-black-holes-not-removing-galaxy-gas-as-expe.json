@@ -1,0 +1,126 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Gli astronomi} {2|scoprono} che {3|i buchi neri} {4|non} stanno {5|rimuovendo} {6|il gas} delle {7|galassie} {8|come} {9|previsto}.",
+    "native": "{1|Astronomers} {2|Find} {3|Black Holes} {4|Not} {5|Removing} {7|Galaxy} {6|Gas} {8|as} {9|Expected}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gli astronomi} {2|hanno analizzato} {3|13 anni} {4|di dati raccolti dai telescopi} {5|e} {6|hanno scoperto} {7|che} {8|i buchi neri supermassicci} {9|potrebbero non rimuovere} {10|il gas} {11|dalle loro galassie} {12|come} {13|si pensava}.",
+          "native": "{1|Astronomers} {2|studied} {3|13 years} {4|of telescope data} {5|and} {6|found} {7|that} {8|supermassive black holes} {9|may not be removing} {10|gas} {11|from their galaxies} {12|as} {13|thought}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|osservato} {3|galassie} {4|dotate di buchi neri attivi} {5|e} {6|hanno scoperto} che {7|queste} {8|contenevano} {9|quantità} {10|di gas} {11|nei loro centri} {12|simili} {13|a} quelle {14|delle galassie} {15|prive di tale attività}.",
+          "native": "{1|They} {2|looked at} {3|galaxies} {4|with active black holes} {5|and} {6|found} {7|they} {8|kept} {12|similar} {9|amounts} {10|of gas} {11|in their centers} {13|as} {14|galaxies} {15|without such activity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo} {2|mette} in discussione {3|le vecchie teorie} {4|su} {5|come} i {6|buchi} {7|neri} {8|influenzino} {9|la formazione} {10|delle stelle}.",
+          "native": "{1|This} {2|challenges} {3|old ideas} {4|about} {5|how} {7|black} {6|holes} {8|affect} {10|star} {9|formation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La ricerca} {2|ha utilizzato} {3|dati} {4|provenienti da ALMA} {5|e} {6|SDSS} {7|per creare} {8|un catalogo} {9|della formazione di gas e di stelle} {10|nelle galassie}.",
+          "native": "{1|The research} {2|used} {3|data} {4|from ALMA} {5|and} {6|SDSS} {7|to create} {8|a catalog} {9|of gas and star formation} {10|in galaxies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli scienziati} {2|hanno confrontato} {3|galassie attive e galassie inattive}, che {4|presentavano} {5|dimensioni} {6|e} {7|tassi} {8|di formazione} {9|stellare} {10|simili}.",
+          "native": "{1|Scientists} {2|compared} {3|active and inactive galaxies} {4|with} {10|similar} {5|sizes} {6|and} {9|star} {8|formation} {7|rates}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|è scoperto} che {3|le galassie attive} {4|contengono} {5|circa} {6|la stessa quantità} {7|di gas} {8|nei loro centri} {9|rispetto alle galassie inattive}.",
+          "native": "{1|They} {2|found} {3|active galaxies} {4|had} {5|about} {6|the same} {7|gas} {8|in their centers} {9|as inactive ones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo} {2|suggerisce che} {3|i buchi neri} {4|potrebbero} {5|non} {6|essere} {7|responsabili della dispersione} {8|di grandi quantità di} {9|gas}.",
+          "native": "{1|This} {2|suggests} {3|black holes} {4|might} {5|not} {6|be} {7|clearing out} {9|gas} {8|on a large scale}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Alcune galassie attive} {2|mostravano} una quantità {3|di gas leggermente inferiore}, {4|ma} {5|questo} {6|non era} {7|sufficiente} {8|per dimostrare} {9|un legame evidente con} {10|l'attività} dei {11|buchi} {12|neri}.",
+          "native": "{1|Some active galaxies} {2|showed} {3|slightly less gas}, {4|but} {5|this} {6|wasn’t} {7|enough} {8|to prove} {9|a clear link to} {12|black} {11|hole} {10|activity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lo studio non} {2|esclude} la possibilità che {3|i buchi neri} {4|rimuovano} {5|il gas in} {6|aree} più {7|limitate}.",
+          "native": "{1|The study doesn’t} {2|rule out} {3|black holes} {4|removing} {5|gas in} {7|smaller} {6|areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Osservazioni precedenti} {2|avevano rilevato} {3|la perdita} {4|di gas} nelle {5|vicinanze} {6|dei buchi neri}, {7|ma} {8|questo nuovo studio} {9|dimostra} che {10|il fenomeno} {11|potrebbe verificarsi} {12|in aree più limitate}.",
+          "native": "{1|Previous observations} {2|found} {4|gas} {3|loss} {5|near} {6|black holes}, {7|but} {8|this new work} {9|shows} {10|it} {11|may happen} {12|in more limited areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli scienziati} {2|devono} {3|ora} {4|comprendere} {5|meglio} {6|quando} {7|e} {8|come} {9|i buchi} {10|neri} {11|influenzano} {12|il gas} presente {13|nelle loro galassie}.",
+          "native": "{1|Scientists} {3|now} {2|need to} {5|better} {4|understand} {6|when} {7|and} {8|how} {10|black} {9|holes} {11|influence} {12|gas} {13|in their galaxies}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T11:00:00+00:00",
+  "id": "2026-12-12-it-b2-astronomers-find-black-holes-not-removing-galaxy-gas-as-expe",
+  "date": "2026-12-12",
+  "published": "2026-12-12T02:22:03+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Astronomers Find Black Holes Not Removing Galaxy Gas as Expected",
+    "url": "https://dailygalaxy.com/2026/12/black-holes-galaxy-gas-discovery/",
+    "publisher": "dailygalaxy.com, rappler.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/black-holes-galaxy-gas-discovery/",
+        "title": "Astronomers Dug Through 13 Years of Telescope Archives and Found Supermassive Black Holes Aren't Clearing Out Their Galaxies' Gas the Way Everyone Assumed"
+      },
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/science/earth-space/astronomers-spot-2-supermassive-black-holes-in-close-proximity/",
+        "title": "Astronomers spot 2 supermassive black holes in close proximity"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/astronomers-spot-two-supermassive-black-holes-in-close-proximity/",
+        "title": "Astronomers spot two supermassive black holes in close proximity"
+      },
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/science/earth-space/astronomers-spot-2-supermassive-black-holes-in-close-proximity/",
+        "title": "Astronomers spot 2 supermassive black holes in close proximity"
+      },
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/black-holes-galaxy-gas-discovery/",
+        "title": "Astronomers Dug Through 13 Years of Telescope Archives and Found Supermassive Black Holes Aren't Clearing Out Their Galaxies' Gas the Way Everyone Assumed"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

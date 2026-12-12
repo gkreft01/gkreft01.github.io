@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|El Senado} {2|se acerca} a un acuerdo para {3|evitar} {4|el cierre} {5|del gobierno}.",
+    "native": "{1|Senate} {2|moves} closer to {3|avoiding} {5|government} {4|shutdown}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Senado} de los {2|Estados} {3|Unidos} {4|ha dado} {5|un paso} {6|para} {7|evitar el} {8|cierre} {9|del gobierno}, {10|al aprobar} {11|un proyecto de ley} {12|que destina fondos} para {13|el funcionamiento del} {14|gobierno} {15|hasta} el {16|19 de} {17|marzo}.",
+          "native": "The {2|U}.{3|S}. {1|Senate} {4|has taken} {5|a step} {6|toward} {7|avoiding a} {9|government} {8|shutdown} {10|by advancing} {11|a bill} {12|to fund} {13|the} {14|government} {15|until} {17|March} {16|19}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|ocurre} {3|antes} {4|de la} fecha {5|límite} {6|del viernes} {7|a la medianoche}.",
+          "native": "{1|This} {2|comes} {3|ahead} {4|of a} {7|midnight} {5|deadline} {6|on Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|el proyecto de ley} {3|no es aprobado}, {4|el gobierno} {5|se verá} obligado a {6|suspender} sus actividades.",
+          "native": "{1|If} {2|the bill} {3|does not pass}, {4|the government} {5|will} {6|shut down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Algunos senadores} {2|están retrasando} {3|la votación final} {4|sobre el} {5|proyecto} {6|de ley de financiación}.",
+          "native": "{1|Some senators} {2|are delaying} {3|the final vote} {4|on the} {6|funding} {5|bill}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un senador republicano}, {2|Rick Scott}, {3|quiere} {4|proponer} {5|una medida} {6|para eliminar} {7|el horario de verano}.",
+          "native": "{1|One Republican senator}, {2|Rick Scott}, {3|wants} {4|to add} {5|a measure} {6|to end} {7|daylight saving time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|ha provocado} {3|retrasos}.",
+          "native": "{1|This} {2|has caused} {3|delays}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El presidente Trump} {2|apoya} {3|esta medida}, {4|pero} {5|afirma que} {6|el objetivo principal} {7|es} {8|mantener} {9|el funcionamiento} {10|del gobierno}.",
+          "native": "{1|President Trump} {2|supports} {3|this measure} {4|but} {5|says} {6|the main goal} {7|is} {8|to keep} {10|the government} {9|running}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los líderes del Senado} {2|están trabajando} {3|para aprobar} {4|el proyecto de ley} {5|antes de} que {6|los legisladores} {7|se tomen} {8|unas vacaciones}.",
+          "native": "{1|Senate leaders} {2|are working} {3|to pass} {4|the bill} {5|before} {6|lawmakers} {7|leave for} {8|the holidays}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|desean} {3|encargarse} {4|de otras tareas importantes}, {5|como} la {6|ratificación de nombramientos} {7|judiciales} {8|y} {9|la aprobación de la ley} {10|agrícola}.",
+          "native": "They {1|also} {2|want to} {3|handle} {4|other important tasks}, {5|like} {7|judicial} {6|confirmations} {8|and} the {10|farm} {9|bill}.",
+          "notes": []
+        },
+        {
+          "target": "Sin {1|embargo}, {2|los desacuerdos} {3|sobre otros temas}, {4|como} la {5|política} {6|hacia Irán}, {7|podrían ralentizar} {8|el proceso}.",
+          "native": "{1|However}, {2|disagreements} {3|over other issues}, {4|like} {6|Iran} {5|policy}, {7|may slow} {8|the process}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un solo senador} {2|puede impedir} {3|que} {4|el proyecto de ley} {5|avance} {6|rápidamente} {7|hacia una votación final}.",
+          "native": "{1|A single senator} {2|can stop} {4|the bill} {3|from} {5|moving} {6|quickly} {7|to a final vote}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T14:15:00+00:00",
+  "id": "2026-12-12-es-b1-senate-moves-closer-to-avoiding-government-shutdown",
+  "date": "2026-12-12",
+  "published": "2026-12-12T01:44:29+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Senate moves closer to avoiding government shutdown",
+    "url": "https://www.wpsdlocal6.com/news/senate-takes-key-step-toward-averting-a-midnight-government-shutdown/article_79cc3aa7-23b4-5863-bd1d-5f3dee97c2de.html",
+    "publisher": "wpsdlocal6.com, signalscv.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wpsdlocal6.com",
+        "url": "https://www.wpsdlocal6.com/news/senate-takes-key-step-toward-averting-a-midnight-government-shutdown/article_79cc3aa7-23b4-5863-bd1d-5f3dee97c2de.html",
+        "title": "Senate takes key step toward averting a midnight government shutdown"
+      },
+      {
+        "outlet": "signalscv.com",
+        "url": "https://signalscv.com/2026/12/senate-advances-house-bill-to-avert-shutdown-ahead-of-midnight-deadline/",
+        "title": "Senate advances House bill to avert shutdown ahead of midnight deadline"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/world/us/government-shutdown-2026-explained-why-the-senate-faces-a-midnight-deadline-how-the-funding-bill-could-keep-agencies-open-until-march-19-trumps-role-and-what-happens-next/articleshow/136654632.cms",
+        "title": "Gov shutdown: Government shutdown 2026 explained: Why the Senate faces a midnight deadline, how the funding bill could keep agencies open until March 19, Trump's role and what happens next"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/11/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      },
+      {
+        "outlet": "wokv.com",
+        "url": "https://www.wokv.com/news/latest-senate/X4RHUELWCI5PRL5V7MVDQBNJMA/",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      },
+      {
+        "outlet": "gazettextra.com",
+        "url": "http://www.gazettextra.com/news/nation_world/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/article_a24e0a17-b9ac-5fda-9867-c76538618306.html",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/national/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/article_d7c87da1-1ef6-503b-bb11-696606d3e1cc.html",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "http://www.idahostatejournal.com/news/national/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/article_be8687d5-9746-5faf-afe4-c7c8f8e7cc48.html",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      },
+      {
+        "outlet": "winknews.com",
+        "url": "https://www.winknews.com/news/international/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/article_55d22a9a-6139-50f4-9d86-3e3468e4ad27.html",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      },
+      {
+        "outlet": "dailygazette.com",
+        "url": "https://www.dailygazette.com/hv360/ap/national/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/article_4b345bd4-d83f-58d1-ac15-b0995dc6d6bf.html",
+        "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline"
+      }
+    ],
+    "outlets": 37
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

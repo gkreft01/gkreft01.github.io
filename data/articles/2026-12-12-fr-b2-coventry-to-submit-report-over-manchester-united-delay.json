@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Coventry} {2|va} {3|soumettre} {4|un rapport} {5|concernant} {6|le retard} lié à {7|Manchester} {8|United}.",
+    "native": "{1|Coventry} {2|to} {3|Submit} {4|Report} {5|Over} {7|Manchester} {8|United} {6|Delay}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'entraîneur de Coventry}, {1|Frank Lampard}, {2|a déclaré} que {3|le club} {4|enverrait} {5|un rapport} {6|à la Premier League} {7|concernant} {8|le retard} {9|pris par} {10|le match} de {11|la semaine} {12|dernière} {13|contre Manchester United}.",
+          "native": "{1|Coventry manager Frank Lampard} {2|said} {3|the club} {4|will send} {5|a report} {6|to the Premier League} {7|about} {8|the late} {9|start to} {12|last} {11|week's} {10|match} {13|against Manchester United}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le match}, {2|que} Manchester {3|United} {4|a remporté} {5|3-1}, {6|était} initialement {7|prévu} {8|pour commencer} {9|à 15h00} {10|GMT}, {11|mais} a finalement {12|débuté} {13|environ} {14|95} {15|minutes} plus {16|tard}.",
+          "native": "{1|The game}, {2|which} {3|United} {4|won} {5|3-1}, {6|was} {7|meant} {8|to start} {9|at 15}:{9|00} {10|GMT} {11|but} {12|began} {13|about} {14|95} {15|minutes} {16|late}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le retard} {2|s'est produit} {3|parce que} {4|des supporters} {5|ont bloqué le} {6|bus} {7|de l'équipe}, l'empêchant {8|de quitter} {9|le centre} {10|d'entraînement} {11|de} {12|Manchester} {11|United}.",
+          "native": "{1|The delay} {2|happened} {3|because} {4|fans} {5|blocked the} {7|team} {6|bus} {8|from leaving} {12|Manchester} {11|United's} {10|training} {9|ground}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le bus} {2|de l'équipe United} {3|s'est} retrouvé {4|bloqué} {5|pendant près d'une heure} {6|après que} {7|des supporters} {8|aient manifesté} {9|contre la direction du club}.",
+          "native": "{2|The United} {1|bus} {3|was} {4|stuck} {5|for almost an hour} {6|after} {7|fans} {8|protested} {9|against the club's ownership}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les joueurs de Coventry} {2|sont arrivés} {3|à l'heure}, {4|mais} ils {5|ont dû} {6|attendre} {7|dans les vestiaires}.",
+          "native": "{1|Coventry's players} {2|arrived} {3|on time} {4|but} {5|had to} {6|wait} {7|in the dressing room}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Leur} {2|routine} {3|habituelle} {4|avant les matchs} {5|a été perturbée}.",
+          "native": "{1|Their} {3|usual} {4|pre-match} {2|routine} {5|was disrupted}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lampard} {2|a déclaré} que {3|le club} {4|préparait} {5|un rapport} {6|pour} {7|le} {8|transmettre} {9|à la ligue}.",
+          "native": "{1|Lampard} {2|said} {3|the club} {4|is preparing} {5|a report} {7|from their side} {6|to} {8|send} {9|to the league}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lampard} {2|a déclaré} que {3|ce retard} {4|n'était pas} {5|de leur faute} {6|et} {7|que} {8|l'équipe} {9|avait} {10|dépassé} {11|cette situation}.",
+          "native": "{1|Lampard} {2|said} {3|the delay} {4|was not} {5|their fault} {6|and} {7|that} {8|the team} {9|moved} {10|on from} {11|the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a} {3|également} {2|déclaré} que {4|ce retard} {5|avait affecté} {6|leurs préparatifs}, {7|mais} qu'il {8|ne} {9|l'invoquerait} {8|pas} {10|pour} expliquer {11|le résultat}.",
+          "native": "{1|He} {3|also} {2|said} {4|the delay} {5|affected} {6|their preparation} {7|but} {9|would} {8|not} {9|blame it} {10|for} {11|the result}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Premier League} {2|pourrait} {3|examiner} {4|l'incident} {5|après avoir reçu le rapport de Coventry}.",
+          "native": "{1|The Premier League} {2|may} {3|look into} {4|the incident} {5|after receiving the report from Coventry}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T22:45:00+00:00",
+  "id": "2026-12-12-fr-b2-coventry-to-submit-report-over-manchester-united-delay",
+  "date": "2026-12-12",
+  "published": "2026-12-12T02:55:59+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Coventry to Submit Report Over Manchester United Delay",
+    "url": "https://english.aawsat.com/sports/5351692-coventry-file-dossier-over-man-utd-delay-says-lampard",
+    "publisher": "aawsat.com, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5351692-coventry-file-dossier-over-man-utd-delay-says-lampard",
+        "title": "Coventry to File Dossier Over Man Utd Delay, Says Lampard"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+        "title": "Premier League: Coventry to file dossier over Man Utd delay"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+        "title": "Premier League: Coventry to file dossier over Man Utd delay"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5351692-coventry-file-dossier-over-man-utd-delay-says-lampard",
+        "title": "Coventry to File Dossier Over Man Utd Delay, Says Lampard"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

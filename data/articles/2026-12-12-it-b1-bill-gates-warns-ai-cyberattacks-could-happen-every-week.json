@@ -1,0 +1,141 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Bill Gates} {2|avverte}: {3|gli attacchi informatici} basati {4|sull'intelligenza artificiale} {5|potrebbero verificarsi} {6|ogni} {7|settimana}.",
+    "native": "{1|Bill Gates} {2|Warns} {4|AI} {3|Cyberattacks} {5|Could Happen} {6|Every} {7|Week}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Bill Gates} {2|ha affermato} che {3|l'intelligenza artificiale} {4|potrebbe portare a} {5|un aumento significativo} {6|degli attacchi informatici}, {6|con} {7|un episodio} che {8|si verifica} quasi {9|ogni} {10|settimana}.",
+          "native": "{1|Bill Gates} {2|says} {3|AI} {4|could lead to} {5|frequent} {6|cyberattacks}, {6|with} {7|something} {8|happening} {9|every} {10|week}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|avvertito} {3|che} {4|gli attacchi informatici} {5|potrebbero causare} {6|la chiusura} {7|di attività commerciali}, {8|la divulgazione} di {9|informazioni riservate} {10|e} {11|danni} {12|ai clienti}.",
+          "native": "{1|He} {2|warned} {3|that} {4|attacks} {5|could} {6|shut} down {7|businesses}, {8|leak} {9|information}, {10|and} {11|harm} {12|customers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gates} {2|ha affermato} che {3|questo} {4|sta} {5|già} {6|accadendo} {7|e} che la situazione {8|peggiorerà} ulteriormente {9|nel 2027}.",
+          "native": "{1|Gates} {2|said} {3|this} {4|is} {5|already} {6|happening} {7|and} {8|will get worse} {9|in 2027}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Gates} {2|ha affermato} che {3|gli aggressori} {4|stanno utilizzando} {5|strumenti} {6|di intelligenza artificiale} {7|per rendere} {8|più semplici} {9|gli attacchi informatici}.",
+          "native": "{1|Gates} {2|said} {3|attackers} {4|are using} {6|AI} {5|tools} {7|to make} {9|cyberattacks} {8|easier}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|menzionato} {3|che} {4|aziende} {5|come DoorDash} {6|hanno scoperto} che {7|i dati} {8|degli utenti} {9|venivano accessibili} {10|tramite} {11|l'intelligenza artificiale}.",
+          "native": "{1|He} {2|mentioned} {3|that} {4|businesses} {5|like DoorDash} {6|found} {8|user} {7|data} {9|accessed} {10|through} {11|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|inoltre} {3|affermato} che {4|l'intelligenza artificiale} {5|potrebbe essere utilizzata} {6|per individuare} {7|le vulnerabilità} {8|dei sistemi} {9|e} {10|accelerare} {11|gli attacchi}.",
+          "native": "{1|He} {2|also} {3|said} {4|AI} {5|could be used} {6|to find} {7|weaknesses} {8|in systems} {9|and} {10|speed up} {11|attacks}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Negli} {2|attacchi} più {3|recenti}, {4|l'intelligenza artificiale} {5|è stata utilizzata} {6|per violare} {7|sistemi}, {8|inclusi} {9|quelli} {10|relativi a} {11|settori cruciali} {12|come l'acqua e l'energia}.",
+          "native": "{1|In} {3|recent} {2|attacks}, {4|AI} {5|was used} {6|to break into} {7|systems}, {8|including} {9|those} {10|in} {11|critical areas} {12|like water and power}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esperti} {2|raccomandano} {3|ora} l'utilizzo di sistemi {4|di crittografia più avanzati} {5|per proteggersi} {6|dalle} {7|minacce} generate {8|dall'intelligenza artificiale}.",
+          "native": "{1|Experts} are {3|now} {2|urging} {4|stronger encryption} {5|to protect} {6|against} {8|AI-powered} {7|threats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gates} {2|ritiene} che {3|un nuovo organismo} {4|di regolamentazione} {5|dell'intelligenza artificiale} {6|potrebbe contribuire} a {7|garantire} {8|la sicurezza} {9|di questi strumenti} {10|e} a {11|prevenire} {12|un uso improprio}.",
+          "native": "{1|Gates} {2|believes} {3|a new} {5|AI} {4|regulator} {6|could help} {7|keep} {9|these tools} {8|safe} {10|and} {11|prevent} {12|misuse}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T14:45:00+00:00",
+  "id": "2026-12-12-it-b1-bill-gates-warns-ai-cyberattacks-could-happen-every-week",
+  "date": "2026-12-12",
+  "published": "2026-12-12T02:43:50+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Bill Gates Warns AI Cyberattacks Could Happen Every Week",
+    "url": "https://www.aol.com/articles/bill-gates-says-nightmare-ai-133321000.html",
+    "publisher": "aol.com, theepochtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/bill-gates-says-nightmare-ai-133321000.html",
+        "title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027"
+      },
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/us/bill-gates-warns-ai-cyberattacks-will-be-happening-every-week-6135815",
+        "title": "Bill Gates Warns AI Cyberattacks Will Be 'Happening Every Week'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "businessinsider.com",
+        "url": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12",
+        "title": "Bill Gates Warns AI Nightmare Scenario Is Rising Cyberattacks"
+      },
+      {
+        "outlet": "cnbcafrica.com",
+        "url": "https://www.cnbcafrica.com/2026/bill-gates-says-cyberattacks-will-be-happening-every-week-as-ai-proliferates",
+        "title": "Bill Gates says cyberattacks will be 'happening every week' as AI proliferates"
+      },
+      {
+        "outlet": "digit.in",
+        "url": "https://www.digit.in/news/general/microsoft-co-founder-bill-gates-warns-of-weekly-cyberattacks-in-2027-as-hackers-turn-to-advanced-ai-models.html",
+        "title": "Microsoft co-founder Bill Gates warns of weekly cyberattacks in 2027 as hackers turn to advanced AI models"
+      },
+      {
+        "outlet": "the-independent.com",
+        "url": "https://www.the-independent.com/tech/bill-gates-ai-hack-every-week-2027-b3101106.html",
+        "title": "'There will be something happening every week': Bill Gates warns of relentless wave of cyberattacks by 2027"
+      },
+      {
+        "outlet": "newser.com",
+        "url": "https://www.newser.com/story/401507/bill-gates-get-ready-for-weekly-ai-powered-cyberattacks.html",
+        "title": "Bill Gates: Get Ready for Weekly AI-Powered Cyberattacks"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/bill-gates-ai-cyberattacks-intensify-2027-3810787",
+        "title": "Bill Gates Says He Expects Cyberattacks 'Happening Every Week' as AI Tools Grow More Powerful"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1427319-bill-gates-warns-his-biggest-ai-nightmare-is-already-happening",
+        "title": "Bill Gates warns his biggest AI nightmare is already happening"
+      },
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/us/bill-gates-warns-ai-cyberattacks-will-be-happening-every-week-6135815",
+        "title": "Bill Gates Warns AI Cyberattacks Will Be 'Happening Every Week'"
+      }
+    ],
+    "outlets": 9
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

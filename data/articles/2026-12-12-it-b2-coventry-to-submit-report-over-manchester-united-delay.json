@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Coventry} {2|presenterà} {3|un rapporto} {4|riguardo} al {5|ritardo} relativo {6|al Manchester} {7|United}.",
+    "native": "{1|Coventry} to {2|Submit} {3|Report} {4|Over} {6|Manchester} {7|United} {5|Delay}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'allenatore del Coventry}, {1|Frank Lampard}, {2|ha dichiarato} che {3|il club} {4|invierà} {5|un rapporto} {6|alla Premier League} {7|riguardo} {8|al ritardo} con cui {9|è iniziata} {10|la partita} {11|contro il Manchester United} della {12|scorsa} {13|settimana}.",
+          "native": "{1|Coventry manager Frank Lampard} {2|said} {3|the club} {4|will send} {5|a report} {6|to the Premier League} {7|about} {8|the late} {9|start} to {12|last} {13|week's} {10|match} {11|against Manchester United}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La partita}, {2|vinta} {3|dal United} {4|per 3-1}, {5|era prevista} {6|per iniziare} {7|alle 15}:{8|00} {9|GMT}, {10|ma} {11|è cominciata} {12|circa 95 minuti dopo}.",
+          "native": "{1|The game}, which {3|United} {2|won} {4|3-1}, {5|was meant} {6|to start} {7|at 15}:{8|00} {9|GMT} {10|but} {11|began} {12|about 95 minutes late}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il ritardo} {2|è stato causato} dai {3|tifosi} che {4|hanno impedito} {5|all'autobus della squadra} {6|di lasciare} {7|il centro} {8|di allenamento} {9|del} {10|Manchester} {9|United}.",
+          "native": "{1|The delay} {2|happened because} {3|fans} {4|blocked} {5|the team bus} {6|from leaving} {10|Manchester} {9|United's} {8|training} {7|ground}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'autobus} della squadra di calcio {2|United} {3|è rimasto bloccato} {4|per quasi un'ora}, {5|a seguito} delle {6|proteste} {7|dei tifosi} {8|contro la proprietà del club}.",
+          "native": "{1|The} {2|United} {1|bus} {3|was stuck} {4|for almost an hour} {5|after} {7|fans} {6|protested} {8|against the club's ownership}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I giocatori del Coventry} {2|sono arrivati} {3|puntuali}, {4|ma} hanno {5|dovuto} {6|aspettare} {7|negli spogliatoi}.",
+          "native": "{1|Coventry's players} {2|arrived} {3|on time} {4|but} {5|had to} {6|wait} {7|in the dressing room}.",
+          "notes": []
+        },
+        {
+          "target": "La {1|loro} {2|consueta} {3|routine} {4|preparatoria alla partita} {5|è stata interrotta}.",
+          "native": "{1|Their} {2|usual} {4|pre-match} {3|routine} {5|was disrupted}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lampard} {2|ha dichiarato} che {3|il club} {4|sta preparando} {5|un rapporto} da {6|inviare alla} {7|lega}.",
+          "native": "{1|Lampard} {2|said} {3|the club} {4|is preparing} {5|a report} {7|from their side} {6|to send to} {7|the league}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lampard} {2|ha dichiarato} che {3|il ritardo} {4|non era} {5|colpa loro} {6|e} {7|che} {8|la squadra} {9|ha superato} {10|l'episodio}.",
+          "native": "{1|Lampard} {2|said} {3|the delay} {4|was not} {5|their fault} {6|and} {7|that} {8|the team} {9|moved on from} {10|the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|anche} {3|affermato} che {4|il ritardo} {5|aveva influito} {6|sulla loro preparazione}, {7|ma} {8|non} {9|ha} voluto {10|attribuire} {11|il risultato a} {12|questo fattore}.",
+          "native": "{1|He} {2|also} {3|said} {4|the delay} {5|affected} {6|their preparation} {7|but} {9|would} {8|not} {10|blame} {12|it} {11|for the result}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Premier League} {2|potrebbe} {3|avviare un'indagine} {4|sull'incidente} {5|dopo} {6|aver ricevuto} {7|il rapporto} {8|da parte del Coventry}.",
+          "native": "{1|The Premier League} {2|may} {3|look into} {4|the incident} {5|after} {6|receiving} {7|the report} {8|from Coventry}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T22:45:00+00:00",
+  "id": "2026-12-12-it-b2-coventry-to-submit-report-over-manchester-united-delay",
+  "date": "2026-12-12",
+  "published": "2026-12-12T03:04:59+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Coventry to Submit Report Over Manchester United Delay",
+    "url": "https://english.aawsat.com/sports/5351692-coventry-file-dossier-over-man-utd-delay-says-lampard",
+    "publisher": "aawsat.com, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5351692-coventry-file-dossier-over-man-utd-delay-says-lampard",
+        "title": "Coventry to File Dossier Over Man Utd Delay, Says Lampard"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+        "title": "Premier League: Coventry to file dossier over Man Utd delay"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+        "title": "Premier League: Coventry to file dossier over Man Utd delay"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/sports/5351692-coventry-file-dossier-over-man-utd-delay-says-lampard",
+        "title": "Coventry to File Dossier Over Man Utd Delay, Says Lampard"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

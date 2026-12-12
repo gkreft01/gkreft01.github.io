@@ -1,0 +1,126 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Astronomerer} {2|oppdager} at {3|sorte hull} {4|ikke fjerner} {5|gassen} i {6|galaksene} {7|i} den grad man {8|hadde forventet}.",
+    "native": "{1|Astronomers} {2|Find} {3|Black Holes} {4|Not Removing} {6|Galaxy} {5|Gas} {7|as} {8|Expected}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Astronomer} {2|har analysert} {3|data fra teleskoper} {4|over 13 år} {5|og} {6|funnet ut} {7|at supermassive sorte hull} {8|kanskje ikke fjerner} {9|gass} {10|fra galaksene sine} {11|slik} {12|man tidligere trodde}.",
+          "native": "{1|Astronomers} {2|studied} {4|13 years} {3|of telescope data} {5|and} {6|found} {7|that supermassive black holes} {8|may not be removing} {9|gas} {10|from their galaxies} {11|as} {12|thought}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|undersøkte} {3|galakser} {4|med aktive sorte hull} {5|og} {6|fant at} {7|de} {8|inneholdt} {9|omtrent like} store {10|mengder} {11|gass} {12|i sine sentre} {13|som galakser uten slik aktivitet}.",
+          "native": "{1|They} {2|looked at} {3|galaxies} {4|with active black holes} {5|and} {6|found} {7|they} {8|kept} {9|similar} {10|amounts} {11|of gas} {12|in their centers} {13|as galaxies without such activity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|utfordrer} {3|gamle ideer} {4|om hvordan sorte hull påvirker stjerneformasjon}.",
+          "native": "{1|This} {2|challenges} {3|old ideas} {4|about how black holes affect star formation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Forskningen} {2|brukte} {3|data} {4|fra ALMA} {5|og} {6|SDSS} {7|for å lage} {8|en katalog} {9|over gass}- {9|og stjernedannelse} {10|i galakser}.",
+          "native": "{1|The research} {2|used} {3|data} {4|from ALMA} {5|and} {6|SDSS} {7|to create} {8|a catalog} {9|of gas and star formation} {10|in galaxies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forskere} {2|sammenlignet} {3|aktive og inaktive galakser} {4|som hadde omtrent samme størrelse og stjernedannelseshastighet}.",
+          "native": "{1|Scientists} {2|compared} {3|active and inactive galaxies} {4|with similar sizes and star formation rates}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|fant at} {3|aktive galakser} {4|hadde} {5|omtrent} {6|samme} mengde {7|gass} {8|i sentrum} {9|som inaktive galakser}.",
+          "native": "{1|They} {2|found} {3|active galaxies} {4|had} {5|about} {6|the same} {7|gas} {8|in their centers} {9|as inactive ones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|antyder at} {3|sorte hull} {4|kanskje} {5|ikke} {6|fjerner} {7|gass} {8|i stor skala}.",
+          "native": "{1|This} {2|suggests} {3|black holes} {4|might} {5|not be} {6|clearing out} {7|gas} {8|on a large scale}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Noen aktive galakser} {2|viste} {3|en litt mindre mengde gass}, {4|men} {5|dette} {6|var ikke} {7|tilstrekkelig} {8|for å bevise} {9|en klar sammenheng} {10|med} {11|aktivitet} i {12|sorte} {13|hull}.",
+          "native": "{1|Some active galaxies} {2|showed} {3|slightly less gas}, {4|but} {5|this} {6|wasn’t} {7|enough} {8|to prove} {9|a clear link} {10|to} {12|black} {13|hole} {11|activity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Studien} {2|utelukker} {3|ikke} at {4|sorte hull} {5|kan fjerne} {6|gass} {7|fra mindre områder}.",
+          "native": "{1|The study} {3|doesn’t} {2|rule out} {4|black holes} {5|removing} {6|gas} {7|in smaller areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tidligere observasjoner} {2|har vist at} det {3|kan} {4|forekomme tap} {5|av gass} {6|i nærheten} {7|av sorte hull}, {8|men} {9|denne nye studien} {10|viser at} {11|det} {3|kan} {12|skje} {13|i mer begrensede områder}.",
+          "native": "{1|Previous observations} {2|found} {5|gas} {4|loss} {6|near} {7|black holes}, {8|but} {9|this new work} {10|shows} {11|it} {3|may} {12|happen} {13|in more limited areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forskere} {2|trenger} {3|nå} {4|å} få en {5|bedre} {6|forståelse av} {7|når} {8|og} {9|hvordan sorte} {10|hull} {11|påvirker} {12|gassen} {13|i galaksene de} befinner seg i.",
+          "native": "{1|Scientists} {3|now} {2|need} {4|to} {5|better} {6|understand} {7|when} {8|and} {9|how black} {10|holes} {11|influence} {12|gas} {13|in their galaxies}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T11:00:00+00:00",
+  "id": "2026-12-12-no-b2-astronomers-find-black-holes-not-removing-galaxy-gas-as-expe",
+  "date": "2026-12-12",
+  "published": "2026-12-12T02:31:48+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Astronomers Find Black Holes Not Removing Galaxy Gas as Expected",
+    "url": "https://dailygalaxy.com/2026/12/black-holes-galaxy-gas-discovery/",
+    "publisher": "dailygalaxy.com, rappler.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/black-holes-galaxy-gas-discovery/",
+        "title": "Astronomers Dug Through 13 Years of Telescope Archives and Found Supermassive Black Holes Aren't Clearing Out Their Galaxies' Gas the Way Everyone Assumed"
+      },
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/science/earth-space/astronomers-spot-2-supermassive-black-holes-in-close-proximity/",
+        "title": "Astronomers spot 2 supermassive black holes in close proximity"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/astronomers-spot-two-supermassive-black-holes-in-close-proximity/",
+        "title": "Astronomers spot two supermassive black holes in close proximity"
+      },
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/science/earth-space/astronomers-spot-2-supermassive-black-holes-in-close-proximity/",
+        "title": "Astronomers spot 2 supermassive black holes in close proximity"
+      },
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/black-holes-galaxy-gas-discovery/",
+        "title": "Astronomers Dug Through 13 Years of Telescope Archives and Found Supermassive Black Holes Aren't Clearing Out Their Galaxies' Gas the Way Everyone Assumed"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Des tirs} {2|dans} {3|une mosquée} {4|de Milwaukee} {5|ont fait} {6|deux} {7|morts}.",
+    "native": "{1|Shooting} {2|at} {4|Milwaukee} {3|Mosque} {5|Leaves} {6|Two} {7|Dead}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Selon la police}, {2|une fusillade} {3|dans une mosquée de Milwaukee} {4|a fait} {5|deux} {6|morts}, {7|dont} {8|l'auteur de l'attaque}.",
+          "native": "{2|A shooting} {3|at a Milwaukee mosque} {4|left} {5|two} {6|people dead}, {7|including} {8|the attacker}, {1|according to police}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incident} {2|s'est produit} à {3|l'extérieur du centre islamique} de diffusion de la connaissance, {4|lors d'une} {5|cérémonie} {6|de prière}.",
+          "native": "{1|The incident} {2|happened} {3|outside the Islamic Dawah Center} {4|during a} {6|prayer} {5|service}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selon} {2|des témoins}, {3|l'agresseur} {4|a été abattu} {5|par un} {6|agent} {7|armé} {8|avant} {9|de} {10|mourir}.",
+          "native": "{2|Witnesses} {1|said} {3|the attacker} {4|was shot} {5|by an} {7|armed} {6|guard} {8|before} {9|he} {10|died}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les autorités} {2|ont déclaré} que {3|le suspect}, {4|identifié} {5|comme} {6|Kaiden} {7|Fitterer}, {8|âgé de 19 ans}, {9|a ouvert} {10|le feu} {11|dans le parking} {12|avant d'être abattu}.",
+          "native": "{1|Authorities} {2|said} {3|the suspect}, {4|identified} {5|as} {8|19-year-old} {6|Kaiden} {7|Fitterer}, {9|opened} {10|fire} {11|in the parking lot} {12|before being shot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une vidéo} {2|montrait} {3|qu'il} {4|avait diffusé en direct} {5|l'attaque}.",
+          "native": "{1|A video} {2|showed} {3|him} {4|livestreaming} {5|the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La police} {2|estime} que {3|cette fusillade} {4|est une} {5|attaque} {6|ciblée} {7|contre la communauté musulmane}.",
+          "native": "{1|Police} {2|believe} {3|the shooting} {4|was a} {6|targeted} {5|attack} {7|on the Muslim community}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La mosquée}, {2|qui} {3|propose} {4|également} {5|un programme de réinsertion} {6|pour les musulmans sortant de prison}, {7|fait} {8|actuellement} {9|l'objet d'une enquête}.",
+          "native": "{1|The mosque}, {2|which} {4|also} {3|runs} {5|a re-entry program} {6|for formerly imprisoned Muslims}, {7|is} {8|now} {9|under investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les autorités} {2|ont demandé} {3|au public} {4|d'éviter} {5|la zone}.",
+          "native": "{1|Officials} {2|urged} {3|the public} {4|to avoid} {5|the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le FBI} {2|apporte} {3|son aide} {4|à l'enquête}.",
+          "native": "{1|The FBI} {2|is} {3|helping} {4|with the probe}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-11T20:30:00+00:00",
+  "id": "2026-12-12-fr-b1-shooting-at-milwaukee-mosque-leaves-two-dead",
+  "date": "2026-12-12",
+  "published": "2026-12-12T01:52:26+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Shooting at Milwaukee Mosque Leaves Two Dead",
+    "url": "https://www.singletonargus.com.au/story/9407833/two-dead-including-gunman-in-us-mosque-shooting/",
+    "publisher": "singletonargus.com.au, kcby.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "singletonargus.com.au",
+        "url": "https://www.singletonargus.com.au/story/9407833/two-dead-including-gunman-in-us-mosque-shooting/",
+        "title": "Two dead, including gunman, in US mosque shooting"
+      },
+      {
+        "outlet": "kcby.com",
+        "url": "https://kcby.com/news/nation-world/milwaukee-police-responding-to-shooting-with-multiple-victims-at-islamic-center-shot-hurt-injuries-islamic-dawa-center-islam-failth-religion",
+        "title": "2 dead, including 19-year-old suspect, in shooting at Islamic center in Milwaukee: police"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1270697/police-respond-to-shooting-at-islamic-dawa-center-in-milwaukee-wisconsin/",
+        "title": "Police respond to shooting at Islamic Dawa Center in Milwaukee, Wisconsin"
+      },
+      {
+        "outlet": "10news.com",
+        "url": "https://www.10news.com/us-news/crime/police-respond-to-milwaukee-islamic-center-shooting-multiple-victims-possible",
+        "title": "Police respond to Milwaukee Islamic center shooting, multiple victims possible"
+      },
+      {
+        "outlet": "rawstory.com",
+        "url": "https://www.rawstory.com/islamic-dawa-center-milwaukee/",
+        "title": "'Suspected mass shooting' after Islamic center shooting in Milwaukee: report"
+      },
+      {
+        "outlet": "nypost.com",
+        "url": "https://nypost.com/2026/12/11/us-news/multiple-victims-in-shooting-at-milwaukee-islamic-center/",
+        "title": "'Multiple victims' in shooting at Milwaukee Islamic center"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+        "title": "Multiple victims feared in Milwaukee Islamic centre shooting"
+      },
+      {
+        "outlet": "foxnews.com",
+        "url": "https://www.foxnews.com/us/milwaukee-police-responding-shooting-citys-islamic-dawa-center",
+        "title": "Milwaukee police respond to shooting at Islamic Dawa Center"
+      },
+      {
+        "outlet": "dailycaller.com",
+        "url": "https://dailycaller.com/2026/12/11/muslim-community-center-milwaukee-shooting/",
+        "title": "Shooting At Islamic Center In Milwaukee: 'Large Police Presence'"
+      },
+      {
+        "outlet": "the-sun.com",
+        "url": "https://www.the-sun.com/news/17431791/",
+        "title": "'Multiple victims' feared in Milwaukee Islamic center mass shooting after suspect 'opened fire for 4 mins during prayer'"
+      }
+    ],
+    "outlets": 90
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
