@@ -1,0 +1,160 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Die {1|älteste} {2|Person} {3|der Welt} ist {4|im Alter von} {5|117 Jahren} {6|gestorben}; {7|der Titel} {8|geht nun an} {9|eine Amerikanerin}.",
+    "native": "{3|World's} {1|Oldest} {2|Person} {6|Dies} {4|at} {5|117}; {7|Title} {8|Goes to} {9|American}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die älteste Person der Welt}, {2|Ethel Caterham}, {3|ist} {4|im Alter von} {5|117 Jahren} {6|gestorben}.",
+          "native": "{1|The world's oldest person}, {2|Ethel Caterham}, {3|has} {6|died} {4|at} {5|117}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|erlebte} {3|zwei Weltkriege} {4|und} {5|überlebte} {6|die Coronavirus-Pandemie}.",
+          "native": "{1|She} {2|lived through} {3|two world wars} {4|and} {5|survived} {6|the coronavirus}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Titel} {2|gehört} {3|nun} {4|Naomi Whitehead}, {5|einer 116-jährigen Frau} {6|aus Pennsylvania}.",
+          "native": "{1|The title} {3|now} {2|belongs} to {4|Naomi Whitehead}, {5|an 116-year-old} {6|from Pennsylvania}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Caterham} {2|verstarb} {3|friedlich} {4|in ihrem Schlaf} {5|in einem Pflegeheim in England}.",
+          "native": "{1|Caterham} {2|died} {3|peacefully} {4|in her sleep} {5|at a care home in England}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|war} die {3|britische} {4|Person}, {5|deren Lebensspanne} {6|bisher} am {5|längsten} {7|dokumentiert ist}.",
+          "native": "{1|She} {2|was} the {5|longest-lived} {3|British} {4|person} {6|ever} {7|recorded}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die neue älteste Person}, {2|Naomi Whitehead}, {3|wurde} {4|1910} {5|geboren} {6|und} {7|hat} {8|viele Enkelkinder}.",
+          "native": "{1|The new oldest person}, {2|Naomi Whitehead}, {3|was} {5|born} {4|in 1910} {6|and} {7|has} {8|many grandchildren}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Caterham} {2|lernte} {3|ihren Ehemann} {4|im Jahr 1931} kennen {5|und} {6|lebte} {5|anschließend} {7|an verschiedenen Orten}, {8|darunter Hongkong und Gibraltar}.",
+          "native": "{1|Caterham} {2|met} {3|her husband} {4|in 1931} {5|and} {6|lived} {7|in several places} {8|including Hong Kong and Gibraltar}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|überlebte} {3|COVID-19 im} Alter von {4|110 Jahren}.",
+          "native": "{1|She} {2|survived} {3|COVID-19 at} {4|110}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte} {3|auch}, dass {4|das Geheimnis für} {5|ein langes Leben} darin {6|bestehe}, {7|Streitigkeiten} {8|zu vermeiden} {9|und} {10|eine positive Einstellung} {11|zu bewahren}.",
+          "native": "{1|She} {3|also} {2|said} {4|the secret to} {5|long life} {6|was} {8|to avoid} {7|arguments} {9|and} {11|stay} {10|positive}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Whitehead} {2|ist} {3|der erste Amerikaner} {4|seit über zehn Jahren}, {5|der} {6|diesen Titel} {7|innehat}.",
+          "native": "{1|Whitehead} {2|is} {3|the first American} {5|to} {7|hold} {6|the title} {4|in over ten years}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|führt} {3|ihre lange Lebensdauer auf} {4|das Nichtrauchen}, {5|den Verzicht auf Alkohol} {6|und} {7|gute} {8|Gene} {2|zurück}.",
+          "native": "{1|She} {2|credits} {3|her long life to} {4|not smoking}, {5|not drinking}, {6|and} {7|good} {8|genes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|hat} {3|mehr als 50 Ur-Ur-Enkelkinder}.",
+          "native": "{1|She} {2|has} {3|more than 50 great-great-grandchildren}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T06:30:00+00:00",
+  "id": "2026-12-12-de-b1-world-s-oldest-person-dies-at-117-title-goes-to-american",
+  "date": "2026-12-12",
+  "published": "2026-12-12T18:15:22+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "World's Oldest Person Dies at 117; Title Goes to American",
+    "url": "https://www.geo.tv/latest/694845-worlds-oldest-person-ethel-caterham-dies-at-117",
+    "publisher": "geo.tv, wral.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "geo.tv",
+        "url": "https://www.geo.tv/latest/694845-worlds-oldest-person-ethel-caterham-dies-at-117",
+        "title": "World's oldest person Ethel Caterham dies at 117"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/21cbd-ethel-caterham-the-worlds-oldest-person-dies-at-117-the-title-passes-to-an-american/",
+        "title": "Ethel Caterham, the world's oldest person, dies at 117; the title passes to an American"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780",
+        "title": "Ethel Caterham, world's oldest person, dies aged 117 in England"
+      },
+      {
+        "outlet": "timesofmalta.com",
+        "url": "https://timesofmalta.com/article/world-oldest-person-ethel-caterham-dies-117.1138472",
+        "title": "World's oldest person Ethel Caterham dies at 117"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/world/africa/worlds-oldest-person-ethel-caterham-dies-at-117-2013154",
+        "title": "World's Oldest Person Ethel Caterham Dies at 117"
+      },
+      {
+        "outlet": "ktvu.com",
+        "url": "https://www.ktvu.com/news/ethel-caterham-worlds-oldest-person-dies-117-reports",
+        "title": "Ethel Caterham, world's oldest person, dies at 117: Reports"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/worlds-oldest-person-ethel-caterham-dies-at-117-she-travelled-alone-to-india-at-18-lived-through-two-world-wars-and-followed-a-simple-yes-philosophy/articleshow/136674083.cms",
+        "title": "World's oldest person Ethel Caterham dies at 117: She travelled alone to India at 18, lived through two world wars and followed a simple 'yes' philosophy"
+      },
+      {
+        "outlet": "winnipegsun.com",
+        "url": "https://www.winnipegsun.com/news/world/worlds-oldest-person-ethel-caterham-dies-at-117/article_90cd55c0-afbb-5b2e-afb2-079796b124ee.html",
+        "title": "World's oldest person Ethel Caterham dies at 117"
+      },
+      {
+        "outlet": "lankanewspapers.com",
+        "url": "https://www.lankanewspapers.com/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117",
+        "title": "World's Oldest Person Ethel Caterham Dies at 117"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/12/world_aposs_oldest_person_ethel_caterham_dies_apospeacefully/",
+        "title": "World's oldest person Ethel Caterham dies 'peacefully in her sleep' at 117"
+      }
+    ],
+    "outlets": 79
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
