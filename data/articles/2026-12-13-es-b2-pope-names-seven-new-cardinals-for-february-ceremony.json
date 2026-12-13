@@ -1,0 +1,150 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|El Papa} {2|nombra a} {3|siete} {4|nuevos} {5|cardenales para} {6|la ceremonia} {7|de febrero}.",
+    "native": "{1|Pope} {2|Names} {3|Seven} {4|New} {5|Cardinals for} {7|February} {6|Ceremony}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Papa León XIV} {2|ha anunciado} la designación {3|de siete nuevos cardenales}, {4|quienes} {5|serán nombrados} {6|en una ceremonia} que tendrá lugar {7|en febrero de 2027}.",
+          "native": "{1|Pope Leo XIV} {2|has announced} {3|seven new cardinals} {4|who} {5|will be named} {6|at a ceremony} {7|in February 2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El evento} {2|tendrá} {3|lugar} {4|durante un Consistorio Extraordinario}, y {5|marcará} {6|la primera vez} {7|que} {8|el Papa} {9|crea} {10|nuevos cardenales} {11|durante su pontificado}.",
+          "native": "{1|The event} {2|will} {3|take place} {4|during an Extraordinary Consistory}, {5|marking} {6|the first time} {8|he} {7|has} {9|created} {10|new cardinals} {11|during his papacy}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Entre los nuevos cardenales} {2|se encuentra} {3|el arzobispo Ronald Hicks} {4|de Nueva York}, {5|quien} {6|fue nombrado} {7|recientemente} {8|para su cargo actual}.",
+          "native": "{1|The new cardinals} {2|include} {3|Archbishop Ronald Hicks} {4|of New York}, {5|who} {6|was} {7|recently} {6|appointed} {8|to his current role}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Otros nombres} {2|incluyen} al {3|arzobispo Laurent Ulrich} {4|de París}, {5|al arzobispo José Manuel Imbamba} {6|de Angola} {7|y} {8|al arzobispo Charles Phillip Richard Moth} {9|de Inglaterra}.",
+          "native": "{1|Other names} {2|include} {3|Archbishop Laurent Ulrich} {4|of Paris}, {5|Archbishop Jose Manuel Imbamba} {6|of Angola}, {7|and} {8|Archbishop Charles Phillip Richard Moth} {9|of England}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El Papa} {2|expresó} {3|su} {4|deseo} de que {5|los cardenales} {6|trabajen} {7|juntos} {8|y} {9|se escuchen} {10|mutuamente}.",
+          "native": "{1|The Pope} {2|said} {3|he} {4|wants} {5|the cardinals} {6|to work} {7|together} {8|and} {9|listen to} {10|each other}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|mencionó} {3|que} {4|la ceremonia} {5|durará} {6|cuatro} {7|días}, lo que {5|es} {8|más tiempo} {9|que en ocasiones anteriores}.",
+          "native": "He {1|also} {2|mentioned} {3|that} {4|the ceremony} {5|will last} {6|four} {7|days}, {8|longer} {9|than previous ones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los nuevos cardenales} {2|se unirán} {3|al Colegio} {4|Cardenalicio}, {5|que} {6|actualmente} {7|cuenta con} {8|246 miembros}.",
+          "native": "{1|The new cardinals} {2|will join} {3|the College of} {4|Cardinals}, {5|which} {6|now} {7|has} {8|246 members}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Los {1|cardenales} {2|menores de 80 años} {3|pueden participar en} {4|la elección} {5|de un nuevo papa}.",
+          "native": "{1|Cardinals} {2|under 80} {3|can help} {4|choose} {5|a new pope}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La ceremonia} {2|se} {3|llevará} {2|a cabo} {4|el 22 de febrero}.",
+          "native": "{1|The ceremony} {3|will} {2|happen} {4|on February 22}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Papa} {2|dijo} {3|que} {4|busca} {5|fomentar} {6|una mayor colaboración} {7|entre} los {8|cardenales} {9|provenientes de diferentes partes del mundo}.",
+          "native": "{1|The Pope} {2|said} {3|he} {4|is looking} {5|for} {6|more teamwork} {7|among} {8|cardinals} {9|from different parts of the world}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T12:15:00+00:00",
+  "id": "2026-12-13-es-b2-pope-names-seven-new-cardinals-for-february-ceremony",
+  "date": "2026-12-13",
+  "published": "2026-12-13T18:53:40+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Pope Names Seven New Cardinals for February Ceremony",
+    "url": "http://www.azerbaijannews.net/news/279501350/pope-leo-xiv-announces-appointment-of-seven-new-cardinals-at-extraordinary-consistory-in-february-2027-his-first-papacy-appointments",
+    "publisher": "azerbaijannews.net, kvia.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "azerbaijannews.net",
+        "url": "http://www.azerbaijannews.net/news/279501350/pope-leo-xiv-announces-appointment-of-seven-new-cardinals-at-extraordinary-consistory-in-february-2027-his-first-papacy-appointments",
+        "title": "Pope Leo XIV announces appointment of seven new Cardinals at Extraordinary Consistory in February 2027; his first papacy appointments"
+      },
+      {
+        "outlet": "kvia.com",
+        "url": "https://kvia.com/news/us-world/cnn-world/2026/12/13/pope-leo-names-his-first-batch-of-cardinals-including-archbishop-of-new-york/",
+        "title": "Pope Leo names his first batch of cardinals, including Archbishop of New York"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article_d445d01c-dd9e-5bc9-bb55-19061a924e85.html",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "erienewsnow.com",
+        "url": "https://www.erienewsnow.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article_7c87e64f-68a5-5c8c-a582-b995fc7b62f4.html",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "bordermail.com.au",
+        "url": "https://www.bordermail.com.au/story/9408290/pope-leo-to-appoint-first-seven-cardinals-of-his-papacy/",
+        "title": "Pope Leo to appoint first seven cardinals of his papacy"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/pope-leo-xiv-names-seven-cardinals-ronald/",
+        "title": "Pope Leo XIV names Ronald Hicks among first seven cardinals"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "kdhnews.com",
+        "url": "https://kdhnews.com/news/world/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article_77834b25-2fe3-5984-9547-784789f6c0b1.html",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/world/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church-including-new-york-city-archbishop/",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/13/world/pope-cardinals-princes-of-the-church/",
+        "title": "Pope announces first new cardinals, adding 7 new 'princes' of the church"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

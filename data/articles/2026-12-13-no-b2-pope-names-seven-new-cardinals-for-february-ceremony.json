@@ -1,0 +1,150 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Paven} {2|utnevner} {3|syv} {4|nye} {5|kardinaler} {6|som skal delta på} {7|en seremoni} {8|i februar}.",
+    "native": "{1|Pope} {2|Names} {3|Seven} {4|New} {5|Cardinals} {6|for} {8|February} {7|Ceremony}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Pave Leo XIV} {2|har kunngjort} at {3|syv nye kardinaler} {4|vil bli utnevnt} {5|ved en seremoni} {6|i februar 2027}.",
+          "native": "{1|Pope Leo XIV} {2|has announced} {3|seven new cardinals} who {4|will be named} {5|at a ceremony} {6|in February 2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Arrangementet} {2|vil finne} {3|sted} {4|under et ekstraordinært konsistorium}, {5|og markerer} {6|første gang} {7|han} {8|utnevner} {9|nye kardinaler} {10|under sin pontifikat}.",
+          "native": "{1|The event} {2|will take} {3|place} {4|during an Extraordinary Consistory}, {5|marking} {6|the first time} {7|he} {8|has created} {9|new cardinals} {10|during his papacy}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|De nye kardinalene} {2|inkluderer} {3|erkebiskop Ronald Hicks} {4|fra New York}, {5|som} {6|nylig} {7|ble utnevnt} {8|til sin nåværende stilling}.",
+          "native": "{1|The new cardinals} {2|include} {3|Archbishop Ronald Hicks} {4|of New York}, {5|who} {7|was} {6|recently} {7|appointed} {8|to his current role}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Andre navn} {2|inkluderer} {3|erkebiskop Laurent Ulrich} {4|fra Paris}, {5|erkebiskop Jose Manuel Imbamba} {6|fra Angola}, {7|og} {8|erkebiskop Charles Phillip Richard Moth} {9|fra England}.",
+          "native": "{1|Other names} {2|include} {3|Archbishop Laurent Ulrich} {4|of Paris}, {5|Archbishop Jose Manuel Imbamba} {6|of Angola}, {7|and} {8|Archbishop Charles Phillip Richard Moth} {9|of England}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Paven} {2|sa at} {3|han} {4|ønsker at} {5|kardinalene} {6|skal} {7|samarbeide} {8|og} {9|lytte} {10|til hverandre}.",
+          "native": "{1|The Pope} {2|said} {3|he} {4|wants} {5|the cardinals} {6|to} {7|work together} {8|and} {9|listen} {10|to each other}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|nevnte} {3|også} {4|at} {5|seremonien} {6|vil vare i} {7|fire} {8|dager}, noe som {9|er lenger} {10|enn tidligere seremonier}.",
+          "native": "{1|He} {3|also} {2|mentioned} {4|that} {5|the ceremony} {6|will last} {7|four} {8|days}, {9|longer} {10|than previous ones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De nye kardinalene} {2|vil} {3|bli en del} {4|av kardinalkollegiet}, {5|som} {6|nå} {7|har} {8|246 medlemmer}.",
+          "native": "{1|The new cardinals} {2|will} {3|join} {4|the College of Cardinals}, {5|which} {6|now} {7|has} {8|246 members}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Kardinaler} som er {2|under 80} år {3|kan delta} i {4|valget} {5|av en ny pave}.",
+          "native": "{1|Cardinals} {2|under 80} {3|can help} {4|choose} {5|a new pope}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Seremonien} {2|vil finne sted} {3|den 22}. {3|februar}.",
+          "native": "{1|The ceremony} {2|will happen} {3|on February 22}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Paven} {2|sa at} {3|han} {4|ønsker} å {5|fremme} {6|mer samarbeid} {7|blant} {8|kardinaler} {9|fra forskjellige deler av verden}.",
+          "native": "{1|The Pope} {2|said} {3|he} {4|is looking} {5|for} {6|more teamwork} {7|among} {8|cardinals} {9|from different parts of the world}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T12:15:00+00:00",
+  "id": "2026-12-13-no-b2-pope-names-seven-new-cardinals-for-february-ceremony",
+  "date": "2026-12-13",
+  "published": "2026-12-13T18:57:50+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Pope Names Seven New Cardinals for February Ceremony",
+    "url": "http://www.azerbaijannews.net/news/279501350/pope-leo-xiv-announces-appointment-of-seven-new-cardinals-at-extraordinary-consistory-in-february-2027-his-first-papacy-appointments",
+    "publisher": "azerbaijannews.net, kvia.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "azerbaijannews.net",
+        "url": "http://www.azerbaijannews.net/news/279501350/pope-leo-xiv-announces-appointment-of-seven-new-cardinals-at-extraordinary-consistory-in-february-2027-his-first-papacy-appointments",
+        "title": "Pope Leo XIV announces appointment of seven new Cardinals at Extraordinary Consistory in February 2027; his first papacy appointments"
+      },
+      {
+        "outlet": "kvia.com",
+        "url": "https://kvia.com/news/us-world/cnn-world/2026/12/13/pope-leo-names-his-first-batch-of-cardinals-including-archbishop-of-new-york/",
+        "title": "Pope Leo names his first batch of cardinals, including Archbishop of New York"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article_d445d01c-dd9e-5bc9-bb55-19061a924e85.html",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "erienewsnow.com",
+        "url": "https://www.erienewsnow.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article_7c87e64f-68a5-5c8c-a582-b995fc7b62f4.html",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "bordermail.com.au",
+        "url": "https://www.bordermail.com.au/story/9408290/pope-leo-to-appoint-first-seven-cardinals-of-his-papacy/",
+        "title": "Pope Leo to appoint first seven cardinals of his papacy"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/pope-leo-xiv-names-seven-cardinals-ronald/",
+        "title": "Pope Leo XIV names Ronald Hicks among first seven cardinals"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "kdhnews.com",
+        "url": "https://kdhnews.com/news/world/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article_77834b25-2fe3-5984-9547-784789f6c0b1.html",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/world/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church-including-new-york-city-archbishop/",
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/13/world/pope-cardinals-princes-of-the-church/",
+        "title": "Pope announces first new cardinals, adding 7 new 'princes' of the church"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
