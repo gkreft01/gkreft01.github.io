@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Les Républicains} {2|remportent} les {3|dernières} {4|élections} {5|législatives} {6|aux États-Unis}.",
+    "native": "{1|Republicans} {2|win} {3|final} {5|House} {4|races} {6|in US} {5|midterms}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les Républicains} {2|ont remporté} {3|les deux dernières élections législatives} {4|aux États-Unis} lors {5|des élections de mi-mandat}, {6|après} {7|des votes} {8|de second tour} {9|en Louisiane}.",
+          "native": "{1|Republicans} {2|won} {3|the last two House races} {4|in the US} {5|midterms} {6|after} {8|runoff} {7|votes} {9|in Louisiana}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les résultats} {2|signifient} que {3|les démocrates} {4|conservent} {5|la majorité} à {6|la Chambre} des représentants, {7|avec 260 sièges}, {8|tandis} que les {9|républicains} en {10|détiennent} {11|175}.",
+          "native": "{1|The results} {2|mean} {3|the Democrats} {4|keep} {5|control} {6|of the House} {7|with 260 seats}, {8|while} {9|Republicans} {10|have} {11|175}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les élections} {2|ont été perçues} {3|comme} {4|un test} {5|de l'appui} {6|dont bénéficie} {7|le} {8|président} {7|Trump} pour {9|un second} {10|mandat}.",
+          "native": "{1|The elections} {2|were seen} {3|as} {4|a test} {5|of support} {6|for} {8|President} {7|Trump's} {9|second} {10|term}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les élections de second tour} {2|ont eu lieu} {3|parce qu'aucun candidat} {4|n'avait obtenu} {5|suffisamment de voix} {6|en novembre}.",
+          "native": "{1|The runoffs} {2|happened} {3|because no candidate} {4|got} {5|enough votes} {6|in November}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dans les deux districts}, {2|les Républicains} {3|ont recueilli} un {4|nombre} {5|total} de {4|voix} {6|supérieur} {7|à} celui {8|des Démocrates}.",
+          "native": "{1|In both districts}, {2|Republicans} {3|got} {6|more} {5|total} {4|votes} {7|than} {8|Democrats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gabe Firment} {2|et} {3|Blake Miguez} {4|ont remporté} les élections, {5|remplaçant} ainsi {6|deux} {7|démocrates} qui {8|ne se représentaient} pas.",
+          "native": "{1|Gabe Firment} {2|and} {3|Blake Miguez} {4|won}, {5|replacing} {6|two} {8|retiring} {7|Democrats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le président Trump} {2|les} {3|a félicités} {4|sur sa} {5|plateforme} de {6|médias} {7|sociaux}.",
+          "native": "{1|President Trump} {3|praised} {2|them} {4|on his} {7|social} {6|media} {5|platform}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les démocrates} {2|avaient} {3|déjà} {4|remporté} la majorité à {5|la Chambre} des représentants, {6|avec 214 sièges}, {7|avant les élections} {8|de mi-mandat}.",
+          "native": "{1|The Democrats} {2|had} {3|already} {4|won} {5|the House} {6|with 214 seats} {7|before the} {8|midterms}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont ajouté} {3|davantage} {4|de sièges} {5|après le second tour}.",
+          "native": "{1|They} {2|added} {3|more} {4|seats} {5|after the runoffs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les résultats} {2|montrent} {3|également} {4|des modifications} {5|dans} {6|la manière dont} les {7|circonscriptions} {8|électorales} {9|sont définies}, {10|ce qui} a eu {11|un impact sur} {12|le résultat}.",
+          "native": "{1|The results} {3|also} {2|show} {4|changes} {5|in} {6|how} {8|voting} {7|districts} {9|are drawn}, {10|which} {11|affected} {12|the outcome}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Sénat} {2|est} {3|également} {4|contrôlé} {5|par les démocrates}, qui {6|disposent} de {7|56 sièges} {8|contre 44} pour les républicains.",
+          "native": "{1|The Senate} {2|is} {3|also} {4|controlled} {5|by Democrats} {6|with} {7|56 seats} {8|to 44}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T04:00:00+00:00",
+  "id": "2026-12-13-fr-b1-republicans-win-final-house-races-in-us-midterms",
+  "date": "2026-12-13",
+  "published": "2026-12-13T13:04:04+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Republicans win final House races in US midterms",
+    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+    "publisher": "bbc.co.uk, ksl.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+        "title": "Republicans win last two House seats of midterms following Louisiana runoffs"
+      },
+      {
+        "outlet": "ksl.com",
+        "url": "https://www.ksl.com:443/article/51651500/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "joplinglobe.com",
+        "url": "https://www.joplinglobe.com/region/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_5736ab1a-9e15-5d59-9920-e0b7bc4d38dd.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/national/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_814a192c-f03f-5464-8631-ec453498235b.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_a3e59357-aa60-5823-aca7-4f96cde1f1a2.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "couriernews.com",
+        "url": "https://www.couriernews.com/news/national/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_d90d46f4-3817-5ac9-aa1c-a11f8fbe70cd.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "https://www.idahostatejournal.com/news/national/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_eec4dbd9-6485-548b-aea6-af2daaf77a97.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "ktbs.com",
+        "url": "https://www.ktbs.com/news/national_politics/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_ba863167-c9b4-5312-9fac-2d03ae104450.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+        "title": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects"
+      },
+      {
+        "outlet": "goshennews.com",
+        "url": "https://www.goshennews.com/news/national_news/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_6cb76208-73c0-5d7d-adda-2b46e3400382.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      }
+    ],
+    "outlets": 24
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

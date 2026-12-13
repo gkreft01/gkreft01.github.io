@@ -1,0 +1,136 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ein Tiger} wurde {2|nach} {3|einer einwöchigen Suche} {4|in Indien} {5|gefangen} genommen. Er war zuvor {6|entkommen}.",
+    "native": "{1|Tiger} {5|Recaptured} {6|Alive} {2|After} {3|Week-Long Search} {4|in India}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Beamte} {2|im Süden Indiens} haben {3|einen Tiger} {4|gefangen}, {5|nachdem} sie {6|eine Woche lang} nach ihm {7|gesucht hatten}.",
+          "native": "{1|Officials} {2|in southern India} {4|captured} {3|a tiger} alive {5|after} {6|a week-long} {7|search}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der 12-jährige männliche Tiger} ist {2|am 5}. {2|Dezember} {3|aus einem Rettungszentrum in Chennai} {4|entkommen}. {5|Helfer} {6|setzten} {7|Wärmedrohnen}, {8|speziell ausgebildete Elefanten} {9|und} {10|lebende} {11|Köder} {6|ein}, {12|um} {13|den Tiger} {14|aufzuspüren}.",
+          "native": "{1|The 12-year-old male tiger} {4|escaped} {3|from a rescue centre in Chennai} {2|on December 5}. {5|Rescuers} {6|used} {7|thermal drones}, {8|trained elephants}, {9|and} {10|live} {11|bait} {12|to} {14|track} {13|it} {14|down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Tiger}, der {2|mit} {3|dem Namen GFD22} {4|bekannt ist}, {5|wurde} {6|zuvor} {7|mit dem Tod von zwei Mitarbeitern} in {8|Verbindung gebracht}.",
+          "native": "{1|The tiger}, {4|known} {2|as} {3|GFD22}, {5|was} {6|previously} {8|linked} {7|to the deaths of two workers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Umweltminister Ranjith Kumar} {2|bestätigte}, dass {3|das Tier} {4|gesund} {5|und} {6|aktiv} {7|sei}.",
+          "native": "{1|Forest minister Ranjith Kumar} {2|confirmed} {3|the animal} {7|was} {4|healthy} {5|and} {6|active}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eine detaillierte Untersuchung} {2|wird klären}, {3|wie} {4|es} zu {5|der Ausreißerhandlung gekommen} ist, {6|und} Maßnahmen {7|zur Verbesserung} {8|der} {9|Sicherheit im} {10|Tierheim} ergreifen.",
+          "native": "{1|A detailed review} {2|will check} {3|how} {4|it} {5|escaped} {6|and} {7|improve} {9|security at} {8|the} {10|rescue centre}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Suche} {2|umfasste} {3|Hunderte} {4|von Beamten}, {4|Elefanten und Spezialeinheiten}.",
+          "native": "{1|The search} {2|involved} {3|hundreds} {4|of officials}, {4|elephants}, {4|and commandos}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Schulen} {2|und} {3|Wohnhäuser} {4|in der Nähe des} betroffenen {5|Gebiets} {6|wurden} {7|aus Sicherheitsgründen} {8|geschlossen}.",
+          "native": "{1|Schools} {2|and} {3|homes} {4|near the} {5|area} {6|were} {8|closed} {7|for safety}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Tiger} {2|wurde} {3|schließlich} {4|am Sonntag} {5|gefangen}, {6|nachdem} {7|ein vorheriger} {8|Versuch}, {9|ihn} mit {10|einem Beruhigungsmittel zu betäuben}, {11|in der Woche} {12|zuvor} {13|fehlgeschlagen} war.",
+          "native": "{1|The tiger} {2|was} {3|finally} {5|caught} {4|on Sunday} {6|after} {7|a} {13|failed} {8|attempt} {10|to tranquilise} {9|it} {12|earlier} {11|in the week}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T01:45:00+00:00",
+  "id": "2026-12-13-de-b2-tiger-recaptured-alive-after-week-long-search-in-india",
+  "date": "2026-12-13",
+  "published": "2026-12-13T12:48:56+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Tiger Recaptured Alive After Week-Long Search in India",
+    "url": "https://www.asiaone.com/asia/rescuers-capture-elusive-tiger-after-frustrating-8-day-search-southern-india",
+    "publisher": "asiaone.com, dailymirror.lk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "asiaone.com",
+        "url": "https://www.asiaone.com/asia/rescuers-capture-elusive-tiger-after-frustrating-8-day-search-southern-india",
+        "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India"
+      },
+      {
+        "outlet": "dailymirror.lk",
+        "url": "https://www.dailymirror.lk/international/Escaped-tiger-recaptured-alive-in-India-after-a-week-on-loose/107-357192",
+        "title": "Escaped tiger recaptured alive in India after a week on loose"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/india-news/escaped-tiger-captured-alive-after-days-long-search-in-tamil-nadu-s-vandalur-101797123451866.html",
+        "title": "Escaped tiger captured alive after days-long search in Tamil Nadu's Vandalur"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+        "title": "Escaped tiger recaptured alive in India after a week on loose"
+      },
+      {
+        "outlet": "openthemagazine.com",
+        "url": "https://openthemagazine.com/india/chennais-runaway-tiger-was-hiding-in-less-than-a-square-kilometre-why-did-it-take-eight-days-to-catch-him",
+        "title": "Chennai's Escaped Tiger: How T-37 Eluded Capture for Eight Days in Dense Forest"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/vandalur-zoo-tiger-12-year-old-bengal-tiger-recaptured-alive-after-eight-day-search-operation-involving-350-personnel-nsg-commandos-drones-and-trained-elephants-in-chennai/articleshow/136693204.cms",
+        "title": "Vandalur Zoo tiger: 12-year-old Bengal tiger recaptured alive after eight-day search operation involving 350 personnel, NSG commandos, drones and trained elephants in Chennai"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/12/officials-capture-aging-and-injured-tiger-after-frustrating-8-day-search-in-southern-india",
+        "title": "Officials capture aging and injured tiger after frustrating 8-day search in southern India"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/officials-capture-aging-and-injured-tiger-after-frustrating-8-day-search-in-southern-india/article_cd946978-7f10-540d-b45b-1d14b700f0a8.html",
+        "title": "Officials capture aging and injured tiger after frustrating 8-day search in southern India"
+      },
+      {
+        "outlet": "leadertelegram.com",
+        "url": "http://www.leadertelegram.com/news/nation-world/officials-capture-aging-and-injured-tiger-after-frustrating-8-day-search-in-southern-india/article_8243c4be-5e3f-5071-8dc4-220c9e387dc6.html",
+        "title": "Officials capture aging and injured tiger after frustrating 8-day search in southern India"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/world/officials-capture/II6SN4IBMA44DPU4SI4H5XIOR4/",
+        "title": "Aging and injured tiger captured after 8-day hunt in India's Tamil Nadu state"
+      }
+    ],
+    "outlets": 67
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

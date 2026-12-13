@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Die Republikaner} {2|gewinnen} {3|die letzten Wahlkreise} im Repräsentantenhaus bei {4|den Zwischenwahlen} in {5|den USA}.",
+    "native": "{1|Republicans} {2|win} {3|final House races} in {5|US} {4|midterms}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Republikaner} {2|haben} {3|die letzten beiden Parlamentswahlen} {4|in den} {5|USA} bei {6|den Zwischenwahlen} {2|gewonnen}, {7|nachdem} {8|in Louisiana} {9|Stichwahlen} stattgefunden hatten.",
+          "native": "{1|Republicans} {2|won} {3|the last two House races} {4|in the} {5|US} {6|midterms} {7|after} {9|runoff} {6|votes} {8|in Louisiana}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Ergebnisse} {2|bedeuten}, {2|dass} {3|die Demokraten} {4|weiterhin} {5|die Mehrheit} {6|im Repräsentantenhaus} {4|haben} {7|und} {8|260 Sitze} {7|innehaben}, {9|während} {10|die Republikaner} {11|175 Sitze} gewinnen {7|konnten}.",
+          "native": "{1|The results} {2|mean} {3|the Democrats} {4|keep} {5|control} {6|of the House} {8|with 260 seats}, {9|while} {10|Republicans} {7|have} {11|175}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Wahlen} {2|wurden} {3|als} {4|ein Test} {5|für die Unterstützung} {6|von Präsident Trumps zweiter Amtszeit} {7|angesehen}.",
+          "native": "{1|The elections} {2|were} {7|seen} {3|as} {4|a test} {5|of support} {6|for President Trump's second term}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Stichwahlen} fanden {2|statt}, {3|weil} {4|im November} {5|kein Kandidat} {6|genügend Stimmen} {7|erhalten hatte}.",
+          "native": "{1|The runoffs} {2|happened} {3|because} {5|no candidate} {7|got} {6|enough votes} {4|in November}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In beiden Wahlkreisen} {2|erhielten} {3|die Republikaner} {4|insgesamt mehr Stimmen} {5|als} die {6|Demokraten}.",
+          "native": "{1|In both districts}, {3|Republicans} {2|got} {4|more total votes} {5|than} {6|Democrats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gabe Firment} {2|und} {3|Blake Miguez} {4|haben gewonnen} und damit {5|zwei amtierende Demokraten} {6|abgelöst}, die in den Ruhestand gehen.",
+          "native": "{1|Gabe Firment} {2|and} {3|Blake Miguez} {4|won}, {6|replacing} {5|two retiring Democrats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Präsident Trump} {2|lobte} {3|sie} {4|auf seiner Social-Media-Plattform}.",
+          "native": "{1|President Trump} {2|praised} {3|them} {4|on his social media platform}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Demokraten} {2|hatten} {3|bereits} {4|vor den Zwischenwahlen} {5|die Mehrheit im} {6|Repräsentantenhaus} {7|mit 214 Sitzen} {8|gewonnen}.",
+          "native": "{1|The Democrats} {2|had} {3|already} {8|won} {5|the} {6|House} {7|with 214 seats} {4|before the midterms}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nach den Stichwahlen} wurden {2|weitere Sitzplätze} {3|hinzugefügt}.",
+          "native": "They {3|added} {2|more seats} {1|after the runoffs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Ergebnisse} {2|zeigen} {3|außerdem} {4|Veränderungen} {5|bei der Gestaltung} {6|der Wahlbezirke}, {7|was} {8|sich} auf {9|das Wahlergebnis} {8|ausgewirkt} hat.",
+          "native": "{1|The results} {3|also} {2|show} {4|changes} {5|in how} {6|voting districts} {5|are drawn}, {7|which} {8|affected} {9|the outcome}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Senat} {2|wird} {3|ebenfalls} {4|von Demokraten} {5|kontrolliert}, die {6|56} {7|der 100 Sitze} {8|innehaben}, während die Republikaner {9|44 Sitze} {10|haben}.",
+          "native": "{1|The Senate} {2|is} {3|also} {5|controlled} {4|by Democrats} {8|with} {6|56} {7|seats} {10|to} {9|44}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T04:00:00+00:00",
+  "id": "2026-12-13-de-b1-republicans-win-final-house-races-in-us-midterms",
+  "date": "2026-12-13",
+  "published": "2026-12-13T13:08:30+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Republicans win final House races in US midterms",
+    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+    "publisher": "bbc.co.uk, ksl.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+        "title": "Republicans win last two House seats of midterms following Louisiana runoffs"
+      },
+      {
+        "outlet": "ksl.com",
+        "url": "https://www.ksl.com:443/article/51651500/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "joplinglobe.com",
+        "url": "https://www.joplinglobe.com/region/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_5736ab1a-9e15-5d59-9920-e0b7bc4d38dd.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/national/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_814a192c-f03f-5464-8631-ec453498235b.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_a3e59357-aa60-5823-aca7-4f96cde1f1a2.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "couriernews.com",
+        "url": "https://www.couriernews.com/news/national/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_d90d46f4-3817-5ac9-aa1c-a11f8fbe70cd.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "https://www.idahostatejournal.com/news/national/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_eec4dbd9-6485-548b-aea6-af2daaf77a97.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "ktbs.com",
+        "url": "https://www.ktbs.com/news/national_politics/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_ba863167-c9b4-5312-9fac-2d03ae104450.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+        "title": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects"
+      },
+      {
+        "outlet": "goshennews.com",
+        "url": "https://www.goshennews.com/news/national_news/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/article_6cb76208-73c0-5d7d-adda-2b46e3400382.html",
+        "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+      }
+    ],
+    "outlets": 24
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
