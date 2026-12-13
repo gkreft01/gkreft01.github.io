@@ -1,0 +1,152 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Der {1|belgische} {2|Premierminister} {3|tritt zurück}, {4|nachdem Budgetverhandlungen gescheitert} sind.",
+    "native": "{1|Belgium's} {2|PM} {3|Steps Down} {4|After Budget Talks Fail}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der} {2|belgische} {1|Premierminister} {3|Bart} {4|De Wever} {5|ist zurückgetreten}, {6|nachdem} er {7|keine} {8|Einigung} {9|über} {10|den Staatshaushalt des Landes} {11|erzielen} {7|konnte}.",
+          "native": "{2|Belgium's} {1|Prime Minister} {3|Bart} {4|De Wever} {5|has resigned} {6|after} {7|failing} {11|to reach} {8|an agreement} {9|on} {10|the country's budget}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der König} {2|akzeptierte} {3|seinen Rücktritt} {4|und} {5|bat} {6|die Regierung}, {7|weiterhin} {8|in einer Übergangsregierung} {9|zu} {10|arbeiten}.",
+          "native": "{1|The king} {2|agreed to} {3|his resignation} {4|and} {5|asked} {6|the government} {9|to} {7|continue} {10|working} {8|in a caretaker role}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De Wever} {2|hatte versucht}, {3|eine Einigung} {4|mit seinen Koalitionspartnern} {5|zu erzielen}, {6|konnte} {7|sich} {8|aber} {9|nicht} {10|darauf} {7|einigen}, {11|wie} {12|man} {13|bis 2029} {14|10 Milliarden Euro} {15|aus dem Haushaltsdefizit} {16|abbauen} sollte.",
+          "native": "{1|De Wever} {2|had tried} {5|to find} {3|a deal} {4|with his coalition partners} {8|but} {6|could} {9|not} {7|agree} {10|on} {11|how} {12|to} {16|cut} {14|10 billion euros} {15|from the deficit} {13|by 2029}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Rücktritt der Regierung} {2|bedeutet nicht}, dass {3|sofort} {4|Neuwahlen} {5|stattfinden werden}.",
+          "native": "{1|The government's resignation} {2|does not mean} {4|new elections} {5|will happen} {3|right away}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politische Parteien} {2|können versuchen}, {3|eine neue Regierung} {4|zu bilden}, {5|indem} sie {6|das derzeitige Parlament} {5|nutzen}.",
+          "native": "{1|Political parties} {2|can try} {4|to form} {3|a new government} {5|using} {6|the current parliament}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wenn} {2|sie} {3|sich nicht einigen können}, {4|könnte} {5|Belgien} {6|eine lange Phase} {7|politischer Unsicherheit} {8|erleben}.",
+          "native": "{1|If} {2|they} {3|cannot agree}, {5|Belgium} {4|might} {8|face} {6|a long period} {7|of political uncertainty}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Regierung von De Wever} {2|wird} {3|ihre täglichen Aufgaben} {4|weiterhin} {5|wahrnehmen}, {6|bis} {7|eine neue Regierung} {8|gebildet wird}.",
+          "native": "{1|De Wever's government} {2|will} {4|continue} {5|to handle} {3|daily tasks} {6|until} {7|a new one} {8|is formed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Belgien} {2|hat} {3|eine Geschichte} {4|von schwierigen Koalitionsverhandlungen}.",
+          "native": "{1|Belgium} {2|has} {3|a history} {4|of difficult coalition talks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|dauerte über} {3|fünf Jahre}, {4|bis} {5|nach den} {6|Wahlen} von {7|2010} {8|eine Regierung} {9|gebildet} werden konnte.",
+          "native": "{1|It} {2|took over} {3|five years} {4|to} {9|form} {8|a government} {5|after the} {7|2010} {6|elections}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die hohe Staatsverschuldung des Landes} {2|und} {3|die jüngsten Herausforderungen} {4|wie} die {5|Pandemie} {6|und} {7|die Energiekrise} {8|haben} {9|die Haushaltsverhandlungen} {10|noch schwieriger} {11|gemacht}.",
+          "native": "{1|The country's high debt} {2|and} {3|recent challenges} {4|like} the {5|pandemic} {6|and} {7|energy crisis} {8|have} {11|made} {9|budget talks} {10|even harder}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Europäische Kommission} {2|erwartet}, dass {3|die Staatsverschuldung Belgiens} {4|in diesem} {5|Jahr} {6|auf 110} % {6|des Bruttoinlandsprodukts} {7|ansteigen} wird.",
+          "native": "{1|The European Commission} {2|expects} {3|Belgium's debt} {7|to rise} {6|to 110}% {6|of its economy} {4|this} {5|year}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Überschrift 2}",
+          "native": "{1|headline2}",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T14:30:00+00:00",
+  "id": "2026-12-13-de-b2-belgium-s-pm-steps-down-after-budget-talks-fail",
+  "date": "2026-12-13",
+  "published": "2026-12-13T01:27:16+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Belgium's PM Steps Down After Budget Talks Fail",
+    "url": "https://www.dailyexcelsior.com/belgian-pm-de-wever-resigns-amid-collapse-of-budget-talks/",
+    "publisher": "dailyexcelsior.com, bignewsnetwork.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailyexcelsior.com",
+        "url": "https://www.dailyexcelsior.com/belgian-pm-de-wever-resigns-amid-collapse-of-budget-talks/",
+        "title": "Belgian PM De Wever resigns amid collapse of budget talks"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279500496/roundup-belgium-faces-political-uncertainty-after-govt-resigns-over-budget-deadlock",
+        "title": "Roundup: Belgium faces political uncertainty after gov't resigns over budget deadlock"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/12/belgian-pm-to-resubmit-resignation-over-budget-impasse",
+        "title": "Belgian PM to resubmit resignation over budget impasse"
+      },
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/business/2026/12/12/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/",
+        "title": "Belgium's prime minister resigns after failing to break budget deadlock"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/12/belgium-pm-wever-resigns-after-failing-to-break-budget-deadlock",
+        "title": "Belgium PM Wever resigns after failing to break budget deadlock"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/business/belgian-prime/MEMB3NPHNAYT3LBRYVFPCLVE7U/",
+        "title": "Belgium's prime minister resigns after failing to break budget deadlock"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/europe/belgian-prime-minister-resigns-updated-541846",
+        "title": "Belgian Prime Minister resigns"
+      },
+      {
+        "outlet": "rockymounttelegram.com",
+        "url": "http://www.rockymounttelegram.com/news/world/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article_39255bcd-a187-5a16-9023-29ffbf807cb4.html",
+        "title": "Belgium's prime minister resigns after failing to break budget deadlock"
+      },
+      {
+        "outlet": "the-messenger.com",
+        "url": "https://www.the-messenger.com/news/world/article_c98d12a0-4f03-5e46-8914-9767afd9491f.html",
+        "title": "Belgium's prime minister resigns after failing to break budget deadlock"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/belgiums-prime-minister-bart-de-wever-resigns-after-failing-to-break-budget-deadlock/articleshow/136683022.cms",
+        "title": "Belgium's prime minister Bart De Wever resigns after failing to break budget deadlock"
+      }
+    ],
+    "outlets": 78
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

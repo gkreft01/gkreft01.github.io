@@ -1,0 +1,136 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Selskapet} {2|hevder at} {3|duer} {4|er} {5|droner}, men {6|forskere} {7|er skeptiske}.",
+    "native": "{1|Company} {2|Claims} {3|Pigeons} {4|Are} {5|Drones}, {6|Scientists} {7|Doubt} It",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Et selskap} {2|hevder} at {3|de} {4|har omgjort} {5|duer} {6|til droner}, {7|men} {8|forskere} {9|er ikke overbevist}.",
+          "native": "{1|A company} {2|says} {3|it} {4|has turned} {5|pigeons} {6|into drones}, {7|but} {8|scientists} {9|are not convinced}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet}, {2|Neiry}, {3|hevder} at {4|de} {5|kan kontrollere} {6|duer} {7|ved hjelp} av {8|elektroder} {9|implantert i hjernen deres}, {10|for å få} {11|dem} til {12|å fly} {13|i bestemte retninger}.",
+          "native": "{1|The company}, {2|Neiry}, {3|claims} {4|it} {5|can control} {6|pigeons} {7|using} {8|electrodes} {9|in their brains} {10|to make} {11|them} {12|fly} {13|in certain directions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fuglene} {2|har} {3|også} {4|kameraer} {5|som kan ta} {6|bilder} {7|fra luften}.",
+          "native": "{1|The birds} {3|also} {2|have} {4|cameras} {5|to take} {6|pictures} {7|from the air}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forskere} {2|sier at} {3|det} {4|er} {5|vanskelig} {6|å tro}, {7|fordi} {8|fuglehjerner} {9|ikke fungerer} på samme {10|måte som fjernstyrte fly}.",
+          "native": "{1|Scientists} {2|say} {3|it} {4|is} {5|hard} {6|to believe} {7|because} {8|bird brains} {9|are not} {10|like remote-controlled planes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|sier at} {3|teknologien} {4|ikke er} {5|avansert} {6|nok} {7|til å få} {8|duer} til {9|å følge} {10|komplekse instruksjoner}.",
+          "native": "{1|They} {2|say} {3|the technology} {4|is not} {5|advanced} {6|enough} {7|to make} {8|pigeons} {9|follow} {10|complex commands}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Noen eksperter} {2|sier at} det å {3|sende} {4|signaler} {5|til en dyrs hjerne} {6|kan påvirke} {7|bevegelsene}, {8|men} {9|å kontrollere} {10|den} {11|nøyaktig} {12|slik som} {13|Neiry} {14|hevder}, {15|er ikke} {16|mulig} {17|ennå}.",
+          "native": "{1|Some experts} {2|say} {3|sending} {4|signals} {5|to an animal’s brain} {6|can affect} {7|its movement}, {8|but} {9|controlling} {10|it} {11|exactly} {12|as} {13|Neiry} {14|claims} {15|is not} {16|possible} {17|yet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En professor} {2|sa at} {3|hjernen} {4|ikke er organisert} {5|på} {6|en enkel måte}, {7|som for eksempel} \"{8|venstre}\" {9|eller} \"{10|høyre}\".",
+          "native": "{1|A professor} {2|said} {3|the brain} {4|is not organized} {5|in} {6|simple directions} {7|like} {8|left} {9|or} {10|right}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En annen forsker} {2|sa at} {3|enkelte deler} {4|av det Neiry driver med} {5|kan være} {6|mulig}, {7|men} {8|ikke} {9|alt} {10|de} {11|påstår}.",
+          "native": "{1|Another scientist} {2|said} {3|some parts} {4|of what Neiry is doing} {5|might be} {6|possible}, {7|but} {8|not} {9|everything} {10|they} {11|are claiming}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|tror at} {3|selskapet} {4|kanskje ikke viser} {5|all den opplæringen} som {6|duene} {7|har fått}.",
+          "native": "{1|They} {2|think} {3|the company} {4|may not be showing} {5|all the training} {6|the pigeons} {7|have had}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Neiry} {2|hevder} at {3|deres duer} {4|kan fly} {5|uten} å {6|kreve betaling} {7|eller} {8|spesielle tillatelser}.",
+          "native": "{1|Neiry} {2|says} {3|its pigeons} {4|can fly} {5|without} {6|charging} {7|or} {8|special permits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|kan} {3|også} {4|manøvrere} {5|rundt hindringer} {6|og} {7|fly} {8|der} {9|fly} {10|ikke kan}.",
+          "native": "{1|They} {2|can} {3|also} {4|navigate} {5|around obstacles} {6|and} {7|fly} {8|where} {9|planes} {10|cannot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Imidlertid} {2|har} {3|selskapet} {4|ikke} {5|delt} {6|detaljert informasjon} {7|om hvordan teknologien fungerer}.",
+          "native": "{1|However}, {3|the company} {2|has} {4|not} {5|shared} {6|detailed information} {7|about how its technology works}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forskere} {2|er} {3|skeptiske} {4|og} {5|sier at} {6|det er behov for} {7|mer forskning} {8|før} {9|de} {10|kan tro på} {11|påstandene}.",
+          "native": "{1|Scientists} {2|are} {3|skeptical} {4|and} {5|say} {7|more research} {6|is needed} {8|before} {9|they} {10|can believe} {11|the claims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Debatten} {2|viser} {3|hvor langt} {4|teknologien} {5|kan gå} {6|når} det gjelder å {7|kontrollere} {8|dyr}.",
+          "native": "{1|The debate} {2|shows} {3|how far} {4|technology} {5|can go} {6|in} {7|controlling} {8|animals}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T20:15:00+00:00",
+  "id": "2026-12-13-no-b2-company-claims-pigeons-are-drones-scientists-doubt-it",
+  "date": "2026-12-13",
+  "published": "2026-12-13T02:09:28+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Company Claims Pigeons Are Drones, Scientists Doubt It",
+    "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+    "publisher": "inquirer.com, bostonglobe.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "inquirer.com",
+        "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/12/world/company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul/",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/12/world/company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul/",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      },
+      {
+        "outlet": "inquirer.com",
+        "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

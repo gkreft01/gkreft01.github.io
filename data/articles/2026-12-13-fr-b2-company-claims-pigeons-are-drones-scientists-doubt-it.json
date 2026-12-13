@@ -1,0 +1,136 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Une entreprise} {2|affirme que} {3|les pigeons} {4|sont} des {5|drones}, mais {6|les scientifiques} {7|expriment} {8|des} {7|doutes}.",
+    "native": "{1|Company} {2|Claims} {3|Pigeons} {4|Are} {5|Drones}, {6|Scientists} {7|Doubt} {8|It}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Une entreprise} {2|affirme} {3|avoir transformé} {4|des pigeons} {5|en drones}, {6|mais} {7|les scientifiques} {8|ne sont pas convaincus}.",
+          "native": "{1|A company} {2|says} it {3|has turned} {4|pigeons} {5|into drones}, {6|but} {7|scientists} {8|are not convinced}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'entreprise}, {2|Neiry}, {3|affirme} {4|pouvoir contrôler} {5|les pigeons} {6|en utilisant} {7|des électrodes} implantées {8|dans leur cerveau}, {9|ce} {10|qui} {11|leur} {12|permettrait} de {13|voler} {14|dans des directions spécifiques}.",
+          "native": "{1|The company}, {2|Neiry}, {3|claims} {10|it} {4|can control} {5|pigeons} {6|using} {7|electrodes} {8|in their brains} {9|to} {12|make} {11|them} {13|fly} {14|in certain directions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les oiseaux} sont {2|également} {3|équipés} {4|de caméras} {5|pour prendre} {6|des photos} {7|en vol}.",
+          "native": "{1|The birds} {2|also} {3|have} {4|cameras} {5|to take} {6|pictures} {7|from the air}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les scientifiques} {2|affirment} {3|qu'il} {4|est} {5|difficile} {6|de croire} {3|cela}, {7|car} {8|le cerveau} {9|des oiseaux} {10|ne fonctionne pas} {11|comme} {12|un avion télécommandé}.",
+          "native": "{1|Scientists} {2|say} {3|it} {4|is} {5|hard} {6|to believe} {7|because} {9|bird} {8|brains} {10|are not} {11|like} {12|remote-controlled planes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|On} {2|dit que} {3|la technologie} {4|n'est pas} {5|suffisamment} {6|avancée} {7|pour permettre} {8|aux pigeons} {9|d'exécuter} {10|des instructions complexes}.",
+          "native": "{1|They} {2|say} {3|the technology} {4|is not} {6|advanced} {5|enough} {7|to make} {8|pigeons} {9|follow} {10|complex commands}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Certains experts} {2|affirment} que {3|l'envoi} {4|de signaux} {5|au cerveau d'un animal} {6|peut affecter} {7|ses mouvements}, {8|mais} qu'il {9|n'est pas} {10|encore} {11|possible} de {12|contrôler} {13|ses mouvements} de manière {14|aussi précise} {15|que ce que} {16|prétend} {17|Neiry}.",
+          "native": "{1|Some experts} {2|say} {3|sending} {4|signals} {5|to an animal’s brain} {6|can affect} {7|its movement}, {8|but} {12|controlling} {13|it} {14|exactly} {15|as} {17|Neiry} {16|claims} {9|is not} {11|possible} {10|yet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un professeur} {2|a déclaré} que {3|le cerveau} {4|n'est pas organisé} {5|de manière simple}, {5|comme} \"{5|gauche}\" {5|ou} \"{5|droite}\".",
+          "native": "{1|A professor} {2|said} {3|the brain} {4|is not organized} {5|in simple directions like left or right}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un autre scientifique} {2|a déclaré} que {3|certaines parties} {4|de ce que fait Neiry} {5|pourraient être} {6|réalisables}, {7|mais} {8|pas} {9|tout ce} {10|qu'ils} {11|affirment}.",
+          "native": "{1|Another scientist} {2|said} {3|some parts} {4|of what Neiry is doing} {5|might be} {6|possible}, {7|but} {8|not} {9|everything} {10|they are} {11|claiming}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|pensent} que {3|l'entreprise} {4|ne révèle peut-être pas} {5|tout} {6|ce} que {7|les pigeons} {8|ont reçu} {9|en termes de formation}.",
+          "native": "{1|They} {2|think} {3|the company} {4|may not be showing} {5|all} {6|the} {9|training} {7|the pigeons} {8|have had}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Neiry} {2|affirme que} {3|ses pigeons} {4|peuvent voler} {5|sans} {6|nécessiter de frais} {7|ou} de {8|permis} {9|spéciaux}.",
+          "native": "{1|Neiry} {2|says} {3|its pigeons} {4|can fly} {5|without} {6|charging} {7|or} {9|special} {8|permits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|peuvent} {3|également} {4|contourner} {5|les obstacles} {6|et} {7|voler} dans {8|des endroits où} {9|les avions} {10|ne peuvent pas}.",
+          "native": "{1|They} {2|can} {3|also} {4|navigate} {5|around obstacles} {6|and} {7|fly} {8|where} {9|planes} {10|cannot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cependant}, {2|l'entreprise} {3|n'a pas divulgué} {4|d'informations} {5|détaillées} {6|sur} {7|le} {8|fonctionnement} {9|de sa technologie}.",
+          "native": "{1|However}, {2|the company} {3|has not shared} {5|detailed} {4|information} {6|about} {7|how} {9|its technology} {8|works}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les scientifiques} {2|se montrent} {3|sceptiques} {4|et} {5|affirment} qu'il {6|est nécessaire de} mener {7|davantage de recherches} {8|avant qu'ils} {9|puissent adhérer} {10|à ces affirmations}.",
+          "native": "{1|Scientists} {2|are} {3|skeptical} {4|and} {5|say} {7|more research} {6|is needed} {8|before they} {9|can believe} {10|the claims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le débat} {2|illustre} {3|les limites que} {4|la technologie} {5|peut atteindre} {6|dans} {7|le contrôle} {8|des animaux}.",
+          "native": "{1|The debate} {2|shows} {3|how far} {4|technology} {5|can go} {6|in} {7|controlling} {8|animals}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-12T20:15:00+00:00",
+  "id": "2026-12-13-fr-b2-company-claims-pigeons-are-drones-scientists-doubt-it",
+  "date": "2026-12-13",
+  "published": "2026-12-13T01:47:15+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Company Claims Pigeons Are Drones, Scientists Doubt It",
+    "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+    "publisher": "inquirer.com, bostonglobe.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "inquirer.com",
+        "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/12/world/company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul/",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/12/world/company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul/",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      },
+      {
+        "outlet": "inquirer.com",
+        "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+        "title": "A company says it has turned pigeons into drones. Scientists are crying foul."
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
