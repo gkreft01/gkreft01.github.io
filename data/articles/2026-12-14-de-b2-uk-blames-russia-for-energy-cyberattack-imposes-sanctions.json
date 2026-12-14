@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Das Vereinigte Königreich} {2|macht} {3|Russland für} {4|einen Cyberangriff} auf {5|den Energiesektor} {2|verantwortlich} und {6|verhängt} {7|Sanktionen}.",
+    "native": "{1|UK} {2|blames} {3|Russia for} {5|energy} {4|cyberattack}, {6|imposes} {7|sanctions}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Vereinigte Königreich} {2|hat} {3|Russland} {4|für einen Cyberangriff} {5|auf seinen Energiesektor} {6|im Juni} {7|verantwortlich gemacht} {8|und} {9|Sanktionen} {10|gegen die russische FSB-Einheit} \"{10|Zentrum 16}\" {11|verhängt}.",
+          "native": "{1|The UK} {2|has} {7|blamed} {3|Russia} {4|for a cyberattack} {5|on its energy sector} {6|in June} {8|and} {11|imposed} {9|sanctions} {10|on the Russian FSB unit Centre 16}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Premierminister Andy Burnham} {2|sagte}, {3|der Angriff} {4|sei} {5|die erste bekannte russische staatliche Operation} {6|gegen} {7|die Energieinfrastruktur des Vereinigten Königreichs}.",
+          "native": "{1|Prime Minister Andy Burnham} {2|said} {3|the attack} {4|was} {5|the first known Russian state operation} {6|against} {7|UK energy infrastructure}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die britische Regierung} {2|erklärte}, {3|der Angriff} {4|habe} {5|nur geringe Auswirkungen} {6|und} {7|stelle} {8|die Energieversorgung des Landes} {9|nicht} {10|in Gefahr}.",
+          "native": "{1|The UK government} {2|said} {3|the attack} {4|had} {5|a limited impact} {6|and} {7|did} {9|not} {10|threaten} {8|the country’s energy supply}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Kreml-Sprecher Dmitri Peskow} {2|wies} {3|die Vorwürfe} {2|zurück} und {4|bezeichnete} {5|sie} als \"{6|unbegründet}\" {7|und} \"{8|ohne} {9|faktische} {10|Grundlage}\".",
+          "native": "{1|Kremlin spokesman Dmitry Peskov} {2|rejected} {3|the accusations}, {4|calling} {5|them} '{6|baseless}' {7|and} {8|without} '{10|foundation} {9|in fact}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Burnham} {2|erklärte}, dass {3|das Vereinigte Königreich} {4|staatlich geförderte Angriffe} {5|auf seine kritische Infrastruktur} {6|oder} {7|seine Verbündeten} {8|nicht akzeptieren würde}.",
+          "native": "{1|Burnham} {2|said} {3|the UK} {8|would not tolerate} {4|state-backed attacks} {5|on its critical infrastructure} {6|or} {7|allies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|versprach} {3|außerdem}, den {4|russischen Präsidenten Wladimir Putin} im {5|Falle} {6|seiner} {7|Teilnahme} {8|am G20-Gipfel} {9|in Miami} {10|per Videokonferenz} {11|wegen} {12|des Krieges} {13|in der Ukraine} zur {14|Rede zu stellen}.",
+          "native": "{1|He} {3|also} {2|promised} {14|to confront} {4|Russian President Vladimir Putin} {11|over} the {13|Ukraine} {12|war} {5|if} {6|Putin} {7|joins} {8|the G20 summit} {9|in Miami} {10|via video call}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Vereinigte Königreich} {2|hat} {3|das FSB-Zentrum} {4|16} {5|sanktioniert}, {6|das} {7|für die Durchführung} von {8|Cyberoperationen} {9|bekannt ist}.",
+          "native": "{1|The UK} {2|has} {5|sanctioned} {3|FSB Centre} {4|16}, {6|which} {9|is known} {7|for conducting} {8|cyber operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Einheit} {2|war} {3|auch} {4|mit einem gescheiterten Angriff auf} {5|das polnische Stromnetz} {6|im Dezember 2025} in {7|Verbindung gebracht} worden.",
+          "native": "{1|The unit} {2|was} {3|also} {7|linked} {4|to a failed attack on} {5|Poland’s energy grid} {6|in December 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die britische Regierung} {2|hat nicht mitgeteilt}, {3|welches} {4|Ziel} {5|der Angriff im Juni} {4|hatte} {6|oder} {7|wie lange} {8|er} {9|dauerte}.",
+          "native": "{1|The UK government} {2|did not say} {3|what} {5|the June attack} {4|targeted} {6|or} {7|how long} {8|it} {9|lasted}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|gaben an}, dass {3|sie} {4|Zeit} {5|benötigen}, {6|um} {7|Energieunternehmen} dabei {8|zu unterstützen}, {9|ihre Cyberabwehrsysteme} {10|zu verbessern}.",
+          "native": "{1|Officials} {2|said} {3|they} {5|wanted} {4|time} {6|to} {8|help} {7|energy companies} {10|improve} {9|their cyberdefences}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T07:30:00+00:00",
+  "id": "2026-12-14-de-b2-uk-blames-russia-for-energy-cyberattack-imposes-sanctions",
+  "date": "2026-12-14",
+  "published": "2026-12-14T18:38:29+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "UK blames Russia for energy cyberattack, imposes sanctions",
+    "url": "https://www.breitbart.com/news/uk-accuses-russia-of-cyberattack-on-energy-sector/",
+    "publisher": "breitbart.com, inquisitr.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "breitbart.com",
+        "url": "https://www.breitbart.com/news/uk-accuses-russia-of-cyberattack-on-energy-sector/",
+        "title": "UK accuses Russia of cyberattack on energy sector"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/uk-sanctions-fsb-centre-16-energy-cyberattack/",
+        "title": "Britain sanctions FSB Centre 16 over UK energy cyberattack"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/vladimir-putins-fsb-almost-certainly-070039000.html",
+        "title": "Vladimir Putin's FSB 'almost certainly' behind cyberattack on UK energy infrastructure"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1280737/britain-concludes-russian-intelligence-conducted-cyberattack-uk/",
+        "title": "Britain concludes Russian intelligence conducted cyberattack on UK energy sector"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/politics/vladimir-putins-fsb-almost-certainly-37973980",
+        "title": "Vladimir Putin's FSB 'almost certainly' behind cyberattack on UK energy"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/14/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+        "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June"
+      },
+      {
+        "outlet": "heraldbulletin.com",
+        "url": "https://www.heraldbulletin.com/news/nation_world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_b8298f30-c4a6-5550-8e90-ec009a9560ed.html",
+        "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/uk-almost-certain-russia-behind-cyberattack-on-energy-sector-says-burnham-article-14103241.html",
+        "title": "UK 'almost certain' Russia behind cyberattack on energy sector, says Burnham"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/a8646-british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+        "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279502487/uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+        "title": "UK accuses Russia of June cyberattack on British energy sector"
+      }
+    ],
+    "outlets": 86
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

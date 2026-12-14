@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|L'Iran} {2|affirme} {3|qu'une attaque} {4|de drone} {5|a visé} {6|une base aérienne koweïtienne} {7|utilisée} {8|par l'armée américaine}.",
+    "native": "{1|Iran} {2|claims} {4|drone} {3|attack} {5|on} {6|Kuwaiti air base} {7|used} {8|by US military}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'Iran} {2|affirme} {3|avoir mené} {4|une attaque de drone} {5|contre} {6|une base aérienne koweïtienne} {7|utilisée par} {8|l'armée américaine}.",
+          "native": "{1|Iran} {2|says} {1|it} {3|carried out} {4|a drone attack} {5|on} {6|a Kuwaiti air base} {7|used by} {8|the U}.{8|S}. {8|military}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selon l'agence de presse officielle iranienne}, {2|l'attaque} {3|visait} {4|un lieu} {5|où} {6|sont contrôlés} {7|des drones américains}.",
+          "native": "{2|The attack} {3|aimed} at {4|a place} {5|where} {7|American drones} {6|are controlled}, {1|according to Iran's state news agency}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'armée} {2|koweïtienne} {3|a déclaré} {4|qu'elle} {5|se défendait} {6|contre une attaque de drone}, {7|mais} {8|n'a fourni aucun} {9|autre} {10|détail}.",
+          "native": "{1|The} {2|Kuwaiti} {1|military} {3|said} {4|it} {5|was defending} itself {6|against a drone attack} {7|but} {8|gave no} {9|more} {10|details}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le ministère} {2|des Affaires étrangères} {3|du Koweït} {4|a qualifié} {5|cette attaque} {6|de violation} {7|de sa souveraineté} {8|et} a souligné qu'il s'agissait {9|d'une situation dangereuse} {10|susceptible} {11|de} {12|compromettre} {13|la sécurité régionale}.",
+          "native": "{3|Kuwait's} {2|Foreign} {1|Ministry} {4|called} {5|the attack} {6|a violation} {7|of its sovereignty} {8|and} {9|a dangerous situation} {11|that} {10|could} {12|harm} {13|regional security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a été affirmé} que {3|cet attentat} {4|rend} {5|plus difficile} {6|la réduction} {7|des tensions} {8|dans la région}.",
+          "native": "{1|It} {2|said} {3|the attack} {4|makes} it {5|harder} {6|to reduce} {7|tensions} {8|in the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attaque} {2|a eu lieu} {3|après que} {4|l'armée} {5|américaine} {6|aurait} {7|attaqué} {8|une tour} située {9|sur} {10|l'île} {11|de Hengam}, {12|dans le détroit d'Ormuz}, une {13|voie} {14|maritime} {15|majeure} pour {13|le transport} {14|du pétrole}.",
+          "native": "{1|The attack} {2|happened} {3|after} {5|the U}.{5|S}. {4|military} {6|reportedly} {7|attacked} {8|a tower} {9|on} {11|Hengam} {10|Island} {12|in the Strait of Hormuz}, a {15|major} {14|oil} {13|route}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cet incident} {2|est} {3|le dernier} {4|d'une} {5|série} {6|de conflits} {7|entre} {8|l'Iran} {9|et} {10|les États-Unis}, {11|ainsi que} {12|leurs alliés}, {13|dans le golfe}.",
+          "native": "{1|The attack} {2|is} {3|the latest} {4|in a} {5|series} {6|of conflicts} {7|between} {8|Iran} {9|and} {10|the U}.{10|S}. {11|and} {12|its allies} {13|in the Gulf}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Au début} de {2|cette} {3|année}, {4|une attaque de drone iranien} {5|contre un port koweïtien} a causé {6|la mort} {7|de six soldats américains}.",
+          "native": "{1|Earlier} {2|this} {3|year}, {4|an Iranian drone attack} {5|on a Kuwaiti port} {6|killed} {7|six American soldiers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Koweït} {2|soutient} {3|les États-Unis} {4|et} {5|Israël}, {6|affirmant} {7|qu'ils} {8|ne} {9|ciblent} {8|que} {10|des personnes} {11|qui} {12|ne sont pas} {13|bonnes} {14|ou} {15|dont la bonté} {16|est} {17|incertaine}.",
+          "native": "{1|Kuwait} {2|supports} {3|the U}.{3|S}. {4|and} {5|Israel}, {6|saying} {7|they} {8|only} {9|target} {10|people} {11|who} {12|are not} {13|good} {14|or} {15|whose goodness} {16|is} {17|uncertain}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T06:15:00+00:00",
+  "id": "2026-12-14-fr-b2-iran-claims-drone-attack-on-kuwaiti-air-base-used-by-us-mili",
+  "date": "2026-12-14",
+  "published": "2026-12-14T18:12:01+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Iran claims drone attack on Kuwaiti air base used by US military",
+    "url": "https://www.naharnet.com/stories/en/324403-iran-claims-drone-attack-on-kuwaiti-air-base-used-by-us-military",
+    "publisher": "naharnet.com, mymotherlode.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324403-iran-claims-drone-attack-on-kuwaiti-air-base-used-by-us-military",
+        "title": "Iran claims drone attack on Kuwaiti air base used by US military"
+      },
+      {
+        "outlet": "mymotherlode.com",
+        "url": "https://mymotherlode.com/news/world/11389202/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces-and-other-mideast-news.html",
+        "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2645508/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait",
+        "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-drone-communications-centre-at-kuwait-airbase-article-14103070.html",
+        "title": "Iran claims strike on US drone communications centre at Kuwait airbase as Kuwait intercepts drone threats"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/iran-s-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait",
+        "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait"
+      },
+      {
+        "outlet": "presstv.co.uk",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/14/783107/irgc-strikes-us-drone-guidance-center-at-kuwait-air-base",
+        "title": "IRGC strikes US drone communications center at Kuwait air base in retaliatory operation"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+        "title": "Iran claims drone attack on Kuwaiti airbase"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/middle-east/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base/4157762",
+        "title": "Iran says it destroyed US drone communications center at Kuwaiti air base"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+        "title": "Iran's IRGC says it targeted U.S. drone communication centre in Kuwait"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/14/Kuwait_responds_to_hostile_drone_threats_on_Dec_14_over_2_we/",
+        "title": "Kuwait responds to hostile drone threats on Dec 14, over 2 weeks since last attack"
+      }
+    ],
+    "outlets": 106
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

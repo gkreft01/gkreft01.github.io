@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Storbritannia} {2|anklager} {3|Russland for} et {4|cyberangrep} {5|mot energisektoren} og {6|innfører} {7|sanksjoner}.",
+    "native": "{1|UK} {2|blames} {3|Russia for} {5|energy} {4|cyberattack}, {6|imposes} {7|sanctions}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Storbritannia} {2|har anklaget} {3|Russland} {4|for en cyberangrep} {5|mot landets energisektor} {6|i juni}, {7|og} {8|har innført} {9|sanksjoner} {10|mot} {11|den russiske} sikkerhetstjenesten {12|FSBs} {13|enhet} kalt \"{14|Centre} {15|16}\".",
+          "native": "{1|The UK} {2|has blamed} {3|Russia} {4|for a cyberattack} {5|on its energy sector} {6|in June} {7|and} {8|imposed} {9|sanctions} {10|on} {11|the Russian} {12|FSB} {13|unit} {14|Centre} {15|16}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Statsminister Andy Burnham} {2|sa at} {3|angrepet} {4|var} {5|den første} {6|kjente} {7|operasjonen} utført {8|av} den {9|russiske} {10|staten} {8|mot} {11|Storbritannias energibedrifter}.",
+          "native": "{1|Prime Minister Andy Burnham} {2|said} {3|the attack} {4|was} {5|the first} {6|known} {9|Russian} {10|state} {7|operation} {8|against} {11|UK energy infrastructure}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den britiske regjeringen} {2|opplyste} at {3|angrepet} {4|hadde} {5|en begrenset effekt} {6|og} {7|utgjorde ingen trussel} {8|mot landets energiforsyning}.",
+          "native": "{1|The UK government} {2|said} {3|the attack} {4|had} {5|a limited impact} {6|and} {7|did not threaten} {8|the country’s energy supply}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Kremlins talsmann Dmitrij Peskov} {2|avviste} {3|anklagene} og {4|kalte} {5|dem} \"{6|ubegrunnede}\" {7|og} {8|uten} \"{9|faktisk} {10|grunnlag}\".",
+          "native": "{1|Kremlin spokesman Dmitry Peskov} {2|rejected} {3|the accusations}, {4|calling} {5|them} '{6|baseless}' {7|and} {8|without} '{10|foundation} {9|in fact}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Burnham} {2|sa at} {3|Storbritannia} {4|ikke ville tolerere} {5|angrep} fra {6|stater} som retter seg {7|mot landets kritiske infrastruktur eller allierte}.",
+          "native": "{1|Burnham} {2|said} {3|the UK} {4|would not tolerate} {6|state-backed} {5|attacks} {7|on its critical infrastructure or allies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|lovet} {3|også} {4|å konfrontere} {5|den russiske presidenten Vladimir Putin} {6|angående krigen i Ukraina}, {7|dersom} {8|Putin} {9|deltar} {10|på G20-toppmøtet} {11|i Miami} {12|via videokonferanse}.",
+          "native": "{1|He} {3|also} {2|promised} {4|to confront} {5|Russian President Vladimir Putin} {6|over the Ukraine war} {7|if} {8|Putin} {9|joins} {10|the G20 summit} {11|in Miami} {12|via video call}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Storbritannia} {2|har innført sanksjoner} mot {3|FSB-senter} {4|16}, {5|som} {6|er kjent} {7|for å utføre cyberoperasjoner}.",
+          "native": "{1|The UK} {2|has sanctioned} {3|FSB Centre} {4|16}, {5|which} {6|is known} {7|for conducting cyber operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Enheten} {2|var} {3|også} {4|knyttet} {5|til} {6|et mislykket angrep} {7|på Polens energinett} {8|i desember 2025}.",
+          "native": "{1|The unit} {2|was} {3|also} {4|linked} {5|to} {6|a failed attack} {7|on Poland’s energy grid} {8|in December 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den britiske regjeringen} {2|oppga ikke} {3|hva} {4|angrepet i juni} {5|var rettet} mot, {6|eller} {7|hvor lenge} {8|det} {9|varte}.",
+          "native": "{1|The UK government} {2|did not say} {3|what} {4|the June attack} {5|targeted} {6|or} {7|how long} {8|it} {9|lasted}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tjenestemenn} {2|sa at} {3|de} {4|ønsket} {5|å} {6|gi} {7|energiselskapene} {8|tid} {5|til} å {9|forbedre} {10|sine cybersikkerhetstiltak}.",
+          "native": "{1|Officials} {2|said} {3|they} {4|wanted} {8|time} {5|to} {6|help} {7|energy companies} {9|improve} {10|their cyberdefences}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T07:30:00+00:00",
+  "id": "2026-12-14-no-b2-uk-blames-russia-for-energy-cyberattack-imposes-sanctions",
+  "date": "2026-12-14",
+  "published": "2026-12-14T18:52:40+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "UK blames Russia for energy cyberattack, imposes sanctions",
+    "url": "https://www.breitbart.com/news/uk-accuses-russia-of-cyberattack-on-energy-sector/",
+    "publisher": "breitbart.com, inquisitr.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "breitbart.com",
+        "url": "https://www.breitbart.com/news/uk-accuses-russia-of-cyberattack-on-energy-sector/",
+        "title": "UK accuses Russia of cyberattack on energy sector"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/uk-sanctions-fsb-centre-16-energy-cyberattack/",
+        "title": "Britain sanctions FSB Centre 16 over UK energy cyberattack"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/vladimir-putins-fsb-almost-certainly-070039000.html",
+        "title": "Vladimir Putin's FSB 'almost certainly' behind cyberattack on UK energy infrastructure"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1280737/britain-concludes-russian-intelligence-conducted-cyberattack-uk/",
+        "title": "Britain concludes Russian intelligence conducted cyberattack on UK energy sector"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/politics/vladimir-putins-fsb-almost-certainly-37973980",
+        "title": "Vladimir Putin's FSB 'almost certainly' behind cyberattack on UK energy"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/14/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+        "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June"
+      },
+      {
+        "outlet": "heraldbulletin.com",
+        "url": "https://www.heraldbulletin.com/news/nation_world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_b8298f30-c4a6-5550-8e90-ec009a9560ed.html",
+        "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/uk-almost-certain-russia-behind-cyberattack-on-energy-sector-says-burnham-article-14103241.html",
+        "title": "UK 'almost certain' Russia behind cyberattack on energy sector, says Burnham"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/a8646-british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+        "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279502487/uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+        "title": "UK accuses Russia of June cyberattack on British energy sector"
+      }
+    ],
+    "outlets": 86
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
