@@ -1,0 +1,141 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Gli esperti} {2|di intelligenza artificiale} {3|avvertono} {4|dei crescenti rischi}, {5|ma} {6|affermano} che {7|i modelli attuali} {8|non sono} {9|ancora} {10|pericolosi}.",
+    "native": "{2|AI} {1|experts} {3|warn} {4|of growing risks} {5|but} {6|say} {7|models} {8|are not} {9|yet} {10|dangerous}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il CEO di Anthropic}, {2|Dario Amodei}, {3|ha affermato} che {4|le aziende tecnologiche} {5|non comprendono} {6|appieno} {7|il} {8|funzionamento} dei {9|modelli} {10|di intelligenza artificiale}.",
+          "native": "{1|Anthropic’s CEO}, {2|Dario Amodei}, {3|said} {4|technology companies} do {5|not} {6|fully} {5|understand} {7|how} {10|AI} {9|models} {8|work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|paragonato} {3|il processo} alla {4|crescita di} {5|una pianta}, {6|non} alla {7|costruzione} {8|di un ponte}.",
+          "native": "{1|He} {2|compared} {3|the process} to {4|growing} {5|a plant}, {6|not} {7|building} {8|a bridge}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Amodei} {2|ha dichiarato} a {3|CBS} {4|che} {5|i sistemi} {6|di intelligenza artificiale} {7|apprendono} {8|da enormi quantità di dati} {9|in un modo} {10|che} {11|non è} {12|completamente chiaro} {13|a nessuno}, {14|nemmeno} alla {15|sua stessa azienda}.",
+          "native": "{1|Amodei} {2|told} {3|CBS} {4|that} {6|AI} {5|systems} {7|learn} {8|from large amounts of data} {9|in a way} {10|that} {11|is not} {12|fully clear} {13|to anyone}, {14|including} {15|his own company}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Amodei} {2|ha affermato} {3|di non credere} che {4|la probabilità} {5|che} l'intelligenza {6|artificiale} {7|possa causare} {8|danni} {9|agli} {10|esseri umani} {11|superi} il {12|10}% {13|nel corso del prossimo decennio}.",
+          "native": "{1|Amodei} {2|said} he {3|does not believe} {4|the chance} {5|of} {6|AI} {7|causing} {8|harm} {9|to} {10|humans} is {11|more than} {12|10}% {13|in the next decade}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|sostenuto} {3|che} {4|le probabilità} {5|non sono} {6|il modo migliore} {7|per valutare} {8|tali rischi}.",
+          "native": "{1|He} {2|argued} {3|that} {4|probabilities} {5|are not} {6|the best way} {7|to think about} {8|such risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|inoltre} {3|affermato} {4|che} {5|Anthropic} {6|non ha sviluppato} {7|modelli} {8|così pericolosi} {9|o} {10|imprevedibili} da non {11|poter} essere {12|resi} pubblici.",
+          "native": "{1|He} {2|also} {3|said} {5|Anthropic} {6|has not developed} {7|models} {4|that} are {8|too dangerous} {9|or} {10|unpredictable} {11|to} {12|release}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Amodei} {2|ha avvertito} {3|che} {4|l'intelligenza artificiale} {5|potrebbe} {6|comportare} {7|rischi} {8|come} {9|la violazione} della {10|crittografia online} {11|e} {12|l'aumento} della {13|potenza} {14|degli attacchi informatici}.",
+          "native": "{1|Amodei} {2|warned} {3|that} {4|AI} {5|could} {6|lead to} {7|risks} {8|like} {9|breaking} {10|online encryption} {11|and} {12|more} {13|powerful} {14|cyberattacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|sollecitato} l'adozione di {3|regole} {4|mirate} {5|per rallentare} {6|lo sviluppo dell'intelligenza artificiale}, {7|ma} {8|ha affermato} che {9|non è} {10|necessario} {11|bloccarne} {12|completamente} {13|lo sviluppo}.",
+          "native": "{1|He} {2|called for} {4|smart} {3|rules} {5|to slow} {6|AI development}, {7|but} {8|said} {11|stopping} {13|AI} {12|altogether} {9|is not} {10|necessary}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|inoltre} {3|espresso} {4|preoccupazioni} {5|riguardo alla concorrenza globale} {6|e} {7|alla necessità di} {8|una cooperazione internazionale} {9|in materia} {10|di sicurezza} {11|dell'intelligenza artificiale}.",
+          "native": "{1|He} {2|also} {3|mentioned} {4|concerns} {5|about global competition} {6|and} {7|the need for} {8|international cooperation} {9|on} {11|AI} {10|safety}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T03:45:00+00:00",
+  "id": "2026-12-14-it-b2-ai-experts-warn-of-growing-risks-but-say-models-are-not-yet-",
+  "date": "2026-12-14",
+  "published": "2026-12-14T13:34:39+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "AI experts warn of growing risks but say models are not yet dangerous",
+    "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+    "publisher": "thenextweb.com, shafaqna.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thenextweb.com",
+        "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+        "title": "Dario Amodei tells 60 Minutes 'we don't know how' AI models work"
+      },
+      {
+        "outlet": "shafaqna.com",
+        "url": "https://en.shafaqna.com/499582/ai-models-anthropic-ceo-understanding/",
+        "title": "Anthropic CEO says tech firms do not fully understand how AI models work"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release-article-14102921.html",
+        "title": "Anthropic CEO says none of its models too dangerous to release"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
+        "title": "amodei: Anthropic CEO Dario Amodei warns 'we don't know how' AI models work"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+        "title": "Anthropic boss says 'we don't know how' AI models work"
+      },
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-ceo-dario-amodei-says-none-of-its-models-too-risky-to-release-126121400219_1.html",
+        "title": "Anthropic CEO Dario Amodei says none of its models too risky to release"
+      },
+      {
+        "outlet": "bangkokpost.com",
+        "url": "https://www.bangkokpost.com/life/tech/3372126/anthropic-ceo-warns-we-dont-know-how-ai-models-work",
+        "title": "Bangkok Post - Anthropic CEO warns 'we don't know how' AI models work"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/technology/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work-2013721",
+        "title": "Anthropic CEO Dario Amodei Warns 'We Don't Know How' AI Models Work"
+      },
+      {
+        "outlet": "news24.com",
+        "url": "https://www.news24.com/business/tech/anthropic-ceo-we-dont-know-how-ai-models-work-20261214/",
+        "title": "Anthropic CEO: 'We don't know' how AI models work – news24"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/we-dont-know-how-they-work-anthropic-ceo-dario-amodei-calls-for-government-set-ai-speed-limit",
+        "title": "'We Don't Know How They Work': Anthropic CEO Dario Amodei Calls For Government-Set AI Speed Limit"
+      }
+    ],
+    "outlets": 10
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

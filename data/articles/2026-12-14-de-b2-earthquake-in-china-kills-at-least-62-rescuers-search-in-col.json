@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ein Erdbeben} {2|in China} hat {3|mindestens} {4|62} {5|Menschen} {6|getötet}, {5|Rettungskräfte} {7|suchen} {8|unter den Trümmern}, {8|trotz} {9|eisiger Temperaturen}.",
+    "native": "{1|Earthquake} {2|in China} {6|kills} {3|at least} {4|62}, {5|rescuers} {7|search} {8|in} {9|cold}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein starkes Erdbeben in} {2|der chinesischen Provinz Gansu} hat {3|laut staatlichen Medien} {4|mindestens 62 Menschen} {5|getötet} {6|und} {7|mehr} {8|als} {9|100} {10|verletzt}.",
+          "native": "{1|A strong earthquake in} {2|China's Gansu Province} {5|killed} {4|at least 62 people} {6|and} {10|injured} {7|more} {8|than} {9|100}, {3|according to state media}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rettungskräfte} {2|suchen} {3|nach} {4|Menschen}, die {5|unter den Trümmern} {6|eingeschlossen} sind, und kämpfen dabei {7|gegen eisige Temperaturen}.",
+          "native": "{1|Rescuers} {2|are searching} {3|for} {4|people} {6|trapped} {5|in the rubble} {7|in freezing temperatures}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Erdbeben} {2|ereignete sich} {3|um 5}:{4|13} {5|Uhr} {6|Ortszeit}, {7|wobei} {8|in einigen Gebieten} {9|Temperaturen} {10|unter} {11|dem Gefrierpunkt} {12|gemeldet} wurden.",
+          "native": "{1|The earthquake} {2|hit} {3|at 5}:{4|13} a.{5|m}. {6|local time}, {7|with} {8|some areas} {12|reporting} {9|temperatures} {10|below} {11|freezing}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das} {2|Epizentrum} {3|des Erdbebens} {4|lag} {5|im Landkreis Huining}, {6|wo} {7|viele Häuser} {8|beschädigt} {9|oder} {10|zerstört} {11|wurden}.",
+          "native": "{1|The} {3|quake's} {2|epicenter} {4|was} {5|in Huining County}, {6|where} {7|many homes} {11|were} {8|damaged} {9|or} {10|destroyed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die staatlichen Medien} {2|gaben an}, {3|das Erdbeben} {4|habe} {5|eine Stärke} von {6|5},{6|8}, {7|während} {8|das USGS} eine Stärke von {9|5},{10|4} {11|meldete}. {12|Die Suchteams} {13|arbeiten} {14|unter schwierigen Bedingungen}, {15|wobei die Straßen möglicherweise vereist oder verschneit} sind.",
+          "native": "{1|State media} {2|said} {3|the earthquake} {4|had} {5|a magnitude} {6|of 5}.{6|8}, {7|while} {8|the USGS} {11|reported} {9|5}.{10|4}. {12|Search teams} {13|are working} {14|in difficult conditions}, {15|with roads possibly icy or snowy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Rettungsteams} {2|umfassen} {3|mehr als 900 Personen}, {4|202 Fahrzeuge} {5|und} {6|26 Hunde}.",
+          "native": "{1|Rescue teams} {2|include} {3|over 900 people}, {4|202 vehicles} {5|and} {6|26 dogs}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Behörden} {2|schicken} {3|Hilfsgüter} {4|wie Zelte und warme Mäntel in} {5|die betroffenen Gebiete}.",
+          "native": "{1|Authorities} {2|are sending} {3|winter supplies} {4|like tents and heavy coats to} {5|affected areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die örtliche Polizei} {2|hat} {3|den Zugang zu} {4|den Straßen} für {5|Einsatzkräfte} {6|eingeschränkt} {7|und} {8|unbefugte Drohnenflüge} {9|verboten}.",
+          "native": "{1|Local police} {2|have} {6|restricted} {4|road} {3|access to} {5|emergency crews} {7|and} {9|banned} {8|unauthorized drone flights}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Überwachungskameraaufnahmen} {2|zeigten} {3|zerstörte Häuser} {4|und} {5|schneebedeckte Trümmer}, {6|während} {7|die Rettungskräfte} {8|versuchten}, {9|Menschen} {8|zu} {10|befreien}, die {11|in der Kälte} {12|eingeschlossen} waren.",
+          "native": "{1|CCTV footage} {2|showed} {3|collapsed homes} {4|and} {5|snow-covered rubble} {6|as} {7|rescuers} {8|work to} {10|save} {9|people} {12|trapped} {11|in the cold}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T02:00:00+00:00",
+  "id": "2026-12-14-de-b2-earthquake-in-china-kills-at-least-62-rescuers-search-in-col",
+  "date": "2026-12-14",
+  "published": "2026-12-14T12:48:19+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Earthquake in China kills at least 62, rescuers search in cold",
+    "url": "https://www.aol.com/articles/strong-earthquake-china-leaves-least-035236000.html",
+    "publisher": "aol.com, knpr.org",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/strong-earthquake-china-leaves-least-035236000.html",
+        "title": "Strong earthquake in China kills dozens, injures more than 100, state media reports"
+      },
+      {
+        "outlet": "knpr.org",
+        "url": "https://knpr.org/npr/2026-12-13/earthquake-in-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+        "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261214/17c515ea2df9f7b137cbeb358d00471f",
+        "title": "Strong earthquake hits China's Gansu province, killing at least 14"
+      },
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/14-dead-in-earthquake-in-northwest-china-state-media-3016378",
+        "title": "Arab News | 14 dead in earthquake in northwest China: state media"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/13/strong-earthquake-hits-chinas-gansu-province-killing-at-least-14",
+        "title": "Strong earthquake in northwest China kills at least 14"
+      },
+      {
+        "outlet": "wisn.com",
+        "url": "https://www.wisn.com/article/strong-earthquake-chinas-gansu-province/74689496",
+        "title": "Strong earthquake hits northwest China, killing at least 16"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/china-earthquake-gansu-y47840",
+        "title": "Strong earthquake in northwest China kills at least 16"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/strong-earthquake-hits-chinas-gansu-province-killing-at-least-14/articleshow/136713283.cms",
+        "title": "Strong earthquake hits China's Gansu province, killing at least 14"
+      },
+      {
+        "outlet": "bnonews.com",
+        "url": "https://bnonews.com/index.php/2026/12/at-least-14-killed-after-5-4-magnitude-earthquake-strikes-northwest-china/",
+        "title": "At least 14 killed after 5.4-magnitude earthquake strikes northwest China"
+      },
+      {
+        "outlet": "baltimoresun.com",
+        "url": "https://www.baltimoresun.com/2026/12/13/strong-earthquake-in-northwest-china-kills-at-least-14-2/",
+        "title": "Strong earthquake in northwest China kills at least 14"
+      }
+    ],
+    "outlets": 98
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

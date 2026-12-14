@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Nithya Raman}, {1|d'origine indienne}, {2|devient} {3|maire} {4|de Los Angeles}.",
+    "native": "{1|Indian-Origin Nithya Raman} {2|Becomes} {4|Los Angeles} {3|Mayor}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nithya Raman}, {1|une} démocrate {2|socialiste} {3|d'origine indienne}, {4|est devenue} {5|la 44e maire} {6|de Los Angeles}.",
+          "native": "{1|Nithya Raman}, {1|an} {3|Indian-origin} {2|democratic socialist}, {4|has become} {5|the 44th mayor} {6|of Los Angeles}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a pris} {3|ses fonctions} {4|après} {5|avoir remporté} {6|l'élection} {7|de novembre} {8|face} à {9|la maire actuelle}, {10|Karen Bass}.",
+          "native": "{1|She} {2|took} {3|office} {4|after} {5|winning} {6|the} {7|November} {6|election} {8|against} {9|the current mayor}, {10|Karen Bass}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Raman} {2|est} {3|la première personne} originaire {4|d'Asie} {5|du Sud} {6|à diriger} {7|la ville}.",
+          "native": "{1|Raman} {2|is} {3|the first person} {4|from} {5|South} {4|Asia} {6|to lead} {7|the city}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dimanche}, {2|Raman} {3|a prêté serment} {4|au} {5|siège} {6|de la mairie}, {7|où} {8|ses jumeaux} {9|lui} {10|ont fait} {11|jurer}.",
+          "native": "{2|Raman} {3|was sworn in} {1|on Sunday} {4|at} {6|City} {5|Hall}, {7|where} {8|her twins} {10|gave} {9|her} {11|the oath}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a évoqué} {3|les problèmes de la ville}, {4|notamment} {5|les difficultés financières} {6|et} la {7|réduction du nombre} {8|de fonctionnaires}.",
+          "native": "{1|She} {2|talked about} {3|the city’s problems}, {4|including} {5|money issues} {6|and} {7|fewer} {8|public workers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a encouragé} {3|les gens} {4|à attendre} {5|de meilleurs résultats} de la part {6|de leurs dirigeants} {7|et} {8|à demander} {9|davantage} {10|à l'administration municipale}.",
+          "native": "{1|She} {2|told} {3|people} {4|to expect} {5|better results} {6|from their leaders} {7|and} {8|to ask for} {9|more} {10|from city government}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Raman}, {2|un urbaniste} {3|qui} {4|a étudié} {5|à Harvard et au MIT}, {6|a promis} {7|d'améliorer} {8|le} {9|fonctionnement} {10|de la ville}.",
+          "native": "{1|Raman}, {2|an urban planner} {3|who} {4|studied} {5|at Harvard and MIT}, {6|has promised} {7|to improve} {8|how} {10|the city} {9|works}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|prévoit} {3|de créer} {4|de nouveaux emplois} {5|afin d'accélérer} {6|les projets} {7|de construction} {8|et} {9|a annoncé} la {10|formation} {11|d'une} {10|équipe} {11|de} {12|femmes} {13|occupant des postes de direction}.",
+          "native": "{1|She} {2|plans} {3|to create} {4|new jobs} {5|to speed up} {7|housing} {6|projects} {8|and} {9|has announced} {11|a} {10|team} {11|of} {12|women} {13|in top positions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sa victoire} {2|marque} {3|une nouvelle ère} {4|pour Los Angeles}, {4|avec} {5|désormais} {6|deux} {7|grandes} {8|villes} {9|américaines} {10|dirigées} {11|par des politiciens} {12|originaires d'Asie du Sud}.",
+          "native": "{1|Her win} {2|marks} {3|a new time} {4|for Los Angeles}, {4|with} {6|two} {7|big} {9|U}.{9|S}. {8|cities} {5|now} {10|led} {11|by politicians} {12|from South Asia}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T00:45:00+00:00",
+  "id": "2026-12-14-fr-b2-indian-origin-nithya-raman-becomes-los-angeles-mayor",
+  "date": "2026-12-14",
+  "published": "2026-12-14T13:05:55+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Indian-Origin Nithya Raman Becomes Los Angeles Mayor",
+    "url": "https://isp.netscape.com:443/news/story/0001/20261214/325dce3273208b3eb6320822950808d8",
+    "publisher": "netscape.com, newstodaynet.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/story/0001/20261214/325dce3273208b3eb6320822950808d8",
+        "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor"
+      },
+      {
+        "outlet": "newstodaynet.com",
+        "url": "https://newstodaynet.com/2026/12/14/indian-origin-nithya-takes-oath-as-la-mayor/",
+        "title": "Indian-origin Nithya takes oath as LA Mayor"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "latimes.com",
+        "url": "https://www.latimes.com/california/story/2026-12-13/nithya-raman-is-sworn-in-as-los-angeles-mayor",
+        "title": "Nithya Raman is sworn in as Los Angeles mayor"
+      },
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/national/democratic-socialist-nithya-raman-sworn-in-as-los-angeles-mayor/article_19b5bfe2-1a18-5380-ae7b-c4e612dc557c.html",
+        "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor"
+      },
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/democratic-socialist-nithya-raman-sworn-in-as-los-angeles-mayor/article_ffd1e56a-879d-53b6-96b8-3390b279dce2.html",
+        "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor"
+      },
+      {
+        "outlet": "wsbradio.com",
+        "url": "https://www.wsbradio.com/news/politics/democratic-socialist/NSFPKKVT2Q5W7IQDGI5X74KEAI/",
+        "title": "Nithya Raman sworn in as Los Angeles mayor"
+      },
+      {
+        "outlet": "yahoo.com",
+        "url": "https://www.yahoo.com/news/politics/articles/raman-tells-angelenos-expect-real-001231063.html",
+        "title": "Raman tells Angelenos to expect 'real results' as she is sworn in as L.A.'s 44th mayor"
+      },
+      {
+        "outlet": "variety.com",
+        "url": "https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/",
+        "title": "Nithya Raman Sworn in as Los Angeles Mayor"
+      },
+      {
+        "outlet": "nypost.com",
+        "url": "https://nypost.com/2026/12/13/us-news/nithya-raman-outlines-her-top-priorities-for-los-angeles-as-she-takes-over-as-mayor/",
+        "title": "Nithya Raman outlines her top priorities for Los Angeles as she takes over as mayor"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/spotlight/democratic-socialist-nithya-raman-sworn-in-as-los-angeles-mayor/article_d08a8bd9-8f9a-5f3b-a062-dd51abae8b6a.html",
+        "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor"
+      }
+    ],
+    "outlets": 47
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
