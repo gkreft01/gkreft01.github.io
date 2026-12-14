@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Den nye israelske statsministeren} {2|vil iverksette} {3|en undersøkelse} {4|av} {5|angrepet} som fant sted {6|7}. {7|oktober}.",
+    "native": "{1|New Israeli PM} {2|to launch} {3|inquiry} {4|into} {7|October} {6|7} {5|attack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Israels statsminister Gadi Eisenkot} {2|sa at} {3|hans regjering} {4|vil starte} {5|en undersøkelse} {6|av sikkerhetssviktene} som {7|førte opp til} {8|angrepet 7}. {8|oktober}.",
+          "native": "{1|Israeli Prime Minister Gadi Eisenkot} {2|said} {3|his government} {4|will start} {5|an inquiry} {6|into security failures} {7|before} {8|the October 7 attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Denne avgjørelsen} {2|kommer etter} et {3|offentlig krav} {4|om} {5|en grundig undersøkelse} {6|av} {7|den mest tragiske dagen} {8|i Israels historie}.",
+          "native": "{1|This decision} {2|follows} {3|public demand} {4|for} {5|a full investigation} {6|into} {7|the deadliest day} {8|in Israel's history}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Undersøkelsen} {2|vil se} {3|på} {4|hva som} {5|gikk} {6|galt} {7|under} {8|Hamas-angrepet}, {9|som} {10|kostet} {11|over 1200 mennesker} {10|livet} {12|og} førte til at {13|251} {14|personer} {15|ble tatt} som {14|gisler}.",
+          "native": "{1|The inquiry} {2|will look} {3|at} {4|what} {5|went} {6|wrong} {7|during} {8|the Hamas attack}, {9|which} {10|killed} {11|over 1},{11|200 people} {12|and} {15|took} {13|251} {14|hostages}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Den tidligere statsministeren Benjamin Netanyahu} var {2|imot} {3|undersøkelsen}, og {4|hevdet} at {5|den} {6|ikke ville avdekke} {7|sannheten}.",
+          "native": "{1|Former Prime Minister Benjamin Netanyahu} {2|opposed} {3|the inquiry}, {4|saying} {5|it} {6|would not find} {7|the truth}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|hevdet} at {3|han} {4|allerede} {5|hadde gitt} {6|sin versjon} {7|av hendelsene}.",
+          "native": "{1|He} {2|claimed} {3|he} {4|already} {5|gave} {6|his version} {7|of events}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hans parti} {2|kalte} {3|den nye kommisjonen} {4|politisk} {5|og} {6|partisk}, {5|og} {7|hevdet} at {8|resultatene} {9|allerede} {10|var kjent}.",
+          "native": "{1|His party} {2|called} {3|the new commission} {4|political} {5|and} {6|biased}, {7|saying} {8|its results} {10|were} {9|already} {10|known}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Angrepet} {2|7}. {2|oktober} {3|innebar} at {4|palestinske militante} {5|krysset} {6|grensen til Sør-Israel} og {7|angrep} {8|en musikkfestival} {9|og} {10|andre steder}.",
+          "native": "{1|The attack} {2|on October 7} {3|saw} {4|Palestinian fighters} {5|cross} {6|into southern Israel}, {7|attacking} {8|a music festival} {9|and} {10|other places}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Israel} {2|har} {3|siden} {4|iverksatt} {5|en omfattende militæroperasjon} {6|i Gaza}, {7|som} {8|har ført} {9|til store tap}.",
+          "native": "{1|Israel} {2|has} {3|since} {4|launched} {5|a major offensive} {6|in Gaza}, {7|which} {8|has caused} {9|heavy casualties}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den nye regjeringen} {2|ønsker} {3|å gjennomgå} {4|tidligere sikkerhetsbeslutninger for} å {5|forebygge} {6|fremtidige angrep}.",
+          "native": "{1|The new government} {2|wants} {3|to review} {4|past security decisions to} {5|prevent} {6|future attacks}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T13:45:00+00:00",
+  "id": "2026-12-14-no-b2-new-israeli-pm-to-launch-inquiry-into-october-7-attack",
+  "date": "2026-12-14",
+  "published": "2026-12-14T01:31:19+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "New Israeli PM to launch inquiry into October 7 attack",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/13/new-israel-pm-says-to-establish-inquiry-on-october-7-attack-failures",
+    "publisher": "newindianexpress.com, abc7.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/13/new-israel-pm-says-to-establish-inquiry-on-october-7-attack-failures",
+        "title": "New Israel PM says to establish inquiry on October 7 attack failures"
+      },
+      {
+        "outlet": "abc7.com",
+        "url": "https://abc7.com/post/new-israel-prime-minister-gadi-eisenkot-announces-inquiry-security-failures-during-october-7th-attack/20157696/",
+        "title": "New Israel Prime Minister Gadi Eisenkot announces inquiry into security failures during October 7th attack"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/13/New_Israel_PM_says_to_establish_state_commission_of_inquiry_/",
+        "title": "New Israel PM says to establish state commission of inquiry on October 7 attack failures"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+        "title": "Eisenkot announces probe into Oct. 7 security failures, and other Mideast news"
+      },
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/eisenkot-announces-probe-into-oct-7-security-failures-and-other-mideast-news/article_7ada581d-37af-585f-9bc2-85ddf4ac8e6c.html",
+        "title": "Eisenkot announces probe into Oct. 7 security failures, and other Mideast news"
+      },
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324395-eisenkot-says-to-establish-inquiry-on-october-7-attack-failures-monday",
+        "title": "Eisenkot says to establish inquiry on October 7 attack failures Monday"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/world/houthis-say-saudi/GOERX772NQ7DTMLK6NKELH3KJY/",
+        "title": "Eisenkot announces probe into Oct. 7 security failures"
+      },
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/national/eisenkot-announces-probe-into-oct-7-security-failures-and-other-mideast-news/article_24b61686-2707-51b1-b2f6-4df685597e89.html",
+        "title": "Eisenkot announces probe into Oct. 7 security failures, and other Mideast news"
+      },
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/world/mena/new-israeli-pm-eisenkot-orders-probe-into-october-7-hamas-attack-failures-1.500782134",
+        "title": "Israeli PM Gadi Eisenkot Launches Probe into October 7 Hamas Attack Failures"
+      },
+      {
+        "outlet": "wfmz.com",
+        "url": "https://www.wfmz.com/news/ap/ap-national/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/article_56c556fd-c53b-52bd-8bd5-9c0f8761dc82.html",
+        "title": "Eisenkot announces probe into Oct. 7 security failures, and other Mideast news"
+      }
+    ],
+    "outlets": 40
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Australien} {2|und} {3|Neuseeland} {4|enden} {5|das Testspiel} {6|unentschieden} {7|nach} {8|einem langsamen Schlagverhältnis}.",
+    "native": "{1|Australia} {2|and} {3|New Zealand} {4|end} {5|Test} {6|in draw} {7|after} {8|slow batting}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Australien} {2|und} {3|Neuseeland} {4|beendeten} {5|ihr erstes Testspiel} {6|in Perth} {7|mit einem Unentschieden}, {8|nachdem} {9|beide Mannschaften} {10|Schwierigkeiten} {11|beim Schlag} {10|hatten}.",
+          "native": "{1|Australia} {2|and} {3|New Zealand} {4|ended} {5|their first Test} {6|in Perth} {7|with a draw} {8|after} {9|both teams} {10|struggled} {11|with their batting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pat Cummins} {2|und} {3|Alex Carey} {4|zeigten} {5|eine gute Leistung} {6|am} Schlag {7|und hielten} {8|Australien im} {9|Spiel}, {10|wodurch} {11|ihr Team} {12|eine Niederlage} {13|vermeiden konnte}.",
+          "native": "{1|Pat Cummins} {2|and} {3|Alex Carey} {4|batted} {5|well} {7|to keep} {8|Australia in} {6|the} {9|game}, {10|helping} {11|their team} {13|avoid} {12|a loss}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Auch} {2|Neuseeland} {3|spielte} {4|solide}, {5|aber} {6|das Spiel} {7|endete} {8|unentschieden} {9|nach dem letzten Spieltag}.",
+          "native": "{2|New Zealand} {1|also} {3|batted} {4|steadily}, {5|but} {6|the match} {7|ended} {8|in a draw} {9|after the final day of play}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cummins} {2|und} {3|Carey} {4|standen} {5|den größten Teil des letzten Tages} am Schlag und {6|setzten} damit {7|die} {8|New Zealander unter} {9|Druck}.",
+          "native": "{1|Cummins} {2|and} {3|Carey} {4|batted} for {5|most of the final day}, {6|keeping} {7|the} {9|pressure} {8|on New Zealand}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|erzielten} {3|zusammen} {4|52 Punkte} und trugen dazu {5|bei}, dass {6|Australien} auf {7|307 Punkte} kam. {8|Neuseeland} {9|erreichte} {10|480} {9|Punkte}, {11|was} {12|mehr} {13|war} {14|als} die {15|Gesamtpunktzahl} {16|von Australien}.",
+          "native": "{1|They} {2|scored} {4|52 runs} {3|together}, {5|helping} {6|Australia} {9|reach} {7|307-6}. {8|New Zealand} {9|scored} {10|480}, {11|which} {13|was} {12|higher} {14|than} {16|Australia’s} {15|total}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Spiel} {2|endete}, {3|als} die {4|bowler} (Werfer) {5|Neuseelands} {6|zwei} {7|batsmen} ({7|Schlagmänner}) aus dem Spiel {8|nahmen}, {9|und} {10|die Mannschaften} {11|einigten sich} darauf, {12|das Ergebnis} als {13|Unentschieden} {14|zu werten}.",
+          "native": "{1|The match} {2|ended} {3|when} {5|New Zealand’s} {4|bowlers} {8|took} {6|two} {7|wickets}, {9|and} {10|the teams} {11|agreed to} {14|call} {12|it} {13|a draw}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Platz} {2|bot} {3|den Bowlern} {4|keine} {5|großen Herausforderungen}, {6|und} {7|beide Mannschaften} {8|hatten} {9|Schwierigkeiten}, {10|Punkte} {11|zu erzielen}.",
+          "native": "{1|The pitch} {2|was} {4|not} {5|very challenging} {3|for bowlers}, {6|and} {7|both teams} {8|had} {9|trouble} {11|scoring} {10|runs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Neuseeland} musste auf {2|ihren wichtigsten schnell bowler}, {3|Matt Henry}, {4|verzichten}, {5|der} sich {6|früh} {7|im Spiel} {8|eine Verletzung} zugezogen {9|hatte}.",
+          "native": "{1|New Zealand} {4|missed} {2|their main fast bowler}, {3|Matt Henry}, {5|who} {9|was} {8|injured} {6|early} {7|in the match}.",
+          "notes": []
+        },
+        {
+          "target": "Der {1|australische} {2|Kapitän} {3|Cummins} {4|sagte}, {4|dass} {5|ein Unentschieden} {6|das beste Ergebnis} {7|für sein Team} {8|sei}.",
+          "native": "{1|Australia’s} {2|captain}, {3|Cummins}, {4|said} {5|a draw} {8|was} {6|the best result} {7|for his team}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Mannschaften} {2|werden} {3|in vier Tagen} {4|erneut} {5|in Adelaide} gegeneinander {6|antreten}.",
+          "native": "{1|The teams} {2|will} {6|play} {4|again} {3|in four days} {5|in Adelaide}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T14:15:00+00:00",
+  "id": "2026-12-14-de-b2-australia-and-new-zealand-end-test-in-draw-after-slow-battin",
+  "date": "2026-12-14",
+  "published": "2026-12-14T02:26:50+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Australia and New Zealand end Test in draw after slow batting",
+    "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+    "publisher": "smh.com.au, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "smh.com.au",
+        "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+        "title": "Australia's batting jitters continue but captain Pat Cummins blocks his team to a draw in first Test against New Zealand"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o",
+        "title": "Australia v New Zealand: Pat Cummins and Alex Carey dig in for first Test draw in Perth"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "smh.com.au",
+        "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+        "title": "Australia's batting jitters continue but captain Pat Cummins blocks his team to a draw in first Test against New Zealand"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o",
+        "title": "Australia v New Zealand: Pat Cummins and Alex Carey dig in for first Test draw in Perth"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

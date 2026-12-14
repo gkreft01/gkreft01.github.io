@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Australia} {2|og} {3|New} {4|Zealand} {5|avsluttet} {6|Testkampen} {7|uavgjort} {8|etter} en {9|kamp} preget av {10|tregt} {9|spill}.",
+    "native": "{1|Australia} {2|and} {3|New} {4|Zealand} {5|end} {6|Test} {7|in draw} {8|after} {10|slow} {9|batting}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Australia} {2|og} {3|New Zealand} {4|avsluttet} {5|sin første testkamp} {6|i Perth} {7|med uavgjort}, {8|etter at} {9|begge lag} {10|slet} {11|med battingen}.",
+          "native": "{1|Australia} {2|and} {3|New Zealand} {4|ended} {5|their first Test} {6|in Perth} {7|with a draw} {8|after} {9|both teams} {10|struggled} {11|with their batting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pat Cummins} {2|og} {3|Alex Carey} {4|spilte} {5|godt} {4|med ballen}, og bidro {6|til å holde} {7|Australia} {8|inne i kampen}, {9|og} {10|hjalp} {11|laget} med {12|å unngå} {13|et tap}.",
+          "native": "{1|Pat Cummins} {2|and} {3|Alex Carey} {4|batted} {5|well} {6|to keep} {7|Australia} {8|in the game}, {10|helping} {9|their} {11|team} {12|avoid} {13|a loss}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New Zealand} {2|spilte} {3|også} {4|jevnt}, {5|men} {6|kampen} {7|endte} {8|uavgjort} {9|etter den siste spilledagen}.",
+          "native": "{1|New Zealand} {3|also} {2|batted} {4|steadily}, {5|but} {6|the match} {7|ended} {8|in a draw} {9|after the final day of play}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cummins} {2|og} {3|Carey} {4|spilte} {5|mesteparten av den siste dagen}, og {6|holdt} dermed {7|presset} {8|oppe mot New Zealand}.",
+          "native": "{1|Cummins} {2|and} {3|Carey} {4|batted} for {5|most of the final day}, {6|keeping} {7|the pressure} {8|on New Zealand}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|scoret} {3|tilsammen} {4|52 løp}, noe som {5|hjalp} {6|Australia} med {7|å nå} {8|307-6}. {9|New Zealand} {10|scoret} {11|480 løp}, {12|noe som} {13|var} {14|høyere} {15|enn Australias totale score}.",
+          "native": "{1|They} {2|scored} {4|52 runs} {3|together}, {5|helping} {6|Australia} {7|reach} {8|307-6}. {9|New Zealand} {10|scored} {11|480}, {12|which} {13|was} {14|higher} {15|than Australia’s total}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kampen} {2|endte} {3|da} {4|New Zealands kastespillere} {5|tok} {6|to wickets}, {7|og} {8|lagene} {9|ble enige} {10|om å erklære} {11|kampen} som {12|uavgjort}.",
+          "native": "{1|The match} {2|ended} {3|when} {4|New Zealand’s bowlers} {5|took} {6|two wickets}, {7|and} {8|the teams} {9|agreed} {10|to call} {11|it} {12|a draw}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Underlaget} {2|var ikke} {3|veldig utfordrende} {4|for bowlerne}, {5|og} {6|begge lagene} {7|hadde} {8|problemer} med {9|å score} {10|løp}.",
+          "native": "{1|The pitch} {2|was not} {3|very challenging} {4|for bowlers}, {5|and} {6|both teams} {7|had} {8|trouble} {9|scoring} {10|runs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New Zealand} {2|manglet} {3|sin viktigste hurtigkaster}, {4|Matt Henry}, {5|som} {6|ble skadet} {7|tidlig} {8|i kampen}.",
+          "native": "{1|New Zealand} {2|missed} {3|their main fast bowler}, {4|Matt Henry}, {5|who} {6|was injured} {7|early} {8|in the match}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Australias} {2|kaptein}, {3|Cummins}, {4|sa} at {5|en uavgjort kamp} {6|var} {7|det beste resultatet} {8|for laget hans}.",
+          "native": "{1|Australia’s} {2|captain}, {3|Cummins}, {4|said} {5|a draw} {6|was} {7|the best result} {8|for his team}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lagene} {2|skal møtes} {3|igjen} {4|om fire dager} {5|i Adelaide}.",
+          "native": "{1|The teams} {2|will play} {3|again} {4|in four days} {5|in Adelaide}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T14:15:00+00:00",
+  "id": "2026-12-14-no-b2-australia-and-new-zealand-end-test-in-draw-after-slow-battin",
+  "date": "2026-12-14",
+  "published": "2026-12-14T02:40:14+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Australia and New Zealand end Test in draw after slow batting",
+    "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+    "publisher": "smh.com.au, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "smh.com.au",
+        "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+        "title": "Australia's batting jitters continue but captain Pat Cummins blocks his team to a draw in first Test against New Zealand"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o",
+        "title": "Australia v New Zealand: Pat Cummins and Alex Carey dig in for first Test draw in Perth"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "smh.com.au",
+        "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+        "title": "Australia's batting jitters continue but captain Pat Cummins blocks his team to a draw in first Test against New Zealand"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o",
+        "title": "Australia v New Zealand: Pat Cummins and Alex Carey dig in for first Test draw in Perth"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

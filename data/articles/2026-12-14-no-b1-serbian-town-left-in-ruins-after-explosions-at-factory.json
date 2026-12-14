@@ -1,0 +1,161 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|En serbisk by} {2|ligger} {3|i ruiner} {4|etter} {5|eksplosjoner} {6|ved} en {7|fabrikk}.",
+    "native": "{1|Serbian Town} {2|Left} {3|in Ruins} {4|After} {5|Explosions} {6|at} {7|Factory}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En liten serbisk by} {2|ble} {3|ødelagt} {4|etter} {5|en rekke} {6|eksplosjoner} {7|på en fabrikk}.",
+          "native": "{1|A small Serbian town} {2|was left} {3|in ruins} {4|after} {5|a series of} {6|explosions} {7|at a factory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rader} {2|med hus} {3|ble skadet}, {4|med} {5|tak}, {6|vinduer} {7|og} {8|dører som} {9|ble blåst bort}.",
+          "native": "{1|Rows} {2|of homes} {3|were damaged}, {4|with} {5|roofs}, {6|windows} {7|and} {8|doors} {9|blown} away.",
+          "notes": []
+        },
+        {
+          "target": "{1|Minst 14 personer} {2|omkom}, {3|og} {4|over} {5|1700} {6|ble skadet}.",
+          "native": "{1|At least 14 people} {2|died} {3|and} {4|over} {5|1},{5|700} {6|were hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Byen} {2|ble evakuert}, {3|og} {4|noen innbyggere} {5|returnerte} {6|søndag} {7|for å sjekke} {8|sine hjem}.",
+          "native": "{1|The town} {2|was evacuated}, {3|and} {4|some residents} {5|returned} {7|to check} {8|their homes} {6|on Sunday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Mange familier} {2|opplevde} at {3|hjemmene deres} {4|var ødelagt}, {5|med} {6|møbler} {7|og} {8|glass} {9|knust}.",
+          "native": "{1|Many families} {2|found} {3|their homes} {4|destroyed}, {5|with} {6|furniture} {7|and} {8|glass} {9|broken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Et par} {2|fant} {3|hunden sin} {2|hjemme}, {4|men} de {5|sa at} {6|det var} {7|vanskelig} å {8|gjenoppbygge} huset.",
+          "native": "{1|One couple} {2|found} {3|their dog} at home {4|but} {5|said} {8|rebuilding} {6|was} {7|hard}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En mann} {2|sa at} {3|eksplosjonene} {4|var} {5|verre} {6|enn tidligere angrep}.",
+          "native": "{1|A man} {2|said} {3|the explosions} {4|were} {5|worse} {6|than past attacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En annen mann} {2|beskrev} {3|eksplosjonene} {4|som} om de {5|føltes} {6|som et jordskjelv}, {7|med} {8|glass} som {9|fløy} {10|overalt}.",
+          "native": "{1|Another man} {2|described} {3|the blasts} {4|as} {5|feeling} {6|like an earthquake}, {7|with} {8|glass} {9|flying} {10|everywhere}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Frivillige} {2|hjalp til} med {3|å redde} {4|kjæledyr} som {5|var blitt etterlatt}.",
+          "native": "{1|Volunteers} {2|helped} {3|rescue} {4|pets} {5|left behind}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En liten hund} {2|ble} {3|et symbol} {4|på tragedien}.",
+          "native": "{1|A small dog} {2|became} {3|a symbol} {4|of the tragedy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Medisinske team} {2|behandlet} {3|mange} {4|skadde}, {5|og} {6|noen} av dem er {7|fortsatt innlagt på sykehus}.",
+          "native": "{1|Medical teams} {2|treated} {3|many} {4|injured}, {5|with} {6|some} {7|still in hospital}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Myndighetene} {2|etablerer} {3|midlertidige overnattingssteder} {4|og} {5|planlegger} {6|å bidra til} {7|gjenoppbyggingen}.",
+          "native": "{1|Authorities} {2|are setting up} {3|shelters} {4|and} {5|planning} {6|to help} {7|rebuild}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Innbyggerne} {2|får} {3|fortsatt} {4|ikke} {5|lov} {6|til å returnere} {7|før det er trygt}.",
+          "native": "{1|Residents} {2|are} {3|still} {4|not} {5|allowed} {6|to return} {7|until it's safe}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T16:45:00+00:00",
+  "id": "2026-12-14-no-b1-serbian-town-left-in-ruins-after-explosions-at-factory",
+  "date": "2026-12-14",
+  "published": "2026-12-14T01:54:08+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbian Town Left in Ruins After Explosions at Factory",
+    "url": "https://isp.netscape.com:443/news/world/story/0001/20261213/84ae6db9c077df59a057be3fa50ea59e",
+    "publisher": "netscape.com, euronews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261213/84ae6db9c077df59a057be3fa50ea59e",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
+        "title": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo",
+        "title": "Inside Serbian town of Baric after deadly factory blast"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/13/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_fa64345d-a1f5-5225-8401-573c0438dda6.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_54bba73d-94c8-51aa-a4e6-0201b1ff6fe3.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "http://www.idahostatejournal.com/news/national/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_03d03be1-cc61-52e1-bce8-4521d0cc1b63.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "mankatofreepress.com",
+        "url": "https://www.mankatofreepress.com/news/state_national_news/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_0d65fc60-2510-5070-b259-60da8330f357.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/84ae6-some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/news/world/europe/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_f1f1fc41-5be0-5ad8-8728-2656b8b5592b.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      }
+    ],
+    "outlets": 36
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

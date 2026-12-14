@@ -1,0 +1,161 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Una città serba} {2|ridotta} {3|in rovina} {4|a seguito} di {5|esplosioni} {6|in una fabbrica}.",
+    "native": "{1|Serbian Town} {2|Left} {3|in Ruins} {4|After} {5|Explosions} {6|at Factory}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Una piccola città serba} {2|è stata ridotta} {3|in rovina} {4|a seguito} di {5|una serie} {6|di esplosioni} {7|in una fabbrica}.",
+          "native": "{1|A small Serbian town} {2|was left} {3|in ruins} {4|after} {5|a series} {6|of explosions} {7|at a factory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Intere file} {2|di case} {3|sono state danneggiate}, {4|con tetti}, {4|finestre e porte sradicate}.",
+          "native": "{1|Rows} {2|of homes} {3|were damaged}, {4|with roofs}, {4|windows and doors blown away}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Almeno 14 persone} {2|sono morte} {3|e} {4|più di} {5|1}.{6|700} {7|hanno riportato ferite}.",
+          "native": "{1|At least 14 people} {2|died} {3|and} {4|over} {5|1},{6|700} {7|were hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La città} {2|è stata evacuata}, {3|e} {4|alcuni residenti} {5|sono} {6|tornati} {7|domenica} {8|per controllare} {9|le loro case}.",
+          "native": "{1|The town} {2|was evacuated}, {3|and} {4|some residents} {6|returned} {8|to check} {9|their homes} {5|on} {7|Sunday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Molte famiglie} {2|hanno visto} le {3|proprie case} {4|distrutte}, {5|con mobili} {6|e} {7|vetri} {8|in frantumi}.",
+          "native": "{1|Many families} {2|found} {3|their homes} {4|destroyed}, {5|with furniture} {6|and} {7|glass} {8|broken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una coppia} {2|ha ritrovato} {3|il proprio cane} {4|a casa}, {5|ma} {6|ha dichiarato} che {7|la ricostruzione} {8|è stata} {9|difficile}.",
+          "native": "{1|One couple} {2|found} {3|their dog} {4|at home} {5|but} {6|said} {7|rebuilding} {8|was} {9|hard}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un uomo} {2|ha affermato} che {3|le esplosioni} sono {4|state} più {5|gravi} {6|rispetto} ad {7|attacchi precedenti}.",
+          "native": "{1|A man} {2|said} {3|the explosions} {4|were} {5|worse} {6|than} {7|past attacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un altro uomo} {2|ha descritto} {3|le esplosioni} {4|come} {5|se} fossero {6|un terremoto}, {7|con vetri che volavano ovunque}.",
+          "native": "{1|Another man} {2|described} {3|the blasts} {4|as} feeling {5|like} {6|an earthquake}, {7|with glass flying everywhere}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I volontari} {2|hanno contribuito} a {3|salvare} {4|gli animali domestici} {5|abbandonati}.",
+          "native": "{1|Volunteers} {2|helped} {3|rescue} {4|pets} {5|left behind}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un piccolo cane} {2|è diventato} {3|un simbolo} {4|della tragedia}.",
+          "native": "{1|A small dog} {2|became} {3|a symbol} {4|of the tragedy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le squadre mediche} {2|hanno soccorso} {3|numerose} persone {4|ferite}, {5|e} {6|alcune di esse} sono {7|ancora} ricoverate {8|in ospedale}.",
+          "native": "{1|Medical teams} {2|treated} {3|many} {4|injured}, {5|with} {6|some} {7|still} {8|in hospital}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le autorità} {2|stanno allestendo} {3|centri di accoglienza} {4|e} {5|stanno pianificando} {6|interventi per} {7|la ricostruzione}.",
+          "native": "{1|Authorities} {2|are setting up} {3|shelters} {4|and} {5|planning} {6|to help} {7|rebuild}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ai residenti} {2|non} {3|è} {4|ancora} {5|permesso} {6|rientrare} {7|fino a} quando {8|non sarà garantita} {9|la sicurezza}.",
+          "native": "{1|Residents} {3|are} {4|still} {2|not} {5|allowed} {6|to return} {7|until} {8|it's} {9|safe}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T16:45:00+00:00",
+  "id": "2026-12-14-it-b1-serbian-town-left-in-ruins-after-explosions-at-factory",
+  "date": "2026-12-14",
+  "published": "2026-12-14T01:45:06+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbian Town Left in Ruins After Explosions at Factory",
+    "url": "https://isp.netscape.com:443/news/world/story/0001/20261213/84ae6db9c077df59a057be3fa50ea59e",
+    "publisher": "netscape.com, euronews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261213/84ae6db9c077df59a057be3fa50ea59e",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
+        "title": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo",
+        "title": "Inside Serbian town of Baric after deadly factory blast"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/13/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_fa64345d-a1f5-5225-8401-573c0438dda6.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_54bba73d-94c8-51aa-a4e6-0201b1ff6fe3.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "http://www.idahostatejournal.com/news/national/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_03d03be1-cc61-52e1-bce8-4521d0cc1b63.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "mankatofreepress.com",
+        "url": "https://www.mankatofreepress.com/news/state_national_news/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_0d65fc60-2510-5070-b259-60da8330f357.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/84ae6-some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/news/world/europe/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_f1f1fc41-5be0-5ad8-8728-2656b8b5592b.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      }
+    ],
+    "outlets": 36
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

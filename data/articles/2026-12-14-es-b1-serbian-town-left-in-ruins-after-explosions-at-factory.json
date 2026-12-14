@@ -1,0 +1,161 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Una ciudad serbia} {2|quedó} {3|en ruinas} {4|tras} {5|las explosiones} {6|en una fábrica}.",
+    "native": "{1|Serbian Town} {2|Left} {3|in Ruins} {4|After} {5|Explosions} {6|at Factory}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un pequeño pueblo serbio} {2|quedó} {3|en ruinas} {4|después de} {5|una serie} {6|de explosiones} {7|en una fábrica}.",
+          "native": "{1|A small Serbian town} {2|was left} {3|in ruins} {4|after} {5|a series} {6|of explosions} {7|at a factory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Filas enteras} {2|de viviendas} {3|sufrieron daños}, {4|con techos}, {4|ventanas y puertas arrancados}.",
+          "native": "{1|Rows} {2|of homes} {3|were damaged}, {4|with roofs}, {4|windows and doors blown} away.",
+          "notes": []
+        },
+        {
+          "target": "{1|Al menos 14 personas} {2|murieron} {3|y} {4|más} de {5|1}.{6|700} {7|resultaron heridas}.",
+          "native": "{1|At least 14 people} {2|died} {3|and} {4|over} {5|1},{6|700} {7|were hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La ciudad} {2|fue evacuada}, {3|y} {4|algunos residentes} {5|regresaron} {6|el domingo} {7|para verificar} el estado {8|de sus hogares}.",
+          "native": "{1|The town} {2|was evacuated}, {3|and} {4|some residents} {5|returned} {7|to check} {8|their homes} {6|on Sunday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Muchas familias} {2|encontraron} {3|sus hogares} {4|destruidos}, {5|con muebles} {6|y} {7|vidrios} {8|rotos}.",
+          "native": "{1|Many families} {2|found} {3|their homes} {4|destroyed}, {5|with furniture} {6|and} {7|glass} {8|broken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una pareja} {2|encontró} {3|a su perro} {4|en casa}, {5|pero} {6|dijo} que {7|la reconstrucción} {8|fue} {9|difícil}.",
+          "native": "{1|One couple} {2|found} {3|their dog} {4|at home} {5|but} {6|said} {7|rebuilding} {8|was} {9|hard}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un hombre} {2|afirmó que} {3|las explosiones} {4|fueron} {5|peores} {6|que los ataques anteriores}.",
+          "native": "{1|A man} {2|said} {3|the explosions} {4|were} {5|worse} {6|than past attacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Otro hombre} {2|describió} {3|las explosiones} {4|como si fuera un terremoto}, {5|con cristales} {6|volando} {7|por todas partes}.",
+          "native": "{1|Another man} {2|described} {3|the blasts} {4|as feeling like an earthquake}, {5|with glass} {6|flying} {7|everywhere}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los voluntarios} {2|ayudaron} a {3|rescatar} a {4|las mascotas} que {5|habían sido abandonadas}.",
+          "native": "{1|Volunteers} {2|helped} {3|rescue} {4|pets} {5|left behind}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un pequeño perro} {2|se convirtió} en {3|un símbolo} {4|de la tragedia}.",
+          "native": "{1|A small dog} {2|became} {3|a symbol} {4|of the tragedy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los equipos médicos} {2|atendieron} a {3|numerosos} {4|heridos}, {5|y} {6|algunos} de ellos {7|aún} permanecen {8|hospitalizados}.",
+          "native": "{1|Medical teams} {2|treated} {3|many} {4|injured}, {5|with} {6|some} {7|still} {8|in hospital}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|están estableciendo} {3|albergues} {4|y} {5|planeando} cómo {6|ayudar} {7|en la reconstrucción}.",
+          "native": "{1|Authorities} {2|are setting up} {3|shelters} {4|and} {5|planning to} {6|help} {7|rebuild}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los residentes} {2|aún} {3|no pueden} {4|regresar} a sus hogares {5|hasta que} {6|se garantice su} {7|seguridad}.",
+          "native": "{1|Residents} {3|are} {2|still} {3|not allowed} {4|to return} {5|until} {6|it's} {7|safe}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-13T16:45:00+00:00",
+  "id": "2026-12-14-es-b1-serbian-town-left-in-ruins-after-explosions-at-factory",
+  "date": "2026-12-14",
+  "published": "2026-12-14T01:49:26+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbian Town Left in Ruins After Explosions at Factory",
+    "url": "https://isp.netscape.com:443/news/world/story/0001/20261213/84ae6db9c077df59a057be3fa50ea59e",
+    "publisher": "netscape.com, euronews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261213/84ae6db9c077df59a057be3fa50ea59e",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
+        "title": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo",
+        "title": "Inside Serbian town of Baric after deadly factory blast"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/13/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_fa64345d-a1f5-5225-8401-573c0438dda6.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_54bba73d-94c8-51aa-a4e6-0201b1ff6fe3.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "http://www.idahostatejournal.com/news/national/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_03d03be1-cc61-52e1-bce8-4521d0cc1b63.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "mankatofreepress.com",
+        "url": "https://www.mankatofreepress.com/news/state_national_news/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_0d65fc60-2510-5070-b259-60da8330f357.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/84ae6-some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/news/world/europe/some-serbian-residents-return-to-devastated-town-to-find-only-the-walls-standing/article_f1f1fc41-5be0-5ad8-8728-2656b8b5592b.html",
+        "title": "Some Serbian residents return to devastated town to find only the walls standing"
+      }
+    ],
+    "outlets": 36
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
