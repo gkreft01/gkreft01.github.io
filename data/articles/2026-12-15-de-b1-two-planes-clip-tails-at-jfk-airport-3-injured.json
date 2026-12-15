@@ -1,0 +1,156 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Zwei} {2|Flugzeuge} {3|berühren sich} mit {4|den Heckflossen} {5|am Flughafen JFK}, {6|drei} {7|Personen verletzt}.",
+    "native": "{1|Two} {2|Planes} {3|Clip} {4|Tails} {5|at JFK Airport}, {6|3} {7|Injured}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Zwei Flugzeuge} {2|auf dem Boden} {3|des Flughafens JFK in New York} sind {4|zusammengestoßen}, {5|wobei} {6|drei Personen} {7|verletzt wurden}.",
+          "native": "{1|Two airplanes} {3|at JFK Airport in New York} {4|hit each other} {2|on the ground}, {5|causing} {6|three people} {7|to get hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Flugzeuge} {2|wurden} {3|auf dem Flughafengelände} {4|bewegt}, {5|als} {6|sie} {7|sich gegenseitig berührten}.",
+          "native": "{1|The planes} {2|were being} {4|moved} {3|around the airport} {5|when} {6|they} {7|touched} tails.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Flughafen} {2|gab bekannt}, dass {3|der Betrieb} {4|nach dem Vorfall} {5|wieder normal} {6|läuft}.",
+          "native": "{1|The airport} {2|said} {3|it} {6|is running} {5|normally again} {4|after the incident}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Unfall} {2|ereignete sich} {3|auf einer Auffahrt} in {4|der Nähe eines Terminals}.",
+          "native": "{1|The accident} {2|happened} {3|on a ramp} {4|near a terminal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein Flugzeug} {2|wurde} {3|von der Startbahn} {4|weggerollt}.",
+          "native": "{1|One plane} {2|was} being {4|pushed} back {3|from the gate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die andere Person} {2|machte sich} {3|bereit}, {4|nach Buffalo} {5|aufzubrechen}.",
+          "native": "{1|The other} {2|was getting} {3|ready} {5|to leave} {4|for Buffalo}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beide Flugzeuge} {2|wurden} von {3|El Al} {4|und} von {5|Endeavor Air} {6|betrieben}, {7|die} {8|Teil} {9|von Delta Air Lines} {10|ist}.",
+          "native": "{1|Both planes} {2|were} {6|operated} by {3|El Al} {4|and} {5|Endeavor Air}, {7|which} {10|is} {8|part} {9|of Delta Air Lines}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Beamte} {2|gaben an}, dass {3|die FAA} {4|den Vorfall} {5|untersucht}.",
+          "native": "{1|Officials} {2|said} {3|the FAA} {5|is looking into} {4|what happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein} {2|Pilot} {3|einer Delta-Maschine} {4|meldete} {5|der Flugverkehrskontrolle}, dass {6|es} zu {7|einem heftigen Ruck} gekommen {8|sei}.",
+          "native": "{1|A} {3|Delta} {2|pilot} {4|told} {5|air traffic control} {6|there} {8|was} {7|a big jolt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Fluglotser} {2|fragte}, {3|ob ein} {4|Flugzeug} {5|der El Al} mit {6|ihrem Flugzeug} {7|kollidiert sei}.",
+          "native": "{1|The controller} {2|asked} {3|if an} {5|El Al} {4|plane} {7|had hit} {6|their plane}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der} {2|Pilot} von {3|El Al} {4|sagte}, {5|sie} {6|würden} {7|die Situation} {8|überprüfen}.",
+          "native": "{1|The} {3|El Al} {2|pilot} {4|said} {5|they} {6|were} {8|checking} {7|the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die drei verletzten Personen} {2|benötigten keine} {3|medizinische Versorgung}.",
+          "native": "{1|The three injured people} {2|did not need} {3|medical help}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T07:30:00+00:00",
+  "id": "2026-12-15-de-b1-two-planes-clip-tails-at-jfk-airport-3-injured",
+  "date": "2026-12-15",
+  "published": "2026-12-15T18:35:27+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Two Planes Clip Tails at JFK Airport, 3 Injured",
+    "url": "https://www.ksl.com:443/article/51652117/2-planes-clip-tails-on-the-ground-at-new-yorks-jfk-airport-injuring-3",
+    "publisher": "ksl.com, theepochtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ksl.com",
+        "url": "https://www.ksl.com:443/article/51652117/2-planes-clip-tails-on-the-ground-at-new-yorks-jfk-airport-injuring-3",
+        "title": "2 planes clip tails on the ground at New York's JFK Airport, injuring 3"
+      },
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/us/3-injured-after-2-planes-clip-tails-at-nycs-jfk-airport-authorities-say-6137251",
+        "title": "3 Injured After 2 Planes Clip Tails at NYC's JFK Airport, Authorities Say"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16370253/planes-collide-tarmac-JFK-airport-Delta-El-Al.html",
+        "title": "Panic as two planes collide on tarmac at JFK airport, causing massive emergency response"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1285482/two-planes-collide-jfk-airport-tarmac/",
+        "title": "Two planes collide on JFK airport tarmac, officials say"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1427769-jfk-airport-incident-two-aircraft-collide-on-taxiway-in-new-york",
+        "title": "JFK Airport incident: Two aircraft collide on taxiway in New York"
+      },
+      {
+        "outlet": "wtvbam.com",
+        "url": "https://wtvbam.com/2026/12/15/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-cnn-reports/",
+        "title": "Two aircraft collide on taxiway at New York's JFK airport, CNN reports | WTVB | 1590 AM · 95.5 FM"
+      },
+      {
+        "outlet": "wrganews.com",
+        "url": "https://www.wrganews.com/2026/12/15/two-aircraft-collide-on-taxiway-at-jfk-airport-three-injuries-reported/",
+        "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/horror-two-planes-collide-jfk-080500000.html",
+        "title": "Horror as two planes collide at JFK airport - firefighters swarm tarmac"
+      },
+      {
+        "outlet": "kten.com",
+        "url": "https://www.kten.com/news/national/tails-of-two-planes-collide-at-jfk-airport-officials-say/article_4dc29d2e-8085-5825-a3da-569c19742b18.html",
+        "title": "Tails of two planes collide at JFK airport, officials say"
+      },
+      {
+        "outlet": "keyt.com",
+        "url": "https://keyt.com/news/national-world/cnn-national/2026/12/14/two-planes-collide-on-jfk-airport-tarmac-officials-say/",
+        "title": "Tails of two planes collide at JFK airport, officials say"
+      }
+    ],
+    "outlets": 85
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

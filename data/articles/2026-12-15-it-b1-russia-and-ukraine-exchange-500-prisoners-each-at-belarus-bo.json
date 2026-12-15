@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|La Russia} {2|e} {3|l'Ucraina} {4|hanno scambiato} {5|500} {6|prigionieri} {7|ciascuno al} {8|confine} {9|con la Bielorussia}.",
+    "native": "{1|Russia} {2|and} {3|Ukraine} {4|exchange} {5|500} {6|prisoners} {7|each at} {9|Belarus} {8|border}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Russia} {2|e} {3|l'Ucraina} {4|hanno iniziato} {5|martedì} {6|lo scambio} {7|di prigionieri al} {8|confine} {9|con la Bielorussia}.",
+          "native": "{1|Russia} {2|and} {3|Ukraine} {4|began} {6|exchanging} {7|prisoners at} {9|the Belarus} {8|border} {5|on Tuesday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Entrambe le parti} {2|hanno rilasciato} {3|500 soldati prigionieri}.",
+          "native": "{1|Each side} {2|released} {3|500 captured soldiers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il ministero della difesa russo} {2|ha dichiarato} che {3|lo scambio} {4|era} {5|parte} {6|di un'operazione più ampia}.",
+          "native": "{1|The Russian defense ministry} {2|said} {3|the swap} {4|was} {5|part} {6|of a larger exchange}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I detenuti} {2|riceveranno} {3|assistenza medica e psicologica} {4|prima di tornare a casa}.",
+          "native": "{1|The prisoners} {2|will get} {3|medical and psychological help} {4|before returning home}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il presidente ucraino Zelenskyy} {2|ha dichiarato} che {3|lo scambio} di prigionieri {4|rappresenta} {5|il primo passo} {6|di un} {7|ampio} programma {8|di liberazione di detenuti}.",
+          "native": "{1|Ukrainian President Zelenskyy} {2|said} {3|the exchange} {4|was} {5|the first step} {6|in a} {7|big} {8|prisoner} {3|swap}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|affermato} che {3|alcuni} {4|dei soldati liberati} {5|riportavano ferite} {6|gravi} {7|o} {8|erano malati}.",
+          "native": "{1|He} {2|said} {3|some} {4|of the released soldiers} {5|were} {6|seriously} {5|hurt} {7|or} {8|sick}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|inoltre} {3|affermato} che {4|si verificheranno} {5|presto} {6|ulteriori scambi}.",
+          "native": "{1|He} {2|also} {3|said} {6|more exchanges} {4|would happen} {5|soon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli Stati Uniti} {2|e} gli Emirati {3|Arabi Uniti} {4|hanno contribuito} a {5|organizzare} {6|lo scambio}.",
+          "native": "{1|The U}.{1|S}. {2|and} {3|UAE} {4|helped} {5|arrange} {6|the swap}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lo scambio} {2|si è svolto} {3|in un} {4|punto di controllo} {5|di frontiera} {6|chiamato} {7|Novaya Guta}.",
+          "native": "{1|The exchange} {2|happened} {3|at a} {5|border} {4|checkpoint} {6|called} {7|Novaya Guta}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Funzionari russi e ucraini} {2|si sono incontrati} {3|in quel luogo} {4|per supervisionare} {5|lo scambio}.",
+          "native": "{1|Russian and Ukrainian officials} {2|met} {3|there} {4|to oversee} {5|the swap}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il responsabile} {2|russo} per {3|i diritti} {4|umani} {5|ha dichiarato} che {6|il numero totale} {7|di detenuti} {8|sarà comunicato} {9|in seguito}.",
+          "native": "{2|Russia’s} {4|human} {3|rights} {1|chief} {5|said} {6|the total number} {7|of prisoners} {8|would be shared} {9|later}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|tratta di} {3|uno} {4|dei più} {5|grandi} {6|scambi} di {7|prigionieri} avvenuti {8|da quando} {9|è iniziata} {10|la guerra} {11|nel 2022}.",
+          "native": "{1|This} {2|is} {3|one} {4|of the} {5|largest} {7|prisoner} {6|swaps} {8|since} {10|the war} {9|started} {11|in 2022}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T08:15:00+00:00",
+  "id": "2026-12-15-it-b1-russia-and-ukraine-exchange-500-prisoners-each-at-belarus-bo",
+  "date": "2026-12-15",
+  "published": "2026-12-15T18:18:34+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Russia and Ukraine exchange 500 prisoners each at Belarus border",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+    "publisher": "cbsnews.com, bignewsnetwork.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+        "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279505557/1st-ld-writethru-russia-ukraine-swap-500-prisoners-from-each-side",
+        "title": "1st LD Writethru: Russia, Ukraine swap 500 prisoners from each side"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1427765-russia-ukraine-set-for-major-development-in-belarus-this-week",
+        "title": "Russia, Ukraine set for major development in Belarus this week"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/russia-ukraine-to-hold-major-two-day-pow-exchange-in-belarus",
+        "title": "Russia, Ukraine to hold major two-day POW exchange in Belarus"
+      },
+      {
+        "outlet": "thejournal.ie",
+        "url": "https://www.thejournal.ie/major-russia-ukraine-prisoner-swap-to-happen-today-and-tomorrow-7258818-Dec2026/",
+        "title": "Major Russia-Ukraine prisoner swap, agreed in Ireland last month, to happen today and tomorrow"
+      },
+      {
+        "outlet": "azernews.az",
+        "url": "https://www.azernews.az/region/269251.html",
+        "title": "Russia and Ukraine plan largest prisoner exchange in Belarus on December 15–16"
+      },
+      {
+        "outlet": "themoscowtimes.com",
+        "url": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-to-hold-major-pow-exchange-in-belarus-this-week-a812524",
+        "title": "Russia and Ukraine to Hold Major POW Exchange in Belarus This Week"
+      },
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/2026/1215/1602937-russia-ukraine/",
+        "title": "Russia and Ukraine to begin latest prisoner exchange"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
+        "title": "Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/15/russian-delegation-arrives-in-belarus-to-exchange-prisoners-of-war-with-ukraine",
+        "title": "Russian delegation arrives in Belarus to exchange prisoners of war with Ukraine"
+      }
+    ],
+    "outlets": 72
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
