@@ -1,0 +1,151 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Die EU} verhängt {2|Sanktionen} gegen {3|eine iranische Cyber-Einheit} {4|wegen} {5|Angriffe} {4|auf} {6|Supermärkte}.",
+    "native": "{1|EU} {2|Sanctions} {3|Iranian Cyber Unit} {4|Over} {6|Supermarket} {5|Attacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Europäische Union} {2|hat} {3|vier iranische Personen} {4|und} {5|eine Gruppe}, die {6|mit Cyberangriffen auf französische Supermärkte} {7|in Verbindung} stehen, mit {8|Sanktionen} belegt.",
+          "native": "{1|The European Union} {2|has} {8|sanctioned} {3|four Iranians} {4|and} {5|one group} {7|linked} {6|to cyberattacks on French supermarkets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gruppe}, die den {2|Namen} {3|Shahid Kaveh} {2|trägt}, {4|gehört} {5|zum} {6|Korps der Revolutionsgarden} {7|des Iran}.",
+          "native": "{1|The group}, {2|called} {3|Shahid Kaveh}, {4|is} part {5|of} {7|Iran’s} {6|Revolutionary Guard Corps}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die EU} {2|erklärte}, dass {3|die Einheit} {4|Angriffe} {5|durchgeführt} habe, {6|die Kühlsysteme} {7|in Hunderten von Geschäften} {8|beschädigt} hätten, {9|was} zu {10|Bränden} {11|und} {12|Lebensmittelverlusten} {13|geführt} habe.",
+          "native": "{1|The EU} {2|said} {3|the unit} {5|carried out} {4|attacks} {9|that} {8|damaged} {6|refrigeration systems} {7|at hundreds of stores}, {13|causing} {10|fires} {11|and} {12|food spoilage}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Französische Beamte} {2|teilten} {3|der Europäischen Union} {4|im vergangenen} {5|Monat} {2|mit}, {6|dass} {7|diese Gruppe} für {8|die Anschläge verantwortlich} {9|sei}.",
+          "native": "{1|French officials} {2|told} {3|the EU} {4|last} {5|month} {6|that} {7|the group} {9|was} {8|behind the attacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|gaben an}, dass {3|die Angriffe} {4|zu Verlusten in Millionenhöhe} {5|geführt} hätten.",
+          "native": "{1|They} {2|said} {3|the attacks} {5|led} {4|to millions of euros in losses}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die EU} gibt {2|nun} {3|bekannt}, dass {4|sie} {5|Maßnahmen} {6|gegen die Gruppe und ihre Führungskräfte} {7|ergriffen hat}.",
+          "native": "{1|The EU} {2|now} {3|says} {4|it} {7|has taken} {5|action} {6|against the group and its leaders}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Sanktionen} {2|umfassen} {3|Reiseverbote} {4|in die EU sowie} {5|die Einfrierung} von {6|Vermögenswerten}.",
+          "native": "{1|Sanctions} {2|include} {3|bans on travel} {4|to the EU and} {5|freezing} {6|assets}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Erklärung der EU} {2|besagt}, dass {3|diese Maßnahme} {4|die Unterstützung der EU} {5|für} {6|den Kampf gegen} {7|Cyberangriffe} {8|auf ihre Mitgliedsstaaten} {9|widerspiegelt}.",
+          "native": "{1|The EU statement} {2|said} {3|the move} {9|shows} {4|its support} {5|for} {6|fighting} {7|cyberattacks} {8|against its members}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} wurde {2|außerdem} {3|angekündigt}, dass {4|das Unternehmen} {5|mit anderen Ländern} {6|zusammenarbeiten wird}, {7|um} {8|das Internet} {9|sicherer} {10|zu machen}.",
+          "native": "{1|It} {2|also} {3|said} {4|it} {6|will work} {5|with other countries} {7|to} {10|make} {8|the internet} {9|safer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Im November} {2|lehnte} {3|der Iran} {4|die Vorwürfe} {2|ab} {5|und} {6|bezeichnete} {7|sie} als {8|falsch} {5|und} {9|ungerecht}.",
+          "native": "{3|Iran} {2|denied} {4|the accusations} {1|in November}, {6|calling} {7|them} {8|false} {5|and} {9|unfair}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die EU} {2|hat nicht mitgeteilt}, {3|welche} {4|anderen Länder} {5|von den Angriffen} {6|betroffen waren}.",
+          "native": "{1|The EU} {2|did not say} {3|which} {4|other countries} {6|were targeted} {5|by the attacks}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T13:45:00+00:00",
+  "id": "2026-12-15-de-b1-eu-sanctions-iranian-cyber-unit-over-supermarket-attacks",
+  "date": "2026-12-15",
+  "published": "2026-12-15T02:10:19+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "EU Sanctions Iranian Cyber Unit Over Supermarket Attacks",
+    "url": "https://www.theepochtimes.com/world/eu-imposes-sanctions-on-iranian-individuals-cyber-unit-linked-to-supermarket-cyberattacks-6136592",
+    "publisher": "theepochtimes.com, geo.tv",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/world/eu-imposes-sanctions-on-iranian-individuals-cyber-unit-linked-to-supermarket-cyberattacks-6136592",
+        "title": "EU Imposes Sanctions on Iranian Individuals, Cyber Unit Linked to Supermarket Cyberattacks"
+      },
+      {
+        "outlet": "geo.tv",
+        "url": "https://www.geo.tv/latest/695058-eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+        "title": "EU adopts sanctions against Iran over French supermarket cyber attack"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms",
+        "title": "Eu Sanctions Iran Cyber Unit: EU sanctions Iranian cyber unit, commanders over French supermarket cyberattacks"
+      },
+      {
+        "outlet": "orissapost.com",
+        "url": "https://www.orissapost.com/eu-sanctions-iranian-military-cyber-unit-over-attacks-on-european-supermarkets/",
+        "title": "EU sanctions Iranian military cyber unit over attacks on European supermarkets"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/eu-slaps-sanctions/XGO3JNEK3MZJFFZH5SXIYZ26UM/",
+        "title": "EU sanctions Iranian cyber unit linked to supermarket attacks"
+      },
+      {
+        "outlet": "breakingnews.ie",
+        "url": "https://www.breakingnews.ie/world/eu-places-sanctions-on-iranian-state-actors-linked-to-supermarket-cyber-attacks-1619726136.html",
+        "title": "EU places sanctions on Iranian state actors linked to supermarket cyber attacks"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+        "title": "EU adopts sanctions against Iran over French supermarket cyber attack"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "http://www.jpost.com/middle-east/iran-news/article-918143",
+        "title": "EU adopts sanctions against Iran over French supermarket cyber attack"
+      },
+      {
+        "outlet": "irishexaminer.com",
+        "url": "https://www.irishexaminer.com/world/arid-41950207.html",
+        "title": "EU places sanctions on Iranian state actors linked to supermarket cyber attacks"
+      },
+      {
+        "outlet": "geo.tv",
+        "url": "https://www.geo.tv/latest/695058-eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+        "title": "EU adopts sanctions against Iran over French supermarket cyber attack"
+      }
+    ],
+    "outlets": 9
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,111 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Aston Martin} {2|finaliza} {3|el acuerdo con} {4|el proveedor} {5|de drones} que suministraba equipos {6|al ejército israelí}.",
+    "native": "{1|Aston Martin} {2|ends} {3|deal with} {5|drone} {4|supplier} {6|to Israeli army}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Aston Martin} {2|ha suspendido} {3|su colaboración} {4|con una empresa estadounidense} {5|que} {6|fabrica} {7|drones} {8|para el ejército israelí}.",
+          "native": "{1|Aston Martin} {2|has stopped} {3|working} {4|with a U}.{4|S}. {4|company} {5|that} {6|makes} {7|drones} {8|for the Israeli army}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|afirmó} que {3|finalizó} {4|el acuerdo} {5|rápidamente} {6|después de} que {7|varios empleados} {8|renunciaran} {9|a sus puestos} {10|en señal de} {11|protesta}.",
+          "native": "{1|The team} {2|said} it {3|ended} {4|the deal} {5|quickly} {6|after} {7|staff} {8|left} {9|their jobs} {10|in} {11|protest}.",
+          "notes": []
+        },
+        {
+          "target": "El periódico {1|The Guardian} {2|informó} {3|que} {4|algunos trabajadores} {5|renunciaron} {6|porque} {7|se} {8|les} {9|pidió} {10|que promocionaran} {11|la empresa}, {12|que} {13|suministra} {14|tecnología militar} {15|a Israel}.",
+          "native": "{1|The Guardian} {2|reported} {3|that} {4|some workers} {5|quit} {6|because} {8|they} {7|were} {9|asked} {10|to promote} {11|the company}, {12|which} {13|supplies} {14|military technology} {15|to Israel}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El patrocinio} {2|fue anunciado} {3|en noviembre} {4|y} {5|estaba previsto} {6|que durara} {7|hasta} {8|el año 2029}.",
+          "native": "{1|The sponsorship} {2|was announced} {3|in November} {4|and} {5|was meant} {6|to last} {7|until} {8|2029}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El nombre} {2|y} {3|el logotipo} {4|de Ondas} {5|se mostraron en} {6|los monoplazas} de {7|Fórmula 1} {8|de} {9|Aston} {8|Martin} {10|durante} {11|las últimas tres carreras} {12|de la temporada 2026}.",
+          "native": "{4|Ondas}’ {1|name} {2|and} {3|logo} {5|were shown on} {9|Aston} {8|Martin’s} {7|F1} {6|cars} {10|during} {11|the last three races} {12|of the 2026 season}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|afirmó} que {3|puso} {4|fin} {5|a la colaboración} {6|debido a la reacción negativa} que generó, {7|pero} {8|no proporcionó} {9|más detalles}.",
+          "native": "{1|The team} {2|said} {3|it} {4|ended} {5|the partnership} {6|because of the backlash}, {7|but} {8|did not give} {9|more details}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La empresa} {2|Ondas} {3|fabrica} {4|drones} {5|para las Fuerzas de Defensa de Israel}.",
+          "native": "{1|The company} {2|Ondas} {3|makes} {4|drones} {5|for the Israeli Defence Force}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Recientemente}, {2|la empresa} {3|obtuvo} {4|un contrato para} {5|la construcción} de {6|drones} {7|de ataque}.",
+          "native": "{2|It} {1|recently} {3|won} {4|a contract to} {5|build} {7|attack} {6|drones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La decisión} {2|de Aston Martin} {3|sigue a} {4|acciones similares} {5|por parte de} {6|otros equipos}, {7|como el caso} {8|de Mercedes}, que {9|finalizó} {10|un acuerdo} {11|con una empresa} {12|relacionada} {13|con un} {14|trágico} {15|incendio} {16|en un edificio}.",
+          "native": "{1|The decision} {2|by Aston Martin} {3|follows} {4|similar actions} {5|by} {6|other teams}, {7|like} {8|Mercedes} {9|ending} {10|a deal} {11|with a company} {12|linked} {13|to a} {14|tragic} {16|building} {15|fire}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T12:30:00+00:00",
+  "id": "2026-12-15-es-b2-aston-martin-ends-deal-with-drone-supplier-to-israeli-army",
+  "date": "2026-12-15",
+  "published": "2026-12-15T02:38:54+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Aston Martin ends deal with drone supplier to Israeli army",
+    "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
+    "publisher": "crash.net, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "crash.net",
+        "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
+        "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko",
+        "title": "Aston Martin ditch sponsor that supplies Israeli army"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko",
+        "title": "Aston Martin ditch sponsor that supplies Israeli army"
+      },
+      {
+        "outlet": "crash.net",
+        "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
+        "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

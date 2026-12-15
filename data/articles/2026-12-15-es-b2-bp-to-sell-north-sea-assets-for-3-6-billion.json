@@ -1,0 +1,160 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|BP} {2|venderá} {3|sus activos} en {4|el Mar} {5|del Norte} {6|por 3}.{7|600} {8|millones} de dólares.",
+    "native": "{1|BP} {2|to Sell} {5|North} {4|Sea} {3|Assets} {6|for} ${6|3}.{7|6} {8|Billion}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La compañía petrolera británica BP} {2|ha llegado} {3|a un acuerdo} {4|para vender sus} {5|operaciones} en {6|el Mar} {7|del Norte} {8|a} {9|la empresa Serica Energy} {10|por 3}.{11|600} {12|millones de} {10|dólares}.",
+          "native": "{1|British oil company BP} {2|has} {3|agreed} {4|to sell its} {7|North} {6|Sea} {5|operations} {8|to} {9|Serica Energy} {10|for} ${10|3}.{11|6} {12|billion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El acuerdo} {2|pone fin a} {3|más de 60 años} {4|de actividad de BP en} {5|las aguas} {6|del Reino Unido}.",
+          "native": "{1|The deal} {2|ends} {3|more than 60 years} {4|of BP’s work in} {6|UK} {5|waters}.",
+          "notes": []
+        },
+        {
+          "target": "{1|BP} {2|espera} {3|finalizar} {4|la venta} {5|antes de finales de 2027}.",
+          "native": "{1|BP} {2|expects} {3|to finish} {4|the sale} {5|by the end of 2027}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La venta} {2|incluye} {3|cuatro activos de BP}, {4|entre los que se encuentran} {5|el proyecto Eastern Trough Area} {6|y} {7|tres campos petrolíferos} {8|cerca de Shetland}.",
+          "native": "{1|The sale} {2|includes} {3|four BP assets}, {4|including} {5|the Eastern Trough Area Project} {6|and} {7|three fields} {8|near Shetland}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tras el acuerdo}, {2|BP} {3|dejará de} {4|producir} {5|petróleo} {6|en el Mar del Norte}.",
+          "native": "{2|BP} {3|will stop} {4|producing} {5|oil} {6|in the North Sea} {1|after the deal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El director ejecutivo de Serica} {2|calificó} {3|el acuerdo} {4|como un paso importante} {5|para la empresa}.",
+          "native": "{1|Serica’s CEO} {2|called} {3|the deal} {4|a major step} {5|for the company}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El director ejecutivo} {2|de BP} {3|afirmó que} {4|la actividad de la empresa} en el {5|Mar} {6|del Norte} {7|ya} {8|no} {9|se ajusta} {10|bien} {11|a los planes globales de la compañía}.",
+          "native": "{2|BP’s} {1|CEO} {3|said} the {6|North} {5|Sea} {4|business} {8|no} {7|longer} {9|fits} {10|well} {11|with the company’s global plans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El} {2|gobierno} {3|del Reino Unido} {4|ha enfrentado} {5|presiones} relacionadas {6|con} los {7|costos} {8|y} la {9|seguridad} {10|energética}.",
+          "native": "{1|The} {3|UK} {2|government} {4|has faced} {5|pressure} {6|over} {10|energy} {7|costs} {8|and} {9|security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos expertos} {2|afirman} que {3|los altos impuestos} {4|en el Mar del Norte} {5|dificultan} {6|que} {7|las empresas petroleras} {8|permanezcan} {9|en la zona}.",
+          "native": "{1|Some experts} {2|say} {3|high taxes} {4|in the North Sea} {5|make} {9|it} {5|hard} {6|for} {7|oil companies} {8|to stay}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La venta} {2|podría afectar} {3|la estrategia energética del Reino Unido}.",
+          "native": "{1|The sale} {2|may affect} {3|the UK’s energy strategy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos} {2|afirman} que {3|esto} {4|demuestra que} {5|BP} {6|está} {7|distanciándose} {8|del petróleo}, {9|mientras que} {10|otros} {11|creen} {12|que} {13|podría} {14|contribuir a satisfacer} {15|las necesidades energéticas del Reino Unido}.",
+          "native": "{1|Some} {2|say} {3|it} {4|shows} {5|BP} {6|is} {7|moving away} {8|from oil}, {9|while} {10|others} {11|think} {12|it} {13|could} {14|help} {15|the UK’s energy needs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El} {2|gobierno} {3|del Reino Unido} {4|afirmó que} {5|la venta} {6|es} {7|una decisión empresarial} {8|y} {9|que} {10|el Mar del Norte} {11|sigue siendo} {12|importante} {13|para el país}.",
+          "native": "{1|The} {3|UK} {2|government} {4|said} {5|the sale} {6|is} {7|a business decision} {8|and} {9|that} {10|the North Sea} {11|remains} {12|important} {13|for the country}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T13:15:00+00:00",
+  "id": "2026-12-15-es-b2-bp-to-sell-north-sea-assets-for-3-6-billion",
+  "date": "2026-12-15",
+  "published": "2026-12-15T01:33:16+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "BP to Sell North Sea Assets for $3.6 Billion",
+    "url": "https://www.myjoyonline.com/bp-agrees-3-6bn-deal-to-exit-north-sea-after-60-years/",
+    "publisher": "myjoyonline.com, americanbazaaronline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "myjoyonline.com",
+        "url": "https://www.myjoyonline.com/bp-agrees-3-6bn-deal-to-exit-north-sea-after-60-years/",
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years"
+      },
+      {
+        "outlet": "americanbazaaronline.com",
+        "url": "https://americanbazaaronline.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-3-6-billion-494548/",
+        "title": "BP agrees to sell North Sea business to Serica Energy for $3.6 billion"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/79af7-bp-agrees-to-sell-its-north-sea-operations-for-3-6-billion/",
+        "title": "BP agrees to sell its North Sea operations for $3.6 billion"
+      },
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/business/2026/1214/1602806-bp-to-sell-north-sea-business-for-l2-7-billion-to-serica/",
+        "title": "BP to sell North Sea business for £2.7 billion to Serica"
+      },
+      {
+        "outlet": "kcra.com",
+        "url": "https://www.kcra.com/article/bp-agrees-sell-north-sea-operations/74694839",
+        "title": "BP agrees to sell its North Sea operations for $3.6 billion"
+      },
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/bp-agrees-to-sell-its-north-sea-operations-for-36-billion,192985",
+        "title": "BP agrees to sell its North Sea operations for $3.6 billion"
+      },
+      {
+        "outlet": "businesstimes.com.sg",
+        "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/bp-agrees-sell-its-north-sea-operations-us3-6-billion",
+        "title": "BP agrees to sell its North Sea operations for US$3.6 billion"
+      },
+      {
+        "outlet": "the-messenger.com",
+        "url": "https://www.the-messenger.com/news/world/article_c8438743-b3e4-57fe-b7a5-9e643fbb261c.html",
+        "title": "BP agrees to sell its North Sea operations for $3.6 billion"
+      },
+      {
+        "outlet": "irishnews.com",
+        "url": "https://www.irishnews.com/news/uk/bp-to-sell-north-sea-business-for-up-to-27bn-to-serica-OF6EADEAPNMQXBRJCSF4PLEU6E/",
+        "title": "BP to sell North Sea business for up to £2.7bn to Serica"
+      },
+      {
+        "outlet": "euro-petrole.com",
+        "url": "https://www.euro-petrole.com/bp-agrees-sale-of-north-sea-business-to-serica-energy-n-i-31105",
+        "title": "bp - bp agrees sale of North Sea business to..."
+      }
+    ],
+    "outlets": 42
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

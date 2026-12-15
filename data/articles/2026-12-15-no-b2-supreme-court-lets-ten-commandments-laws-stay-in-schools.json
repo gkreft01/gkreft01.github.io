@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Høyesterett} {2|tillater} at {3|lover} om {4|de ti} {5|budene} {6|fortsatt kan gjelde} {7|i skoler}.",
+    "native": "{1|Supreme Court} {2|lets} {4|Ten} {5|Commandments} {3|laws} {6|stay} {7|in schools}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Den amerikanske} {2|høyesteretten} {3|har besluttet} {4|å ikke endre} {5|lovene} {6|i Texas og Louisiana} {7|som} {8|krever} {9|at} {10|offentlige skoler} {11|viser} {12|de ti bud}.",
+          "native": "{1|The U}.{1|S}. {2|Supreme Court} {3|has decided} {4|not to change} {5|laws} {6|in Texas and Louisiana} {7|that} {8|require} {10|public schools} {9|to} {11|display} {12|the Ten Commandments}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Domstolen} {2|opprettholdt} {3|loven} {4|slik} {5|den} {6|var}, {7|selv} {8|om} {9|noen familier} {10|hevdet} at {11|den} {12|bryter} {13|skillet} {14|mellom kirke og stat}.",
+          "native": "{1|The court} {2|left} {3|the law} {4|as} {5|it} {6|was}, {7|even} {8|though} {9|some families} {10|argued} {11|it} {12|breaks} {13|the separation} {14|between church and state}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beslutningen} {2|ble tatt} {3|uten} {4|noen forklaring} {5|eller} {6|uenighet} {7|fra dommerne}.",
+          "native": "{1|The decision} {2|was made} {3|without} {4|any explanation} {5|or} {6|disagreement} {7|from the justices}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Loven} {2|i Texas} {3|sier at} {4|skolene} {5|må henge opp} {6|rammede plakater} {7|med de ti bud} {8|i klasserommene}.",
+          "native": "{1|The law} {2|in Texas} {3|says} {4|schools} {5|must put up} {6|framed posters} {7|of the Ten Commandments} {8|in classrooms}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Plakatene} {2|må være} {3|minst 40},{3|6 x 50},{3|8 centimeter} store {4|og} {5|plasseres} {6|på et synlig sted}.",
+          "native": "{1|The posters} {2|must be} {3|at least 16 by 20 inches} {4|and} {5|placed} {6|in a noticeable spot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Skolene} {2|kan bruke} {3|donerte} {4|midler} {5|til å kjøpe} {6|plakatene}, {7|men} {8|ikke alle} {9|har gjort} {10|det ennå}.",
+          "native": "{1|Schools} {2|can use} {3|donated} {4|money} {5|to buy} {6|the posters}, {7|but} {8|not all} {9|have done} {10|so yet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Louisiana} {2|vil} {3|nå} {4|også} {5|følge} {6|den samme regelen}, {7|siden} {8|den} {9|tilhører} {10|samme rettsdistrikt}.",
+          "native": "{1|Louisiana} {2|will} {3|now} {4|also} {5|follow} {6|the same rule} {7|because} {8|it} {9|is in} {10|the same court region}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Organisasjoner} {2|som ACLU} {3|har uttalt} at {4|avgjørelsen} {5|er} {6|i strid} {7|med landets grunnleggende verdier}.",
+          "native": "{1|Groups} {2|like the ACLU} {3|said} {4|the decision} {5|goes} {6|against} {7|the country's founding values}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|mener at} {3|regjeringen} {4|ikke bør påtvinge} {5|religiøse overbevisninger} {6|på elever}.",
+          "native": "{1|They} {2|believe} {3|the government} {4|should not force} {5|religious beliefs} {6|on students}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen juridiske eksperter} {2|mener at} {3|domstolens avgjørelse} {4|kan føre} {5|til} at {6|flere} {7|stater} vedtar {8|lover} {9|som ligner på denne}.",
+          "native": "{1|Some legal experts} {2|say} {3|the court's decision} {4|might lead} {5|to} {6|more} {8|laws} {9|like this} in {6|other} {7|states}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Høyesterett} {2|kan} {3|vurdere} {4|en annen sak} {5|om dette spørsmålet} {6|senere}.",
+          "native": "{1|The Supreme Court} {2|may} {3|look at} {4|another case} {5|about this issue} {6|later}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-14T15:45:00+00:00",
+  "id": "2026-12-15-no-b2-supreme-court-lets-ten-commandments-laws-stay-in-schools",
+  "date": "2026-12-15",
+  "published": "2026-12-15T02:01:28+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Supreme Court lets Ten Commandments laws stay in schools",
+    "url": "https://www.tspr.org/npr-news/2026-12-14/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
+    "publisher": "tspr.org, ironmountaindailynews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tspr.org",
+        "url": "https://www.tspr.org/npr-news/2026-12-14/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
+        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools"
+      },
+      {
+        "outlet": "ironmountaindailynews.com",
+        "url": "https://www.ironmountaindailynews.com/news/2026/12/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-schools/",
+        "title": "Supreme Court leaves in place laws requiring Ten Commandments in schools"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1282495/supreme-court-wont-stop-texas-requiring-display/",
+        "title": "Supreme Court won't stop Texas from requiring display of Ten Commandments in schools"
+      },
+      {
+        "outlet": "whdh.com",
+        "url": "https://whdh.com/news/supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/",
+        "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools"
+      },
+      {
+        "outlet": "citizensvoice.com",
+        "url": "https://www.citizensvoice.com/2026/12/14/supreme-court-ten-commandments-public-schools/",
+        "title": "Supreme Court declines to hear challenge to laws requiring Ten Commandments in public schools"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+        "title": "Supreme Court turns away cases over Texas, Louisiana laws requiring Ten Commandments in public schools"
+      },
+      {
+        "outlet": "wboc.com",
+        "url": "https://www.wboc.com/news/national/supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/article_a603a700-f4f7-5527-ac14-58e8e6560302.html",
+        "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools"
+      },
+      {
+        "outlet": "hot96.com",
+        "url": "https://hot96.com/2026/12/14/us-supreme-court-leaves-rulings-allowing-ten-commandments-in-public-schools-in-place/",
+        "title": "US Supreme Court leaves rulings allowing Ten Commandments in public schools in place"
+      },
+      {
+        "outlet": "news4sanantonio.com",
+        "url": "https://news4sanantonio.com/news/local/supreme-court-declines-to-hear-challenge-to-texas-ten-commandments-classroom-law",
+        "title": "Supreme Court declines to hear challenge to Texas' Ten Commandments classroom law"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/Politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story?id=138906368",
+        "title": "Supreme Court allows Ten Commandment laws in Texas, Louisiana"
+      }
+    ],
+    "outlets": 126
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
