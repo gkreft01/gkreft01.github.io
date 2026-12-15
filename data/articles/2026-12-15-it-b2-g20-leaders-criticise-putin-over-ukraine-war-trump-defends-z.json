@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|I leader} {2|del G20} {3|hanno criticato} {4|Putin} {5|per} {6|la guerra} {7|in Ucraina}, mentre {8|Trump} {9|ha difeso} {10|Zelenskyj}.",
+    "native": "{2|G20} {1|leaders} {3|criticise} {4|Putin} {5|over} {7|Ukraine} {6|war}, {8|Trump} {9|defends} {10|Zelenskiy}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|I leader occidentali}, {2|durante il vertice del G20}, {3|hanno criticato} {4|il presidente russo Vladimir Putin} {5|per la guerra in Ucraina}, {6|affermando} {7|che} {8|deve porre fine} {9|al conflitto}.",
+          "native": "{1|Western leaders} {2|at the G20 summit} {3|criticised} {4|Russian President Vladimir Putin} {5|for the war in Ukraine}, {6|saying} {7|he} {8|must end} {9|it}.",
+          "notes": []
+        },
+        {
+          "target": "Il {1|Primo Ministro britannico Andy Burnham} {2|ha affermato} che {3|Putin} {4|potrebbe fermare} {5|i combattimenti} {6|immediatamente}.",
+          "native": "{1|British Prime Minister Andy Burnham} {2|said} {3|Putin} {4|could stop} {5|the fighting} {6|now}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Anche} {2|altri leader}, {3|come} {4|il cancelliere tedesco Merz} {5|e} {6|il presidente francese Macron}, {7|hanno invitato} {8|Putin} {9|ad assumersi} {10|le proprie responsabilità}.",
+          "native": "{2|Other leaders} {3|like} {4|Germany’s Chancellor Merz} {5|and} {6|France’s President Macron} {1|also} {7|called for} {8|Putin} {9|to take} {10|responsibility}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|affermato} che {3|l'Ucraina} {4|non dovrebbe essere ritenuta responsabile} {5|della guerra}.",
+          "native": "{1|They} {2|said} {3|Ukraine} {4|should not be blamed} {5|for the war}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il presidente statunitense Donald Trump} {2|ha espresso un'opinione diversa}, {3|affermando} che {4|anche} il {5|leader ucraino}, {6|Volodymyr Zelenskiy}, {7|deve} {8|contribuire a} {9|porre fine} {10|alla guerra}.",
+          "native": "{1|US President Donald Trump} {2|disagreed}, {3|saying} {5|Ukraine’s leader}, {6|Volodymyr Zelenskiy}, {4|also} {7|needed} {8|to help} {9|end} {10|the war}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|ha invitato} {3|Putin} {4|al G20}, {4|ma non Zelenskiy}, {5|affermando} che {6|l'Ucraina} {7|non è un} {8|membro} {9|del G20}.",
+          "native": "{1|Trump} {2|invited} {3|Putin} {4|to the G20 but not Zelenskiy}, {5|saying} {6|Ukraine} {7|is not a} {9|G20} {8|member}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|affermato} che {3|un accordo di pace} {4|richiederebbe} {5|la collaborazione} {6|di entrambe le parti}.",
+          "native": "{1|He} {2|said} {3|a peace deal} {4|would need} {6|both sides} {5|to work together}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|ha} {3|anche} {2|espresso} {4|la speranza} {5|di un} {6|cessate il fuoco} {7|in occasione del Natale}.",
+          "native": "{1|Trump} {3|also} {2|said} he {4|hoped} {5|for a} {7|Christmas} {6|ceasefire}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Cremlino} {2|ha dichiarato} che {3|le critiche dei leader europei} {4|erano prevedibili} {5|e} {6|non} {7|utili}.",
+          "native": "{1|The Kremlin} {2|said} {3|European leaders}’ {3|criticism} {4|was expected} {5|and} {6|not} {7|helpful}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|affermato} che {3|la Russia} {4|era} {5|disposta} {6|a dialogare} {7|con l'Ucraina} {8|e} {9|con altri paesi} {10|per} raggiungere {11|una soluzione pacifica}.",
+          "native": "{1|They} {2|said} {3|Russia} {4|was} {5|ready} {6|to talk} {7|with Ukraine} {8|and} {9|others} {10|for} {11|peace}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il ministro} {2|degli Esteri} {3|russo}, {4|Sergei} {5|Lavrov}, {6|ha incontrato} {7|funzionari statunitensi} {8|e} {9|leader del settore} {10|durante l'evento}.",
+          "native": "{3|Russian} {2|Foreign} {1|Minister} {4|Sergei} {5|Lavrov} {6|met with} {7|US officials} {8|and} {9|business leaders} {10|at the event}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il G20} ha {2|inoltre} {3|discusso di} {4|commercio} {5|e} {6|intelligenza artificiale}, {7|con i leader} che {8|hanno espresso preoccupazioni} {9|sui} {10|rischi} {11|legati} {12|all'intelligenza artificiale}.",
+          "native": "{1|The G20} {2|also} {3|discussed} {4|trade} {5|and} {6|artificial intelligence}, {7|with leaders} {8|warning} {9|about} {10|the risks} {11|of} {12|AI}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T00:45:00+00:00",
+  "id": "2026-12-15-it-b2-g20-leaders-criticise-putin-over-ukraine-war-trump-defends-z",
+  "date": "2026-12-15",
+  "published": "2026-12-15T12:55:07+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "G20 leaders criticise Putin over Ukraine war, Trump defends Zelenskiy",
+    "url": "https://www.timesofearth.com/2026/12/15/western-leaders-denounce-putin-over-ukraine-at-trumps-g20/",
+    "publisher": "timesofearth.com, straitstimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "timesofearth.com",
+        "url": "https://www.timesofearth.com/2026/12/15/western-leaders-denounce-putin-over-ukraine-at-trumps-g20/",
+        "title": "Western leaders denounce Putin over Ukraine at Trump's G20"
+      },
+      {
+        "outlet": "straitstimes.com",
+        "url": "https://www.straitstimes.com/asia/kremlin-says-european-g20-criticism-of-putin-reflects-refusal-to-narrow-positions-on-ukraine",
+        "title": "Kremlin hits back at G20 criticism over Ukraine war"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://943wsc.iheart.com/content/2026-12-14-putin-defends-ukraine-war-at-g20-as-leaders-demand-ceasefire/",
+        "title": "Putin Defends Ukraine War At G20 As Leaders Demand Ceasefire"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/14/putin-tells-g20-ukraine-war-is-not-an-invasion-as-burnham-urges-him-to-end-killing-now/",
+        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'"
+      },
+      {
+        "outlet": "wokv.com",
+        "url": "https://www.wokv.com/news/politics/putin-tells-g20-that/37YACJU2AM2E3MRCULCRMIKDBU/",
+        "title": "Putin says he's open to peace in Ukraine and faces European ire"
+      },
+      {
+        "outlet": "jcpost.com",
+        "url": "https://jcpost.com/posts/5a4f2cd6-d371-40d1-96cc-1f4a63b5f759",
+        "title": "🎥 Putin addresses G20, lists demands for ending war with Ukraine"
+      },
+      {
+        "outlet": "standard.net.au",
+        "url": "https://www.standard.net.au/story/9409175/western-leaders-denounce-putin-over-ukraine-at-g20/",
+        "title": "Western leaders denounce Putin over Ukraine at G20"
+      },
+      {
+        "outlet": "bostonherald.com",
+        "url": "https://www.bostonherald.com/2026/12/14/g20-summit-putin/",
+        "title": "Putin tells the G20 that Russia is open to peace with Ukraine"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1284523/european-leaders-g20-summit-confront-vladimir-putin/",
+        "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/western-leaders-denounce-putin-over-ukraine-trumps-g20",
+        "title": "Western leaders denounce Putin over Ukraine at Trump's G20"
+      }
+    ],
+    "outlets": 94
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

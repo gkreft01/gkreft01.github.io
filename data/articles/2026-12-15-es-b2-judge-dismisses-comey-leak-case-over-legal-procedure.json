@@ -1,0 +1,160 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|El juez} {2|desestima} el {3|caso} relacionado con la {4|filtración} de información {5|por parte de Comey} {6|debido a un problema} {7|con el procedimiento legal}.",
+    "native": "{1|Judge} {2|Dismisses} {5|Comey} {4|Leak} {3|Case} {6|Over} {7|Legal Procedure}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un juez federal} {2|en Washington} {3|ha desestimado} {4|un caso penal} {5|contra} {6|el exdirector del FBI}, {6|James Comey}, {7|relacionado con la filtración de información clasificada}.",
+          "native": "{1|A federal judge} {2|in Washington} {3|has dismissed} {4|a criminal case} {5|against} {6|former FBI Director James Comey} {7|over a leak of classified information}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El juez} {2|dictaminó} {3|que} {4|el Departamento de Justicia} {5|utilizó} {6|el procedimiento legal incorrecto}, {7|ya} que {8|el caso} {9|se presentó} {10|como} {11|una denuncia penal} {12|en lugar} {13|de una acusación} formal.",
+          "native": "{1|The judge} {2|ruled} {3|that} {4|the Justice Department} {5|used} {6|the wrong legal process}, {7|as} {8|the case} {9|was filed} {10|as} {11|a criminal information} {12|instead} {13|of an indictment}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|significa que} {3|el caso} {4|no puede} {5|continuar} {6|en} las {7|condiciones} {8|actuales}.",
+          "native": "{1|This} {2|means} {3|the case} {4|cannot} {5|proceed} {6|as} {7|it} {8|stands}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El Departamento de Justicia} {2|argumentó} {3|que} {4|la presentación de documentos} {5|podría} {6|suspender} {7|el plazo} {8|de prescripción} {9|mientras} {10|ellos} {11|buscaban} {12|una acusación formal}.",
+          "native": "{1|The Justice Department} {2|argued} {3|that} {4|the filing} {5|could} {6|keep} {7|the statute} {8|of limitations} {6|paused} {9|while} {10|they} {11|sought} {12|an indictment}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sin embargo}, {2|el juez Trevor McFadden} {3|señaló que} {4|la ley} {5|exige} {6|una acusación formal}, y {7|no} simplemente {8|una} {9|comunicación} {10|de cargos}, {11|para evitar} {12|exceder} {13|el plazo de 10 años}.",
+          "native": "{1|However}, {2|Judge Trevor McFadden} {3|said} {4|the law} {5|requires} {6|an indictment}, {7|not} {8|a} {10|criminal} {9|information}, {11|to avoid} {12|missing} {13|the 10-year time limit}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Él} {2|calificó} {3|el enfoque} {4|del departamento} {5|como una interpretación errónea} {6|de la ley}.",
+          "native": "{1|He} {2|called} {4|the department’s} {3|approach} {5|a flawed interpretation} {6|of the law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los abogados de Comey} {2|afirmaron} que {3|el caso} {4|se basaba} {5|en una premisa falsa}, {6|ya que} {7|dos equipos distintos} {8|de fiscales} {9|ya} {10|habían revisado} {11|el asunto} {12|y} {13|habían decidido} que {14|no} {15|se debían presentar} {16|cargos}.",
+          "native": "{1|Comey’s lawyers} {2|said} {3|the case} {4|was based} {5|on a false premise}, {6|as} {7|two separate teams} {8|of prosecutors} {10|had} {9|already} {10|reviewed} {11|the matter} {12|and} {13|decided} {14|no} {16|charges} {15|should be brought}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El juez} {2|reconoció} {3|que} {4|los fiscales} {5|aún} {6|podrían solicitar} {7|una acusación formal} {8|si} {9|encontraran} {10|nuevas pruebas} {11|dentro del plazo establecido}.",
+          "native": "{1|The judge} {2|acknowledged} {3|that} {4|prosecutors} {6|could} {5|still} {6|seek} {7|an indictment} {8|if} {9|they find} {10|new evidence} {11|within the time limit}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|criticó} {3|la decisión}, {4|afirmando} {5|que} {6|era} {7|injusta} {8|y} {9|que} {10|el Departamento de Justicia} {11|intentaría} {12|nuevamente}.",
+          "native": "{1|Trump} {2|criticized} {3|the ruling}, {4|saying} {5|it} {6|was} {7|unfair} {8|and} {9|that} {10|the Justice Department} {11|would try} {12|again}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El despido} {2|supone} {3|otra derrota} {4|para la administración Trump} {5|en sus intentos de procesar a Comey}.",
+          "native": "{1|The dismissal} {2|marks} {3|another loss} {4|for the Trump administration} {5|in its attempts to prosecute Comey}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|se desestimó}, {3|a principios} {4|de este} {5|año}, {6|otro caso} {7|contra él} relacionado {8|con declaraciones falsas ante el Congreso}.",
+          "native": "{6|A separate case} {7|against him} {8|over false statements to Congress} {2|was} {1|also} {2|dismissed} {3|earlier} {4|this} {5|year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Comey} {2|enfrenta} {3|otro caso} {4|en Carolina del Norte} {5|relacionado con una} {6|publicación} en {7|redes} {8|sociales}, {9|la cual} {10|él} {11|niega} que {12|fuera} {13|una amenaza} {14|para Trump}.",
+          "native": "{1|Comey} {2|faces} {3|another case} {4|in North Carolina} {5|over a} {8|social} {7|media} {6|post}, {9|which} {10|he} {11|denies} {12|was} {13|a threat} {14|to Trump}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T00:45:00+00:00",
+  "id": "2026-12-15-es-b2-judge-dismisses-comey-leak-case-over-legal-procedure",
+  "date": "2026-12-15",
+  "published": "2026-12-15T13:26:27+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Judge Dismisses Comey Leak Case Over Legal Procedure",
+    "url": "https://krmg.com/2026/12/15/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey-2/",
+    "publisher": "krmg.com, ibtimes.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "krmg.com",
+        "url": "https://krmg.com/2026/12/15/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey-2/",
+        "title": "Judge dismisses classified leak case against ex-FBI director James Comey"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/judge-dismisses-doj-case-against-james-comey-1838728",
+        "title": "James Comey Case Dismissed as Judge Calls Trump DOJ's Charges 'A Legal Nullity'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "globalnews.ca",
+        "url": "https://globalnews.ca/news/12192567/classified-leak-case-against-ex-fbi-director-james-comey-dismissed-by-judge/",
+        "title": "Classified leak case against ex-FBI director James Comey dismissed by judge"
+      },
+      {
+        "outlet": "wbaltv.com",
+        "url": "https://www.wbaltv.com/article/judge-dismisses-case-james-comey-leaking-classified-information/74700661",
+        "title": "Judge dismisses charges accusing Comey of leaking classified info"
+      },
+      {
+        "outlet": "iheart.com",
+        "url": "https://khow.iheart.com/content/2026-12-14-judge-dismisses-charges-against-james-comey/",
+        "title": "Judge Dismisses Charges Against James Comey"
+      },
+      {
+        "outlet": "legalinsurrection.com",
+        "url": "https://legalinsurrection.com/2026/12/judge-tosses-charges-against-comey-over-alleged-2016-leak/",
+        "title": "Judge Tosses Charges Against Comey Over Alleged 2016 Leak"
+      },
+      {
+        "outlet": "townhall.com",
+        "url": "https://townhall.com/news/frank-camp/2026/12/14/two-down-one-to-go-judge-dismisses-dojs-second-case-against-james-comey-n2688074",
+        "title": "Two Down, One to Go: Judge Dismisses DOJ's Second Case Against James Comey"
+      },
+      {
+        "outlet": "wptf.com",
+        "url": "https://www.wptf.com/2026/12/14/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey/",
+        "title": "Judge dismisses classified leak case against ex-FBI director James Comey"
+      },
+      {
+        "outlet": "wokv.com",
+        "url": "https://www.wokv.com/news/politics/judge-dismisses/HV2IDT6SDA43XDV2SLP5HPMOYY/",
+        "title": "Judge dismisses classified leak case against ex-FBI Director James Comey"
+      },
+      {
+        "outlet": "chicagotribune.com",
+        "url": "https://www.chicagotribune.com/2026/12/14/classified-leak-case-james-comey/",
+        "title": "Judge dismisses case against ex-FBI director James Comey"
+      }
+    ],
+    "outlets": 40
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

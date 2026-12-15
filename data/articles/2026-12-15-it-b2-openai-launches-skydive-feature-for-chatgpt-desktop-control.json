@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|OpenAI} {2|presenta} la {3|funzionalità} {4|Skydive}, che {5|consente} di {6|controllare} {7|ChatGPT} direttamente {8|dal desktop}.",
+    "native": "{1|OpenAI} {2|Launches} {4|Skydive} {3|Feature} {5|for} {7|ChatGPT} {8|Desktop} {6|Control}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI} {2|ha introdotto} {3|una nuova funzionalità}, {4|chiamata} {5|Skydive}, {6|per ChatGPT}, {7|che consente} agli {8|utenti} {9|di controllare} {10|i propri computer} {11|tramite} {12|voce} {13|o} {14|testo}.",
+          "native": "{1|OpenAI} {2|has introduced} {3|a new feature} {4|called} {5|Skydive} {6|for ChatGPT}, {7|allowing} {8|users} {9|to control} {10|their computers} {11|using} {12|voice} {13|or} {14|text}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questa funzionalità} {2|consente a} {3|ChatGPT} di {4|eseguire} {5|operazioni} {6|come} {7|l'apertura} {8|di applicazioni}, {9|la pressione} {10|di pulsanti} {11|e} {12|la navigazione} all'interno {13|di software}, {14|senza la necessità} {15|di input manuale}.",
+          "native": "{1|The feature} {2|lets} {3|ChatGPT} {4|perform} {5|tasks} {6|like} {7|opening} {8|apps}, {9|clicking} {10|buttons}, {11|and} {12|navigating} {13|software} {14|without} {15|manual input}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Skydive} {2|funziona} {3|più velocemente} {4|rispetto} {5|ai metodi precedenti}, {6|utilizzando} {7|lo streaming in diretta dello schermo} {8|invece di} catturare {9|ripetutamente schermate}.",
+          "native": "{1|Skydive} {2|works} {3|faster} {4|than} {5|previous methods}, {6|using} {7|live screen streaming} {8|instead of} {9|repeated screenshots}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Skydive} {2|può} {3|anche} {4|visualizzare} {5|grafici} {6|o} {7|note} {8|sullo schermo} {9|per spiegare} {10|le sue azioni}.",
+          "native": "{1|Skydive} {2|can} {3|also} {4|show} {5|graphics} {6|or} {7|notes} {8|on the screen} {9|to explain} {10|its actions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli utenti} {2|possono modificare} {3|le istruzioni} {4|durante} l'esecuzione {5|di un'attività} {6|oppure} {7|passare dall'input} {8|vocale} {9|all'input} {10|testuale}.",
+          "native": "{1|Users} {2|can change} {3|instructions} {4|during} {5|a task} {6|or} {7|switch between} {8|voice} {9|and} {10|text}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il sistema} {2|elabora} {3|l'input} {4|vocale} {5|come un flusso continuo}, {6|consentendo a} {7|ChatGPT} di {8|iniziare a} {9|lavorare} {10|su una richiesta} {11|prima ancora} che {12|l'utente} {13|abbia terminato} di {14|parlare}.",
+          "native": "{1|The system} {2|processes} {4|voice} {3|input} {5|as a continuous stream}, {6|letting} {7|ChatGPT} {8|start} {9|working} {10|on a request} {11|before} {12|the user} {13|finishes} {14|speaking}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI} {2|afferma che} {3|Skydive} {4|è} {5|molto più veloce} {6|rispetto alle versioni precedenti}.",
+          "native": "{1|OpenAI} {2|claims} {3|Skydive} {4|is} {5|much quicker} {6|than older versions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I test} {2|hanno dimostrato} che {3|il dispositivo} {4|è in grado} di {5|completare} {6|le attività} {7|in circa due minuti}, {8|rispetto} {9|agli} {10|11 minuti necessari} {11|in precedenza}.",
+          "native": "{1|Tests} {2|showed} {3|it} {4|can} {5|complete} {6|tasks} {7|in about two minutes} {8|compared} {9|to} {10|11 minutes} {11|before}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'azienda} {2|ha dichiarato} di {3|essere} al {4|lavoro} {5|per rendere} {6|disponibile} {7|Skydive} {8|per} {9|il sistema operativo Windows}.",
+          "native": "{1|The company} {2|said} it {3|is} {4|working} {5|on making} {7|Skydive} {6|available} {8|for} {9|Windows}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sono} state {2|implementate} {3|misure di controllo} {4|per prevenire} {5|comportamenti pericolosi} {6|prima} che {7|si verifichino}.",
+          "native": "{3|Safety checks} {1|are} {2|in place} {4|to stop} {5|unsafe actions} {6|before} {7|they happen}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T04:15:00+00:00",
+  "id": "2026-12-15-it-b2-openai-launches-skydive-feature-for-chatgpt-desktop-control",
+  "date": "2026-12-15",
+  "published": "2026-12-15T13:44:53+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "OpenAI Launches Skydive Feature for ChatGPT Desktop Control",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/15/openai-launches-skydive-as-fastest-way-for-ai-to-operate-a-computer/",
+    "publisher": "thenationalnews.com, bravenewcoin.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thenationalnews.com",
+        "url": "https://www.thenationalnews.com/future/technology/2026/12/15/openai-launches-skydive-as-fastest-way-for-ai-to-operate-a-computer/",
+        "title": "OpenAI launches Skydive as 'fastest way for AI to operate a computer'"
+      },
+      {
+        "outlet": "bravenewcoin.com",
+        "url": "https://bravenewcoin.com/insights/openai-launches-skydive-chatgpt-can-now-control-your-desktop-with-voice-commands",
+        "title": "OpenAI Launches Skydive: ChatGPT Can Now Control Your Desktop With Voice Commands"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "siliconangle.com",
+        "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+        "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/openai-launches-skydive-brings-ability-to-control-computers-with-voice-text-commands-heres-why-its-a-big-deal",
+        "title": "OpenAI Launches Skydive, Brings Ability To Control Computers With Voice & Text Commands: Here's Why It's A Big Deal"
+      },
+      {
+        "outlet": "digit.in",
+        "url": "https://www.digit.in/news/general/openai-launches-skydive-in-chatgpt-lets-users-control-their-mac-with-voice-here-is-how-to-use-it.html",
+        "title": "Is AGI here? OpenAI launches Skydive in ChatGPT, lets users control their Mac with voice"
+      },
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/openai-launches-skydive-for-chatgpt-lets-users-control-computers-with-voice-commands-17-times-faster-11797309258269.html",
+        "title": "OpenAI launches Skydive for ChatGPT, lets users control computers with voice commands 17 times faster"
+      },
+      {
+        "outlet": "businesstoday.in",
+        "url": "https://www.businesstoday.in/technology/news/story/openai-unveils-skydive-an-ai-agent-that-can-control-your-desktop-using-voice-commands-know-what-it-can-do-573289-2026-12-15",
+        "title": "OpenAI unveils Skydive, an AI agent that can control your desktop using voice commands: Know what it can do"
+      },
+      {
+        "outlet": "thedailystar.net",
+        "url": "https://www.thedailystar.net/news/technology/news/openais-new-ai-tool-skydive-lets-users-operate-computers-simply-talking-4361341",
+        "title": "OpenAI Launches Skydive Tool for Voice and Text Computer Control | OpenAI's new AI tool Skydive lets users operate computers by simply talking"
+      },
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/technology/tech-news/openai-skydive-lets-chatgpt-operate-desktop-apps-in-real-time-how-it-works-126121500310_1.html",
+        "title": "OpenAI Skydive lets ChatGPT operate desktop apps in real time: How it works"
+      },
+      {
+        "outlet": "gizbot.com",
+        "url": "https://www.gizbot.com/artificial-intelligence/openai-launches-skydive-and-it-lets-chatgpt-take-control-of-your-computer-130353.html",
+        "title": "OpenAI Launches Skydive, And It Lets ChatGPT Take Control Of Your Computer"
+      }
+    ],
+    "outlets": 13
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
