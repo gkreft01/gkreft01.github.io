@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "El combate {1|entre} {2|Tyson Fury} {1|y} {3|Anthony Joshua} {4|atrajo} a {5|21 millones de espectadores} {6|en todo el mundo}.",
+    "native": "{2|Tyson Fury} {1|vs} {3|Anthony Joshua} {4|drew} {5|21 million viewers} {6|globally}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Según Netflix}, {2|el combate} {3|de boxeo} {4|entre} {5|Tyson} {6|Fury} {4|y} {7|Anthony} {8|Joshua} {9|atrajo a} {10|casi} {11|21} {12|millones} {13|de espectadores} {14|en todo el mundo}.",
+          "native": "{5|Tyson} {6|Fury} {4|and} {7|Anthony} {8|Joshua's} {3|boxing} {2|match} {9|attracted} {10|nearly} {11|21} {12|million} {13|viewers} {14|worldwide}, {1|according to Netflix}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La pelea}, {2|que} {3|tuvo} {4|lugar} {5|en Gales}, {6|terminó con} {7|la victoria} {8|de Joshua} {9|por decisión mayoritaria}.",
+          "native": "{1|The fight}, {2|which} {3|took} {4|place} {5|in Wales}, {6|ended with} {8|Joshua} {7|winning} {9|by majority decision}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunas personas} {2|opinaron} que {3|la actuación} {4|no fue} {5|tan emocionante} {6|como} {7|se esperaba}, {8|pero} {9|el número} {10|de espectadores demuestra} {11|que} {12|seguía} {13|siendo} {14|muy popular}.",
+          "native": "{1|Some people} {2|said} {3|the action} {4|wasn’t} {5|as exciting} {6|as} {7|expected}, {8|but} {9|the number} {10|of people watching shows} {11|it} {13|was} {12|still} {14|very popular}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Netflix} {2|afirmó que} {3|este evento} {4|se ubicó} en {5|el cuarto lugar} {6|entre} {7|los combates} {8|de boxeo} más {9|importantes} {10|que} ha transmitido {11|recientemente}.",
+          "native": "{1|Netflix} {2|said} {3|the event} {4|ranked} {5|fourth} {6|among} {10|its} {11|recent} {9|big} {8|boxing} {7|fights}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los eventos de boxeo más vistos} {2|en la plataforma} {3|fueron} {4|los combates de Jake Paul}, {5|incluyendo} {6|uno} {7|contra Mike Tyson} {8|que} {9|tuvo} {10|más de} {11|108} {12|millones} {13|de espectadores}.",
+          "native": "{1|The most watched boxing events} {2|on the platform} {3|were} {4|Jake Paul’s fights}, {5|including} {6|one} {7|with Mike Tyson} {8|that} {9|had} {10|over} {11|108} {12|million} {13|viewers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Netflix} {2|también} {3|organizó un} {4|evento} {5|de artes marciales mixtas} ({5|MMA}) con {6|gran éxito} {7|a principios} de {8|este} {9|año}, que {10|contó con} {11|más de 12 millones de espectadores}.",
+          "native": "{1|Netflix} {2|also} {3|had a} {6|successful} {5|MMA} {4|event} {7|earlier} {8|this} {9|year} {10|with} {11|over 12 million viewers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El partido} {2|contó} con {3|espectadores} que lo siguieron en {4|vivo} {5|y} otros que lo vieron a {6|demanda}, {7|todo} {8|dentro de las 24 horas siguientes}.",
+          "native": "{1|The match} {2|included} {7|both} {4|live} {5|and} {6|on-demand} {3|viewers} {8|within 24 hours}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En el} Reino {2|Unido}, {3|casi} {4|7},{5|6} {6|millones} {7|de personas} {8|vieron} {9|el combate}.",
+          "native": "{1|In the} {2|UK}, {3|nearly} {4|7}.{5|6} {6|million} {7|people} {8|watched} {9|the fight}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esta} {2|es} {3|una cifra considerable}, {4|especialmente} {5|teniendo en cuenta} que {6|los eventos} {7|de boxeo} {8|en el Reino Unido} {9|generalmente} {10|no} {11|revelan} {12|detalles} {13|sobre su audiencia}.",
+          "native": "{1|This} {2|is} {3|a big number}, {4|especially} {5|since} {8|UK} {7|boxing} {6|events} {9|usually} {10|don’t} {11|share} {13|their viewership} {12|details}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Este combate} {2|se} {3|considera} {4|el fin} {5|de una era para el boxeo británico}, {6|pero} {7|demuestra} {8|que} {9|el boxeo} {10|en Netflix} {11|sigue} {12|siendo} {13|muy popular}.",
+          "native": "{1|The fight} {2|is} {3|seen as} {4|the end} {5|of an era for British boxing}, {6|but} {7|it shows} {8|that} {9|boxing} {10|on Netflix} {12|is} {11|still} {13|popular}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T21:00:00+00:00",
+  "id": "2026-12-16-es-b2-tyson-fury-vs-anthony-joshua-drew-21-million-viewers-globall",
+  "date": "2026-12-16",
+  "published": "2026-12-16T02:39:58+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Tyson Fury vs Anthony Joshua drew 21 million viewers globally",
+    "url": "https://www.mmafighting.com/boxing/526593/tyson-fury-vs-anthony-joshua-viewership-number-revealed",
+    "publisher": "mmafighting.com, bbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "mmafighting.com",
+        "url": "https://www.mmafighting.com/boxing/526593/tyson-fury-vs-anthony-joshua-viewership-number-revealed",
+        "title": "Tyson Fury vs. Anthony Joshua viewership number revealed"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o",
+        "title": "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o",
+        "title": "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
+      },
+      {
+        "outlet": "mmafighting.com",
+        "url": "https://www.mmafighting.com/boxing/526593/tyson-fury-vs-anthony-joshua-viewership-number-revealed",
+        "title": "Tyson Fury vs. Anthony Joshua viewership number revealed"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

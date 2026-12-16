@@ -1,0 +1,156 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Grenzbeamter} {2|wegen Mordes} {3|angeklagt} im Zusammenhang mit {4|Schusswaffenvorfall} {5|in Minneapolis}.",
+    "native": "{1|Border Agent} {3|Charged} {2|With Murder} {5|In Minneapolis} {4|Shooting}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein Grenzbeamter} {2|wurde} {3|wegen Mordes} {4|angeklagt}, {5|nachdem} er {6|Alex Pretti}, {7|eine Intensivpflegekraft}, {8|in Minneapolis} {9|erschossen} {10|und} {11|getötet} hatte.",
+          "native": "{1|A border agent} has {2|been} {4|charged} {3|with murder} {5|after} {9|shooting} {10|and} {11|killing} {6|Alex Pretti}, {7|an intensive care nurse}, {8|in Minneapolis}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Vorfall} {2|ereignete sich} {3|im Januar} {4|während} {5|einer Demonstration} {6|gegen} {7|die Einwanderungspolitik}.",
+          "native": "{1|The incident} {2|happened} {3|in January} {4|during} {5|a protest} {6|against} {7|immigration policies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Beamte}, {2|Jesus Ochoa}, {3|44 Jahre} alt, {4|ist} wegen {5|Totschlags} {4|angeklagt}.",
+          "native": "{1|The agent}, {2|Jesus Ochoa}, {3|44}, {4|faces} {5|second-degree murder} {4|charges}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Seine Kaution} {2|wurde} {3|auf eine Million Dollar} {4|festgesetzt}.",
+          "native": "{1|His bond} {2|was} {4|set} {3|at one million dollars}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Pretti} {2|filmte} {3|Demonstranten}, {4|als} {5|er} {6|sich} {7|zwischen einen Demonstranten und einen Polizisten} {6|bewegte}.",
+          "native": "{1|Pretti} {2|was recording} {3|protesters} {4|when} {5|he} {6|moved} {7|between a protester and an officer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|stürmten} {3|auf ihn} {2|zu}, {4|und} {5|Ochoa} eröffnete {6|das Feuer}, {7|nachdem} er {8|gehört hatte}, dass {9|jemand} {10|gesagt} habe, {11|Pretti} {12|sei bewaffnet}.",
+          "native": "{1|Officers} {2|rushed} {3|at him}, {4|and} {5|Ochoa} {6|fired} {7|after} {8|hearing} {9|someone} {10|say} {11|Pretti} {12|was armed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pretti} {2|besaß} {3|eine Waffenerlaubnis}, {4|aber} {5|die Videos} {6|zeigten} {7|ihn} {8|nicht} {9|damit}.",
+          "native": "{1|Pretti} {2|had} {3|a gun permit}, {4|but} {5|videos} {6|did} {8|not} {6|show} {7|him} holding {9|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Obduktion} {2|ergab}, dass {3|er} {4|zehn} {5|Mal} {6|erschossen wurde}, {7|wobei Ochoa acht Schüsse abgegeben} hatte.",
+          "native": "{1|An autopsy} {2|found} {3|he} {6|was shot} {4|ten} {5|times}, {7|with O},{7|choa firing eight shots}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Vorfall} {2|löste} {3|landesweite Bedenken} {4|hinsichtlich} {5|der Durchsetzung} von {6|Einwanderungsgesetzen} {2|aus}.",
+          "native": "{1|The shooting} {2|sparked} {3|national concerns} {4|about} {6|immigration} {5|enforcement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Justizministerium} {2|untersucht} im {3|Zusammenhang} {4|mit diesem Fall} {5|Fragen} {6|des Bürgerrechts}.",
+          "native": "{1|The Justice Department} {2|is looking into} {6|civil rights} {5|issues} {3|related} {4|to the case}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eine Pressekonferenz} {2|ist geplant}, {3|um} {4|weitere Details} {5|bekannt zu geben}.",
+          "native": "{1|A press conference} {2|is planned} {3|to} {5|give} {4|more details}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Bundesstaat Minnesota} {2|hat} {3|die Bundesregierung} {4|verklagt}, {5|um} {6|Zugang} {7|zu Beweismaterial} {8|im Zusammenhang} mit {9|dem Schussvorfall} {6|zu erhalten}.",
+          "native": "{1|Minnesota} {2|has} {4|sued} {3|the federal government} {5|for} {6|access} {7|to evidence} {8|from} {9|the shooting}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T17:30:00+00:00",
+  "id": "2026-12-16-de-b1-border-agent-charged-with-murder-in-minneapolis-shooting",
+  "date": "2026-12-16",
+  "published": "2026-12-16T01:46:24+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Border Agent Charged With Murder In Minneapolis Shooting",
+    "url": "https://wflaorlando.iheart.com/content/2026-12-15-border-agent-charged-with-murder-in-alex-pretti-shooting/",
+    "publisher": "iheart.com, wcyb.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://wflaorlando.iheart.com/content/2026-12-15-border-agent-charged-with-murder-in-alex-pretti-shooting/",
+        "title": "Border Agent Charged With Murder In Alex Pretti Shooting"
+      },
+      {
+        "outlet": "wcyb.com",
+        "url": "https://wcyb.com/news/nation-world/federal-immigration-officer-jesus-ochoa-charged-with-murder-in-alex-pretti-minneapolis-shooting-death-ice-crackdown-hennepin-county-protests-investigation",
+        "title": "Immigration officer charged with murder in Alex Pretti's Minneapolis shooting death"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "willitsnews.com",
+        "url": "https://www.willitsnews.com/2026/12/14/border-patrol-officer-shooting/",
+        "title": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/15/nation/border-agent-shooting-san-francisco-woman-killed/",
+        "title": "Video of fatal border agent shooting in San Francisco raises questions"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1288492/shooting-alex-pretti-border-patrol-agent-charged/",
+        "title": "Alex Pretti shooting: Border Patrol agent charged with murder"
+      },
+      {
+        "outlet": "advocate-news.com",
+        "url": "https://www.advocate-news.com/2026/12/15/officer-charged-alex-pretti-shooting-death/",
+        "title": "Immigration officer charged in the shooting death of Alex Pretti"
+      },
+      {
+        "outlet": "mprnews.org",
+        "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+        "title": "Border Patrol agent charged with murder in Alex Pretti killing during Minnesota ICE surge"
+      },
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/article_0aa6d807-8e57-5a98-a3ee-0ee176b94bb4.html",
+        "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+      },
+      {
+        "outlet": "wvtm13.com",
+        "url": "https://www.wvtm13.com/article/minnesota-prosecutor-charges-jesus-ochoa-alex-pretti-death/74711891",
+        "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+      },
+      {
+        "outlet": "whio.com",
+        "url": "https://www.whio.com/news/trending/immigration-agent-charged-shooting-death-alex-pretti/QBRHXDFVHZHHFCI7BKZHUWYAYQ/",
+        "title": "Border Patrol agent charged with killing nurse Alex Pretti"
+      }
+    ],
+    "outlets": 123
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

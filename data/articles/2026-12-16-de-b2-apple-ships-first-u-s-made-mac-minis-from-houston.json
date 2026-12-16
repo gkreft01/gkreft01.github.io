@@ -1,0 +1,141 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Apple} {2|versendet} die {3|ersten} in {4|den} {5|USA} {6|hergestellten} {7|Mac} {8|Minis} {9|aus Houston}.",
+    "native": "{1|Apple} {2|Ships} {3|First} {5|U}.{4|S}.-{6|Made} {7|Mac} {8|Minis} {9|from Houston}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Apple} {2|hat begonnen}, {3|die ersten Mac Mini-Computer}, die {4|in den} {5|USA} {6|hergestellt wurden}, {7|von seiner Fabrik in Houston} {8|zu versenden}.",
+          "native": "{1|Apple} {2|has started} {8|sending} {3|its first Mac mini computers} {6|made} {4|in the} {5|U}.{5|S}. {7|from its factory in Houston}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Diese Maschinen} {2|werden} {3|in der erweiterten Produktionsanlage des Unternehmens} vor {4|Ort} {5|hergestellt}.",
+          "native": "{1|These machines} {2|are being} {5|built} {3|at the company’s expanded facility} {4|there}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die neue Erweiterung} {2|verdoppelt} {3|die Größe} {4|des Campus in Houston} {5|und} {6|ist} {7|Teil} {8|von Apples Plan}, {9|bis 2028} {10|über} {11|60} {12|Milliarden Dollar} {13|in Texas} {14|zu investieren}.",
+          "native": "{1|The new line} {2|doubles} {3|the size} {4|of the Houston campus} {5|and} {6|is} {7|part} {8|of Apple’s plan} {14|to invest} {10|over} ${11|60} {12|billion} {13|in Texas} {9|by 2028}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Mac-Minis} werden {2|mit} {3|Komponenten} {4|aus aller Welt} hergestellt, {5|aber} der {6|endgültige} {7|Zusammenbau} {8|findet} {9|in Texas} {8|statt}.",
+          "native": "{1|The Mac minis} {2|use} {3|parts} {4|from around the world} {5|but} are {6|finally} {8|put} {7|together} {9|in Texas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|verfügen über} {3|neue Chips}, {3|die} {4|bei intelligenten Aufgaben und KI-Anwendungen} {5|unterstützen}.",
+          "native": "{1|They} {2|have} {3|new chips that} {5|help} {4|with smart tasks and AI work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Apple} {2|gibt an}, dass {3|diese Geräte} {4|nächste Woche} bei {5|Kunden} {6|in den} {7|USA} {8|eintreffen werden}.",
+          "native": "{1|Apple} {2|says} {3|these units} {8|will reach} {5|customers} {6|in the} {7|U}.{7|S}. {4|next week}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Fabrik} {2|stellt} {3|auch} {4|KI-Server für} {5|die Datenzentren von Apple} {2|her}.",
+          "native": "{1|The factory} {3|also} {2|makes} {4|AI servers for} {5|Apple’s data centers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lokale Führungskräfte} {2|lobten} {3|diese Maßnahme}.",
+          "native": "{1|Local leaders} {2|praised} {3|the move}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Gouverneur} von {2|Texas}, {3|Greg} {4|Abbott}, {5|sagte}, {6|dies} {7|zeige}, dass {8|Texas} {9|ein hervorragender Standort} {10|für Unternehmen} {11|ist}.",
+          "native": "{2|Texas} {1|Governor} {3|Greg} {4|Abbott} {5|said} {6|it} {7|shows} {8|Texas} {11|is} {9|a great place} {10|for business}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Bürgermeister} von {2|Houston}, {3|John} {4|Whitmire}, {5|bedankte sich} bei {6|Apple} {7|dafür}, dass das Unternehmen {8|gute Arbeitsplätze} {9|in die Stadt} {10|bringt}.",
+          "native": "{2|Houston} {1|Mayor} {3|John} {4|Whitmire} {5|thanked} {6|Apple} {7|for} {10|bringing} {8|good jobs} {9|to the city}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Expansion von Apple} {2|ist} {3|Teil} {4|eines umfassenderen Plans}, {5|die Produktion} {6|wieder} {7|in die USA} {8|zu verlagern} {9|und} {10|Arbeitsplätze} {11|im ganzen Land} {12|zu schaffen}.",
+          "native": "{1|Apple’s expansion} {2|is} {3|part of} {4|a bigger plan} {8|to bring} {5|manufacturing} {6|back} {7|to the U}.S. {9|and} {12|support} {10|workers} {11|across the country}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T17:30:00+00:00",
+  "id": "2026-12-16-de-b2-apple-ships-first-u-s-made-mac-minis-from-houston",
+  "date": "2026-12-16",
+  "published": "2026-12-16T02:09:18+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Apple Ships First U.S.-Made Mac Minis from Houston",
+    "url": "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory",
+    "publisher": "foxbusiness.com, fonearena.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "foxbusiness.com",
+        "url": "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory",
+        "title": "Apple begins shipping first US-assembled Mac minis from expanded Houston factory"
+      },
+      {
+        "outlet": "fonearena.com",
+        "url": "https://www.fonearena.com/blog/498799/apple-houston-assembled-mac-mini-shipping-us.html",
+        "title": "Apple begins shipping Houston-assembled Mac Mini units to U.S. customers"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "macdailynews.com",
+        "url": "https://macdailynews.com/2026/12/15/apple-begins-final-assembly-of-the-mac-mini-in-houston-texas/",
+        "title": "Apple begins final assembly of the Mac mini in Houston, Texas"
+      },
+      {
+        "outlet": "theverge.com",
+        "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+        "title": "Apple begins shipping Mac Minis assembled in Houston"
+      },
+      {
+        "outlet": "iclarified.com",
+        "url": "https://www.iclarified.com/104457/apple-starts-shipping-mac-mini-assembled-in-houston",
+        "title": "Apple Starts Shipping Mac mini Assembled in Houston"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/Apple-Begins-U-S-Mac-mini-Assembly-at-Houston-Facility-1786996",
+        "title": "Apple Begins U.S. Mac mini Assembly at Houston Facility"
+      },
+      {
+        "outlet": "fonearena.com",
+        "url": "https://www.fonearena.com/blog/498799/apple-houston-assembled-mac-mini-shipping-us.html",
+        "title": "Apple begins shipping Houston-assembled Mac Mini units to U.S. customers"
+      },
+      {
+        "outlet": "foxbusiness.com",
+        "url": "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory",
+        "title": "Apple begins shipping first US-assembled Mac minis from expanded Houston factory"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

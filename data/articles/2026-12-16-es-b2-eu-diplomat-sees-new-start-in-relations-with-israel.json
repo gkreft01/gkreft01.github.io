@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Un diplomático} {2|de la Unión Europea} {3|vislumbra} {4|un nuevo comienzo} {5|en las relaciones con Israel}.",
+    "native": "{2|EU} {1|Diplomat} {3|Sees} {4|New Start} {5|in Relations With Israel}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La diplomática} de {2|más alto nivel} {3|de} {4|la} {3|Unión Europea}, {5|Kaja Kallas}, {6|visitó} {7|Israel} {8|para reunirse} con {9|el nuevo gobierno} {10|encabezado} {11|por el primer ministro Gadi Eisenkot}.",
+          "native": "{4|The} {3|EU's} {2|top} {1|diplomat}, {5|Kaja Kallas}, {6|visited} {7|Israel} {8|to meet} {9|the new government} {10|led} {11|by Prime Minister Gadi Eisenkot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|afirmó que} {3|ambas partes} {4|tienen} {5|la oportunidad} {6|de mejorar} {7|su relación} {8|después de años de tensión}.",
+          "native": "{1|She} {2|said} {3|the two sides} {4|have} {5|a chance} {6|to improve} {7|their relationship} {8|after years of tension}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kallas} {2|elogió} {3|al nuevo liderazgo por} {4|su deseo} {5|de modificar} {6|las políticas} {7|implementadas por el gobierno anterior}.",
+          "native": "{1|Kallas} {2|praised} {3|the new leadership for} {4|wanting} {5|to change} {6|policies} {7|from the previous government}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Kallas} {2|se reunió} con el {3|nuevo} {4|ministro de} Asuntos {5|Exteriores} {6|de Israel}, {7|Yair Lapid}, {8|y} {9|afirmó} {10|que} {11|compartía} {12|los objetivos de la Unión Europea}, {13|entre ellos}, {14|ayudar} {15|con el plan de paz para Gaza} {16|y} {17|detener} {18|la violencia} {19|en Cisjordania}.",
+          "native": "{1|Kallas} {2|met} {6|Israel's} {3|new} {5|foreign} {4|minister}, {7|Yair Lapid}, {8|and} {9|said} {10|he} {11|shared} {12|the EU's goals}, {13|including} {14|helping} {15|with the Gaza peace plan} {16|and} {17|stopping} {18|violence} {19|in the West Bank}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|advirtió} {3|a la Autoridad Palestina} {4|de que} {5|los retrasos} {6|en las elecciones} {7|podrían afectar} {8|la futura ayuda}.",
+          "native": "She {1|also} {2|warned} {3|the Palestinian Authority} {4|that} {5|delays} {6|in elections} {7|could affect} {8|future aid}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lapid} {2|agradeció a} {3|Kallas} {4|por continuar} {5|las conversaciones} {6|y} {7|dijo} que {8|la} {9|había} {10|invitado} {11|poco} {12|después de asumir el cargo}.",
+          "native": "{1|Lapid} {2|thanked} {3|Kallas} {4|for continuing} {5|talks} {6|and} {7|said} {9|he} {10|invited} {8|her} {11|quickly} {12|after taking office}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los dos líderes} {2|no ocultaron} {3|sus diferencias}.",
+          "native": "{1|The two leaders} {2|did not hide} {3|their differences}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lapid} {2|rechazó una} {3|comparación} {4|anterior} realizada {5|por la Unión Europea} {6|que} {3|equiparaba} {6|a} {7|Israel} {8|con el apartheid} {9|en Sudáfrica}.",
+          "native": "{1|Lapid} {2|rejected a} {4|past} {5|EU} {3|comparison} {6|of} {7|Israel} {8|to apartheid} {9|South Africa}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|negó} {3|las acusaciones} {4|de genocidio} {5|en Gaza} {6|y} {7|afirmó que} {8|Israel} {9|y} {10|la Unión Europea} {11|comparten} {12|valores similares}.",
+          "native": "{1|He also} {2|denied} {3|claims} {4|of genocide} {5|in Gaza} {6|and} {7|said} {8|Israel} {9|and} {10|the EU} {11|share} {12|similar values}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kallas} {2|pidió} {3|más ayuda} {4|para Gaza} {5|y} {6|afirmó que} {7|la Unión Europea} {8|trabajaría} {9|con Israel} {10|para enviarla}.",
+          "native": "{1|Kallas} {2|called for} {3|more aid} {4|to Gaza} {5|and} {6|said} {7|the EU} {8|would work} {9|with Israel} {10|to send it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ambas partes} están {2|de acuerdo} {3|en la necesidad} {4|de ayudar a} {5|los civiles}, {6|pero} {7|discrepan} {8|sobre cómo lograrlo}.",
+          "native": "{1|Both sides} {2|agree} {3|on the need} {4|to help} {5|civilians}, {6|but} {7|disagree} {8|on how to achieve it}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T13:30:00+00:00",
+  "id": "2026-12-16-es-b2-eu-diplomat-sees-new-start-in-relations-with-israel",
+  "date": "2026-12-16",
+  "published": "2026-12-16T01:32:30+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "EU Diplomat Sees New Start in Relations With Israel",
+    "url": "https://www.hngn.com/articles/274140/20261215/eus-kallas-sees-new-footing-israel-under-eisenkot.htm",
+    "publisher": "hngn.com, mymotherlode.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "hngn.com",
+        "url": "https://www.hngn.com/articles/274140/20261215/eus-kallas-sees-new-footing-israel-under-eisenkot.htm",
+        "title": "EU's Kallas Sees 'New Footing' With Israel Under Eisenkot"
+      },
+      {
+        "outlet": "mymotherlode.com",
+        "url": "https://mymotherlode.com/news/world/11391673/eus-top-diplomat-visits-israel-and-says-eisenkot-government-can-help-reset-relations.html",
+        "title": "EU's top diplomat visits Israel and says Eisenkot government can help reset relations"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/world/5352843-israel-seeks-reset-eu-top-diplomat-vows-action-settlers",
+        "title": "Israel Seeks Reset with EU Top Diplomat, Vows Action on Settlers"
+      },
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com:443/stories/en/324436-eu-top-diplomat-in-israel-as-new-government-seeks-reset",
+        "title": "EU top diplomat in Israel as new government seeks reset"
+      },
+      {
+        "outlet": "news4jax.com",
+        "url": "https://www.news4jax.com/news/world/2026/12/15/eus-top-diplomat-visits-israel-and-says-eisenkot-government-can-help-reset-relations/",
+        "title": "EU's top diplomat visits Israel and says Eisenkot government can help reset relations"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/world/eus-top-diplomat-visits-israel-and-says-eisenkot-government-can-help-reset-relations/article_fd730127-57c8-53c7-9a67-6c23754b9f82.html",
+        "title": "EU's top diplomat visits Israel and says Eisenkot government can help reset relations"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/eus-top-diplomat-visits-israel-and-says-eisenkot-government-can-help-reset-relations/article_fc6a3271-8211-51e6-abb9-fad93145b271.html",
+        "title": "EU's top diplomat visits Israel and says Eisenkot government can help reset relations"
+      },
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/world/eus-top-diplomat-visits-israel-and-says-eisenkot-government-can-help-reset-relations/article_b11ad92b-f742-5024-a43b-007f49668a03.html",
+        "title": "EU's top diplomat visits Israel and says Eisenkot government can help reset relations"
+      },
+      {
+        "outlet": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/world/israel-settlers-west-bank-reset-eu-yair-lapid-6717661",
+        "title": "Israel seeks reset with EU top diplomat, vows action on settlers"
+      },
+      {
+        "outlet": "rockymounttelegram.com",
+        "url": "http://www.rockymounttelegram.com/news/world/eus-top-diplomat-visits-israel-and-says-eisenkot-government-can-help-reset-relations/article_f3e4db65-e0a0-5017-bdde-5d2ded1b5f2c.html",
+        "title": "EU's top diplomat visits Israel and says Eisenkot government can help reset relations"
+      }
+    ],
+    "outlets": 31
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

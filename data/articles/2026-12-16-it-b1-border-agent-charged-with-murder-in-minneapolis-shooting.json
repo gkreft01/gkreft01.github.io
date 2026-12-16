@@ -1,0 +1,156 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Un agente di frontiera} {2|accusato} {3|di omicidio} in seguito a {4|una sparatoria} {5|a Minneapolis}.",
+    "native": "{1|Border Agent} {2|Charged} {3|With Murder} {5|In Minneapolis} {4|Shooting}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un} {2|agente} {3|di frontiera} {4|è stato accusato} {5|di omicidio} {6|dopo} {7|aver sparato} {8|e} {9|ucciso} {10|Alex Pretti}, {11|un'infermiera} {12|specializzata} {13|in terapia} {12|intensiva}, {14|a Minneapolis}.",
+          "native": "{1|A} {3|border} {2|agent} {4|has been charged} {5|with murder} {6|after} {7|shooting} {8|and} {9|killing} {10|Alex Pretti}, an {12|intensive} {13|care} {11|nurse}, {14|in Minneapolis}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incidente} {2|è avvenuto} {3|a gennaio}, {4|durante una manifestazione} di {5|protesta} {6|contro} {7|le politiche sull'immigrazione}.",
+          "native": "{1|The incident} {2|happened} {3|in January} {4|during a} {5|protest} {6|against} {7|immigration policies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'agente}, {2|Jesus Ochoa}, {3|44 anni}, {4|è accusato} {5|di omicidio} {6|volontario}, {6|un reato punibile} con una pena detentiva {6|significativa}.",
+          "native": "{1|The agent}, {2|Jesus Ochoa}, {3|44}, {4|faces} {6|second-degree} {5|murder} {4|charges}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La sua cauzione} {2|è stata fissata} {3|a un} {4|milione} {5|di dollari}.",
+          "native": "{1|His bond} {2|was set} {3|at one} {4|million} {5|dollars}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Pretti} {2|stava riprendendo} {3|i manifestanti} {4|quando} {5|si} {6|è spostato} {7|tra} {8|un manifestante} {9|e} {10|un agente di polizia}.",
+          "native": "{1|Pretti} {2|was recording} {3|protesters} {4|when} {5|he} {6|moved} {7|between} {8|a protester} {9|and} {10|an officer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli agenti} {2|si sono precipitati} {3|verso} {4|di lui}, {5|e} {6|Ochoa} {7|ha sparato} {8|dopo} {9|aver sentito} {10|qualcuno} {11|dire che} {12|Pretti} {13|era armato}.",
+          "native": "{1|Officers} {2|rushed} {3|at} {4|him}, {5|and} {6|Ochoa} {7|fired} {8|after} {9|hearing} {10|someone} {11|say} {12|Pretti} {13|was armed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pretti} {2|era in possesso} di {3|un} {4|permesso per} l'uso {5|di armi}, {6|ma} {7|i video} {8|non mostrano} che {9|stesse} {10|impugnando} {11|un'arma}.",
+          "native": "{1|Pretti} {2|had} {3|a} {5|gun} {4|permit}, {6|but} {7|videos} {8|did not show} {9|him} {10|holding} {11|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'autopsia} {2|ha rivelato} che {3|la vittima} {4|era stata colpita} {5|dieci} {6|volte}, di cui {7|otto proiettili sparati da Ochoa}.",
+          "native": "{1|An autopsy} {2|found} {3|he} {4|was shot} {5|ten} {6|times}, {7|with O},{7|choa firing eight shots}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'incidente} {2|ha sollevato} {3|preoccupazioni} {4|a livello nazionale} {5|riguardo} {6|all'applicazione} {7|delle leggi sull'immigrazione}.",
+          "native": "{1|The shooting} {2|sparked} {4|national} {3|concerns} {5|about} {7|immigration} {6|enforcement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|Dipartimento} {3|di Giustizia} {4|sta indagando} {5|su} {6|questioni} {7|relative} {8|ai diritti} {9|civili} che {7|riguardano} {10|il caso}.",
+          "native": "{1|The} {3|Justice} {2|Department} {4|is looking} {5|into} {9|civil} {8|rights} {6|issues} {7|related to} {10|the case}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È prevista} {2|una conferenza stampa} {3|per fornire} {4|maggiori dettagli}.",
+          "native": "{2|A press conference} {1|is planned} {3|to give} {4|more details}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lo stato del Minnesota} {2|ha citato} in giudizio {3|il governo federale per} ottenere {4|l'accesso} alle {5|prove} {6|relative alla sparatoria}.",
+          "native": "{1|Minnesota} {2|has sued} {3|the federal government for} {4|access to} {5|evidence} {6|from the shooting}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-15T17:30:00+00:00",
+  "id": "2026-12-16-it-b1-border-agent-charged-with-murder-in-minneapolis-shooting",
+  "date": "2026-12-16",
+  "published": "2026-12-16T01:51:12+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Border Agent Charged With Murder In Minneapolis Shooting",
+    "url": "https://wflaorlando.iheart.com/content/2026-12-15-border-agent-charged-with-murder-in-alex-pretti-shooting/",
+    "publisher": "iheart.com, wcyb.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://wflaorlando.iheart.com/content/2026-12-15-border-agent-charged-with-murder-in-alex-pretti-shooting/",
+        "title": "Border Agent Charged With Murder In Alex Pretti Shooting"
+      },
+      {
+        "outlet": "wcyb.com",
+        "url": "https://wcyb.com/news/nation-world/federal-immigration-officer-jesus-ochoa-charged-with-murder-in-alex-pretti-minneapolis-shooting-death-ice-crackdown-hennepin-county-protests-investigation",
+        "title": "Immigration officer charged with murder in Alex Pretti's Minneapolis shooting death"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "willitsnews.com",
+        "url": "https://www.willitsnews.com/2026/12/14/border-patrol-officer-shooting/",
+        "title": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/15/nation/border-agent-shooting-san-francisco-woman-killed/",
+        "title": "Video of fatal border agent shooting in San Francisco raises questions"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1288492/shooting-alex-pretti-border-patrol-agent-charged/",
+        "title": "Alex Pretti shooting: Border Patrol agent charged with murder"
+      },
+      {
+        "outlet": "advocate-news.com",
+        "url": "https://www.advocate-news.com/2026/12/15/officer-charged-alex-pretti-shooting-death/",
+        "title": "Immigration officer charged in the shooting death of Alex Pretti"
+      },
+      {
+        "outlet": "mprnews.org",
+        "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+        "title": "Border Patrol agent charged with murder in Alex Pretti killing during Minnesota ICE surge"
+      },
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/article_0aa6d807-8e57-5a98-a3ee-0ee176b94bb4.html",
+        "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+      },
+      {
+        "outlet": "wvtm13.com",
+        "url": "https://www.wvtm13.com/article/minnesota-prosecutor-charges-jesus-ochoa-alex-pretti-death/74711891",
+        "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+      },
+      {
+        "outlet": "whio.com",
+        "url": "https://www.whio.com/news/trending/immigration-agent-charged-shooting-death-alex-pretti/QBRHXDFVHZHHFCI7BKZHUWYAYQ/",
+        "title": "Border Patrol agent charged with killing nurse Alex Pretti"
+      }
+    ],
+    "outlets": 123
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
