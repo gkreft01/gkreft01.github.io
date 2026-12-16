@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Explosión} en {2|una mina} {3|de carbón} {4|en India deja 18 muertos}, y {5|continúan} {6|los esfuerzos} {7|de rescate}.",
+    "native": "{3|Coal} {2|Mine} {1|Blast} {4|in India Kills 18}, {7|Rescue} {6|Efforts} {5|Continue}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Una explosión} {2|en una} {3|mina} {4|de carbón} {5|en la India} causó {6|la muerte} {7|de 18 mineros}, {8|y} {9|no} {10|se esperan} {11|supervivientes}.",
+          "native": "{1|An explosion} {2|at a} {4|coal} {3|mine} {5|in India} {6|killed} {7|18 miners}, {8|with} {9|no} {11|survivors} {10|expected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La explosión} {2|dejó atrapadas} a {3|50 personas} {4|y} los equipos {5|de rescate} {6|informaron} que {7|las condiciones} {8|en la mina} {9|son} {10|demasiado peligrosas} {11|para encontrar} {12|a alguien} {13|con vida}.",
+          "native": "{1|The blast} {2|trapped} {3|50 workers}, {4|and} {5|rescuers} {6|said} {7|conditions} {8|in the mine} {9|are} {10|too dangerous} {11|to find} {12|anyone} {13|alive}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|informaron} que {3|los mineros} {4|habían advertido} {5|sobre los altos niveles de gas} {6|antes del accidente}.",
+          "native": "{1|Officials} {2|said} {3|miners} {4|had warned} {5|about high gas levels} {6|before the accident}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los gases tóxicos} {2|y} {3|la mala calidad del aire} {4|han} {5|dificultado} {6|enormemente} {7|las labores de rescate}.",
+          "native": "{1|Toxic gases} {2|and} {3|poor air quality} {4|have} {5|made} {7|rescue work} {6|very} {5|hard}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los equipos de rescate} {2|solo} {3|han logrado} {4|acceder a} {5|una parte} {6|de la mina} {7|y} {8|aún} {9|están buscando} {10|a los} {11|trabajadores} que {12|permanecen} atrapados.",
+          "native": "{1|Rescuers} {3|have} {2|only} {4|reached} {5|part} {6|of the mine} {7|and} {9|are} {8|still} {9|searching} {10|for the} {12|remaining} {11|workers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos de} {2|los equipos} {3|de rescate} {4|también} {5|han} {6|enfermado} {7|durante las operaciones}.",
+          "native": "{1|Some} {3|rescue} {2|workers} {5|have} {4|also} {6|become ill} {7|during the operation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La mina} {2|pertenece} {3|a una empresa} {4|vinculada} {5|a un} {6|importante} {7|productor} {8|de carbón}.",
+          "native": "{1|The mine} {2|is owned} {3|by a company} {4|linked} {5|to a} {6|major} {8|coal} {7|producer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|informaron} que {3|los cuerpos} {4|encontrados} {5|se encuentran} {6|en un estado muy deteriorado} {7|y} {8|requieren} {9|asistencia especializada} {10|para su identificación}.",
+          "native": "{1|Officials} {2|said} {3|the bodies} {4|found} {5|are} {6|in a very bad state} {7|and} {8|need} {9|special help} {10|to identify}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las familias} {2|de los mineros desaparecidos} {3|están} {4|esperando} {5|noticias}, {6|y} {7|algunas} {8|están preocupadas} {9|por} {10|la lentitud} de {11|los} {12|avances}.",
+          "native": "{1|Families} {2|of the missing miners} {3|are} {4|waiting for} {5|news}, {6|with} {7|some} {8|upset} {9|about} {11|the} {10|slow} {12|progress}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno} {2|ha enviado} {3|al ejército} {4|y} {5|a expertos} {6|de Australia} {7|para brindar ayuda}.",
+          "native": "{1|The government} {2|has sent} {3|the army} {4|and} {5|experts} {6|from Australia} {7|to help}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un líder estatal} {2|declaró que} {3|los equipos de rescate} {4|se han enfrentado a} {5|numerosos peligros}, {6|incluyendo} {7|altas temperaturas}, {8|gases tóxicos} {9|y} {10|túneles bloqueados}.",
+          "native": "{1|A state leader} {2|said} {3|rescue teams} {4|have faced} {5|many dangers}, {6|including} {7|heat}, {8|gas} {9|and} {10|blocked tunnels}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El accidente minero} {2|ha generado} {3|preocupación} {4|sobre la seguridad} {5|en la} {6|industria} {7|del carbón}.",
+          "native": "{1|The mine disaster} {2|has raised} {3|concerns} {4|about safety} {5|in the} {7|coal} {6|industry}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T01:45:00+00:00",
+  "id": "2026-12-16-es-b2-coal-mine-blast-in-india-kills-18-rescue-efforts-continue",
+  "date": "2026-12-16",
+  "published": "2026-12-16T12:59:20+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Coal Mine Blast in India Kills 18, Rescue Efforts Continue",
+    "url": "https://www.chronicle.lu/category/international-news/65283",
+    "publisher": "chronicle.lu, outlookindia.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "chronicle.lu",
+        "url": "https://www.chronicle.lu/category/international-news/65283",
+        "title": "India Coal Mine Blast Death Toll Rises to 18, Survivors Unlikely"
+      },
+      {
+        "outlet": "outlookindia.com",
+        "url": "https://www.outlookindia.com/national/west-bengal-chinakuri-coal-mine-blast-18-dead-army-joins-rescue-operation",
+        "title": "Bengal Coal Mine Blast: Death Toll Climbs To 18; Army Joins Race To Reach Trapped Miners"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
+        "title": "Bengal coal mine blast: Seven bodies recovered, remains sent for identification"
+      },
+      {
+        "outlet": "australianherald.com",
+        "url": "http://www.australianherald.com/news/279506165/85-army-personnel-deployed-for-asansol-coal-mine-rescue-operation-says-union-minister-g-kishan-reddy",
+        "title": "85 Army personnel deployed for Asansol coal mine rescue operation, says Union Minister G Kishan Reddy"
+      },
+      {
+        "outlet": "straitstimes.com",
+        "url": "https://www.straitstimes.com/asia/south-asia/four-bodies-found-inside-indian-coal-mine-as-rescue-operations-continue",
+        "title": "Four bodies found in Indian coal mine rescue operation"
+      },
+      {
+        "outlet": "singletonargus.com.au",
+        "url": "https://www.singletonargus.com.au/story/9410086/indian-coal-mine-blast-death-toll-rises-to-eight/",
+        "title": "Indian coal mine blast death toll rises to eight"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/india-news/7-dead-in-asansol-coal-mine-blast-severely-decomposed-bodies-sent-for-post-mortem-identification-101797382819549.html",
+        "title": "Asansol coal mine blast toll rises to 7, 'severely decomposed' bodies sent for post-mortem"
+      },
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-7-workers-dead-85-army-personnel-to-join-rescue-126121600090_1.html",
+        "title": "Bengal coal mine blast: 7 workers dead; 85 Army personnel to join rescue"
+      },
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/national/west-bengal-coal-mine-explosion-death-toll-rises-to-18-army-and-australian-experts-join-rescue/article71820793.ece",
+        "title": "West Bengal coal mine explosion: Death toll rises to 18, 50 miners trapped"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/city/asansol-coal-mine-blast-death-toll-rises-to-8-army-australian-experts-to-join-rescue-efforts-article-14104868.html",
+        "title": "Asansol coal mine blast: Death toll rises to 8; Army, Australian experts to join rescue efforts"
+      }
+    ],
+    "outlets": 96
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

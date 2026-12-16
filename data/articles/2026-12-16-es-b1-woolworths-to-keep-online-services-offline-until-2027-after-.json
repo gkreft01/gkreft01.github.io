@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Woolworths} {2|mantendrá} {3|sus servicios} en {4|línea} {5|inactivos} {6|hasta 2027} {7|tras} {8|un ciberataque}.",
+    "native": "{1|Woolworths} {2|to Keep} {4|Online} {3|Services} {5|Offline} {6|Until 2027} {7|After} {8|Cyber Attack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Woolworths} {2|ha suspendido} {3|sus servicios de compra en línea} {4|y} {5|no} {6|planea} {7|reactivarlos} {8|hasta} {9|el año 2027}, {10|tras un importante ciberataque}.",
+          "native": "{1|Woolworths} {2|has stopped} {3|its online shopping services} {4|and} {6|will} {5|not} {7|restart them} {8|until} {9|2027} {10|after a big cyber attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|anunció} que {3|los hackers} {4|obtuvieron} {5|acceso a} {6|datos} {7|de clientes}, {8|incluyendo nombres}, {8|direcciones y fechas de nacimiento}.",
+          "native": "{1|The company} {2|said} {3|hackers} {4|got} {5|access to} {7|customer} {6|data}, {8|including names}, {8|addresses}, {8|and dates of birth}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los datos} de {2|la tarjeta} {3|de crédito} {4|no fueron solicitados}.",
+          "native": "{3|Credit} {2|card} {1|details} {4|were not taken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La directora ejecutiva}, {2|Amanda Bardwell}, {3|afirmó que} {4|la empresa} {5|está trabajando} {6|para garantizar que} {7|todo} {8|sea} {9|seguro} {10|antes de restablecer los servicios}.",
+          "native": "{1|The chief executive}, {2|Amanda Bardwell}, {3|said} {4|the company} {5|is working} {6|to make sure} {7|everything} {8|is} {9|safe} {10|before bringing services back}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El ciberataque} {2|ha provocado} {3|problemas} {4|en la distribución} {5|de alimentos} {6|a las tiendas}.",
+          "native": "{1|The cyber attack} {2|has caused} {3|problems} {4|with getting} {5|food} {6|to stores}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunas estanterías} {2|estaban} {3|vacías}, {4|y} {5|los proveedores} {6|están utilizando} {7|registros en papel}.",
+          "native": "{1|Some shelves} {2|were} {3|empty}, {4|and} {5|suppliers} {6|are using} {7|paper records}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Woolworths} {2|está} {3|intentando} {4|enviar} {5|suministros} {6|a diferentes zonas} {7|para asegurar que} {8|los estantes} {9|estén abastecidos}.",
+          "native": "{1|Woolworths} {2|is} {3|trying to} {4|send} {5|supplies} {6|to different areas} {7|to keep} {8|shelves} {9|stocked}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|también} {3|anunció que}, {4|por el momento}, {5|los clientes} {6|pueden utilizar} {7|DoorDash} {8|para recibir} {9|la entrega} {10|de algunos productos}.",
+          "native": "{1|The company} {2|also} {3|said} {5|customers} {6|can use} {7|DoorDash} {8|to get} {10|some products} {9|delivered} {4|for now}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Muchas otras empresas} {2|y} {3|organizaciones gubernamentales} {4|en Australia} {5|también} {6|han} {7|sido} {8|víctimas de ataques informáticos} {9|recientemente}.",
+          "native": "{1|Many other companies} {2|and} {3|government groups} {4|in Australia} {6|have} {5|also} {7|been} {8|hacked} {9|recently}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|ha puesto} {3|en riesgo} {4|los datos personales} {5|de millones de personas}.",
+          "native": "{1|This} {2|has put} {4|personal data} {5|of millions of people} {3|at risk}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno australiano} {2|está} {3|preocupado} {4|porque} {5|la inteligencia artificial} {6|está} {7|agravando} {8|los ciberataques}.",
+          "native": "{1|The Australian government} {2|is} {3|worried} {4|that} {5|artificial intelligence} {6|is} {7|making} {8|cyber attacks} {7|worse}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Woolworths} {2|está colaborando} {3|con expertos y funcionarios gubernamentales} {4|para solucionar} {5|el problema}.",
+          "native": "{1|Woolworths} {2|is working} {3|with experts and government officials} {4|to fix} {5|the problem}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T07:15:00+00:00",
+  "id": "2026-12-16-es-b1-woolworths-to-keep-online-services-offline-until-2027-after-",
+  "date": "2026-12-16",
+  "published": "2026-12-16T13:46:36+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Woolworths to Keep Online Services Offline Until 2027 After Cyber Attack",
+    "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh",
+    "publisher": "sbs.com.au, theguardian.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "sbs.com.au",
+        "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh",
+        "title": "Woolworths says online services won't be restored until 2027 after cyber attack"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+        "title": "Woolworths says online shopping won't return until 2027 after cyber-attacks"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/technology/woolworths-faces-850m-loss-as-cyber-attack-freezes-online-shopping-and-voucher-redemptions-c-23306710",
+        "title": "Woolworths faces $850m loss as cyber attack freezes online shopping and voucher redemptions"
+      },
+      {
+        "outlet": "nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=460050&fm=psp,tsf",
+        "title": "Woolworths delays online shopping restart until 2027 after cyber attacks - 16-Dec-2026"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+        "title": "Woolworths says online shopping won't return until 2027 after cyber-attacks"
+      },
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/nz/woolworths-will-not-be-restored-until-2027-after-cyber-attack-compromised-online-shopping/WHUQE5YFBBAG7ESGABCEOBRGTA/",
+        "title": "Woolworths will not be restored until 2027 after cyber attack compromised online shopping"
+      },
+      {
+        "outlet": "sbs.com.au",
+        "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh",
+        "title": "Woolworths says online services won't be restored until 2027 after cyber attack"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/tech/technology/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year/articleshow/136781235.cms",
+        "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
