@@ -1,0 +1,165 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Die britische Regierung} {2|wird} von {3|allen Haushalten} eine Gebühr von {4|150 Pfund für} die Nutzung {5|der Dienstleistungen} {6|des BBC-Senders} {7|erheben}.",
+    "native": "{1|UK Government} {2|to} {7|Charge} {3|All Households} £{4|150 for} {6|BBC} {5|Services}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die britische Regierung} {2|plant}, {3|ab} {4|2028} von {5|allen Haushalten} eine {6|jährliche} {7|Gebühr} von {8|15}.{9|000 Pfund} {10|für die Nutzung} {11|der Dienstleistungen} {12|des BBC-Senders} {13|zu} {7|erheben}.",
+          "native": "{1|The UK government} {2|plans} {13|to} {7|charge} {5|all households} £{8|15},{9|000} {6|a year} {10|for} {12|BBC} {11|services} {3|starting in} {4|2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Kulturministerin Lisa Nandy} {2|sagte}, {3|der BBC} {4|stünden} {5|ohne neue Finanzmittel} {6|große finanzielle Probleme} {4|bevor}.",
+          "native": "{1|Culture Secretary Lisa Nandy} {2|said} {3|the BBC} {4|would face} {6|big financial problems} {5|without new funding}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|warnte}, {3|dass} {4|der BBC} {5|ohne Veränderungen} {6|möglicherweise} {7|nicht} mehr {8|existieren} würde, wenn man {9|bis} zum Jahr {10|2038} rechnet.",
+          "native": "{1|She} {2|warned} {3|that} {5|without changes}, {4|the BBC} {6|might} {7|not} {8|survive} {9|by} {10|2038}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die neue Gebühr} {2|wird} {3|niedriger} {4|sein} {5|als} {6|die derzeitige} {7|Gebühr} von {8|180 Pfund}.",
+          "native": "{1|The new fee} {2|will} {4|be} {3|lower} {5|than} {6|the current} £{8|180} {7|charge}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Gebühr} {2|wird} {3|von der} zuständigen {4|Behörde} für {5|Fernsehgenehmigungen} {6|erhoben}.",
+          "native": "{1|It} {2|will be} {6|collected} {3|by the} {5|TV Licensing} {4|authority}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nandy} {2|sagte}, {2|dass} {3|einige Personen}, {4|beispielsweise} {5|solche}, die sich {6|in} {7|einer schwierigen Situation} befinden, {8|einen reduzierten Beitrag} {9|zahlen werden}.",
+          "native": "{1|Nandy} {2|said} {3|some people}, {4|like} {5|those} {6|in} {7|hardship}, {9|will get} {8|a reduced fee}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte} {3|außerdem}, {2|dass} {4|die geplante} {5|Erhöhung} {6|der Gebühren um} {7|5 Pfund} {8|im April} {9|nicht stattfinden wird}.",
+          "native": "{1|She} {3|also} {2|said} {4|the planned} £{7|5} {5|increase} {6|in the fee} {8|for April} {9|will not happen}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Einige Leute} {2|sagen}, {2|dass} {3|die neue Gebühr} {4|einer Kopfsteuer} {5|ähnelt}.",
+          "native": "{1|Some people} {2|say} {3|the new fee} {5|is like} {4|a poll tax}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|argumentieren}, {3|dass} {4|nicht jeder} {5|die BBC} {6|nutzt}, {7|aber} {8|die Regierung} {9|betont}, dass {10|die meisten Menschen} {11|von ihren Dienstleistungen} {12|profitieren}.",
+          "native": "{1|They} {2|argue} {3|that} {4|not everyone} {6|uses} {5|the BBC}, {7|but} {8|the government} {9|says} {10|most people} {12|benefit} {11|from its services}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die BBC} {2|hat} {3|in den letzten Jahren} zwar {4|auch} {5|einige} Personen {6|verloren}, die {7|die Rundfunkgebühr} {8|zahlen}, {9|aber} {10|die Gesamteinnahmen} {11|aus dieser Gebühr} {12|sind} dennoch {13|gestiegen}.",
+          "native": "{1|The BBC} {2|has} {4|also} {6|lost} {5|some} {7|licence fee} {8|payers} {3|in recent years}, {9|but} {10|its overall income} {11|from the fee} {12|has} {13|gone up}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Premierminister Andy Burnham} {2|bestätigte} {3|den Plan} und {4|erklärte}, dass {5|er} {6|ein gerechteres System} {7|schaffen werde}.",
+          "native": "{1|Prime Minister Andy Burnham} {2|confirmed} {3|the plan}, {4|saying} {5|it} {7|will be} {6|a fairer system}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte}, {2|dass} {3|die BBC} {4|heute} {5|wichtiger} {6|ist} {7|denn} {8|je}, {8|aufgrund der globalen Herausforderungen}.",
+          "native": "{1|He} {2|said} {3|the BBC} {6|is} {5|more important} {4|now} {7|than} {8|ever because of global challenges}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der BBC} {2|versucht} {3|ebenfalls}, {4|Geld} {5|zu sparen}, {6|indem} er {7|Kosten} {8|reduziert} {9|und} {10|Maßnahmen} zur {11|Effizienzsteigerung} umsetzt.",
+          "native": "{1|The BBC} is {3|also} {2|trying} {5|to save} {4|money} {6|through} {7|cost} {8|cuts} {9|and} {11|efficiency} {10|measures}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T06:30:00+00:00",
+  "id": "2026-12-16-de-b2-uk-government-to-charge-all-households-150-for-bbc-services",
+  "date": "2026-12-16",
+  "published": "2026-12-16T18:24:27+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "UK Government to Charge All Households £150 for BBC Services",
+    "url": "https://www.andoveradvertiser.co.uk/news/26825100.new-150-annual-levy-replace-bbc-licence-fee-revealed/",
+    "publisher": "andoveradvertiser.co.uk, bleedingcool.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "andoveradvertiser.co.uk",
+        "url": "https://www.andoveradvertiser.co.uk/news/26825100.new-150-annual-levy-replace-bbc-licence-fee-revealed/",
+        "title": "New £150 annual levy to replace BBC Licence Fee revealed"
+      },
+      {
+        "outlet": "bleedingcool.com",
+        "url": "https://bleedingcool.com/tv/uk-pm-burnham-confirms-bbc-fee-all-households-pay-150-beginning-2028/",
+        "title": "UK PM Burnham Confirms BBC Fee: Households Pay £150 Starting 2028"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bracknellnews.co.uk",
+        "url": "https://www.bracknellnews.co.uk/news/national/26821883.burnham-defends-plans-replace-bbc-licence-fee-gbp150-household-levy/",
+        "title": "Burnham defends plans to replace BBC licence fee with £150 household levy"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
+        "title": "BBC to be funded by all households as Burnham rules out collecting licence fee from council tax"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/16/uk_aposs_burnham_plans_150_bbc_levy_for_all_homes_the_times_/",
+        "title": "UK's Burnham plans 150 BBC levy for all homes, The Times reports"
+      },
+      {
+        "outlet": "lynnnews.co.uk",
+        "url": "https://www.lynnnews.co.uk/national/burnham-defends-plans-to-replace-bbc-licence-fee-with-150-household-levy-175608/",
+        "title": "Burnham defends plans to replace BBC licence fee with £150 household levy"
+      },
+      {
+        "outlet": "walesonline.co.uk",
+        "url": "https://www.walesonline.co.uk/news/uk-news/andy-burnham-explains-who-wont-35061295",
+        "title": "Andy Burnham explains who won't pay as everyone gets new £150 TV Licence charge"
+      },
+      {
+        "outlet": "yourlocalguardian.co.uk",
+        "url": "https://www.yourlocalguardian.co.uk/news/national/uk-today/26821889.government-propose-150-fee-uk-homes-fund-bbc/",
+        "title": "Government to propose £150 fee for all UK homes to fund BBC"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/andy-burnham-announce-mandatory-150-061200000.html",
+        "title": "Andy Burnham to announce mandatory £150 BBC licence fee for all households"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/uk-news/bbc-licence-fee-andy-burnham-37982162",
+        "title": "BBC licence fee latest: Every UK home to pay £150 a year, Andy Burnham reveals"
+      }
+    ],
+    "outlets": 163
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
