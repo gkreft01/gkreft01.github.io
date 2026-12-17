@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "El {1|Primer Ministro} {2|del Reino Unido} {3|propone} la creación de {4|una nueva cámara legislativa} {5|para reemplazar} a {6|la Cámara} {7|de los Lores}.",
+    "native": "{2|UK} {1|PM} {3|Proposes} {4|New Chamber} {5|to Replace} {6|House} {7|of Lords}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Primer Ministro británico}, {1|Andy Burnham}, {2|ha propuesto} {3|reemplazar} {4|la Cámara} {5|de los Lores} {6|por una nueva cámara elegida}, {7|denominada} {8|Senado} {9|de las Naciones y las Regiones}.",
+          "native": "{1|British Prime Minister Andy Burnham} {2|has proposed} {3|replacing} {4|the House} {5|of Lords} {6|with a new elected chamber} {7|called} {8|the Senate} {9|of the Nations and Regions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El nuevo organismo} {2|estaría compuesto} {3|por representantes de} {4|las naciones} {5|y} {6|regiones} {7|del Reino Unido}, {8|seleccionados} {9|en función} {10|de los resultados} {11|de las próximas elecciones generales}.",
+          "native": "{1|The new body} {2|would be made up} {3|of representatives from} {7|the UK’s} {4|nations} {5|and} {6|regions}, {8|chosen} {9|based} {10|on votes} {11|in the next general election}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Burnham} {2|afirmó que} {3|el plan} {4|forma} {5|parte} {6|de un proyecto a 10 años} {7|para transformar} {8|el Reino Unido}, con {9|el objetivo} {10|de hacer que} {11|el Parlamento} {12|sea más} {13|representativo}.",
+          "native": "{1|Burnham} {2|said} {3|the plan} {4|is} {5|part} {6|of a 10-year plan} {7|to reshape} {8|Britain}, {9|aiming} {10|to make} {11|Parliament} {12|more} {13|representative}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Cámara} {2|de los Lores} {3|cuenta} {4|actualmente} {3|con} {5|alrededor de 800 miembros}, {6|la mayoría de los} cuales {7|son nombrados de} {8|por vida}.",
+          "native": "{1|The House} {2|of Lords} {4|currently} {3|has} {5|around 800 members}, {6|mostly} {7|appointed for} {8|life}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Burnham} {2|argumentó que} {3|esto} {4|hace que} {5|la cámara} {6|no represente adecuadamente} {7|a la ciudadanía}.",
+          "native": "{1|Burnham} {2|argued} {3|this} {4|makes} {5|the chamber} {6|unrepresentative} {7|of the public}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el nuevo Senado} {3|sería} más {4|débil} {5|que} {6|la Cámara de} los {7|Comunes} {8|y} {9|no tendría} {10|el mismo poder} {11|para bloquear} {12|leyes}.",
+          "native": "{1|He said} {2|the new Senate} {3|would be} {4|weaker} {5|than} {6|the House of} {7|Commons} {8|and} {9|would not have} {10|the same power} {11|to block} {12|laws}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legislación} {2|para crear} {3|la nueva cámara} {4|se presentaría} {5|durante la legislatura actual}.",
+          "native": "{1|Legislation} {2|to create} {3|the new chamber} {4|would be introduced} {5|during the current parliament}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Burnham} {2|comparó} {3|su plan} {4|con importantes transformaciones} {5|de la historia británica}, {6|como} {7|la creación} {8|del} {9|estado} {10|de bienestar} {11|y} {12|las reformas} {13|de} {14|Margaret} {13|Thatcher}.",
+          "native": "{1|Burnham} {2|compared} {3|his plan} {4|to major changes} {5|in British history}, {6|such as} {7|the creation} of {8|the} {10|welfare} {9|state} {11|and} {14|Margaret} {13|Thatcher’s} {12|reforms}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el plan} {3|incluiría} {4|medidas} {5|como} la {6|limitación} de {7|los precios} {8|del transporte ferroviario} {9|y} {10|la construcción} {11|de más viviendas sociales}.",
+          "native": "{1|He said} {2|the plan} {3|would include} {4|measures} {5|like} {6|capping} {8|rail} {7|prices} {9|and} {10|building} {11|more social housing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los críticos}, {2|incluyendo al líder de la oposición}, {3|calificaron} {4|el plan} como {5|una} mera {6|lista} {7|de promesas}, {8|en} {9|lugar} de {10|un plan realista}.",
+          "native": "{1|Critics}, {2|including the leader of the opposition}, {3|called} {4|the plan} {5|a} {6|list} {7|of promises} {8|rather} {9|than} {10|a realistic plan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El éxito de Burnham} {2|depende de} que {3|gane} {4|las próximas elecciones}, {5|que} {6|están} {7|previstas} {8|para mediados de 2029}.",
+          "native": "{1|Burnham’s success} {2|depends on} {3|winning} {4|the next election}, {5|which} {6|is} {7|due} {8|by mid-2029}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T06:15:00+00:00",
+  "id": "2026-12-17-es-b2-uk-pm-proposes-new-chamber-to-replace-house-of-lords",
+  "date": "2026-12-17",
+  "published": "2026-12-17T18:25:43+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "UK PM Proposes New Chamber to Replace House of Lords",
+    "url": "https://www.pakistantoday.com.pk/2026/12/17/uk-pm-burnham-sets-out-plan-to-abolish-house-of-lords-amid-sweeping-10-year-plan-to-reshape-britain",
+    "publisher": "pakistantoday.com.pk, outlookindia.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "pakistantoday.com.pk",
+        "url": "https://www.pakistantoday.com.pk/2026/12/17/uk-pm-burnham-sets-out-plan-to-abolish-house-of-lords-amid-sweeping-10-year-plan-to-reshape-britain",
+        "title": "UK PM Burnham sets out plan to abolish House of Lords"
+      },
+      {
+        "outlet": "outlookindia.com",
+        "url": "https://www.outlookindia.com/international/prime-minister-andy-burnham-house-of-lords-abolition-plan-elected-senate-uk-democracy",
+        "title": "Andy Burnham's Plan To Abolish House Of Lords: What It Means"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "lancasteronline.com",
+        "url": "https://lancasteronline.com/news/world/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a/article_89a0b458-56e8-5124-95b1-68d3aa81114e.html",
+        "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it"
+      },
+      {
+        "outlet": "myjoyonline.com",
+        "url": "https://www.myjoyonline.com/pm-burnham-seeks-to-give-uk-direction-with-new-10-year-plan/",
+        "title": "PM Burnham seeks to give UK 'direction' with new 10-year plan"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261217/9ff71433bbf3421710e0b4bc1d016329",
+        "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1294960/train-fares-capped-60p-mile-burnham-unveils/",
+        "title": "Train fares to be capped at 60p a mile as Burnham unveils free bus travel for 16 and 17-year-olds in Plan for Britain"
+      },
+      {
+        "outlet": "idahopress.com",
+        "url": "http://www.idahopress.com/news/world/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a/article_66995b72-8da4-51f9-bf6a-89567a68581f.html",
+        "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it"
+      },
+      {
+        "outlet": "kdhnews.com",
+        "url": "https://kdhnews.com/news/world/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a/article_00f2eee5-a7fc-5a87-818e-2dc5b35408a0.html",
+        "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16376229/Burnham-vows-trim-rail-fares-teenagers-free-bus-passes-10-year-plan-long-distance-trains-funding-comes-cutting-waste.html",
+        "title": "Burnham vows to trim rail fares and give teenagers free bus passes in '10-year plan'... but only for 'long-distance' trains and funding comes from 'cutting waste'"
+      },
+      {
+        "outlet": "express.co.uk",
+        "url": "https://www.express.co.uk/news/politics/2274897/andy-burnham-unveil-his-plan",
+        "title": "Andy Burnham to unveil his plan for Britain - 5 key things will SHOCK"
+      }
+    ],
+    "outlets": 97
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
