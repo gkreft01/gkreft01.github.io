@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|To indere} {2|ble arrestert} {3|etter at} {4|stjålne Nvidia-brikker} {5|ble funnet} {6|i California}.",
+    "native": "{1|Two Indians} {2|Arrested} {3|After} {4|Stolen Nvidia Chips} {5|Recovered} {6|in California}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Politiet} {2|i California} {3|arresterte} {4|to indiske menn} {5|etter} å {6|ha funnet tilbake} {7|til} {8|Nvidia-brikker} {7|for} {9|over} {10|200} {11|millioner dollar} som {12|var blitt stjålet}.",
+          "native": "{1|Police} {2|in California} {3|arrested} {4|two Indian men} {5|after} {6|recovering} {9|more than} ${10|200} {11|million} {7|in} {12|stolen} {8|Nvidia chips}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Arrestasjonen} {2|fant sted} {3|etter at} {4|politibetjenter} {5|jaget} {6|etter en stjålet lastebil} {7|den 9}. {7|desember}. {8|Sjåføren}, {9|Amrinder Singh}, {10|ble stoppet} {11|og} {12|pågrepet}.",
+          "native": "{1|The arrest} {2|happened} {3|after} {4|officers} {5|chased} {6|a stolen tractor-trailer} {7|on December 9}. {8|The driver}, {9|Amrinder Singh}, {10|was stopped} {11|and} {12|arrested}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politibetjentene} {2|fant} {3|også} {4|en annen stjålet tilhenger} {5|i Palmdale}.",
+          "native": "{1|Officers} {3|also} {2|found} {4|a second stolen trailer} {5|in Palmdale}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En annen mistenkt}, {2|Partap Rana Bhanu}, {3|ble pågrepet} {4|etter at} {5|etterforskerne} {6|fant} {7|flere kjøretøy} som {8|var knyttet} {9|til tyveriet}.",
+          "native": "{1|A second suspect}, {2|Partap Rana Bhanu}, {3|was arrested} {4|after} {5|investigators} {6|found} {7|more vehicles} {8|linked} {9|to the theft}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Begge mennene} {2|ble brakt} {3|til et varetektsfengsel} {4|og} {5|siktet} {6|for grovt tyveri}.",
+          "native": "{1|Both men} {2|were taken} {3|to a detention center} {4|and} {5|charged} {6|with grand theft}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|har} {3|ennå} {4|ikke} {5|tatt stilling} {6|i retten}.",
+          "native": "{1|They} {2|have} {4|not} {3|yet} {5|entered} a plea {6|in court}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lasten} {2|som} {3|ble stjålet} {4|inkluderte} {5|Nvidia-brikker}, {6|som} {7|brukes} {8|i mange produkter som datamaskiner og biler}.",
+          "native": "{2|The} {3|stolen} {1|cargo} {4|included} {5|Nvidia chips}, {6|which} {7|are used} {8|in many products like computers and cars}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Myndighetene} {2|leter} {3|fortsatt} {4|etter} {5|flere personer} som {6|er involvert} {7|i tyveriet}.",
+          "native": "{1|Authorities} {2|are} {3|still} {2|looking} {4|for} {5|more people} {6|involved} {7|in the theft}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Etterforskningen} {2|pågår} {3|med bistand fra lokale og føderale myndigheter}.",
+          "native": "{1|The investigation} {2|is ongoing} {3|with help from local and federal agencies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Detaljer} {2|om} hvor {3|chipene} {4|kom fra} {5|og} {6|hvor de skulle fraktes} {7|ble ikke offentliggjort}.",
+          "native": "{1|Details} {2|about} {3|the chips}' {4|origin} {5|and} {6|destination} {7|were not shared}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politiet} {2|opplyser at} {3|tyveri} {4|av gods} {5|ofte} {6|forekommer} {7|på lastebilsentre og jernbanestasjoner}.",
+          "native": "{1|Police} {2|said} {4|cargo} {3|theft} {5|often} {6|happens} {7|at truck yards and railroads}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T13:15:00+00:00",
+  "id": "2026-12-17-no-b1-two-indians-arrested-after-stolen-nvidia-chips-recovered-in-",
+  "date": "2026-12-17",
+  "published": "2026-12-17T02:02:40+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Two Indians Arrested After Stolen Nvidia Chips Recovered in California",
+    "url": "https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california/",
+    "publisher": "dailycaller.com, tribune.com.pk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailycaller.com",
+        "url": "https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california/",
+        "title": "Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2645907/2-indians-arrested-after-stolen-nvidia-chips-worth-over-200m-recovered-in-california",
+        "title": "2 Indians arrested after stolen Nvidia chips worth over $200M recovered in California"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "actionnewsjax.com",
+        "url": "https://www.actionnewsjax.com/news/trending/2-arrested-after-stolen-nvidia-chips-worth-more-than-200m-recovered-california/6JMDJLUDQZF2TCNMTCHWT7CSFU/",
+        "title": "2 arrested after stolen Nvidia chips worth more than $200M recovered in California"
+      },
+      {
+        "outlet": "iheart.com",
+        "url": "https://wgy.iheart.com/content/2026-12-16-socal-police-recover-200m-worth-of-stolen-nvidia-chips/",
+        "title": "SoCal Police Recover $200M Worth Of Stolen Nvidia Chips"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436",
+        "title": "$200 million in stolen Nvidia chips recovered in California, police say"
+      },
+      {
+        "outlet": "abc7news.com",
+        "url": "https://abc7news.com/story/2-arrested-200m-stolen-nvidia-chips-recovered-tractor-trailers-california/20168033/",
+        "title": "2 arrested after $200M of stolen Nvidia chips recovered from stolen tractor-trailers in California"
+      },
+      {
+        "outlet": "couriernews.com",
+        "url": "https://www.couriernews.com/news/business/police-recover-an-estimated-200m-in-stolen-nvidia-chips-after-pursuing-a-fleeing-tractor-trailer/article_9df74088-0668-57a6-a7cb-a545abfc7367.html",
+        "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/16/police-recover-an-estimated-200m-in-stolen-nvidia-chips-after-pursuing-a-fleeing-tractor-trailer",
+        "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer"
+      },
+      {
+        "outlet": "legalinsurrection.com",
+        "url": "https://legalinsurrection.com/2026/12/california-police-recover-stolen-nvidia-chips-worth-over-200-million/",
+        "title": "California Police Recover Stolen NVIDIA Chips Worth Over $200 Million"
+      },
+      {
+        "outlet": "wokv.com",
+        "url": "https://www.wokv.com/news/police-recover-an/463X4T2AOU3MNKQR23KJEZH2DU/",
+        "title": "Police recover estimated $200M in stolen Nvidia chips after pursuing fleeing tractor-trailer"
+      }
+    ],
+    "outlets": 83
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

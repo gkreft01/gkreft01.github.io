@@ -1,0 +1,126 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Un fósil} encontrado {2|en Tainan} {3|podría ser} el {4|cocodrilo} {5|de agua salada} {6|más antiguo} {7|del mundo}.",
+    "native": "{2|Tainan} {1|Fossil} {3|Could Be} {7|World's} {6|Oldest} {5|Saltwater} {4|Crocodile}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un fósil} {2|encontrado} {3|en Tainan} {4|podría ser el} {5|cocodrilo} {6|de agua salada} {7|más antiguo} {8|conocido}.",
+          "native": "{1|A fossil} {2|found} {3|in Tainan} {4|may be the} {7|oldest} {8|known} {6|saltwater} {5|crocodile}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los científicos} {2|estiman} {3|que} {4|tiene} {5|entre} {6|400}.{7|000} {8|y} {9|800}.{10|000} {11|años} {12|de antigüedad}.",
+          "native": "{1|Scientists} {2|say} {3|it} {4|is} {5|between} {6|400},{7|000} {8|and} {9|800},{10|000} {11|years} {12|old}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|es} {3|mucho más antiguo} {4|que} {5|un fósil} {6|encontrado} {7|en Australia}, {8|que} {9|tiene} {10|una antigüedad} de {11|aproximadamente entre} {12|40}.{13|000} {14|y} {15|47}.{16|000} {17|años}.",
+          "native": "{1|This} {2|is} {3|much older} {4|than} {5|a fossil} {6|found} {7|in Australia}, {8|which} {9|is} {11|about} {12|40},{13|000} {14|to} {15|47},{16|000} {17|years} {10|old}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El fósil} {2|fue descubierto} {3|por un coleccionista privado} {4|y} {5|donado} {6|a un parque paleontológico} {7|en Tainan}.",
+          "native": "{1|The fossil} {2|was discovered} {3|by a private collector} {4|and} {5|given} {6|to a fossil park} {7|in Tainan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los investigadores} {2|utilizaron} {3|escaneos tridimensionales} {4|y} {5|los} {6|compararon} {7|con especies de cocodrilos vivas y extintas}.",
+          "native": "{1|Researchers} {2|used} {3|3D scans} {4|and} {6|compared} {5|it} {7|with living and ancient crocodile species}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Consideran} {2|que} {3|pertenece} {4|al cocodrilo marino}, *{4|Crocodylus porosus}*.",
+          "native": "{1|They think} {2|it} {3|belongs} to {4|the saltwater crocodile}, {4|Crocodylus porosus}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El hallazgo} {2|sugiere que} {3|los cocodrilos de agua salada} {4|habitaron} {5|Taiwán} {6|hace} {7|mucho tiempo}.",
+          "native": "{1|The find} {2|suggests} {3|saltwater crocodiles} {4|lived} {5|in Taiwan} {7|long} {6|ago}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los científicos} no {2|están} {3|seguros de} {4|por qué} {5|desaparecieron} {6|de la isla}.",
+          "native": "{1|Scientists} {2|are} {3|unsure} {4|why} they {5|disappeared} {6|from the island}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se} {2|afirma} que {3|se necesita} {4|más investigación} {5|para comprender} {6|cómo} {7|y} {8|por qué} {9|estos animales} {10|desaparecieron}.",
+          "native": "{1|They} {2|say} {4|more research} {3|is needed} {5|to understand} {6|how} {7|and} {8|why} {9|these animals} {10|vanished}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El descubrimiento} {2|también} {3|ayuda} a {4|estudiar} {5|cómo} {6|evolucionaron} {7|y} {8|vivieron} {9|los animales} {10|en el pasado}.",
+          "native": "{1|The discovery} {2|also} {3|helps} {4|study} {5|how} {9|animals} {6|evolved} {7|and} {8|lived} {10|in the past}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T06:00:00+00:00",
+  "id": "2026-12-17-es-b1-tainan-fossil-could-be-world-s-oldest-saltwater-crocodile",
+  "date": "2026-12-17",
+  "published": "2026-12-17T02:19:06+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Tainan Fossil Could Be World's Oldest Saltwater Crocodile",
+    "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675101",
+    "publisher": "ltn.com.tw, focustaiwan.tw",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ltn.com.tw",
+        "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675101",
+        "title": "《TAIPEI TIMES》 Tainan crocodile fossil might be the oldest - 焦點"
+      },
+      {
+        "outlet": "focustaiwan.tw",
+        "url": "https://focustaiwan.tw/sci-tech/202612160007",
+        "title": "Tainan fossil may be world's oldest record of saltwater crocodile"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034",
+        "title": "Oldest suspected saltwater crocodile fossil found in Taiwan"
+      },
+      {
+        "outlet": "focustaiwan.tw",
+        "url": "https://focustaiwan.tw/sci-tech/202612160007",
+        "title": "Tainan fossil may be world's oldest record of saltwater crocodile"
+      },
+      {
+        "outlet": "taipeitimes.com",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869578",
+        "title": "Taiwan potentially home to world's oldest saltwater crocodile fossil"
+      },
+      {
+        "outlet": "ltn.com.tw",
+        "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675101",
+        "title": "《TAIPEI TIMES》 Tainan crocodile fossil might be the oldest - 焦點"
+      }
+    ],
+    "outlets": 4
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

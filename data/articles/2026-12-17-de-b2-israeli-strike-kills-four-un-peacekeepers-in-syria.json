@@ -1,0 +1,160 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ein israelischer Angriff} hat {2|vier UN-Friedenssoldaten} {3|in Syrien} {4|getötet}.",
+    "native": "{1|Israeli strike} {4|kills} {2|four UN peacekeepers} {3|in Syria}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Israelische Streitkräfte} haben {2|eine UN-Friedensmission} {3|in Südsyrien} {4|angegriffen}, {5|wobei vier nepalesische Friedenswächter} {6|getötet} {7|und} {8|zehn weitere} {9|verletzt wurden}.",
+          "native": "{1|Israeli forces} {4|hit} {2|a UN peacekeeper post} {3|in southern Syria}, {6|killing} {5|four Nepalese peacekeepers} {7|and} {9|wounding} {8|ten others}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das israelische Militär} {2|gab an}, {3|der Angriff} {4|sei} {5|ein Unfall} gewesen, {6|und} {7|erklärte}, {8|man} {9|untersuche} {10|den Vorfall}.",
+          "native": "{1|The Israeli military} {2|said} {3|the strike} {4|was} {5|accidental} {6|and} {7|that} {8|they} {9|are investigating} {10|the incident}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|gaben} {3|außerdem} {2|an}, dass {4|sie} {5|dabei helfen}, {6|verletztem Personal} {7|medizinische Versorgung} {8|zukommen} zu lassen.",
+          "native": "{1|They} {3|also} {2|said} {4|they} {5|are helping} {6|injured personnel} {8|get} {7|medical care}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Vereinten Nationen} {2|berichteten} {3|zunächst} von {4|zwei Todesfällen}, gaben {5|später} {6|aber} {7|bekannt}, dass {8|vier Menschen} {9|gestorben seien}.",
+          "native": "{1|The UN} {3|first} {2|reported} {4|two deaths} {6|but} {5|later} {7|said} {8|four} {9|had died}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der UN-Generalsekretär Antonio Guterres} {2|äußerte} {3|seine Bestürzung} {4|über den Vorfall}.",
+          "native": "{1|UN leader Antonio Guterres} {2|expressed} {3|sadness} {4|over the incident}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das syrische Außenministerium} {2|bezeichnete} {3|den Angriff} als {4|eine Verletzung} {5|der Souveränität des Landes} {6|und} {7|erklärte}, {8|er} {9|könne} {10|zu} {11|einer weiteren Zuspitzung} der {12|regionalen} {13|Spannungen} {14|führen}.",
+          "native": "{1|Syria's foreign ministry} {2|called} {3|the attack} {4|a violation} {5|of its sovereignty} {6|and} {7|said} {8|it} {9|could} {14|lead} {10|to} {11|more} {12|regional} {13|tension}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der israelische Premierminister Gadi Eisenkot} {2|äußerte} {3|sein} {4|Bedauern} über {5|die Todesfälle} {6|und} {7|ordnete} {8|eine Untersuchung} {7|an}.",
+          "native": "{1|Israeli Prime Minister Gadi Eisenkot} {2|said} {3|he} {4|regrets} {5|the deaths} {6|and} {7|ordered} {8|an investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte} {3|außerdem}, {2|dass} {4|Israel} {5|sich der Sicherheit des Personals der Vereinten Nationen} {6|verpflichtet fühlt}.",
+          "native": "{1|He} {3|also} {2|said} {4|Israel} {6|is committed} {5|to the safety of UN personnel}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Syrien} hat {2|Israel} {3|aufgefordert}, {4|zur} {5|Grenze} von {6|1974} {7|zurückzukehren}, {8|wo} {9|Friedenstruppen} {10|stationiert sind}, {11|um} {12|die Region} {13|zu überwachen}.",
+          "native": "{1|Syria} {3|asked} {2|Israel} {7|to return} {4|to} the {6|1974} {5|border line} {8|where} {9|peacekeepers} {10|were stationed} {11|to} {13|monitor} {12|the area}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Vorfall} {2|ereignete sich} {3|in einem Gebiet}, {3|das} {4|Israel} {5|seit 1967} {6|besetzt hält}.",
+          "native": "{1|The incident} {2|happened} {3|in an area} {4|Israel} {6|has occupied} {5|since 1967}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Syrien} {2|und} {3|andere Länder} {4|haben} {5|Israel} {6|in der Vergangenheit} {7|für Angriffe} {8|auf UN-Einrichtungen} {9|kritisiert}.",
+          "native": "{1|Syria} {2|and} {3|other countries} {4|have} {9|criticized} {5|Israel} {7|for attacks} {8|on UN facilities} {6|in the past}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die israelischen Streitkräfte} {2|gaben bekannt}, dass {3|die Granate}, {3|die} auf {4|die UN-Einrichtung} {5|einschlug}, {6|nicht} {7|auf diese} {8|abgezielt} {9|worden sei}.",
+          "native": "{1|The Israeli military} {2|said} {3|the shell that} {5|hit} {4|the UN post} {9|was} {6|not} {8|aimed} {7|at it}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T15:30:00+00:00",
+  "id": "2026-12-17-de-b2-israeli-strike-kills-four-un-peacekeepers-in-syria",
+  "date": "2026-12-17",
+  "published": "2026-12-17T01:25:22+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli strike kills four UN peacekeepers in Syria",
+    "url": "http://www.kenyastar.com/news/279508455/israeli-shelling-kills-at-least-four-un-peacekeepers-in-syria",
+    "publisher": "kenyastar.com, al-monitor.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "kenyastar.com",
+        "url": "http://www.kenyastar.com/news/279508455/israeli-shelling-kills-at-least-four-un-peacekeepers-in-syria",
+        "title": "Israeli shelling kills at least four UN peacekeepers in Syria"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/israeli-strike-syria-kills-2-un-peacekeepers-pm-voices-regret",
+        "title": "Israeli strike in Syria kills 2 UN peacekeepers, PM voices regret"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/flashes/700622",
+        "title": "IDF confirms: Artillery shell accidentally hit UN facility in Syria"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279507796/urgent-israeli-artillery-shell-unintentionally-hits-un-facility-in-s-syria-military",
+        "title": "Urgent: Israeli artillery shell unintentionally hits UN facility in S. Syria: military"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/israeli-artillery-shell-strikes-un-facility-in-southern-syria",
+        "title": "Israeli artillery shell strikes UN facility in southern Syria"
+      },
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/20261216/31176201e11c44c99594938238c814ed/c.html",
+        "title": "Urgent: Israeli artillery shell unintentionally hits UN facility in S. Syria: military-Xinhua"
+      },
+      {
+        "outlet": "cyprusnews.eu",
+        "url": "https://cyprusnews.eu/cnn-kosmos/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/",
+        "title": "Israeli artillery fire kills 2 UN peacekeepers in Syria, official says"
+      },
+      {
+        "outlet": "thenationalnews.com",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/",
+        "title": "Israeli army says artillery shell 'inadvertently' hits UN facility in southern Syria"
+      },
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports-3016715",
+        "title": "Arab News | Israeli military strike kills two UN peacekeepers at a UN facility in Syria, Israeli media reports"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15",
+        "title": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15"
+      }
+    ],
+    "outlets": 133
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

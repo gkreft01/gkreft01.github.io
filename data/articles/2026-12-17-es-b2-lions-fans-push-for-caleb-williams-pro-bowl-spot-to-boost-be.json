@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Los aficionados} {2|de los Lions} {3|presionan para} que {4|Caleb} {5|Williams} {6|sea seleccionado} para el {7|Pro} {8|Bowl}, con el objetivo de {9|aumentar} el {10|límite} {11|salarial} {12|de los Bears}.",
+    "native": "{2|Lions} {1|Fans} {3|Push for} {4|Caleb} {5|Williams}' {7|Pro} {8|Bowl} {6|Spot} {9|to Boost} {12|Bears}' {11|Cap} {10|Hit}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Los aficionados} {2|de los Lions} {3|están animando a} {4|los votantes} {5|a apoyar a} {6|Caleb} {7|Williams}, {8|el quarterback} {9|de los Bears}, para que sea seleccionado {10|para el Pro Bowl}.",
+          "native": "{2|Lions} {1|fans} {3|are encouraging} {4|voters} {5|to support} {9|Bears} {8|quarterback} {6|Caleb} {7|Williams} {10|for the Pro Bowl}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Consideran} que {2|esto} {3|podría aumentar} {4|su salario} {5|si} {6|los Bears} {7|deciden} {8|renovar} {9|su contrato} {10|el próximo} {11|año}.",
+          "native": "{1|They believe} {2|this} {3|could increase} {4|his salary} {5|if} {6|the Bears} {7|choose to} {8|extend} {9|his contract} {10|next} {11|year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El límite salarial del equipo} {2|podría aumentar} {3|en aproximadamente} {4|14} {5|millones de dólares} {6|si} {7|Williams} {8|es seleccionado} {9|para el Pro Bowl}.",
+          "native": "{1|The team’s salary cap} {2|might rise} {3|by around} ${4|14} {5|million} {6|if} {7|Williams} {8|makes} {9|the Pro Bowl}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El voto} para el {2|Pro} {3|Bowl} {4|es} {5|parte} {6|del} {7|criterio} que {8|se utiliza} {9|para determinar} {10|el salario de un jugador} {11|cuando} {12|un equipo} {13|decide ejercer} {14|la opción} de contrato {15|por su quinto año}.",
+          "native": "The {2|Pro} {3|Bowl} {1|vote} {4|is} {5|part} {6|of the} {7|formula} {8|used} {9|to decide} {10|a player’s salary} {11|when} {12|a team} {13|picks up} {15|their fifth-year} {14|option}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|Williams} {3|es seleccionado}, {3|su} {4|impacto} en {5|el límite salarial} {6|para el año 2028} {7|podría aumentar}, pasando {8|de 29},{9|68} {10|millones} de dólares {11|a 43},{12|76} {13|millones} de dólares.",
+          "native": "{1|If} {2|Williams} {3|is selected}, {3|his} {6|2028} {5|cap} {4|hit} {7|could jump} {8|from} ${8|29}.{9|68} {10|million} {11|to} ${11|43}.{12|76} {13|million}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Esto} {2|dejaría} {3|menos dinero} {2|disponible} {4|para otros} {5|jugadores del} {6|equipo} {7|de los Bears}.",
+          "native": "{1|This} {2|would leave} {3|less money} {4|for other} {5|players on} {7|the Bears}’ {6|team}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los aficionados} {2|de los Lions} {3|están} {4|intentando} {5|influir} en {6|la votación}, {7|que} {8|representa} {9|un tercio del} proceso {10|de selección} para {11|el Pro} {12|Bowl}.",
+          "native": "{2|Lions} {1|fans} {3|are} {4|trying to} {5|influence} {6|the vote}, {7|which} {8|makes up} {9|one-third of} {11|the Pro} {12|Bowl} {10|selection}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las dos terceras partes restantes} {2|provienen} {3|de los jugadores y entrenadores}.",
+          "native": "{1|The other two-thirds} {2|come} {3|from players and coaches}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|tiene éxito}, {3|esto} {4|podría cambiar} {5|la forma} en que {6|los equipos} {7|gestionan} {8|las opciones} de contrato para {9|el quinto año} {10|en el futuro}.",
+          "native": "{1|If} {2|successful}, {3|this} {4|could change} {5|how} {6|teams} {7|handle} {9|fifth-year} {8|options} {10|in the future}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los aficionados} {2|son elogiados} {3|por su ingeniosa forma} {4|de afectar} {5|las finanzas} {6|de sus rivales}.",
+          "native": "{1|Fans} {2|are praised} {3|for their creative approach} {4|to affecting} {6|their rival’s} {5|finances}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-16T23:45:00+00:00",
+  "id": "2026-12-17-es-b2-lions-fans-push-for-caleb-williams-pro-bowl-spot-to-boost-be",
+  "date": "2026-12-17",
+  "published": "2026-12-17T02:40:58+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Lions Fans Push for Caleb Williams' Pro Bowl Spot to Boost Bears' Cap Hit",
+    "url": "https://www.si.com/nfl/lions-fans-are-going-to-hilarious-lengths-to-increase-caleb-williams-cap-hit",
+    "publisher": "si.com, awfulannouncing.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/lions-fans-are-going-to-hilarious-lengths-to-increase-caleb-williams-cap-hit",
+        "title": "Lions Fans Are Going to Hilarious Lengths to Increase Caleb Williams's Cap Hit"
+      },
+      {
+        "outlet": "awfulannouncing.com",
+        "url": "https://awfulannouncing.com/nfl/detroit-lions-blogs-rallying-caleb-williams-pro-bowl-votes-increase-bears-cap-hit.html",
+        "title": "Detroit Lions blogs are rallying Caleb Williams Pro Bowl votes to increase Bears' cap hit"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "awfulannouncing.com",
+        "url": "https://awfulannouncing.com/nfl/detroit-lions-blogs-rallying-caleb-williams-pro-bowl-votes-increase-bears-cap-hit.html",
+        "title": "Detroit Lions blogs are rallying Caleb Williams Pro Bowl votes to increase Bears' cap hit"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/lions-fans-are-going-to-hilarious-lengths-to-increase-caleb-williams-cap-hit",
+        "title": "Lions Fans Are Going to Hilarious Lengths to Increase Caleb Williams's Cap Hit"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
