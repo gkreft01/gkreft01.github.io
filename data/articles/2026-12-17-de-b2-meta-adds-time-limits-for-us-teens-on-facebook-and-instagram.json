@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Meta} {2|führt} {3|Zeitlimits für} {4|Jugendliche} in {5|den USA} {6|auf Facebook und Instagram} {2|ein}.",
+    "native": "{1|Meta} {2|adds} {3|time limits for} {5|US} {4|teens} {6|on Facebook and Instagram}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Meta} {2|hat} {3|neue Regeln} {4|eingeführt}, {5|um} {6|US-amerikanischen Jugendlichen} dabei {7|zu helfen}, {8|weniger Zeit} {9|auf Facebook und Instagram} {10|zu verbringen}.",
+          "native": "{1|Meta} {2|has} {4|added} {3|new rules} {5|to} {7|help} {6|US teenagers} {10|spend} {8|less time} {9|on Facebook and Instagram}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Änderungen} {2|umfassen} {3|Benachrichtigungen}, {4|wenn} {5|Jugendliche} {6|die Apps} {7|zu lange} {8|nutzen}, {9|und} {10|ermöglichen es} {11|Eltern}, die {12|Aktivitäten ihrer Kinder} {13|zu überwachen}.",
+          "native": "{1|The changes} {2|include} {3|alerts} {4|when} {5|teens} {8|use} {6|the apps} {7|for too long} {9|and} {10|let} {11|parents} {13|control} {12|their activity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Diese Maßnahmen} {2|sind} {3|Teil} {4|einer Vereinbarung} {5|mit US-Bundesstaaten}, {5|die} {6|das Unternehmen} {7|beschuldigten}, {8|Nutzer} in {9|die Irre} zu führen {10|und} {11|die psychische Gesundheit junger Menschen} {12|zu schädigen}.",
+          "native": "{1|These steps} {2|are} {3|part of} {4|a deal} {5|with US states that} {7|accused} {6|the company} of {9|misleading} {8|users} {10|and} {12|harming} {11|young people's mental health}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Nutzer} {2|im Alter} von {3|13} {4|bis 17} Jahren {5|erhalten} {6|eine Warnmeldung}, {7|nachdem} sie {8|die Anwendung} {9|15 Minuten} {10|lang} {11|ununterbrochen} {8|genutzt} haben.",
+          "native": "{1|Teen users} {2|aged} {3|13} {4|to 17} {5|will get} {6|warnings} {7|after} {9|15 minutes} {10|of} {11|continuous} {8|use}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|erhalten} {3|ebenfalls} {4|Nachrichten}, {5|wenn} {6|ihre tägliche Nutzungsdauer} {7|60 bzw}. {7|90 Minuten} {8|erreicht}.",
+          "native": "{1|They} {2|will} {3|also} {2|see} {4|messages} {5|when} {6|their daily use} {8|reaches} {7|60 and 90 minutes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eltern} {2|können} {3|einstellen}, {4|welche} Inhalte {5|Jugendliche} {6|in den Apps} {7|sehen}, {8|beispielsweise} {9|nur Beiträge} {10|von Personen}, {10|denen sie folgen}.",
+          "native": "{1|Parents} {2|can} {3|choose to limit} {4|what} {5|teens} {7|see} {6|on the apps}, {8|like} {9|only posts} {10|from people they follow}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Meta} {2|plant} {3|weitere Änderungen} {4|für den Februar}, {5|darunter eine} {6|tägliche} {7|Nutzungslimite} von {8|zwei Stunden} {9|für Facebook und Instagram}.",
+          "native": "{1|Meta} {2|plans} {3|more changes} {4|in February}, {5|including a} {8|two-hour} {6|daily} {7|limit} {9|on Facebook and Instagram}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eltern} {2|können} {3|Ausnahmen} {4|genehmigen}.",
+          "native": "{1|Parents} {2|can} {4|allow} {3|exceptions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Konten} für {2|Jugendliche} {3|werden} {4|zwischen Mitternacht und 6 Uhr morgens} {5|nicht} {6|verfügbar} {7|sein}, {8|aber} {9|die Nachrichtenfunktion} {10|wird} {11|weiterhin} {12|funktionieren}.",
+          "native": "{2|Teen} {1|accounts} {3|will} {5|not} {7|be} {6|available} {4|between midnight and 6 am}, {8|but} {9|messaging} {10|will} {11|still} {12|work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Benachrichtigungen} {2|werden} {3|nachts und während der Schulzeiten} {4|deaktiviert}.",
+          "native": "{1|Notifications} {2|will be} {4|turned off} {3|at night and during school hours}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T02:30:00+00:00",
+  "id": "2026-12-17-de-b2-meta-adds-time-limits-for-us-teens-on-facebook-and-instagram",
+  "date": "2026-12-17",
+  "published": "2026-12-17T13:38:18+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Meta adds time limits for US teens on Facebook and Instagram",
+    "url": "https://en.dailypakistan.com.pk/17-Dec-2026/meta-introduces-new-screen-time-restrictions-for-teen-users-on-facebook-instagram",
+    "publisher": "dailypakistan.com.pk, gulfnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailypakistan.com.pk",
+        "url": "https://en.dailypakistan.com.pk/17-Dec-2026/meta-introduces-new-screen-time-restrictions-for-teen-users-on-facebook-instagram",
+        "title": "Meta introduces new screen-time restrictions for teen users on Facebook, Instagram"
+      },
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/technology/media/meta-to-cap-facebook-instagram-use-for-us-teenagers-1.500786712",
+        "title": "Meta to cap Facebook, Instagram use for US teenagers"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/16/business/meta-launches-teen-safety-controls-instagram-facebook-us/",
+        "title": "Meta launches teen safety controls for Instagram, Facebook in US"
+      },
+      {
+        "outlet": "philstar.com",
+        "url": "https://www.philstar.com/lifestyle/gadgets/2026/12/17/2577434/facebook-instagram-roll-out-features-aimed-limiting-teen-use",
+        "title": "Facebook, Instagram roll out features aimed at limiting teen use"
+      },
+      {
+        "outlet": "breitbart.com",
+        "url": "https://www.breitbart.com/politics/2026/12/16/mark-zuckerbergs-meta-rolls-out-teen-safety-tools-on-instagram-and-facebook/",
+        "title": "Mark Zuckerberg's Meta Rolls Out Teen Safety Tools on Instagram and Facebook"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/lifestyle/tech/2026/Dec/17/facebook-instagram-roll-out-features-aimed-at-limiting-teen-use",
+        "title": "Facebook, Instagram roll out features aimed at limiting teen use"
+      },
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/technology/media/meta-to-cap-facebook-instagram-use-for-us-teenagers-1.500786712",
+        "title": "Meta to cap Facebook, Instagram use for US teenagers"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/technology/meta-launches-teen-safety-controls-for-instagram-facebook-in-us/article71825578.ece",
+        "title": "Meta launches teen safety controls for Instagram, Facebook in U.S."
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/technology/meta-to-cap-teen-instagram-and-facebook-use-at-two-hours-a-day-block-access-from-midnight-to-6-am-article-14105889.html",
+        "title": "Meta to cap teen Instagram and Facebook use at two hours a day, block access from midnight to 6 am- Moneycontrol.com"
+      },
+      {
+        "outlet": "dailypakistan.com.pk",
+        "url": "https://en.dailypakistan.com.pk/17-Dec-2026/meta-introduces-new-screen-time-restrictions-for-teen-users-on-facebook-instagram",
+        "title": "Meta introduces new screen-time restrictions for teen users on Facebook, Instagram"
+      }
+    ],
+    "outlets": 8
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

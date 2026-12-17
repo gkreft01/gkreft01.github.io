@@ -1,0 +1,167 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Visepresidenten} {2|i Filippinene}, {3|Sara} {4|Duterte}, {5|dømt} {6|i riksrettssak}.",
+    "native": "{2|Philippines} {1|VP} {3|Sara} {4|Duterte} {5|Convicted} {6|in Impeachment Trial}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Filipinske senatorer} {2|har} {3|funnet} {4|visepresident Sara Duterte} {3|skyldig} {5|i en riksrettssak}.",
+          "native": "{1|Philippine senators} {2|have} {3|convicted} {4|Vice President Sara Duterte} {5|in an impeachment trial}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hun} {2|vil bli fjernet} {3|fra stillingen sin} {4|og} {5|forbudt} {6|å inneha offentlige verv}.",
+          "native": "{1|She} {2|will be removed} {3|from her post} {4|and} {5|banned} {6|from holding public office}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Avstemningen} {2|resulterte i} {3|15} {4|mot} {5|4}, {6|med} {7|én senator} som {8|ikke stemte}.",
+          "native": "{1|The vote} {2|was} {3|15} {4|to} {5|4}, {6|with} {7|one senator} {8|not voting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|setter en stopper} for {3|hennes planer} {4|om å stille} {5|som presidentkandidat} {6|i 2028}.",
+          "native": "{1|This} {2|ends} {3|her plans} {4|to run} {5|for president} {6|in 2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rettssaken} {2|fant} {3|Duterte} {4|skyldig} {5|i å ha uforklarlig rikdom}.",
+          "native": "{1|The trial} {2|found} {3|Duterte} {4|guilty} {5|of having unexplained wealth}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Påtalemyndigheten} {2|hevdet} at {3|hun} {4|ikke} {5|rapporterte} om {6|mer enn 817 millioner pesos} {7|i eiendeler}.",
+          "native": "{1|Prosecutors} {2|said} {3|she} {4|failed} {5|to report} {6|more than 817 million pesos} {7|in assets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hun} {2|og} {3|mannen hennes} {4|hadde} {5|forretningsinteresser} som {6|ikke} {7|var deklarert}.",
+          "native": "{1|She} {2|and} {3|her husband} {4|had} {5|business interests} {6|not} {7|declared}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Domstolen} {2|sa at} {3|hun} {4|brøt} {5|grunnloven} {6|ved} {7|å skjule} {8|penger} {9|og} {10|forråde} {11|offentlig tillit}.",
+          "native": "{1|The court} {2|said} {3|she} {4|violated} {5|the constitution} {6|by} {7|hiding} {8|money} {9|and} {10|betraying} {11|public trust}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Duterte} {2|benekter} {3|alle} påstander {4|om urettmessig oppførsel}.",
+          "native": "{1|Duterte} {2|denies} {3|any} {4|wrongdoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hennes advokater} {2|sa} at {3|det} {4|ikke} {5|forelå} {6|klare} {7|bevis}.",
+          "native": "{1|Her lawyers} {2|said} {3|there} {5|was} {4|no} {6|clear} {7|evidence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rettsaken} {2|varte i} {3|over} {4|fem} {5|måneder}.",
+          "native": "{1|The trial} {2|lasted} {3|over} {4|five} {5|months}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Representantenes} {2|hus} {3|igangsatte} {4|prosessen} {5|for riksrett} {6|i mai}.",
+          "native": "{2|The House} {1|of Representatives} {3|started} {4|the} {5|impeachment} {4|process} {6|in May}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Senatet} {2|vil ikke tillate} {3|anke}.",
+          "native": "{1|The Senate} {2|will not allow} {3|an appeal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Duterte-familiens} medlemmer {2|er} {3|nå} {4|adskilt} {5|fra president Ferdinand Marcos Jr}. {6|etter at} det {7|politiske} {8|samarbeidet} {9|mellom dem} {10|ble oppløst}.",
+          "native": "{1|Duterte’s family} {2|is} {3|now} {4|separated} {5|from President Ferdinand Marcos Jr}. {6|after} {9|their} {7|political} {8|alliance} {10|broke down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|antall ord totalt}",
+          "native": "{1|word_count_total}",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T01:00:00+00:00",
+  "id": "2026-12-17-no-b1-philippines-vp-sara-duterte-convicted-in-impeachment-trial",
+  "date": "2026-12-17",
+  "published": "2026-12-17T13:05:31+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Philippines VP Sara Duterte Convicted in Impeachment Trial",
+    "url": "https://news.wfsu.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth",
+    "publisher": "wfsu.org, news.az",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wfsu.org",
+        "url": "https://news.wfsu.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth",
+        "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth"
+      },
+      {
+        "outlet": "news.az",
+        "url": "https://news.az/news/live-updates-philippines-vp-sara-duterte-convicted-in-impeachment-trial-and-banned-from-office",
+        "title": "LIVE updates: Philippines VP Sara Duterte convicted in impeachment trial and banned from office"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial-3016781",
+        "title": "Arab News | Philippines VP Duterte faces make-or-break ruling in impeachment trial"
+      },
+      {
+        "outlet": "dailyherald.com",
+        "url": "https://www.dailyherald.com/2026/12/16/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact/",
+        "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact"
+      },
+      {
+        "outlet": "whbl.com",
+        "url": "https://whbl.com/2026/12/16/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial/",
+        "title": "Philippines VP Duterte faces make-or-break ruling in impeachment trial"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte",
+        "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte"
+      },
+      {
+        "outlet": "philstar.com",
+        "url": "https://www.philstar.com/headlines/2026/12/17/2577321/live-coverage-verdict-sara-dutertes-impeachment-trial",
+        "title": "Live Coverage: Verdict of Sara Duterte's impeachment trial"
+      },
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/",
+        "title": "Judgment day: Impeachment court decides on political fate of Sara Duterte"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/will-philippine-senate-impeach-vp-sara-duterte-how-verdict-could-derail-her-2028-presidential-bid/articleshow/136806011.cms",
+        "title": "Sara Duterte Impeachment Trial: Will Philippine Senate impeach VP Sara Duterte? How verdict could derail her 2028 presidential bid"
+      },
+      {
+        "outlet": "bworldonline.com",
+        "url": "http://bworldonline.com/the-nation/2026/12/16/801732/vp-impeachment-trial-ends-with-p818-m-wealth-dispute-ahead-of-senate-vote/",
+        "title": "VP impeachment trial ends with P818-M wealth dispute ahead of Senate vote"
+      }
+    ],
+    "outlets": 104
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,167 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|La vicepresidente} {2|delle Filippine}, {3|Sara} {4|Duterte}, {5|è stata condannata} {6|durante} {7|il processo} {8|di impeachment}.",
+    "native": "{2|Philippines} {1|VP} {3|Sara} {4|Duterte} {5|Convicted} {6|in} {8|Impeachment} {7|Trial}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|I senatori filippini} {2|hanno condannato} {3|la vicepresidente Sara Duterte} {4|durante un processo di impeachment}.",
+          "native": "{1|Philippine senators} {2|have convicted} {3|Vice President Sara Duterte} {4|in an impeachment trial}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sarà rimossa} {2|dalla sua posizione} {3|e} {4|le} {5|sarà} {6|vietato} {7|ricoprire} {8|cariche pubbliche}.",
+          "native": "{4|She} {1|will be removed} {2|from her post} {3|and} {6|banned} {5|from} {7|holding} {8|public office}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il voto} {2|è stato} {3|di 15 voti favorevoli} {4|contro} {5|4} contrari, {6|con un senatore} che {7|si è astenuto}.",
+          "native": "{1|The vote} {2|was} {3|15} {4|to} {5|4}, {6|with one senator} {7|not voting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo} {2|pone fine} {3|ai suoi piani} {4|di candidarsi} {5|alla presidenza} {6|nel 2028}.",
+          "native": "{1|This} {2|ends} {3|her plans} {4|to run} {5|for president} {6|in 2028}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il processo} {2|ha stabilito} {3|la colpevolezza} {4|di} {5|Duterte} {4|per} {6|il possesso} di {7|ricchezze} {8|di origine non chiarita}.",
+          "native": "{1|The trial} {2|found} {5|Duterte} {3|guilty} {4|of} {6|having} {8|unexplained} {7|wealth}.",
+          "notes": []
+        },
+        {
+          "target": "Secondo quanto {1|affermato} {2|dai pubblici ministeri}, {3|l'imputata} {4|non} {5|avrebbe dichiarato} {6|più di 817 milioni di pesos} {7|di beni}.",
+          "native": "{2|Prosecutors} {1|said} {3|she} {4|failed} {5|to report} {6|more than 817 million pesos} {7|in assets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lei} {2|e} {3|suo marito} {4|avevano} {5|interessi commerciali} {6|non dichiarati}.",
+          "native": "{1|She} {2|and} {3|her husband} {4|had} {5|business interests} {6|not declared}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il tribunale} {2|ha dichiarato} che {3|la donna} {4|ha violato} {5|la costituzione} {6|nascondendo denaro e tradendo la fiducia pubblica}.",
+          "native": "{1|The court} {2|said} {3|she} {4|violated} {5|the constitution} by {6|hiding money and betraying public trust}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Duterte} {2|nega} di aver commesso {3|alcuna irregolarità}.",
+          "native": "{1|Duterte} {2|denies} {3|any wrongdoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli avvocati della donna} {2|hanno dichiarato} che {3|non} {4|esistevano} {5|prove} {6|evidenti}.",
+          "native": "{1|Her lawyers} {2|said} {4|there was} {3|no} {6|clear} {5|evidence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il processo} {2|è durato} {3|più} di {4|cinque} {5|mesi}.",
+          "native": "{1|The trial} {2|lasted} {3|over} {4|five} {5|months}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Camera} {2|dei Rappresentanti} {3|ha avviato la} {4|procedura} di {5|impeachment} {6|nel} mese {7|di maggio}.",
+          "native": "{1|The House} {2|of Representatives} {3|started the} {5|impeachment} {4|process} {6|in} {7|May}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il Senato} {2|non ammetterà} {3|appelli}.",
+          "native": "{1|The Senate} {2|will not allow} {3|an appeal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La famiglia di Duterte} {2|è} {3|attualmente} {4|separata} {5|dal presidente Ferdinand Marcos Jr}. {6|a seguito} {7|della rottura} {8|dell'alleanza} {9|politica} che {10|li} legava.",
+          "native": "{1|Duterte’s family} {2|is} {3|now} {4|separated} {5|from President Ferdinand Marcos Jr}. {6|after} {10|their} {9|political} {8|alliance} {7|broke down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|conteggio totale delle parole}",
+          "native": "{1|word_count_total}",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T01:00:00+00:00",
+  "id": "2026-12-17-it-b1-philippines-vp-sara-duterte-convicted-in-impeachment-trial",
+  "date": "2026-12-17",
+  "published": "2026-12-17T12:54:56+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Philippines VP Sara Duterte Convicted in Impeachment Trial",
+    "url": "https://news.wfsu.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth",
+    "publisher": "wfsu.org, news.az",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wfsu.org",
+        "url": "https://news.wfsu.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth",
+        "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth"
+      },
+      {
+        "outlet": "news.az",
+        "url": "https://news.az/news/live-updates-philippines-vp-sara-duterte-convicted-in-impeachment-trial-and-banned-from-office",
+        "title": "LIVE updates: Philippines VP Sara Duterte convicted in impeachment trial and banned from office"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial-3016781",
+        "title": "Arab News | Philippines VP Duterte faces make-or-break ruling in impeachment trial"
+      },
+      {
+        "outlet": "dailyherald.com",
+        "url": "https://www.dailyherald.com/2026/12/16/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact/",
+        "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact"
+      },
+      {
+        "outlet": "whbl.com",
+        "url": "https://whbl.com/2026/12/16/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial/",
+        "title": "Philippines VP Duterte faces make-or-break ruling in impeachment trial"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte",
+        "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte"
+      },
+      {
+        "outlet": "philstar.com",
+        "url": "https://www.philstar.com/headlines/2026/12/17/2577321/live-coverage-verdict-sara-dutertes-impeachment-trial",
+        "title": "Live Coverage: Verdict of Sara Duterte's impeachment trial"
+      },
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/",
+        "title": "Judgment day: Impeachment court decides on political fate of Sara Duterte"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/will-philippine-senate-impeach-vp-sara-duterte-how-verdict-could-derail-her-2028-presidential-bid/articleshow/136806011.cms",
+        "title": "Sara Duterte Impeachment Trial: Will Philippine Senate impeach VP Sara Duterte? How verdict could derail her 2028 presidential bid"
+      },
+      {
+        "outlet": "bworldonline.com",
+        "url": "http://bworldonline.com/the-nation/2026/12/16/801732/vp-impeachment-trial-ends-with-p818-m-wealth-dispute-ahead-of-senate-vote/",
+        "title": "VP impeachment trial ends with P818-M wealth dispute ahead of Senate vote"
+      }
+    ],
+    "outlets": 104
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
