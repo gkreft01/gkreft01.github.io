@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Se ha emitido} {2|una alerta} por {3|terremoto} {4|y} {5|tsunami} {6|en Japón}.",
+    "native": "{6|Japan} {3|Earthquake} {4|and} {5|Tsunami} {2|Alert} {1|Issued}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un fuerte terremoto} {2|de magnitud 7}.{3|2} {4|sacudió} {5|la región} de {6|Hokkaido}, {7|en Japón}, {8|el viernes}.",
+          "native": "{1|A strong earthquake} {2|of magnitude 7}.{3|2} {4|hit} {5|near} {7|Japan’s} {6|Hokkaido} {8|on Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La} {2|Agencia} {3|Meteorológica} {4|de Japón} ({5|JMA}) {6|advirtió} {7|sobre} {8|posibles} {9|variaciones} {10|menores} en {11|el nivel del mar} {12|e} {13|instó} {14|a la población} {15|a mantenerse} {16|alerta}.",
+          "native": "{1|The} {4|Japan} {3|Meteorological} {2|Agency} ({5|JMA}) {6|warned} {7|of} {8|possible} {10|small} {11|sea-level} {9|changes} {12|and} {13|urged} {14|people} {15|to stay} {16|alert}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La primera ministra}, {1|Sanae Takaichi}, {2|instó} {3|a los funcionarios a} que {4|verificaran} {5|los daños} {6|y} {7|compartieran} {8|información precisa} {9|con el público}.",
+          "native": "{1|Prime Minister Sanae Takaichi} {2|told} {3|officials to} {4|check} {5|damage} {6|and} {7|share} {8|correct information} {9|with the public}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El terremoto} {2|ocurrió} {3|a las 21}:{4|55} {5|horas}, {6|hora} {7|local}, a {8|una profundidad} de {9|aproximadamente} {10|40} {11|kilómetros}.",
+          "native": "{1|The earthquake} {2|happened} {3|at 9}:{4|55} {5|pm} {7|local} {6|time}, {9|about} {10|40} {11|kilometres} {8|deep}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Provocó} {2|fuertes} {3|temblores} {4|en Betsukai}, {4|Hokkaido}.",
+          "native": "It {1|caused} {2|strong} {3|shaking} {4|in Betsukai}, {4|Hokkaido}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno} {2|creó} {3|un equipo especial} {4|para gestionar} {5|la situación}.",
+          "native": "{1|The government} {2|set up} {3|a special team} {4|to manage} {5|the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Primer Ministro} {2|también} {3|pidió} a los {4|residentes} {5|de las zonas afectadas} {6|que} {7|tuvieran cuidado} {8|debido a la posibilidad} de que se produzcan {9|más terremotos}.",
+          "native": "{1|The Prime Minister} {2|also} {3|asked} {4|people} {5|in affected areas} {6|to} {7|be careful} {8|about} {9|more earthquakes}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Se emitió} {2|una alerta de tsunami}, {3|pero} {4|no} {5|se esperaba} la aparición de {6|olas} {7|de gran tamaño}.",
+          "native": "{2|A tsunami advisory} {1|was given}, {3|but} {4|no} {7|large} {6|wave} {5|was expected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Centro Nacional} {2|de Sismología} {3|también} {4|informó sobre} {5|el terremoto}, {6|señalando que} {7|su epicentro} {8|se encontraba} a {9|60 kilómetros de profundidad}.",
+          "native": "{1|The National Center} {2|for Seismology} {3|also} {4|reported} {5|the quake}, {6|noting} {7|it} {8|was} {9|60 kilometres deep}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los científicos} {2|afirman} que {3|los terremotos} {4|de mayor profundidad} {5|suelen} {6|provocar} {7|menos} {8|vibraciones}.",
+          "native": "{1|Scientists} {2|say} {4|deeper} {3|earthquakes} {5|usually} {6|cause} {7|less} {8|shaking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La JMA} (Agencia Meteorológica del Japón) {2|declaró que} {3|el aviso} {4|no era} {5|una advertencia} {6|de otro terremoto importante}, {7|sino} {8|un recordatorio} {9|para estar preparados}.",
+          "native": "{1|The JMA} {2|said} {3|the advisory} {4|was not} {5|a warning} {6|of another big quake} {7|but} {8|a reminder} {9|to be prepared}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T08:30:00+00:00",
+  "id": "2026-12-18-es-b1-japan-earthquake-and-tsunami-alert-issued",
+  "date": "2026-12-18",
+  "published": "2026-12-18T18:23:39+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Japan Earthquake and Tsunami Alert Issued",
+    "url": "http://www.australiannews.net/news/279511796/magnitude-72-earthquake-hits-off-japan-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance",
+    "publisher": "australiannews.net, bostonglobe.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "australiannews.net",
+        "url": "http://www.australiannews.net/news/279511796/magnitude-72-earthquake-hits-off-japan-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance",
+        "title": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued; PM Takaichi urges vigilance"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/18/world/japan-earthquake-hokkaido/",
+        "title": "Japan earthquake: 7.2 magnitude"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1299807/m3-1-earthquake-strikes-near-anelo-argentina/",
+        "title": "M3.1 earthquake strikes near Añelo, Argentina"
+      },
+      {
+        "outlet": "dailymirror.lk",
+        "url": "https://www.dailymirror.lk/breaking-news/6-8-Magnitude-earthquake-strikes-Savu-Sea-in-Indonesia-no-tsunami-threat-to-Sri-Lanka/108-357606",
+        "title": "6.8 Magnitude earthquake strikes Savu Sea in Indonesia; no tsunami threat to Sri Lanka"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279511190/urgent-magnitude-of-earthquake-in-savu-sea-revised-from-58-to-59-gfz",
+        "title": "Urgent: Magnitude of earthquake in Savu Sea revised from 5.8 to 5.9 -- GFZ"
+      },
+      {
+        "outlet": "lankanewspapers.com",
+        "url": "https://www.lankanewspapers.com/2026/12/18/6-8-magnitude-earthquake-hits-savu-sea-in-indonesia-no-tsunami-risk-for-sri-lanka",
+        "title": "6.8 Magnitude Earthquake Hits Savu Sea in Indonesia"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/magnitude-83-quake-off-eastern-indonesia-shakes-top-holiday-destination-bali-and-other-islands-bmkg-says-no-threat-to-malaysia",
+        "title": "Magnitude 8.3 quake off eastern Indonesia shakes top holiday destination Bali and other islands; BMKG says no threat to Malaysia"
+      },
+      {
+        "outlet": "straitstimes.com",
+        "url": "https://www.straitstimes.com/asia/se-asia/magnitude-6-3-quake-off-eastern-indonesia-shakes-top-holiday-destination-bali-and-other-islands",
+        "title": "Magnitude 6.3 quake shakes Bali and eastern Indonesia"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+        "title": "Magnitude 7.2 quake shakes Japan"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/18/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says",
+        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says"
+      }
+    ],
+    "outlets": 84
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ukraina} {2|angriper} {3|Krim-broen} {4|igjen}, {5|ifølge} {6|Russland} {7|er} {8|skadene} {9|mindre}.",
+    "native": "{1|Ukraine} {2|attacks} {3|Crimean Bridge} {4|again}, {6|Russia} {5|says} {8|damage} {7|is} {9|minor}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ukraina} {2|gjennomførte} {3|et nytt luftangrep} {4|mot} {5|Krim-broen}, {6|en viktig forbindelse} {7|mellom Russland} {8|og} det {9|okkuperte} {10|Krim}, {11|opplyste} {12|en russisk tjenestemann}.",
+          "native": "{1|Ukraine} {2|launched} {3|another air attack} {4|on} {5|the Crimean Bridge}, {6|a key link} {7|between Russia} {8|and} {9|occupied} {10|Crimea}, {12|a Russian official} {11|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Redningstjenestene} {2|jobber} {3|på stedet}, {4|og} {5|all trafikk} {6|over broen} {7|er stoppet}.",
+          "native": "{1|Emergency services} {2|are working} {3|at the scene}, {4|and} {5|traffic} {6|across the bridge} {7|has been stopped}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Broen} {2|er} {3|et viktig symbol} {4|på} {5|Russlands kontroll} {6|over Krim-halvøya}, {6|som Russland okkuperte i 2014}.",
+          "native": "{1|The bridge} {2|is} {3|a major symbol} {4|of} {5|Russia’s control} {6|over Crimea}, {6|which it took in 2014}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ukraina} {2|har angrepet} {3|den} {4|flere} {5|ganger} {6|siden Russlands fullskala invasjon i 2022}.",
+          "native": "{1|Ukraine} {2|has targeted} {3|it} {4|several} {5|times} {6|since Russia’s full-scale invasion in 2022}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Broen} {2|brukes} {3|både} {2|for} {4|biltrafikk} {5|og} {6|jernbanetrafikk}.",
+          "native": "{1|The bridge} {2|carries} {3|both} {4|road} {5|and} {6|rail traffic}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forrige} {2|måned} ble {3|en del av veibanen} {4|skadet} som følge {5|av ukrainske angrep}, {6|men} {7|togene} {8|kjører} {9|fortsatt}.",
+          "native": "{1|Last} {2|month}, {5|Ukrainian attacks} {4|damaged} {3|the road section}, {6|but} {7|trains} {8|are} {9|still} {8|moving}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russiske tjenestemenn} {2|sier at} {3|broen} {4|ikke} {5|lenger} {6|brukes} {7|til militærtransport}, {8|og at} det {9|ikke} {10|har} blitt {11|transportert} {12|drivstoff} {11|over} {13|den} {14|siden 2022}.",
+          "native": "{1|Russian officials} {2|say} {3|the bridge} {6|is} {4|no} {5|longer} {6|used} {7|for military supplies} {8|and that} {12|fuel} {10|has} {9|not} {11|crossed} {13|it} {14|since 2022}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|hevder} {3|også} at {4|sikkerheten} {5|er forbedret} {6|for å beskytte} {7|landveien} {8|til Krim}.",
+          "native": "{1|They} {3|also} {2|claim} {4|security} {5|has improved} {6|to protect} {7|the land route} {8|to Crimea}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ukrainske styrker} {2|skal} {3|ha gjennomført} {4|angrepet} {5|fredag}, {6|og} det {2|ble} {7|hørt} {8|eksplosjoner} {9|i nærheten} {10|av broen}.",
+          "native": "{1|Ukrainian forces} {2|reportedly} {3|launched} {4|the attack} {5|on Friday}, {6|with} {8|explosions} {7|heard} {9|near} {10|the bridge}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russiske luftforsvarssystemer} {2|ble observert} {3|i bruk}.",
+          "native": "{1|Russian air defenses} {2|were seen} {3|in action}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I mellomtiden} sa {2|Ukrainas leder} at {3|USA} {4|fortsatt er} {5|en viktig partner}, {6|og at} landet {7|vil fortsette} {8|å be} {9|om støtte}.",
+          "native": "{1|Meanwhile}, {2|Ukraine’s leader} said {3|the US} {4|remains} {5|an important partner} {6|and} {7|will continue} {8|to ask} {9|for support}.",
+          "notes": []
+        },
+        {
+          "target": "{1|EU} {2|utvidet} {3|også} {4|sanksjonene} {5|mot Russland}, og {6|de omfatter} nå {7|mer enn 160 personer} {8|og} {9|selskaper}.",
+          "native": "{1|The EU} {3|also} {2|expanded} {4|sanctions} {5|against Russia}, {6|targeting} {7|more than 160 people} {8|and} {9|companies}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T07:30:00+00:00",
+  "id": "2026-12-18-no-b2-ukraine-attacks-crimean-bridge-again-russia-says-damage-is-m",
+  "date": "2026-12-18",
+  "published": "2026-12-18T18:52:39+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Ukraine attacks Crimean Bridge again, Russia says damage is minor",
+    "url": "https://www.naharnet.com/stories/en/324526-ukraine-strikes-kerch-bridge-in-crimea-again",
+    "publisher": "naharnet.com, independent.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324526-ukraine-strikes-kerch-bridge-in-crimea-again",
+        "title": "Ukraine strikes Kerch Bridge in Crimea again"
+      },
+      {
+        "outlet": "independent.co.uk",
+        "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
+        "title": "Ukraine-Russia war latest: Crimea Bridge 'under attack again' as Kyiv targets Putin's prized structure"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "dailykos.com",
+        "url": "https://www.dailykos.com/stories/2026/12/17/800143892/community/adaptive-indomitable-ukraine-went-after-the-kerch-bridge-again-overnite-details-still-emerging/",
+        "title": "ADAPTIVE INDOMITABLE UKRAINE Went After the Kerch Bridge Again Overnite … Details Still Emerging"
+      },
+      {
+        "outlet": "illawarramercury.com.au",
+        "url": "https://www.illawarramercury.com.au/story/9412126/ukraine-again-strikes-crimean-bridge-official-confirms/",
+        "title": "Ukraine again strikes Crimean Bridge, official confirms"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/conflict/ukraine-again-strikes-crimean-bridge-official-confirms-c-23318763",
+        "title": "Ukraine again strikes Crimean Bridge, official confirms"
+      },
+      {
+        "outlet": "eaworldview.com",
+        "url": "https://eaworldview.com/2026/12/ukraine-war-kerch-bridge-kyiv-again-targets/",
+        "title": "Ukraine War, Day 1,758: Kyiv Again Targets Putin's Kerch Bridge"
+      },
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/ukraine/2026/1218/1603327-ukraine-russia/",
+        "title": "Fresh Ukraine attack on Crimea bridge, 3 dead in Russia"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+      },
+      {
+        "outlet": "kyivpost.com",
+        "url": "https://www.kyivpost.com/post/93304",
+        "title": "Kerch Bridge Reportedly Struck by Ukraine's Neptune Missiles Overnight"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1300448/ukraine-strikes-russian-bridge-crimea-moscow-installed/",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+      }
+    ],
+    "outlets": 61
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

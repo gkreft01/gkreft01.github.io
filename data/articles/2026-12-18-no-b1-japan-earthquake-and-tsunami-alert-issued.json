@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Jordskjelv}- {2|og} {3|tsunamivarsel} {4|utstedt} {5|for Japan}.",
+    "native": "{5|Japan} {1|Earthquake} {2|and} {3|Tsunami Alert} {4|Issued}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Et kraftig jordskjelv} {2|med en styrke på 7},{3|2} {4|rammet} {5|nær Hokkaido i Japan} {6|fredag}.",
+          "native": "{1|A strong earthquake} {2|of magnitude 7}.{3|2} {4|hit} {5|near Japan’s Hokkaido} {6|on Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det japanske meteorologiske instituttet} ({2|JMA}) {3|advarte} {4|om} {5|mulige}, {6|mindre} {7|endringer} {8|i havnivået} {9|og} {10|oppfordret} {11|folk} {12|til å være} {13|oppmerksomme}.",
+          "native": "{1|The Japan Meteorological Agency} ({2|JMA}) {3|warned} {4|of} {5|possible} {6|small} {8|sea-level} {7|changes} {9|and} {10|urged} {11|people} {12|to stay} {13|alert}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Statsminister Sanae Takaichi} {2|ba} {3|tjenestemenn} {4|om å undersøke} {5|skadene} {6|og} {7|dele} {8|korrekt informasjon} {9|med publikum}.",
+          "native": "{1|Prime Minister Sanae Takaichi} {2|told} {3|officials} {4|to check} {5|damage} {6|and} {7|share} {8|correct information} {9|with the public}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Jordskjelvet} {2|inntraff} {3|klokken} {4|21}:{5|55} {6|lokal} {7|tid}, {8|omtrent 40 kilometer under overflaten}.",
+          "native": "{1|The earthquake} {2|happened} {4|at 9}:{5|55} {3|pm} {6|local} {7|time}, {8|about 40 kilometres deep}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det} {2|forårsaket} {3|kraftige} {4|jordskjelvbevegelser} {5|i Betsukai}, {5|Hokkaido}.",
+          "native": "{1|It} {2|caused} {3|strong} {4|shaking} {5|in Betsukai}, {5|Hokkaido}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Regjeringen} {2|opprettet} {3|et spesielt team} {4|for å håndtere} {5|situasjonen}.",
+          "native": "{1|The government} {2|set up} {3|a special team} {4|to manage} {5|the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Statsministeren} {2|oppfordret} {3|også} {4|folk i} de {5|berørte områdene} {6|til å være} {7|forsiktige} med tanke {8|på flere jordskjelv}.",
+          "native": "{1|The Prime Minister} {3|also} {2|asked} {4|people in} {5|affected areas} {6|to be} {7|careful} {8|about more earthquakes}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En tsunami-advarsel} {2|ble gitt}, {3|men} det {4|ble} {5|ikke} {6|forventet} {7|store} {8|bølger}.",
+          "native": "{1|A tsunami advisory} {2|was given}, {3|but} {5|no} {7|large} {8|wave} {4|was} {6|expected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det nasjonale senteret} {2|for seismologi} {3|rapporterte} {4|også} {5|om jordskjelvet}, og {6|oppga} at {7|det} {8|hadde} {9|en dybde} på {10|60} {11|kilometer}.",
+          "native": "{1|The National Center} {2|for Seismology} {4|also} {3|reported} {5|the quake}, {6|noting} {7|it} {8|was} {10|60} {11|kilometres} {9|deep}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forskere} {2|sier at} {3|jordskjelv} som oppstår {4|i større dybder} {5|vanligvis} {6|forårsaker} {7|mindre} {8|rystelser}.",
+          "native": "{1|Scientists} {2|say} {4|deeper} {3|earthquakes} {5|usually} {6|cause} {7|less} {8|shaking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|JMA} ({1|det} japanske meteorologiske instituttet) {2|sa at} {3|denne informasjonen} {4|ikke var} {5|en advarsel} {6|om} et {7|nytt stort jordskjelv}, {8|men} {9|en påminnelse} om {10|å være forberedt}.",
+          "native": "{1|The JMA} {2|said} {3|the advisory} {4|was not} {5|a warning} {6|of} {7|another big quake} {8|but} {9|a reminder} {10|to be prepared}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T08:30:00+00:00",
+  "id": "2026-12-18-no-b1-japan-earthquake-and-tsunami-alert-issued",
+  "date": "2026-12-18",
+  "published": "2026-12-18T18:28:20+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Japan Earthquake and Tsunami Alert Issued",
+    "url": "http://www.australiannews.net/news/279511796/magnitude-72-earthquake-hits-off-japan-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance",
+    "publisher": "australiannews.net, bostonglobe.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "australiannews.net",
+        "url": "http://www.australiannews.net/news/279511796/magnitude-72-earthquake-hits-off-japan-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance",
+        "title": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued; PM Takaichi urges vigilance"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/18/world/japan-earthquake-hokkaido/",
+        "title": "Japan earthquake: 7.2 magnitude"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1299807/m3-1-earthquake-strikes-near-anelo-argentina/",
+        "title": "M3.1 earthquake strikes near Añelo, Argentina"
+      },
+      {
+        "outlet": "dailymirror.lk",
+        "url": "https://www.dailymirror.lk/breaking-news/6-8-Magnitude-earthquake-strikes-Savu-Sea-in-Indonesia-no-tsunami-threat-to-Sri-Lanka/108-357606",
+        "title": "6.8 Magnitude earthquake strikes Savu Sea in Indonesia; no tsunami threat to Sri Lanka"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279511190/urgent-magnitude-of-earthquake-in-savu-sea-revised-from-58-to-59-gfz",
+        "title": "Urgent: Magnitude of earthquake in Savu Sea revised from 5.8 to 5.9 -- GFZ"
+      },
+      {
+        "outlet": "lankanewspapers.com",
+        "url": "https://www.lankanewspapers.com/2026/12/18/6-8-magnitude-earthquake-hits-savu-sea-in-indonesia-no-tsunami-risk-for-sri-lanka",
+        "title": "6.8 Magnitude Earthquake Hits Savu Sea in Indonesia"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/magnitude-83-quake-off-eastern-indonesia-shakes-top-holiday-destination-bali-and-other-islands-bmkg-says-no-threat-to-malaysia",
+        "title": "Magnitude 8.3 quake off eastern Indonesia shakes top holiday destination Bali and other islands; BMKG says no threat to Malaysia"
+      },
+      {
+        "outlet": "straitstimes.com",
+        "url": "https://www.straitstimes.com/asia/se-asia/magnitude-6-3-quake-off-eastern-indonesia-shakes-top-holiday-destination-bali-and-other-islands",
+        "title": "Magnitude 6.3 quake shakes Bali and eastern Indonesia"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+        "title": "Magnitude 7.2 quake shakes Japan"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/18/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says",
+        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says"
+      }
+    ],
+    "outlets": 84
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
