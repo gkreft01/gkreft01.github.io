@@ -1,0 +1,146 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Richter} {2|entlässt} {3|15-jährige Jugendliche} {4|im Zusammenhang mit} {5|einem Todesfall} in {6|der U-Bahn}.",
+    "native": "{1|Judge} {2|Releases} {3|15-Year-Old Girl} {4|in Connection with} {6|Subway} {5|Death}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein Richter in Brooklyn} {2|hat} {3|eine 15-jährige Mädchen}, die im Zusammenhang mit {4|dem Angriff} in {5|der U-Bahn} {6|angeklagt} ist, bei {7|dem} {8|der Koch Jacky Liang} {9|getötet} {2|wurde}, {10|freigelassen}.",
+          "native": "{1|A Brooklyn judge} {2|has} {10|released} {3|a 15-year-old girl} {6|charged} in the {5|subway} {4|attack} {7|that} {9|killed} {8|chef Jacky Liang}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Mädchen} {2|wird} {3|während} {4|des} {5|Verfahrens} {6|bei ihrer Mutter in Connecticut} {7|leben}.",
+          "native": "{1|The girl} {2|will} {7|live} {6|with her mother in Connecticut} {3|while} she {5|waits} for {4|her} {5|trial}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|muss} {3|die Schule} {4|mit einem Nachhilfelehrer} {5|besuchen} {6|und} {7|sich} {8|regelmäßig bei} {9|den Behörden} {10|melden}.",
+          "native": "{1|She} {2|must} {5|attend} {3|school} {4|with a tutor} {6|and} {10|check} {7|in} {8|regularly with} {9|authorities}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Richter} {2|sagte}, {3|das Mädchen} {4|werde nicht beschuldigt}, {5|Li verletzt} zu haben, {6|aber} {7|Anwälte} {8|der Stadtverwaltung} {9|geben an}, dass {10|sie} dazu {11|beigetragen} habe, {12|den Streit} {13|auszulösen}, {14|der} {15|zu seinem Tod} {16|führte}.",
+          "native": "{1|The judge} {2|said} {3|the girl} {4|is not accused} {5|of beating Li}, {6|but} {8|city} {7|lawyers} {9|say} {10|she} {11|helped} {13|start} {12|the fight} {14|that} {16|led} {15|to his death}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|ist angeklagt}, {3|versucht zu} haben, {4|jemandem} {5|Schaden zuzufügen}, {6|andere} {7|bedroht} zu haben {8|und} {9|Fahrgelder für die U-Bahn} {10|nicht bezahlt} zu haben.",
+          "native": "{1|She} {2|faces charges} of {3|trying to} {5|hurt} {4|someone}, {7|threatening} {6|others}, {8|and} {10|not paying} {9|for subway rides}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ihre Mutter} {2|versprach}, {3|sie} {4|genauer} {5|zu beobachten}.",
+          "native": "{1|Her mother} {2|promised} {5|to watch} {3|her} {4|more closely}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Mädchen} {2|wird} {3|von einer Organisation} {4|namens} \"{5|Good Shepard Services}\" {6|betreut}.",
+          "native": "{1|The girl} {2|will be} {6|watched} {3|by a service} {4|called} {5|Good Shepard Services}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Richterin} {2|sagte}, {3|sie} {4|würde} {5|der Freilassung} {6|zustimmen}, {7|wenn} {8|die Person} {9|überwacht werden könnte}.",
+          "native": "{1|The judge} {2|said} {3|she} {4|would} {6|agree to} {5|the release} {7|if} {8|she} {9|could be watched}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der nächste Gerichtstermin} {2|ist} am {3|11}. {4|Januar} {5|2027}.",
+          "native": "{1|The next court date} {2|is} {4|January} {3|11}, {5|2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Fall} {2|wird} {3|weiterhin} {4|geprüft}.",
+          "native": "{1|The case} {2|is} {3|still} being {4|reviewed}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T14:45:00+00:00",
+  "id": "2026-12-18-de-b1-judge-releases-15-year-old-girl-in-connection-with-subway-de",
+  "date": "2026-12-18",
+  "published": "2026-12-18T01:48:01+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Judge Releases 15-Year-Old Girl in Connection with Subway Death",
+    "url": "https://redstate.com/beccalower/2026/12/17/judge-orders-release-of-15-year-old-girl-charged-after-nyc-subway-death-of-jacky-liang-n2210601",
+    "publisher": "redstate.com, clickondetroit.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "redstate.com",
+        "url": "https://redstate.com/beccalower/2026/12/17/judge-orders-release-of-15-year-old-girl-charged-after-nyc-subway-death-of-jacky-liang-n2210601",
+        "title": "Judge Orders Release of 15-Year-Old Girl Charged After NYC Subway Death of Jacky Liang"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/national/2026/12/17/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/",
+        "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "abc30.com",
+        "url": "https://abc30.com/story/jacky-liang-subway-beating-15-year-old-girl-returns-court-judge-weighs-release/20171487/",
+        "title": "Jacky Liang subway beating: 15-year-old girl returns to court as judge weighs release"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/nyc-deploys-200-officers-subway-132615000.html",
+        "title": "NYC deploys 200 officers to subway after 'Jacky' Liang killing"
+      },
+      {
+        "outlet": "fox5ny.com",
+        "url": "https://www.fox5ny.com/news/jacky-liang-death-case-15-year-old-suspect-could-be-released-from-custody",
+        "title": "15-year-old charged in Jacky Liang beating could be released from custody"
+      },
+      {
+        "outlet": "nbcnewyork.com",
+        "url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/",
+        "title": "Jacky Liang case updates: 15-year-old charged may be sent home"
+      },
+      {
+        "outlet": "abc57.com",
+        "url": "https://www.abc57.com/news/here-s-what-prosecutors-allege-the-3-suspects-did-in-the-fatal-beating-of-jacky-liang",
+        "title": "Here's what prosecutors allege the 3 suspects did in the fatal beating of Jacky Liang"
+      },
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/opinion/jacky-liangs-beating-death-where-are-the-fathers-6138299",
+        "title": "Jacky Liang's Beating Death—Where Are the Fathers?"
+      },
+      {
+        "outlet": "foxnews.com",
+        "url": "https://www.foxnews.com/live-news/jacky-liang-case-15-year-old-girl-hearing-brooklyn-court",
+        "title": "Judge presiding over Jacky Liang case to decide whether girl, 15, can be released"
+      },
+      {
+        "outlet": "krdo.com",
+        "url": "https://krdo.com/news/national-world/cnn-national/2026/12/17/heres-what-prosecutors-are-alleging-the-3-suspects-did-in-the-brutal-beating-of-jacky-liang/",
+        "title": "Here's what prosecutors allege the 3 suspects did in the fatal beating of Jacky Liang"
+      }
+    ],
+    "outlets": 57
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

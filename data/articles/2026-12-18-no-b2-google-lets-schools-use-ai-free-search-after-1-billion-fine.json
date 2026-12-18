@@ -1,0 +1,151 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google} {2|tillater} nå {3|skoler} å {4|bruke} en {5|søkemotor} {6|uten kunstig intelligens}, {7|etter} en {8|bot} {7|på} {9|1} {10|milliard} {8|dollar}.",
+    "native": "{1|Google} {2|lets} {3|schools} {4|use} {6|AI-free} {5|search} {7|after} ${9|1} {10|billion} {8|fine}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|har blitt} {3|enige} {4|om} å {5|la} {6|skoler} {7|bruke} {8|en versjon} {9|av søkemotoren sin} {10|uten AI-funksjoner}, {11|etter} å {12|ha betalt en} bot på {13|1} {14|milliard} {15|dollar} {16|til den amerikanske føderale handelskommisjonen} ({16|FTC}).",
+          "native": "{1|Google} {2|has} {3|agreed} {4|to} {5|let} {6|schools} {7|use} {8|a version} {9|of its search engine} {10|without AI features} {11|after} {12|paying a} ${13|1} {14|billion} {15|fine} {16|to the US Federal Trade Commission} ({16|FTC}).",
+          "notes": []
+        },
+        {
+          "target": "{1|Endringen} {2|gir} {3|skoler} på {4|grunnskolen og videregående} nivå, {5|samt} {6|foreldre}, muligheten {7|til å deaktivere} {8|AI-verktøy} {9|i søkefunksjonen for barneprofiler}.",
+          "native": "{1|The change} {2|allows} {4|K-12} {3|schools} {5|and} {6|parents} {7|to turn off} {8|AI tools} {9|in Search for child accounts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|FTC} {2|anklaget} {3|Google for} å {4|tvinge} {5|barn} {6|til å bruke} {7|kunstig intelligens} {8|uten foreldrenes samtykke}.",
+          "native": "{1|The FTC} {2|accused} {3|Google of} {4|forcing} {5|children} {6|to use} {7|AI} {8|without parental consent}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Avtalen} {2|innebærer at} {3|skolene} {4|kan velge} {5|mellom} {6|den vanlige Google-søkefunksjonen} {7|og} {8|en versjon} {9|uten} {10|AI-funksjoner} {11|som} \"{11|Overviews}\", \"{11|Mode}\" {11|og} \"{11|Lens}\".",
+          "native": "{1|The settlement} {2|means} {3|schools} {4|can choose} {5|between} {6|the usual Google Search} {7|and} {8|a version} {9|without} {10|AI features} {11|like Overviews}, {11|Mode}, {11|and Lens}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Foreldre} {2|kan} {3|også} {4|deaktivere} {5|kunstig intelligens} {6|for barna sine sine kontoer}.",
+          "native": "{1|Parents} {2|can} {3|also} {4|disable} {5|AI} {6|for their children’s accounts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|opplyste} at {3|denne versjonen} {4|av søkemotoren} {5|vil se ut} {6|som motoren} {7|fra for noen år siden}.",
+          "native": "{1|Google} {2|said} {3|this version} {4|of Search} {5|will look} {6|like the engine} {7|from a few years ago}.",
+          "notes": []
+        },
+        {
+          "target": "{1|FTC} ({2|Federal Trade Commission}) {3|hevdet} at {4|Google} {5|gjorde} {6|det for vanskelig} {7|for barn} {8|å slå av} {9|kunstig intelligens-verktøy}.",
+          "native": "{2|The} {1|FTC} {3|said} {4|Google} {5|made} {9|AI tools} {6|too hard} {8|to turn off} {7|for children}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|jobber} {3|fortsatt} {2|med} {4|å integrere} {5|kunstig} {6|intelligens} {7|i søkefunksjonen}, {8|men} {9|noen brukere} {10|er frustrerte over} at det {11|er vanskelig} å {12|velge bort} disse funksjonene.",
+          "native": "{1|Google} {2|is} {3|still} {2|pushing} {4|to add} {5|AI} {6|features} {7|to Search}, {8|but} {9|some users} {10|are frustrated} they {11|can’t easily} {12|opt} out.",
+          "notes": []
+        },
+        {
+          "target": "{1|Andre selskaper}, {2|som Canva og Adobe}, {3|har begynt} å {4|la} {5|brukerne} {6|velge} {7|hvilke} {8|AI-funksjoner} {9|de} {10|ønsker å} bruke.",
+          "native": "{1|Other companies} {2|like Canva and Adobe} {3|have started} {4|letting} {5|users} {6|choose} {7|which} {8|AI features} {9|they} {10|want}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|har ikke} {3|sagt} {4|at} {5|alle brukere} {6|vil få} muligheten til å {7|slå av} {8|AI-funksjonen}, {9|kun skoler} {10|og} {11|foreldre}.",
+          "native": "{1|Google} {2|hasn’t} {3|said} {4|it} {6|will let} {5|all users} {7|turn off} {8|AI}, {9|only schools} {10|and} {11|parents}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eksperter} {2|diskuterer} {3|fortsatt} {4|hvordan} {5|bruken} {6|av kunstig intelligens} {7|i skolen} {8|påvirker} {9|barns læring}.",
+          "native": "{1|Experts} {2|are} {3|still} {2|debating} {4|how} {6|AI} {5|use} {7|in schools} {8|affects} {9|children’s learning}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T14:15:00+00:00",
+  "id": "2026-12-18-no-b2-google-lets-schools-use-ai-free-search-after-1-billion-fine",
+  "date": "2026-12-18",
+  "published": "2026-12-18T02:49:40+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Google lets schools use AI-free search after $1 billion fine",
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same",
+    "publisher": "techradar.com, americanbazaaronline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "techradar.com",
+        "url": "https://www.techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same",
+        "title": "Google agrees to pay a record $1 billion and let schools turn off AI in Search — but why can't the rest of us do the same?"
+      },
+      {
+        "outlet": "americanbazaaronline.com",
+        "url": "https://americanbazaaronline.com/2026/12/17/googles-1b-settlement-lets-schools-opt-out-of-ai-powered-search-494772/",
+        "title": "Google's $1B settlement lets schools opt out of AI-powered search"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "whdh.com",
+        "url": "https://whdh.com/news/google-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1b-settlement/",
+        "title": "Google will let schools using its search tool opt out of AI following a $1B settlement"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/google-proposed-settlement-gemini-children-parental-controls-1839397",
+        "title": "Google's $1 Billion FTC Settlement Forces Stunning U-Turn on AI as Schools Win Right To Opt Out"
+      },
+      {
+        "outlet": "newstribune.com",
+        "url": "https://www.newstribune.com/news/2026/dec/17/google-agrees-to-pay-1b-in-ftc-settlement-over-ai/",
+        "title": "Google agrees to pay $1B in FTC settlement over AI in schools"
+      },
+      {
+        "outlet": "americanbazaaronline.com",
+        "url": "https://americanbazaaronline.com/2026/12/17/googles-1b-settlement-lets-schools-opt-out-of-ai-powered-search-494772/",
+        "title": "Google's $1B settlement lets schools opt out of AI-powered search"
+      },
+      {
+        "outlet": "businessinsurance.com",
+        "url": "https://www.businessinsurance.com/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement/",
+        "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+      },
+      {
+        "outlet": "techradar.com",
+        "url": "https://www.techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same",
+        "title": "Google agrees to pay a record $1 billion and let schools turn off AI in Search — but why can't the rest of us do the same?"
+      },
+      {
+        "outlet": "channel3000.com",
+        "url": "https://www.channel3000.com/news/shareable-stories/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement/article_c5e310f8-8ca3-5da7-a310-b0bd57112c58.html",
+        "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+      },
+      {
+        "outlet": "news8000.com",
+        "url": "https://www.news8000.com/news/national-world/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement/article_fae52499-9258-587e-9c69-a2683d8eb77e.html",
+        "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+      }
+    ],
+    "outlets": 9
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

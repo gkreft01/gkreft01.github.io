@@ -1,0 +1,140 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|El fondo} {2|climático} {3|de la ONU} {4|envía} {5|los primeros fondos} {6|a cinco países}.",
+    "native": "{3|UN} {2|climate} {1|fund} {4|sends} {5|first money} {6|to five nations}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El} {2|fondo} {3|climático} {4|de la ONU} {5|ha enviado} {6|su primer desembolso} {7|de fondos} {8|a cinco países}.",
+          "native": "{1|The} {4|UN} {3|climate} {2|fund} {5|has sent} {6|its first} {7|money} {8|to five countries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El fondo}, {2|denominado} {3|FRLD}, {4|otorgó} {5|casi} {6|84} {7|millones de dólares} {8|a Armenia}, {9|Costa de Marfil}, {10|Jamaica}, {11|Somalia} {12|y} {13|Vanuatu}.",
+          "native": "{1|The fund}, {2|called} {3|FRLD}, {4|gave} {5|nearly} ${6|84} {7|million} {8|to Armenia}, {9|Ivory Coast}, {10|Jamaica}, {11|Somalia} {12|and} {13|Vanuatu}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Este dinero} {2|ayudará a} {3|estos países} a {4|hacer frente a} los {5|daños} {6|causados por el cambio climático}.",
+          "native": "{1|This money} {2|will help} {3|these countries} {4|deal with} {5|damage} {6|from climate change}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El} Fondo para la Resiliencia y la Adaptación Climática ({2|FRLD}) {3|se creó} {4|en 2022} {5|para ayudar} a los {6|países} {7|afectados por} el {8|cambio climático}.",
+          "native": "{1|The} {2|FRLD} {3|was created} {4|in 2022} {5|to help} {6|countries} {7|affected by} {8|climate change}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Muchos países más pobres} {2|y} {3|organizaciones ambientalistas} {4|afirmaron} que {5|el fondo} {6|era} {7|lento} {8|en la distribución} {9|de fondos} {10|y} que {11|no contaba con} {12|recursos suficientes}.",
+          "native": "{1|Many poorer nations} {2|and} {3|climate groups} {4|said} {5|the fund} {6|was} {7|slow} {8|to give} {9|money} {10|and} {11|did not have} {12|enough funds}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los fondos aprobados} {2|ayudarán} {3|a la recuperación} {4|de desastres como inundaciones y huracanes}.",
+          "native": "{1|The approved money} {2|will help} {3|with recovery} {4|from disasters like floods and hurricanes}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El fondo} {2|anunció que} {3|el 70}% {4|de los recursos} {5|se destinará} {6|a países insulares pequeños} {7|y a} {8|países menos desarrollados}.",
+          "native": "{1|The fund} {2|said} {3|70}% {4|of the money} {5|will go} {6|to small island nations} {7|and} {8|least developed countries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Parte} {2|de ese dinero} {3|se destinará} a {4|ayudar en} {5|la recuperación de} {6|los recientes desastres}.",
+          "native": "{1|Some} {2|of the money} {3|will} {4|help with} {5|recovery from} {6|recent disasters}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El fondo} {2|ha recibido} {3|más de 180 solicitudes} que {4|suman más de 3}.{4|000 millones} de dólares, {5|pero} {6|solo} {7|dispone de} {8|aproximadamente} {9|350} {10|millones} de dólares {11|para distribuir}.",
+          "native": "{1|The fund} {2|has received} {3|over 180 requests} {4|for more than} ${4|3 billion}, {5|but} {6|only} {7|has} {8|about} ${9|350} {10|million} {11|to give out}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los críticos} {2|afirman} que {3|el fondo} {4|no está destinando} {5|suficiente dinero} {6|y} que su funcionamiento {7|es} {8|demasiado lento}.",
+          "native": "{1|Critics} {2|say} {3|the fund} {4|is not giving} {5|enough money} {6|and} {7|is} {8|too slow}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Quieren} que se brinde {2|una asistencia más rápida} {3|a los países} {4|afectados} por {5|desastres} {4|relacionados} {6|con el cambio climático}.",
+          "native": "{1|They want} {2|faster help} {3|for countries} {4|hit} by {6|climate} {5|disasters}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se prevé} {2|otra ronda} {3|de aprobaciones} {4|para marzo de 2027}.",
+          "native": "{2|Another round} {3|of approvals} {1|is planned} {4|for March 2027}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T17:00:00+00:00",
+  "id": "2026-12-18-es-b1-un-climate-fund-sends-first-money-to-five-nations",
+  "date": "2026-12-18",
+  "published": "2026-12-18T02:19:58+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "UN climate fund sends first money to five nations",
+    "url": "https://www.ghanamma.com/2026/12/17/five-countries-first-to-receive-cash-from-un-loss-and-damage-climate-fund/",
+    "publisher": "ghanamma.com, thebangladeshtoday.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/17/five-countries-first-to-receive-cash-from-un-loss-and-damage-climate-fund/",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund"
+      },
+      {
+        "outlet": "thebangladeshtoday.com",
+        "url": "https://thebangladeshtoday.com/international/2026/12/17/40586",
+        "title": "Loss and Damage climate fund approves first payments to 5 countries for $84 mn"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "thebangladeshtoday.com",
+        "url": "https://thebangladeshtoday.com/international/2026/12/17/40586",
+        "title": "Loss and Damage climate fund approves first payments to 5 countries for $84 mn"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
+        "title": "First ever climate loss and damage funds handed to five countries"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/17/five-countries-to-receive-first-ever-payouts-from-un-climate-fund/",
+        "title": "Five countries to receive first ever payouts from UN climate fund"
+      },
+      {
+        "outlet": "myjoyonline.com",
+        "url": "https://www.myjoyonline.com/five-countries-first-to-receive-cash-from-un-loss-and-damage-climate-fund/",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

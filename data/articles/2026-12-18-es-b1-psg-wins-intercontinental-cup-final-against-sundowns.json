@@ -1,0 +1,161 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|El PSG} {2|se coronó campeón} de {3|la final} de {4|la Copa} {5|Intercontinental} {6|al vencer} {7|al Sundowns}.",
+    "native": "{1|PSG} {2|Wins} {5|Intercontinental} {4|Cup} {3|Final} {6|Against} {7|Sundowns}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "El {1|Paris} {2|Saint-Germain} {3|derrotó} al {4|Mamelodi} {5|Sundowns} {6|por 2-0 en} {7|la final} de {8|la} {9|Copa} {10|Intercontinental} {11|de la FIFA}.",
+          "native": "{1|Paris} {2|Saint-Germain} {3|beat} {4|Mamelodi} {5|Sundowns} {6|2-0 in} {8|the} {11|FIFA} {10|Intercontinental} {9|Cup} {7|final}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El partido} {2|se disputó} {3|en Doha}, {3|Qatar}.",
+          "native": "{1|The match} {2|took place} {3|in Doha}, {3|Qatar}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El PSG} {2|ganó} {3|su segundo título} {4|consecutivo}.",
+          "native": "{1|PSG} {2|won} {3|their second title} {4|in a row}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ferran Torres} {2|marcó} {3|el primer gol} {4|en el minuto 44}.",
+          "native": "{1|Ferran Torres} {2|scored} {3|the first goal} {4|in the 44th minute}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un jugador suplente}, {2|Quentin Ndjantou}, {3|marcó} {4|el segundo gol} {5|en el minuto 87}.",
+          "native": "{1|A substitute}, {2|Quentin Ndjantou}, {3|added} {4|the second goal} {5|in the 87th minute}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El PSG} {2|controló} {3|el partido} durante {4|la} {5|mayor parte del} {6|tiempo}.",
+          "native": "{1|PSG} {2|controlled} {3|the game} {5|most of} {4|the} {6|time}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El equipo Sundowns} {2|llegó a} {3|la final} {4|tras} {5|vencer} {6|al Palmeiras} {7|en una} {8|tanda de penales}.",
+          "native": "{1|Sundowns} {2|reached} {3|the final} {4|after} {5|beating} {6|Palmeiras} {7|in a} {8|penalty shootout}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su portero}, {2|Ronwen Williams}, {3|detuvo} {4|dos penales} {5|en ese partido}.",
+          "native": "{1|Their goalkeeper}, {2|Ronwen Williams}, {3|saved} {4|two penalties} {5|in that match}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Volvió} a {2|jugar} {3|bien} {4|contra el PSG}.",
+          "native": "{1|He} {2|played} {3|well} {1|again} {4|against PSG}.",
+          "notes": []
+        },
+        {
+          "target": "El equipo {1|de Sundowns} {2|tuvo dificultades} {3|para superar} {4|la defensa del PSG}.",
+          "native": "{1|Sundowns} {2|struggled} {3|to break through} {4|PSG’s defense}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|tuvo} {3|una excelente actuación} {4|en el torneo}, {5|pero} {6|no pudo ganar} {7|la final}.",
+          "native": "{1|The team} {2|had} {3|a strong showing} {4|in the tournament} {5|but} {6|could not win} {7|the final}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El entrenador del PSG}, {2|Luis Enrique}, {3|utilizó} {4|una alineación inicial muy fuerte}.",
+          "native": "{1|PSG’s coach}, {2|Luis Enrique}, {3|used} {4|a strong starting line-up}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|tuvo} {3|varias oportunidades}, {4|pero} {5|no} {6|logró marcar} ningún gol {7|en los primeros minutos}.",
+          "native": "{1|The team} {2|had} {3|several chances} {4|but} {5|failed} {6|to score} {7|early}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los goles} {2|llegaron} {3|al} {4|final} {5|del partido}.",
+          "native": "{1|The goals} {2|came} {4|late} {3|in} {5|the match}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Williams} {2|afirmó que} {3|el equipo} {4|demostró} {5|que} {6|puede competir} {7|a este nivel}.",
+          "native": "{1|Williams} {2|said} {3|the team} {4|showed} {5|they} {6|can compete} {7|at this level}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La} {2|describió} como {3|una experiencia de aprendizaje}, {4|no} como {5|una derrota}.",
+          "native": "{2|He called} {1|it} {3|a learning experience}, {4|not} {5|a defeat}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T08:00:00+00:00",
+  "id": "2026-12-18-es-b1-psg-wins-intercontinental-cup-final-against-sundowns",
+  "date": "2026-12-18",
+  "published": "2026-12-18T03:12:13+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "PSG Wins Intercontinental Cup Final Against Sundowns",
+    "url": "https://thestatesmanonline.com/psg-defeats-mamelodi-sundowns-to-win-fifa-intercontinental-cup/",
+    "publisher": "thestatesmanonline.com, sundayexpress.co.ls",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thestatesmanonline.com",
+        "url": "https://thestatesmanonline.com/psg-defeats-mamelodi-sundowns-to-win-fifa-intercontinental-cup/",
+        "title": "PSG defeats Mamelodi Sundowns to win FIFA Intercontinental Cup – The New Statesman:: Ghana Oldest Mainstream Newspaper since 1949"
+      },
+      {
+        "outlet": "sundayexpress.co.ls",
+        "url": "https://sundayexpress.co.ls/?p=37174",
+        "title": "Sundowns fall to PSG in Intercontinental Cup final"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "thisdaylive.com",
+        "url": "https://www.thisdaylive.com/2026/12/17/psg-beat-mamelodi-sundowns-to-retain-fifa-intercontinental-cup/",
+        "title": "PSG Beat Mamelodi Sundowns to Retain FIFA Intercontinental Cup"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2646005/psg-see-off-sundowns-to-retain-intercontinental-cup",
+        "title": "PSG see off Sundowns to retain Intercontinental Cup"
+      },
+      {
+        "outlet": "sundayexpress.co.ls",
+        "url": "https://sundayexpress.co.ls/?p=37174",
+        "title": "Sundowns fall to PSG in Intercontinental Cup final"
+      },
+      {
+        "outlet": "africanews.com",
+        "url": "https://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/",
+        "title": "PSG beat Mamelodi Sundowns to win Intercontinental Cup"
+      },
+      {
+        "outlet": "thestatesmanonline.com",
+        "url": "https://thestatesmanonline.com/psg-defeats-mamelodi-sundowns-to-win-fifa-intercontinental-cup/",
+        "title": "PSG defeats Mamelodi Sundowns to win FIFA Intercontinental Cup – The New Statesman:: Ghana Oldest Mainstream Newspaper since 1949"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

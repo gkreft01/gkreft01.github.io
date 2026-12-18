@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Kongressen} {2|overstyrer} {3|Trumps} {4|vetorett} {5|vedrørende} {6|lovforslaget} om {7|dokumenter knyttet til Epstein-saken}.",
+    "native": "{1|Congress} {2|Overrides} {3|Trump} {4|Veto} {5|on} {7|Epstein Files} {6|Bill}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Amerikanske lovgivere} {2|stemte} {3|for å overstyre} {4|Donald Trumps vetorett} {5|i et lovforslag} {6|som krever} {7|mer informasjon} {8|om Jeffrey Epstein}.",
+          "native": "{1|US lawmakers} {2|voted} {3|to override} {4|Donald Trump's veto} {5|of a bill} {6|requiring} {7|more files} {8|on Jeffrey Epstein}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Både} {2|Representantenes hus} {3|og} {4|Senatet} {5|avviste} {6|vetoretten}, noe som {7|gjorde} {8|loven} formelt {9|gyldig}.",
+          "native": "{2|The House} {3|and} {4|Senate} {1|both} {5|rejected} {6|the veto}, {7|making} {8|the law} {9|official}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|markerer} {3|første gang} {4|på fem år} {5|at Kongressen} {6|har overstyrt} {7|en presidentbeslutning}.",
+          "native": "{1|This} {2|marks} {3|the first time} {4|in five years} {5|that Congress} {6|has overridden} {7|a presidential veto}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Trump} {2|hevdet at} {3|lovforslaget} {4|var} {5|grunnlovstridig} {6|og} {7|sa at} {8|det} {9|ville skade} {10|ofrene for Epstein}.",
+          "native": "{1|Trump} {2|claimed} {3|the bill} {4|was} {5|unconstitutional} {6|and} {7|said} {8|it} {9|would harm} {10|Epstein's victims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|advarte} om at {3|dette} {4|også} {5|kunne påvirke} {6|arbeidet} {7|til lovgivere og justisdepartementet}.",
+          "native": "{1|He} {2|warned} {3|it} {5|could} {4|also} {5|affect} {6|the work} {7|of lawmakers and the Justice Department}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Imidlertid} {2|vedtok} {3|begge kamrene} {4|lovforslaget} {5|med store flertall}, noe {6|som viser} {7|en bred støtte} {8|for økt åpenhet}.",
+          "native": "{1|However}, {3|both chambers} {2|passed} {4|the bill} {5|with strong majorities}, {6|showing} {7|broad support} {8|for greater transparency}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Avgjørelsen} {2|kommer} {3|etter at} {4|Trumps andre periode} {5|har blitt preget} {6|av} {7|en kontinuerlig granskning} {8|knyttet til Epstein-saken}.",
+          "native": "{1|The vote} {2|comes} {3|after} {4|Trump's second term} {5|has been affected} {6|by} {7|ongoing scrutiny} {8|over Epstein}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lovgivere} {2|fra begge partier} {3|roste} {4|avgjørelsen}, og {5|sa at} {6|den} {7|sender} {8|et tydelig signal} {9|om at} {10|publikum} {11|fortjener} å få vite {12|sannheten}.",
+          "native": "{1|Lawmakers} {2|from both parties} {3|praised} {4|the decision}, {5|saying} {6|it} {7|sends} {8|a clear message} {9|that} {10|the public} {11|deserves} {12|the truth}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|sa at} {3|han} {4|ville nedlegge veto} {5|mot lovforslaget} {6|igjen} {7|hvis} {8|det} {9|ble tatt opp} {10|til vurdering}.",
+          "native": "{1|Trump} {2|said} {3|he} {4|would veto} {5|the bill} {6|again} {7|if} {8|it} {9|came up} {10|for review}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-17T13:15:00+00:00",
+  "id": "2026-12-18-no-b2-congress-overrides-trump-veto-on-epstein-files-bill",
+  "date": "2026-12-18",
+  "published": "2026-12-18T01:40:01+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Congress Overrides Trump Veto on Epstein Files Bill",
+    "url": "https://gulfnews.com/world/americas/us-congress-overrides-trump-veto-clearing-epstein-files-bill-into-law-1.500787824",
+    "publisher": "gulfnews.com, aa.com.tr",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/world/americas/us-congress-overrides-trump-veto-clearing-epstein-files-bill-into-law-1.500787824",
+        "title": "US Congress Overrides Trump Veto, Epstein Files Bill Becomes Law in Historic Rebuke"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/americas/trump-vows-to-veto-epstein-files-bill-again-and-again-if-congress-resubmits-it/4162853",
+        "title": "Trump vows to veto Epstein files bill 'again and again' if Congress resubmits it"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bnn-news.com",
+        "url": "https://bnn-news.com/world/trump-exercises-veto-power-halting-full-release-of-epstein-files-hdguve2",
+        "title": "Trump exercises veto power, halting full release of Epstein files"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/world/us/i-strongly-disagree-us-senator-tom-cotton-breaks-with-trump-over-epstein-files-veto-urges-congress-to-override/articleshow/136822247.cms",
+        "title": "Tom Cotton Epstein Files Veto: 'I strongly disagree': US senator Tom Cotton breaks with Trump over Epstein files veto, urges Congress to override"
+      },
+      {
+        "outlet": "westfaironline.com",
+        "url": "https://westfaironline.com/world-news/trump-vetoes-release-of-epstein-files-congress-setting-up-votes-to-override-veto/",
+        "title": "Trump vetoes release of Epstein files; Congress setting up votes to override veto"
+      },
+      {
+        "outlet": "newsroomamerica.com",
+        "url": "https://newsroomamerica.com/a/8KwOB2UU7KVG4k6fvne0cZHwAbQ/the_veto_came_minutes_before_the_midnight_deadline_and_a_two_thirds_majority_in_both_chambers_would_be_needed_to_override_it.html",
+        "title": "Trump Vetoes Bill Strengthening Epstein Files Disclosure as Congress Weighs Override"
+      },
+      {
+        "outlet": "niagarafallsreview.ca",
+        "url": "https://www.niagarafallsreview.ca/news/world/united-states/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/article_8985c24f-36d2-544f-9f44-e48afb374e76.html",
+        "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/world/americas/trump-vows-to-veto-epstein-bill-again-and-again-2014890",
+        "title": "Trump Vows to Veto Epstein Bill 'Again and Again'"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/news/world/2026/12/17/congress-races-to-override-epstein-veto-in-unusual-rebuke-to-trump",
+        "title": "Congress races to override Epstein veto in unusual rebuke to Trump"
+      },
+      {
+        "outlet": "wellandtribune.ca",
+        "url": "https://www.wellandtribune.ca/news/world/united-states/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/article_84f27c71-5313-5a1e-bc77-6bc1b494aff5.html",
+        "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override"
+      }
+    ],
+    "outlets": 55
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
