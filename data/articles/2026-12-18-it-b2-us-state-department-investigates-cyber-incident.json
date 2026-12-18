@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Il Dipartimento} di {2|Stato} {3|americano} {4|indaga} su {5|un incidente} {6|informatico}.",
+    "native": "{3|US} {2|State} {1|Department} {4|Investigates} {6|Cyber} {5|Incident}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Dipartimento di Stato americano} {2|sta indagando} {3|su} {4|una possibile} {5|problematica} legata {6|alla sicurezza informatica} {7|e} {8|ha} temporaneamente {9|disattivato} {10|alcuni} {11|dei suoi sistemi}.",
+          "native": "{1|The US State Department} {2|is looking} {3|into} {4|a possible} {6|cyber} {5|issue} {7|and} {8|has} {9|shut down} {10|some} {11|of its systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il dipartimento} {2|ha dichiarato} {3|di essere al lavoro} per {4|accertare} {5|l'accaduto} {6|e} che {7|manterrà} {8|i sistemi interessati} {9|offline} {10|fino al} {11|termine} {12|delle indagini}.",
+          "native": "{1|The department} {2|said} {1|it} {3|is} {4|checking} {5|what happened} {6|and} {7|will keep} {8|the affected systems} {9|offline} {10|until} {12|the investigation} {11|is done}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo} {2|una nota interna}, {3|a cui} {4|Reuters} {5|ha avuto} accesso, {6|la} {7|squadra} specializzata nella {8|gestione} degli {9|incidenti} {10|informatici} {11|è} al lavoro {12|per risolvere} {13|la situazione}.",
+          "native": "{2|A memo} {5|seen} {3|by} {4|Reuters} {1|said} {6|the} {10|Cyber} {9|Incident} {8|Response} {7|Team} {11|is} {12|handling} {13|the situation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I} {2|funzionari} {3|hanno dichiarato} di {4|aver agito} {5|rapidamente} {6|a seguito} di un {7|recente} {8|problema} {9|riscontrato} in {10|un software} {11|Microsoft}.",
+          "native": "{2|Officials} {3|said} {1|they} {4|acted} {5|quickly} {6|after} a {7|recent} {11|Microsoft} {10|software} {8|problem} {9|was found}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|aggiunto} {3|che} {4|sono state adottate} {5|ulteriori} {6|misure} {7|di sicurezza} {8|per proteggere} {9|le loro informazioni}.",
+          "native": "{1|They} {2|added} {3|that} {5|extra} {7|security} {6|steps} {4|were taken} {8|to protect} {9|their information}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un portavoce}, {2|Tommy Pigott}, {3|ha dichiarato} che {4|il dipartimento} {5|è} {6|costantemente} {7|attento} {8|a nuove minacce informatiche} {9|e} {10|interviene} {11|rapidamente} {12|in caso di tentativi} {13|di accesso} {14|ai suoi sistemi}.",
+          "native": "{1|A spokesperson}, {2|Tommy Pigott}, {3|said} {4|the department} {5|is} {6|always} {7|watching} {8|for new cyber threats} {9|and} {10|responds} {11|fast} {12|to any attempts} {13|to access} {14|their systems}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'incidente} {2|si verifica} in {3|seguito} a {4|segnalazioni} {5|di attacchi informatici} {6|a numerose agenzie governative statunitensi}.",
+          "native": "{1|The incident} {2|comes} {3|after} {4|reports} {5|of cyberattacks} {6|on many US government agencies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questi attacchi} {2|hanno sfruttato una} {3|vulnerabilità} presente in {4|un software} {5|Microsoft}, {6|la cui esistenza} {7|è stata resa} {8|pubblica} {9|all'inizio} di {10|questo} {11|mese}.",
+          "native": "{1|These attacks} {2|used a} {5|Microsoft} {4|software} {3|flaw}, {6|which} {7|was made} {8|public} {9|earlier} {10|this} {11|month}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli esperti} {2|affermano} che {3|questa vulnerabilità} {4|è stata} {5|ampiamente} {6|sfruttata} {7|dagli} {8|hacker}.",
+          "native": "{1|Experts} {2|say} {3|the vulnerability} {4|was} {5|widely} {6|used} {7|by} {8|hackers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il Dipartimento di Stato} {2|non ha confermato} {3|se} {4|questo incidente} {5|sia collegato} {6|alla recente vulnerabilità di Microsoft} {7|o} {8|se} {9|siano stati compromessi} {10|sistemi} {11|specifici}.",
+          "native": "{1|The State Department} {2|has not confirmed} {3|if} {4|this incident} {5|is linked} {6|to the recent Microsoft flaw} {7|or} {8|if} {11|any} {10|systems} {9|were} {11|specifically} {9|affected}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T07:00:00+00:00",
+  "id": "2026-12-18-it-b2-us-state-department-investigates-cyber-incident",
+  "date": "2026-12-18",
+  "published": "2026-12-18T13:54:11+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "US State Department Investigates Cyber Incident",
+    "url": "https://sana.sy/en/international/2369536/",
+    "publisher": "sana.sy, cyprus-mail.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "sana.sy",
+        "url": "https://sana.sy/en/international/2369536/",
+        "title": "US State Department takes systems offline amid investigation into possible cyber breach"
+      },
+      {
+        "outlet": "cyprus-mail.com",
+        "url": "https://cyprus-mail.com/2026/12/18/us-state-department-takes-systems-offline-over-suspected-cyberattack",
+        "title": "US State Department takes systems offline over cyber fears"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/americas/us-state-department-takes-multiple-computer-systems-offline-amid-cyber-breach-concerns/4163304",
+        "title": "US State Department takes multiple computer systems offline amid cyber breach concerns"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/technology/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/article71829696.ece",
+        "title": "U.S. State Department takes some systems offline following 'potential security incident,' internal memo shows"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2646174/us-state-department-takes-computer-systems-offline-amid-cyber-breach-concerns",
+        "title": "US State Department takes computer systems offline amid cyber breach concerns"
+      },
+      {
+        "outlet": "cyprus-mail.com",
+        "url": "https://cyprus-mail.com/2026/12/18/us-state-department-takes-systems-offline-over-suspected-cyberattack",
+        "title": "US State Department takes systems offline over cyber fears"
+      },
+      {
+        "outlet": "sana.sy",
+        "url": "https://sana.sy/en/international/2369536/",
+        "title": "US State Department takes systems offline amid investigation into possible cyber breach"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

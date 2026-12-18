@@ -1,0 +1,160 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Una investigación australiana} {2|concluyó} que {3|no hubo} {4|fallos} en los servicios {5|de inteligencia} relacionados con {6|el tiroteo} {7|en Bondi}.",
+    "native": "{1|Australian inquiry} {2|finds} {3|no} {5|intelligence} {4|failures} {7|in Bondi} {6|shooting}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Una investigación australiana} {2|ha descartado} que {3|fallos} en los servicios {4|de inteligencia} {5|hayan sido} {6|la causa de} {7|los tiroteos} en {8|la playa} {9|de Bondi} {10|el} {11|año} {10|pasado}.",
+          "native": "{1|An Australian inquiry} {2|has ruled out} {4|intelligence} {3|failures} {5|as} {6|a cause of} the {9|Bondi} {8|Beach} {7|shooting} {10|last} {11|year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La comisión real} {2|concluyó} que {3|no existen} {4|pruebas} {5|de} que {6|las agencias de inteligencia} {7|australianas} {8|hayan pasado por} {9|alto información} {10|que} {11|podría haber prevenido} {12|el ataque}.",
+          "native": "{1|The royal commission} {2|said} {3|no} {4|evidence} {5|shows} {7|Australia's} {6|intelligence agencies} {8|missed} {9|anything} {10|that} {11|could have stopped} {12|the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El informe} {2|advirtió} {3|que} {4|el antisemitismo} {5|sigue siendo} {6|un problema grave} {7|en el país}.",
+          "native": "{1|The report} {2|warned} {3|that} {4|antisemitism} {5|remains} {6|a serious problem} {7|in the country}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El tiroteo}, {2|que} {3|causó la muerte} {4|de 15 personas} {5|y} {6|dejó} a {7|decenas} {6|de heridos}, {8|tuvo lugar} {9|durante} {10|una celebración judía en} {11|la playa} {12|de Bondi}, {13|en Sídney}.",
+          "native": "{1|The shooting}, {2|which} {3|killed} {4|15 people} {5|and} {6|injured} {7|dozens}, {8|happened} {9|at} {10|a Jewish festival on} {13|Sydney's} {12|Bondi} {11|Beach}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La investigación} {2|determinó} {3|que}, {4|incluso} {5|si} {6|hubiera habido} {7|más} {8|agentes de policía} {9|presentes}, {10|esto} {11|quizás no habría impedido} {12|el ataque}, {13|ya que} {14|las armas utilizadas} {15|eran} {16|mucho más potentes} {17|que} las que {18|portaban} {19|los policías}.",
+          "native": "{1|The inquiry} {2|found} {3|that} {4|even} {5|if} {7|more} {8|police} {6|had been} {9|present}, {10|it} {11|might not have stopped} {12|the attack} {13|because} {14|the weapons used} {15|were} {16|much stronger} {17|than} {19|those police} {18|carried}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El informe} {2|también} {3|señaló que} {4|el proceso} {5|para obtener una licencia de armas} {6|presenta} {7|deficiencias}.",
+          "native": "{1|The report} {2|also} {3|said} {4|the process} {5|for getting a firearms licence} {6|had} {7|flaws}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La comisión} {2|formuló} {3|74 recomendaciones}, que {4|incluyen} {5|una mejor formación} {6|para la policía sobre el antisemitismo y} {7|medidas más sólidas} {8|para proteger a} {9|las comunidades judías}.",
+          "native": "{1|The commission} {2|made} {3|74 recommendations}, {4|including} {5|better training} {6|for police on antisemitism and} {7|stronger measures} {8|to protect} {9|Jewish communities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Primer Ministro Albanese} {2|declaró} que {3|el gobierno} {4|apoya} {5|estos cambios} {6|y} que {7|comenzará} a {8|trabajar} {9|en ellos}.",
+          "native": "{1|Prime Minister Albanese} {2|said} {3|the government} {4|supports} {5|these changes} {6|and} {7|will start} {8|working} {9|on them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El informe} {2|también} {3|hizo un llamado} {4|a mejorar} {5|el control de} {6|los discursos} de {7|odio} {8|en línea}, {9|especialmente en} {10|las plataformas} de {11|redes} {12|sociales}.",
+          "native": "{1|The report} {2|also} {3|called} {4|for better} {5|control of} {8|online} {7|hate} {6|speech}, {9|especially on} {12|social} {11|media} {10|platforms}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los} {2|líderes judíos} {3|declararon} que {4|revisarían} {5|los resultados}, {6|pero} {7|coincidieron} en {8|que} {9|es necesario} {10|tomar medidas}.",
+          "native": "{2|Jewish leaders} {3|said} {1|they} {4|would review} {5|the findings} {6|but} {7|agreed} {8|that} {10|action} {9|is needed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La investigación} {2|puso de relieve} {3|el creciente problema} {4|del antisemitismo} {5|en Australia} {6|y} {7|pidió} {8|un cambio cultural} {9|para abordar} {10|esta cuestión}.",
+          "native": "{1|The inquiry} {2|highlighted} {3|the growing problem} {4|of antisemitism} {5|in Australia} {6|and} {7|called for} {8|cultural change} {9|to address} {10|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno} {2|ha prometido} {3|aumentar} la {4|financiación} {5|destinada a} los servicios {6|de inteligencia y seguridad}, {6|con} el objetivo {7|de mejorar} {8|la seguridad} {9|para todas las comunidades}.",
+          "native": "{1|The government} {2|has promised} {3|more} {4|funding} {5|for} {6|intelligence and security efforts} {7|to improve} {8|safety} {9|for all communities}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T01:00:00+00:00",
+  "id": "2026-12-18-es-b2-australian-inquiry-finds-no-intelligence-failures-in-bondi-s",
+  "date": "2026-12-18",
+  "published": "2026-12-18T13:01:54+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Australian inquiry finds no intelligence failures in Bondi shooting",
+    "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+    "publisher": "euronews.com, odt.co.nz",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+        "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting"
+      },
+      {
+        "outlet": "odt.co.nz",
+        "url": "https://www.odt.co.nz/news/world/bondi-inquiry-says-attack-may-not-have-been-preventable-hhvczycl",
+        "title": "Bondi inquiry says attack may not have been preventable"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "afr.com",
+        "url": "https://www.afr.com/politics/federal/the-full-list-of-recommendations-from-the-antisemitism-royal-commission-20261218-p61n85",
+        "title": "Antisemitism royal commission into Bondi Beach attack: the full list of recommendations"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/world/australian-inquiry/ZBUOO46U4A24FHWWL65WZX7EHQ/",
+        "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Hanukkah shooting"
+      },
+      {
+        "outlet": "israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/flashes/700790",
+        "title": "Australian inquiry unveils plan to combat antisemitism"
+      },
+      {
+        "outlet": "newspressnow.com",
+        "url": "https://www.newspressnow.com/news/world_news/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting/article_1d1e432b-1d78-5b0c-898a-02d4a5516caf.html",
+        "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting"
+      },
+      {
+        "outlet": "lancasteronline.com",
+        "url": "https://lancasteronline.com/news/world/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting/article_769b307f-2725-51d6-a02f-bc891aef3a45.html",
+        "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting"
+      },
+      {
+        "outlet": "panow.com",
+        "url": "https://panow.com/2026/12/17/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting/",
+        "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/australia-inquiry-finds-no-basis-to-say-intelligence-failure-led-to-bondi-attack",
+        "title": "Australia inquiry finds 'no basis' to say intelligence failure led to Bondi attack"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/18/Australia_inquiry_to_release_findings_on_Bondi_shooting/",
+        "title": "Australia inquiry to release findings on Bondi shooting"
+      }
+    ],
+    "outlets": 58
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
