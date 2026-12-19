@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|La Chine} {2|annule} {3|les projections} {4|du film} \"{4|Dune}\" {5|suite} aux {6|commentaires} d'une {7|costumière} {8|concernant le Dalaï Lama}.",
+    "native": "{1|China} {2|Cancels} {4|Dune} {3|Screenings} {5|Over} {7|Costume Designer's} {6|Comments} {8|on Dalai Lama}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Chine} {2|a annulé} {3|certaines} {4|projections} du film \"{5|Dune} : {6|Partie} {7|Trois}\" {8|après qu'une des} {9|créatrices} {10|de costumes} {11|a déclaré} que {12|le Dalaï Lama} avait été une source {13|d'inspiration} {14|pour ses créations}.",
+          "native": "{1|China} {2|has canceled} {3|some} {5|Dune}: {6|Part} {7|Three} {4|screenings} {8|after the} {10|costume} {9|designer} {11|said} {12|the Dalai Lama} {13|inspired} {14|her designs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le compte officiel} {2|sur Weibo} {3|a annoncé} que {4|les événements} {5|avaient été annulés} {6|en raison} {7|de modifications} apportées {8|au calendrier}.",
+          "native": "{1|The official account} {2|on Weibo} {3|said} {4|the events} {5|were canceled} {6|due} {7|to changes} {8|in the schedule}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La première du film} {2|à Pékin}, {3|ainsi que} {4|d'autres projections}, {5|ont} {6|également} {5|été} {7|annulées}.",
+          "native": "{1|The film’s premiere} {2|in Beijing} {3|and} {4|other screenings} {5|were} {6|also} {7|stopped}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Jacqueline West}, {1|la} {2|créatrice} {3|de costumes}, {4|a déclaré} {5|à un magazine} {6|qu'une} {7|robe} {8|de style monacal} {9|portée} {10|par Timothée Chalamet} {11|s'inspirait} {12|du Dalaï Lama}.",
+          "native": "{1|Jacqueline West}, {1|the} {3|costume} {2|designer}, {4|told} {5|a magazine} {6|that a} {8|monk-like} {7|robe} {9|worn} {10|by Timothée Chalamet} {11|was inspired by} {12|the Dalai Lama}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a} {3|également} {2|déclaré} {4|qu'elle} {5|souhaitait} {6|que} le {7|personnage} interprété par {8|Chalamet} {9|ressemble} {10|au Dalaï Lama}.",
+          "native": "{1|She} {3|also} {2|said} {4|she} {5|wanted to} {6|make} {8|Chalamet’s} {7|character} {9|look like} {10|the Dalai Lama}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Dalai Lama} {2|est} {3|un sujet sensible} {4|en Chine}, {5|où} {6|le gouvernement} {7|critique depuis} {8|longtemps} {9|son rôle} {10|en Tibet}.",
+          "native": "{1|The Dalai Lama} {2|is} {3|a sensitive topic} {4|in China}, {5|where} {6|the government} {7|has} {8|long} {7|criticized} {9|his role} {10|in Tibet}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les cinémas} {2|de villes comme Shanghai et Shenzhen} ont {3|également} {4|annulé} {5|les séances} {6|du week-end}.",
+          "native": "{1|Cinemas} {2|in cities like Shanghai and Shenzhen} {3|also} {4|canceled} {6|weekend} {5|screenings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains fans}, {2|sur les réseaux sociaux}, {3|ont partagé} {4|des avis} {5|de remboursement} {6|et} {7|ont exprimé} {8|leur colère} {9|face aux annulations}.",
+          "native": "{1|Some fans} {2|on social media} {3|shared} {5|refund} {4|notices} {6|and} {7|expressed} {8|anger} {9|over the cancellations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La raison} {2|de ces changements} {3|n'est pas} {4|encore} {5|claire}, {6|mais} {7|certaines sources} {8|suggèrent} {9|qu'elle} {10|pourrait être liée à} {11|des préoccupations} {12|concernant} {13|les activités séparatistes}.",
+          "native": "{1|The reason} {2|for the changes} {3|is not} {4|yet} {5|clear}, {6|but} {7|some reports} {8|suggest} {9|it} {10|may be linked to} {11|concerns} {12|about} {13|separatist activities}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T01:15:00+00:00",
+  "id": "2026-12-19-fr-b2-china-cancels-dune-screenings-over-costume-designer-s-commen",
+  "date": "2026-12-19",
+  "published": "2026-12-19T13:15:22+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "China Cancels Dune Screenings Over Costume Designer's Comments on Dalai Lama",
+    "url": "https://www.canberratimes.com.au/story/9412270/china-cancels-dune-screenings-after-dalai-lama-comments/",
+    "publisher": "canberratimes.com.au, keyt.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "canberratimes.com.au",
+        "url": "https://www.canberratimes.com.au/story/9412270/china-cancels-dune-screenings-after-dalai-lama-comments/",
+        "title": "China cancels Dune screenings after Dalai Lama comments"
+      },
+      {
+        "outlet": "keyt.com",
+        "url": "https://keyt.com/lifestyle/entertainment/cnn-style/2026/12/18/dune-3-screenings-are-being-canceled-in-china-is-it-because-of-the-costume-designers-dalai-lama-remark/",
+        "title": "'Dune 3' screenings are being canceled in China. Is it because of the costume designer's Dalai Lama remark?"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "breitbart.com",
+        "url": "https://www.breitbart.com/entertainment/2026/12/18/china-cancels-dune-part-3-preview-screenings-after-costume-designers-comments-about-dalai-lama/",
+        "title": "China Cancels 'Dune: Part 3' Preview Screenings After Costume Designer's Comments About Dalai Lama"
+      },
+      {
+        "outlet": "darkhorizons.com",
+        "url": "https://www.darkhorizons.com/china-cancels-dune-part-three-screenings/",
+        "title": "China Cancels \"Dune: Part Three\" Screenings"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-2-marvel-film-crosses-rs-200-crore-mark-in-india-amid-clash-with-dune-part-three/articleshow/136866456.cms",
+        "title": "Avengers: Doomsday box office collection day 2: Marvel film crosses Rs 200 crore mark in India amid clash with Dune: Part Three"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-china-release-in-hot-water-screenings-cancelled-after-costume-designer-calls-dalai-lama-an-inspiration-for-paul-atreides-look-101797649661690.html",
+        "title": "Dune Part Three's China release in hot water: Screenings cancelled after costume designer calls Dalai Lama an inspiration for Paul Atreides' look"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/entertainment/dune-part-three-box-office-collection-day-1-timothe-chalamets-film-opens-with-585-crore-net-in-india-amid-avengers-doomsday-competition",
+        "title": "Dune Part Three Box Office Collection Day 1: Timothée Chalamet's Film Opens With ₹5.85 Crore Net In India Amid Avengers Doomsday Competition"
+      },
+      {
+        "outlet": "redstate.com",
+        "url": "https://redstate.com/beccalower/2026/12/18/the-chicoms-are-hinting-they-might-block-the-release-of-dune-part-3-in-china-n2210637",
+        "title": "The ChiComs Are Hinting They Could Block the Release of 'Dune: Part 3' in China"
+      },
+      {
+        "outlet": "glamsham.com",
+        "url": "https://glamsham.com/boc/nboc-international/avengers-doomsday-dune-part-three-indian-box-office/",
+        "title": "Avengers: Doomsday Crushes Dune Part Three At Indian Box Office, Earns ₹126.50 Crore On Opening Day"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/china-pulls-dune-screenings-in-reported-dalai-lama-furore",
+        "title": "China pulls 'Dune' screenings in reported Dalai Lama furore"
+      }
+    ],
+    "outlets": 42
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

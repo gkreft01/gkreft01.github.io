@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Un soldat américain} {2|reconnu coupable} {3|de fraude} liée {4|à des paris sur Maduro}.",
+    "native": "{1|US Soldier} {2|Convicted} {3|of Fraud} {4|Over Maduro Bet}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un} {2|soldat} de {3|l'armée} {4|américaine} {5|a été reconnu} {6|coupable} {7|de fraude informatique} {8|après} {9|avoir placé des paris} {10|d'un montant supérieur à 400} {11|000 dollars} {12|sur} {13|le renversement} {14|du dirigeant vénézuélien Nicolás Maduro}.",
+          "native": "{1|A} {4|US} {3|Army} {2|soldier} {5|was found} {6|guilty} {7|of wire fraud} {8|after} {9|betting} {10|over} ${10|400},{11|000} {12|on} {13|the removal} {14|of Venezuelan leader Nicolas Maduro}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le soldat}, {2|Gannon Ken Van Dyke}, {3|faisait} {4|partie} {5|d'une} {6|opération} {7|militaire} {8|qui} a permis {9|de capturer} {10|Maduro}.",
+          "native": "{1|The soldier}, {2|Gannon Ken Van Dyke}, {3|was} {4|part} {5|of a} {7|military} {6|raid} {8|that} {9|captured} {10|Maduro}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a placé} {3|des paris} {4|sur un} {5|marché} {6|de prédictions} {7|avant l'opération}, ce qui lui a permis {8|de réaliser} {9|d'importants bénéfices}.",
+          "native": "{1|He} {2|placed} {3|bets} {4|on a} {6|prediction} {5|market} {7|before the operation}, {8|making} {9|large profits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|risque} {3|désormais} une peine {4|de prison} pouvant {5|aller jusqu'à} {6|20} {7|ans}.",
+          "native": "{1|He} {3|now} {2|faces} {5|up to} {6|20} {7|years} {4|in prison}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Van Dyke} {2|a été acquitté des} accusations {3|d'utilisation} {4|d'informations militaires confidentielles}, {5|mais} {6|a été reconnu coupable} {7|de fraude par fil}.",
+          "native": "{1|Van Dyke} {2|was cleared of} {3|using} {4|secret military information} {5|but} {6|was convicted} {7|of wire fraud}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a affirmé} que {3|ses paris} {4|étaient basés} {5|sur des informations publiques} {6|et} {7|non} sur {8|des détails} {9|classifiés}.",
+          "native": "{1|He} {2|claimed} {3|his bets} {4|were based} {5|on public news} {6|and} {7|not} {9|classified} {8|details}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} {3|qu'il} {4|ignorait} que {5|cette opération} {6|allait avoir lieu} {7|et qu'il} {8|avait cessé} de {9|parier} {10|dès que} {11|Maduro} {12|avait été appréhendé}.",
+          "native": "{1|He} {2|said} {3|he} {4|did not know} {5|the operation} {6|would happen} {7|and} {8|stopped} {9|betting} {10|once} {11|Maduro} {12|was captured}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ses avocats} {2|ont soutenu} {3|qu'il} {4|avait respecté} {5|les règles militaires} {6|et} qu'il {7|ignorait} que {8|les paris} {9|étaient} {10|interdits} par {11|la politique} {12|de l'entreprise}.",
+          "native": "{12|His} {1|lawyers} {2|argued} {3|he} {4|followed} {5|military rules} {6|and} {7|did not know} {8|betting} {9|was} {10|against} {11|policy}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les procureurs} {2|ont déclaré} que {3|Van Dyke} {4|avait utilisé} {5|des informations privilégiées} {6|pour parier} {7|et} {8|avait tenté} {9|de dissimuler} {10|ses actions}.",
+          "native": "{1|Prosecutors} {2|said} {3|Van Dyke} {4|used} {5|inside knowledge} {6|to make bets} {7|and} {8|tried} {9|to hide} {10|his actions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont affirmé} {3|qu'il} {4|n'avait pas informé} {5|ses supérieurs} {6|de} {7|ses paris}, {8|même} {9|après} {10|l'introduction} {11|de nouvelles règles}.",
+          "native": "{1|They} {2|said} {3|he} {4|did not tell} {5|his superiors} {6|about} {7|the bets}, {8|even} {9|after} {11|new rules} {10|were introduced}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette affaire} {2|est} {3|le premier procès pénal} {4|impliquant} {5|du délit d'initié} {6|dans} le cadre de {7|marchés} {8|de prédiction}.",
+          "native": "{1|The case} {2|is} {3|the first criminal trial} {4|involving} {5|insider trading} {6|on} {8|prediction} {7|markets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cela} {2|souligne} les {3|préoccupations} {4|croissantes} {5|concernant} {6|l'utilisation} {7|d'informations militaires à} des {8|fins personnelles}.",
+          "native": "{1|It} {2|highlights} {4|growing} {3|concerns} {5|about} {6|using} {7|military information for} {8|personal gain}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T00:45:00+00:00",
+  "id": "2026-12-19-fr-b2-us-soldier-convicted-of-fraud-over-maduro-bet",
+  "date": "2026-12-19",
+  "published": "2026-12-19T12:51:39+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "US Soldier Convicted of Fraud Over Maduro Bet",
+    "url": "http://www.caribbeanherald.com/news/279512687/us-soldier-convicted-over-400000-venezuela-raid-bet",
+    "publisher": "caribbeanherald.com, ghanamma.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "caribbeanherald.com",
+        "url": "http://www.caribbeanherald.com/news/279512687/us-soldier-convicted-over-400000-venezuela-raid-bet",
+        "title": "US soldier convicted over $400,000 Venezuela raid bet"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/19/us-soldier-found-guilty-of-wire-fraud-in-400000-bet-on-maduros-ouster-11/",
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://wjno.iheart.com/content/2026-12-18-soldier-convicted-of-wire-fraud-over-polymarket-maduro-bets/",
+        "title": "Soldier Convicted Of Wire Fraud Over Polymarket Maduro Bets"
+      },
+      {
+        "outlet": "pilotonline.com",
+        "url": "https://www.pilotonline.com/2026/12/18/prediction-markets-maduro-verdict/",
+        "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela"
+      },
+      {
+        "outlet": "abc17news.com",
+        "url": "https://abc17news.com/news/national-world/cnn-national/2026/12/18/jurors-split-verdict-for-us-soldier-accused-of-misusing-classified-info-to-profit-from-polymarket-bets-on-maduro-capture/",
+        "title": "US soldier who made Polymarket bets on Maduro's capture is convicted of wire fraud but acquitted of misusing classified info"
+      },
+      {
+        "outlet": "koco.com",
+        "url": "https://www.koco.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
+        "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela"
+      },
+      {
+        "outlet": "bbc.com",
+        "url": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster"
+      },
+      {
+        "outlet": "erienewsnow.com",
+        "url": "https://www.erienewsnow.com/news/national/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduro-s-ouster/article_e7130f40-92c0-5f66-9050-6b1a20719a25.html",
+        "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela"
+      },
+      {
+        "outlet": "nbcphiladelphia.com",
+        "url": "https://www.nbcphiladelphia.com/news/national-international/soldier-polymarket-maduro-capture-verdict/4514890/",
+        "title": "Soldier who bet on Maduro's capture is found guilty of wire fraud"
+      },
+      {
+        "outlet": "ksat.com",
+        "url": "https://www.ksat.com/news/2026/12/18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela/",
+        "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
