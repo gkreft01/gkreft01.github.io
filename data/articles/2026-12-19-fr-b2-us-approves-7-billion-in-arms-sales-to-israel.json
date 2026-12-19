@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Les États-Unis} {2|approuvent} des {3|ventes d'armes d'une} valeur de {4|7} {5|milliards} de dollars {6|à Israël}.",
+    "native": "{1|US} {2|approves} ${4|7} {5|billion} {3|in arms sales} {6|to Israel}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les États-Unis} {2|ont approuvé} {3|des ventes d'armes d'une} valeur de {4|près de} {5|7} {6|milliards} de dollars {7|à Israël}.",
+          "native": "{1|The US} {2|has approved} {4|nearly} ${5|7} {6|billion} {3|in arms sales} {7|to Israel}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'administration Trump} {2|a informé} {3|le Congrès} {4|vendredi} {5|qu'elle} {6|allait poursuivre} {7|les négociations} {8|concernant cet accord}.",
+          "native": "{1|The Trump administration} {2|notified} {3|Congress} {4|on Friday} {5|that it} {6|is moving} {7|forward} {8|with the deal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un responsable américain} {2|a déclaré} que {3|ces ventes} {4|font} {5|partie} {6|de 13} {7|accords} {8|proposés}, dont le montant {9|total s'élève} {10|à 7},{11|775} {12|milliards} de dollars, et qui {13|concernent} {14|des pays} {15|tels} que {16|les Émirats arabes} unis {17|et} la {18|Géorgie}.",
+          "native": "{1|A US official} {2|said} {3|the sales} {4|are} {5|part} {6|of 13} {8|proposed} {7|deals} {9|totaling} ${10|7}.{11|775} {12|billion}, {13|including} {14|countries} {15|like} {16|the UAE} {17|and} {18|Georgia}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le département d'État} {2|a déclaré} que {3|ces armes} {4|permettraient} {5|à Israël} {6|de remplacer} {7|les équipements} {8|utilisés} {9|lors des} {10|combats contre} {11|le Hamas}, {12|le Hezbollah} {13|et} {14|d'autres groupes}.",
+          "native": "{1|The State Department} {2|said} {3|the arms} {4|would help} {5|Israel} {6|replace} {7|weapons} {8|used} {9|in} {10|fighting} {11|Hamas}, {12|Hezbollah} {13|and} {14|other groups}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les responsables} {2|ont déclaré} {3|qu'ils} {4|avaient collaboré avec} {5|le Congrès} {6|pour prendre} {7|cette décision}.",
+          "native": "{1|Officials} {2|said} {3|they} {4|worked with} {5|Congress} {6|to make} {7|the decision}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains membres du Parlement}, {2|comme} {3|la sénatrice Jeanne Shaheen}, {4|ont critiqué} {5|cette mesure}, {6|la jugeant trop rapide}, {7|et} {8|ont déclaré} {9|qu'ils} {10|souhaitaient} {11|mettre un terme} {12|à ces ventes}.",
+          "native": "{1|Some lawmakers}, {2|like} {3|Senator Jeanne Shaheen}, {4|criticized} {5|the move} {6|as too fast} {7|and} {8|said} {9|they} {10|wanted to} {11|stop} {12|the sales}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'arsenal} {2|comprend} {3|des bombes} {4|et} {5|des missiles} {6|de forte puissance}, {7|destinés à} {8|la défense}.",
+          "native": "{1|The arms} {2|include} {6|heavy} {3|bombs} {4|and} {5|missiles} {7|for} {8|defense}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains parlementaires} {2|ont déclaré} que {3|ce colis} {4|pourrait être utilisé} {5|dans} {6|des attaques}.",
+          "native": "{1|Some lawmakers} {2|said} {3|the package} {4|could be used} {5|in} {6|attacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les ventes} {2|sont} actuellement {3|examinées par} {4|le Congrès}, {5|qui} {6|a le pouvoir} de {7|les} {8|bloquer}.",
+          "native": "{1|The sales} {2|are} being {3|reviewed by} {4|Congress}, {5|which} {6|can} {8|block} {7|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette décision} {2|intervient} {3|avant} {4|une rencontre} {5|entre} {6|le président} {7|américain}, {8|Donald Trump}, {9|et} le {10|nouveau} {11|dirigeant} {12|israélien}, {13|Gadi Eisenkot}.",
+          "native": "{1|The move} {2|comes} {3|before} {4|a meeting} {5|between} {7|US} {6|President} {8|Trump} {9|and} {12|Israel's} {10|new} {11|leader}, {13|Gadi Eisenkot}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T07:00:00+00:00",
+  "id": "2026-12-19-fr-b2-us-approves-7-billion-in-arms-sales-to-israel",
+  "date": "2026-12-19",
+  "published": "2026-12-19T18:31:47+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "US approves $7 billion in arms sales to Israel",
+    "url": "https://www.israelnationalnews.com/news/439015",
+    "publisher": "israelnationalnews.com, aol.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/news/439015",
+        "title": "US advances nearly $7 billion in arms sales to Israel"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/trump-administration-moved-send-7-023216000.html",
+        "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-7-billion-arms-ny-times-reports",
+        "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports"
+      },
+      {
+        "outlet": "geo.tv",
+        "url": "https://www.geo.tv/latest/695671-us-approves-6bn-in-arms-sales-to-israel",
+        "title": "US approves $6bn in arms sales to Israel"
+      },
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/middle-east/trump-administration-moves-to-send-israel-7-billion-in-arms-ny-times-reports-3017041",
+        "title": "Arab News | Trump administration moves to send Israel $7 billion in arms, NY Times reports"
+      },
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/world/trump-administration-moves-to-send-7-billion-in-arms-to-israel/article71834156.ece",
+        "title": "Trump administration moves to send $7 billion in arms to Israel"
+      },
+      {
+        "outlet": "arynews.tv",
+        "url": "https://arynews.tv/us-approves-6-bn-arms-sales-israel",
+        "title": "US approves $6 bn in arms sales to Israel"
+      },
+      {
+        "outlet": "internazionale.it",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports",
+        "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/19/us-approves-6-billion-in-arms-sales-to-israel",
+        "title": "US approves $6 billion in arms sales to Israel"
+      },
+      {
+        "outlet": "dunyanews.tv",
+        "url": "https://dunyanews.tv/en/World/989149-us-approves-6bn-in-arms-sales-to-israel",
+        "title": "US approves $6bn in arms sales to Israel"
+      }
+    ],
+    "outlets": 47
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

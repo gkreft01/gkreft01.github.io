@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|La police française} {2|est déployée} {3|en anticipation} {4|des manifestations} contre la hausse {5|du} {6|coût} {5|de} {7|la vie}.",
+    "native": "{1|France Police} {2|Deployed} {3|Ahead of} {6|Cost} {5|of} {7|Living} {4|Protests}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La police française} {2|a déployé} {3|70 000 agents} {4|à travers le pays} {5|en prévision de} {6|manifestations} {7|prévues} {8|concernant} {9|la hausse} {10|du} {9|coût} {10|de} {11|la vie}.",
+          "native": "{1|French police} {2|deployed} {3|70},{3|000 officers} {4|across the country} {5|ahead of} {7|planned} {6|protests} {8|over} {9|the cost} {10|of} {11|living}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les autorités} {2|ont interdit} {3|les rassemblements} {4|dans} {5|les principaux centres-villes}, {6|notamment à Paris}, {6|Lyon et Marseille}, {7|afin de prévenir} {8|les violences} {9|et} {10|les pillages}.",
+          "native": "{1|Authorities} {2|banned} {3|rallies} {4|in} {5|major city centers}, {6|including Paris}, {6|Lyon}, {6|and Marseille}, {7|to prevent} {8|violence} {9|and} {10|looting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement} {2|a déclaré} que {3|les manifestations précédentes} {4|avaient} {5|entraîné} {6|des affrontements} {7|et} {8|des dommages} {9|matériels}.",
+          "native": "{1|The government} {2|said} {3|previous protests} {4|had} {5|led to} {6|clashes} {7|and} {8|damage} {9|to property}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le} {2|ministre} {3|de l'Intérieur} {4|a averti} {5|que} {6|samedi} {7|pourrait être} {8|une journée à haut risque}, {9|rappelant} {10|les événements} {11|du 17 octobre}, {12|lorsque} {13|des manifestations} {14|avaient dégénéré} {15|en émeutes}.",
+          "native": "{1|The} {3|Interior} {2|Minister} {4|warned} {5|that} {6|Saturday} {7|could be} {8|a high-risk day}, {9|similar to} {10|the events} {11|on October 17}, {12|when} {13|protests} {14|turned} {15|into riots}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les organisateurs}, {2|parmi lesquels} {3|des syndicats} {4|et} {5|des groupes d'étudiants}, {6|ont rejeté} {7|un projet du gouvernement} {8|visant à déplacer} {9|une manifestation} {10|d'une} {11|place} {12|centrale} {13|vers une zone plus calme}.",
+          "native": "{1|Organizers}, {2|including} {3|labor unions} {4|and} {5|student groups}, {6|rejected} {7|a government plan} {8|to move} {9|a protest} {10|from a} {12|central} {11|square} {13|to a quieter area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont déclaré} {3|qu'ils} {4|organiseraient} {5|quand même} {6|des manifestations}, {7|malgré les restrictions imposées}.",
+          "native": "{1|They} {2|said} {3|they} {4|would} {5|still} {4|hold} {6|demonstrations} {7|despite the restrictions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les manifestations} {2|ont débuté} {3|mi-septembre}, initialement {4|liées à des questions d'éducation}, {5|et} {6|se sont étendues} {7|pour inclure} {8|de nombreux groupes} {9|mécontents} {10|de} {11|l'augmentation} du {12|coût} {13|de la vie}.",
+          "native": "{1|Protests} {2|started} {3|in mid-September} {4|over education issues} {5|and} {6|have grown} {7|to include} {8|many groups} {9|angry} {10|about} {11|rising} {13|living} {12|costs}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement} {2|a apporté} {3|quelques modifications} aux modalités {4|d'admission} {5|dans} les {6|universités} {7|et} {8|a promis} {9|des fonds pour} {10|améliorer} {11|les infrastructures scolaires}, {12|mais} {13|certains groupes} {14|estiment} que {15|ces mesures} {16|sont} {17|insuffisantes}.",
+          "native": "{1|The government} {2|has made} {3|some changes} {5|to} {6|university} {4|admissions} {7|and} {8|promised} {9|money for} {11|school} {10|improvements}, {12|but} {13|some groups} {14|say} {15|these} {16|are} {17|not enough}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les tensions politiques} {2|sont} {3|vives} {4|alors que} {5|la France} {6|se prépare} {7|aux prochaines élections}.",
+          "native": "{1|Political tensions} {2|are} {3|high} {4|as} {5|France} {6|prepares} {7|for future elections}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T09:15:00+00:00",
+  "id": "2026-12-19-fr-b2-france-police-deployed-ahead-of-cost-of-living-protests",
+  "date": "2026-12-19",
+  "published": "2026-12-19T18:09:34+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "France Police Deployed Ahead of Cost of Living Protests",
+    "url": "https://www.nbcnews.com/world/france/france-deploys-70000-police-imposes-restrictions-ahead-cost-living-pro-rcna615465",
+    "publisher": "nbcnews.com, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/france/france-deploys-70000-police-imposes-restrictions-ahead-cost-living-pro-rcna615465",
+        "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/france-70000-police-cost-living-protests-3811103",
+        "title": "France Deploys Police And Bans Rallies In Anticipation Of Major Protests On Saturday"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "riotimesonline.com",
+        "url": "https://www.riotimesonline.com/france-deploys-70000-police-for-protest-day/",
+        "title": "France Deploys 70,000 Police for Protest Day"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/france-tightens-security-crackdown-final-082557000.html",
+        "title": "France tightens security in crackdown on final pre-Christmas protests"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279512978/france-tightens-security-in-crackdown-on-final-pre-christmas-protests",
+        "title": "France tightens security in crackdown on final pre-Christmas protests"
+      },
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
+        "title": "France deploys heavy security ahead of protests"
+      },
+      {
+        "outlet": "news.az",
+        "url": "https://news.az/news/france-deploys-70-000-police-officers-amid-fears-of-unrest",
+        "title": "France deploys 70,000 police officers amid fears of unrest"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/world/2026/12/19/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/",
+        "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests"
+      },
+      {
+        "outlet": "dailypost.ng",
+        "url": "https://dailypost.ng/2026/12/19/france-deploys-70000-security-personnel-ahead-of-protests/",
+        "title": "France deploys 70,000 security personnel ahead of protests"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/world/france-deploys-70000/EIOAZQNUEY3APGRGYRRDRSOMEE/",
+        "title": "France deploys 70,000 police officers for cost of living protests"
+      }
+    ],
+    "outlets": 47
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
