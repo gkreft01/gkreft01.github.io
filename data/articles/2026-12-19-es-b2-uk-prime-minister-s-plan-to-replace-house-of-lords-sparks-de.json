@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|El plan} {2|del} {3|Primer} {2|Ministro} {4|del Reino Unido} {5|para reemplazar} {6|la Cámara} {7|de los Lores} {8|ha desatado} {9|un debate}.",
+    "native": "{4|UK} {3|Prime} {2|Minister's} {1|Plan} {5|to Replace} {6|House} {7|of Lords} {8|Sparks} {9|Debate}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El Primer Ministro británico}, {1|Andy Burnham}, {2|desea} {3|reformar} {4|la Cámara} {5|de los Lores} {6|mediante} {7|la creación de} {8|un nuevo Senado} {9|de las Naciones y las Regiones}.",
+          "native": "{1|British Prime Minister Andy Burnham} {2|wants to} {3|change} {4|the House} {5|of Lords} {6|by} {7|creating} {8|a new Senate} {9|of the Nations and Regions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunas personas} {2|temen} que {3|esto} {4|pueda disminuir} {5|el control} {6|sobre el gobierno} {7|y} {8|fomentar} la presencia {9|de más políticos profesionales}.",
+          "native": "{1|Some people} {2|are worried} {3|this} {4|might reduce} {5|checks} {6|on the government} {7|and} {8|add} {9|more professional politicians}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los críticos} {2|argumentan} que {3|el nuevo sistema} {4|podría no mejorar} {5|los mecanismos de control} {6|parlamentario} {7|y} {8|podría debilitar} {9|el equilibrio} {10|de poder}.",
+          "native": "{1|Critics} {2|say} {3|the new system} {4|may not improve} {6|parliamentary} {5|checks} {7|and} {8|could weaken} {9|the balance} {10|of power}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los defensores} {2|de la Cámara de los Lores} {3|argumentan} que {4|esta} {5|se ha modernizado} {6|y} {7|desempeña} {8|un papel importante} {9|en el control del gobierno}.",
+          "native": "{1|Supporters} {2|of the House of Lords} {3|say} {4|it} {5|has modernized} {6|and} {7|plays} {8|an important role} {9|in checking the government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Otros} {2|argumentan} {3|que} {4|cualquier reemplazo} {5|sería} {6|menos eficaz} {7|y} tendría {8|más probabilidades} {9|de apoyar} {10|al gobierno actual}.",
+          "native": "{1|Others} {2|argue} {3|that} {4|any replacement} {5|would be} {6|less effective} {7|and} {8|more likely} {9|to support} {10|the current government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos} {2|creen} que {3|el plan de Burnham} {4|podría} {5|no} {6|llevarse a cabo} {7|debido a} los {8|desafíos políticos} que enfrenta {9|en el Parlamento}.",
+          "native": "{1|Some} {2|believe} {3|Burnham’s plan} {4|may} {5|not} {6|happen} {7|because of} {8|political challenges} {9|in Parliament}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El Rey} {2|ha manifestado} {3|su preocupación} {4|con respecto al plan}, {5|y} {6|el Palacio} {7|de Buckingham} {8|está estudiando} {9|cómo} {10|proteger} {11|las fortalezas} {12|de la Cámara de los Lores}.",
+          "native": "{1|The King} {2|has expressed} {3|concerns} {4|about the plan}, {5|with} {7|Buckingham} {6|Palace} {8|discussing} {9|how to} {10|protect} {11|the strengths} {12|of the House of Lords}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Burnham} {2|afirmó} {3|que} {4|trabajaría} {5|con el Palacio}, {6|pero} {7|también} {8|necesita} {9|cumplir con} {10|sus promesas políticas}.",
+          "native": "{1|Burnham} {2|said} {3|he} {4|would work} {5|with the Palace} {6|but} {7|also} {8|needs} {9|to follow} {10|his political promises}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El debate} {2|continúa} {3|sobre} {4|si} {5|este cambio} {6|es} {7|acertado} {8|o} {9|no}.",
+          "native": "{1|The debate} {2|continues} {3|over} {4|whether} {5|the change} {6|is} {7|wise} {8|or} {9|not}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T13:45:00+00:00",
+  "id": "2026-12-19-es-b2-uk-prime-minister-s-plan-to-replace-house-of-lords-sparks-de",
+  "date": "2026-12-19",
+  "published": "2026-12-19T01:34:00+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "UK Prime Minister's Plan to Replace House of Lords Sparks Debate",
+    "url": "https://aa.com.tr/en/europe/uk-premier-s-plan-to-abolish-house-of-lords-raises-concerns-over-tradition-parliamentary-scrutiny/4164281",
+    "publisher": "aa.com.tr, aol.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/europe/uk-premier-s-plan-to-abolish-house-of-lords-raises-concerns-over-tradition-parliamentary-scrutiny/4164281",
+        "title": "UK premier's plan to abolish House of Lords raises concerns over tradition, parliamentary scrutiny"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/king-charles-andy-burnham-row-210700000.html",
+        "title": "King Charles and Andy Burnham row explodes as monarch 'upset'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newvision.co.ug",
+        "url": "https://www.newvision.co.ug/category/world/uk-pm-details-plan-to-reduce-house-of-lords-b-NV_246007_122026",
+        "title": "World: UK PM details plan to reduce House of Lords by 'at le"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/king-charles-seeks-assurances-andy-burnham-unveils-plans-400-member-senate-replace-lords-1839546",
+        "title": "King Charles Seeks Assurances as Andy Burnham Unveils Plans for a 400-Member Senate To Replace the Lords"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/united-kingdom/uk-pm-andy-burnham-vows-work-king-charles-replace-historic-house-lords-rcna615304",
+        "title": "U.K. PM Andy Burnham vows to work with King Charles to replace historic House of Lords"
+      },
+      {
+        "outlet": "cbs58.com",
+        "url": "https://www.cbs58.com/news/britain-s-medieval-house-of-lords-to-be-replaced-with-an-elected-senate-but-king-charles-has-some-questions",
+        "title": "Britain's medieval House of Lords to be replaced with an elected senate – but King Charles has some questions"
+      },
+      {
+        "outlet": "medicinehatnews.com",
+        "url": "https://medicinehatnews.com/entertainment/entertainment-news/2026/12/18/burnham-denies-rift-with-king-charles-iii-over-uk-leaders-plan-to-replace-house-of-lords/",
+        "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords"
+      },
+      {
+        "outlet": "dissexpress.co.uk",
+        "url": "https://www.dissexpress.co.uk/news/peer-warns-house-of-lords-abolition-plan-is-dangerous-for-d-9496222/",
+        "title": "South Norfolk peer warns House of Lords abolition plan is 'dangerous for democracy'"
+      },
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/world/burnham-denies-rift-with-king-charles-iii-over-uk-leaders-plan-to-replace-house-of/article_91593c9f-52fd-57aa-b1b1-be905ab0af09.html",
+        "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords"
+      },
+      {
+        "outlet": "thepeterboroughexaminer.com",
+        "url": "https://www.thepeterboroughexaminer.com/business/burnham-denies-rift-with-king-charles-iii-over-uk-leader-s-plan-to-replace-house-of-lords/article_f84bf8fe-e90a-575d-9815-9bf05d6a9531.html",
+        "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords"
+      }
+    ],
+    "outlets": 67
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

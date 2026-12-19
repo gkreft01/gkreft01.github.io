@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "El {1|Primer Ministro} {2|de Quebec} {3|suspende} al {4|Ministro} {5|de Inteligencia Artificial} {6|debido a acusaciones} {7|sobre} {8|su currículum}.",
+    "native": "{2|Quebec} {1|Premier} {3|Suspends} {5|AI} {4|Minister} {7|Over} {8|CV} {6|Claims}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El primer ministro de Quebec} {2|ha suspendido a su} {3|ministra} {4|de Inteligencia Artificial}, {5|Anne Nguyen}, {6|tras} {7|las acusaciones} de que {8|había exagerado} {9|sus credenciales académicas}.",
+          "native": "{1|Quebec's premier} {2|has suspended his} {4|AI} {3|minister}, {5|Anne Nguyen}, {6|after} {7|claims} she {8|overstated} {9|her academic background}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El primer ministro} {2|afirmó que} {3|este asunto} {4|se había convertido en} {5|una distracción} {6|para su gobierno} {7|y} {8|dificultaba} {9|que} {10|Nguyen} {11|cumpliera con} {12|sus funciones}.",
+          "native": "{1|The premier} {2|said} {3|the issue} {4|had become} {5|a distraction} {6|for his government} {7|and} {8|made it hard} {9|for} {10|Nguyen} {11|to carry out} {12|her duties}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Solicitó} a {2|la autoridad electoral de Quebec} {3|que verificara} {4|si} {5|ella} {6|había realizado} {7|declaraciones falsas} {8|en violación de} {9|la ley electoral}.",
+          "native": "He {1|asked} {2|Quebec's elections authority} {3|to check} {4|if} {5|she} {6|made} {7|false statements} {8|under} {9|election law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Nguyen} {2|niega} {3|haber exagerado} {4|sus cualificaciones} {5|y} {6|afirma que} {7|sus críticos} {8|están} {9|intentando} {10|dañar} {11|su reputación}.",
+          "native": "{1|Nguyen} {2|denies} {3|exaggerating} {4|her qualifications} {5|and} {6|says} {7|critics} {8|are} {9|trying to} {10|damage} {11|her reputation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|afirma que} {3|siempre} {4|dejó} {5|claro} que {6|su formación académica} {7|era} {8|equivalente} {9|a un título de grado}.",
+          "native": "{1|She} {2|claims} she {3|always} {4|made it} {5|clear} {6|her education} {7|was} {8|equivalent} {9|to a bachelor's degree}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|afirmó que} {3|su programa en Harvard} {4|no otorgaba} {5|créditos universitarios}.",
+          "native": "{1|She also} {2|said} {3|her Harvard program} {4|did not give} {5|university credits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El partido} {2|modificó} {3|la descripción en línea de su perfil} {4|después de} que {5|comenzara} {6|la controversia}.",
+          "native": "{1|The party} {2|changed} {3|its online description of her} {4|after} {6|the controversy} {5|started}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El jefe} del {2|organismo} {3|electoral} {4|ha iniciado} {5|una investigación} {6|sobre las denuncias}.",
+          "native": "{1|The chief} {3|electoral} {2|officer} {4|has started} {5|an investigation} {6|into the allegations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La ley} {2|establece que} {3|si} {4|alguien} {5|miente} {6|sobre sus cualificaciones} {7|para influir} {8|en una elección}, {9|podría perder} {10|su escaño} {11|y} {12|enfrentarse} {13|a multas}.",
+          "native": "{1|The law} {2|says} {3|if} {4|someone} {5|lied} {6|about their qualifications} {7|to influence} {8|an election}, they {9|could lose} {10|their seat} {11|and} {12|face} {13|fines}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nguyen} {2|afirmó} que {3|continuaría} {4|trabajando por} {5|los ciudadanos de Quebec} {6|mientras} {7|la investigación} {8|estuviera} {9|en curso}.",
+          "native": "{1|Nguyen} {2|said} she {3|would continue} {4|working for} {5|Quebecers} {6|while} {7|the investigation} {8|is} {9|ongoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Compartió} {2|fotos} {3|de sus premios escolares} {4|y un} {5|certificado} {6|de Harvard}, que estaba {7|parcialmente} {8|oculto}.",
+          "native": "{1|She shared} {2|photos} {3|of her school awards} {4|and a} {7|partly} {8|hidden} {6|Harvard} {5|certificate}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T13:45:00+00:00",
+  "id": "2026-12-19-es-b2-quebec-premier-suspends-ai-minister-over-cv-claims",
+  "date": "2026-12-19",
+  "published": "2026-12-19T02:43:40+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Quebec Premier Suspends AI Minister Over CV Claims",
+    "url": "https://www.prokerala.com/news/articles/a1850847.html",
+    "publisher": "prokerala.com, mtlblog.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850847.html",
+        "title": "Quebec suspends AI minister over credentials"
+      },
+      {
+        "outlet": "mtlblog.com",
+        "url": "https://www.mtlblog.com/quebec-premier-suspends-ai-minister",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cbc.ca",
+        "url": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
+        "title": "Quebec Premier suspends Quebec AI Minister Anne Nguyen from ministerial duties, for now"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/18/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "therecord.com",
+        "url": "https://www.therecord.com/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_19d0356d-38eb-5a48-84a2-44b0ad452e2e.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "thepeterboroughexaminer.com",
+        "url": "https://www.thepeterboroughexaminer.com/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_47d25c5b-95f1-50a5-82e9-c545f3979f03.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_5ae8249d-3a8a-5c6e-bad9-703c7e862b70.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "mtlblog.com",
+        "url": "https://www.mtlblog.com/quebec-premier-suspends-ai-minister",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850847.html",
+        "title": "Quebec suspends AI minister over credentials"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

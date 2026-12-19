@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Storbritannias statsminister} sin {2|plan} {3|om å erstatte} {4|Underhuset} ({4|House} {5|of Lords}) {6|utløser} {7|debatt}.",
+    "native": "{1|UK Prime Minister's} {2|Plan} {3|to Replace} {4|House} {5|of Lords} {6|Sparks} {7|Debate}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Den britiske statsministeren Andy Burnham} {2|ønsker} {3|å endre} {4|strukturen i Underhuset} ({5|House} {6|of Lords}) {7|ved} {8|å opprette} {9|et nytt senat} {10|som} representerer {11|nasjonene} {12|og} {13|regionene} i landet.",
+          "native": "{1|British Prime Minister Andy Burnham} {2|wants} {3|to change} {4|the} {5|House} {6|of Lords} {7|by} {8|creating} {9|a new Senate} {10|of} {11|the Nations} {12|and} {13|Regions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen} {2|er} {3|bekymret} for {4|at dette} {5|kan} {6|føre til mindre} {7|kontroll} {8|med regjeringen} {9|og} at det {10|kan bli} {11|flere profesjonelle politikere}.",
+          "native": "{1|Some people} {2|are} {3|worried} {4|this} {5|might} {6|reduce} {7|checks} {8|on the government} {9|and} {10|add} {11|more professional politicians}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kritikere} {2|hevder} at {3|det nye systemet} {4|kanskje ikke vil forbedre} {5|kontrollmekanismene} {6|i parlamentet}, {7|og} at det {8|kan svekke} {9|maktbalansen}.",
+          "native": "{1|Critics} {2|say} {3|the new system} {4|may not improve} {6|parliamentary} {5|checks} {7|and} {8|could weaken} {9|the balance of power}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Tilhengere} {2|av Underhuset} {3|hevder} at {4|det} {5|har blitt modernisert} {6|og} {7|spiller} {8|en viktig rolle i} å {9|kontrollere} {10|regjeringen}.",
+          "native": "{1|Supporters} {2|of the House of Lords} {3|say} {4|it} {5|has modernized} {6|and} {7|plays} {8|an important role in} {9|checking} {10|the government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Andre} {2|hevder} {3|at enhver erstatning} {4|ville være} {5|mindre effektiv} {6|og} {7|mer sannsynlig} {8|å støtte} {9|den nåværende regjeringen}.",
+          "native": "{1|Others} {2|argue} {3|that any replacement} {4|would be} {5|less effective} {6|and} {7|more likely} {8|to support} {9|the current government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen} {2|mener at} {3|Burnham sin plan} {4|kanskje ikke vil bli gjennomført} {5|på grunn av politiske utfordringer i parlamentet}.",
+          "native": "{1|Some} {2|believe} {3|Burnham’s plan} {4|may not happen} {5|because of political challenges in Parliament}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Kongen} {2|har uttrykt} {3|bekymring} {4|angående planen}, {5|og} {6|Buckingham Palace} {7|diskuterer} {8|hvordan} {9|man kan beskytte} {10|styrkene} {11|ved Underhuset}.",
+          "native": "{1|The King} {2|has expressed} {3|concerns} {4|about the plan}, {5|with} {6|Buckingham Palace} {7|discussing} {8|how} {9|to protect} {10|the strengths} {11|of the House of Lords}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Burnham} {2|sa at} {3|han} {4|ville samarbeide} {5|med Downing Street}, {6|men} at han {7|også} {8|må} {9|holde} {10|sine politiske løfter}.",
+          "native": "{1|Burnham} {2|said} {3|he} {4|would work} {5|with the Palace} {6|but} {7|also} {8|needs to} {9|follow} {10|his political promises}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Debatten} {2|fortsetter} {3|om} {4|hvorvidt} {5|denne endringen} {6|er} {7|klok} {8|eller} {9|ikke}.",
+          "native": "{1|The debate} {2|continues} {3|over} {4|whether} {5|the change} {6|is} {7|wise} {8|or} {9|not}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T13:45:00+00:00",
+  "id": "2026-12-19-no-b2-uk-prime-minister-s-plan-to-replace-house-of-lords-sparks-de",
+  "date": "2026-12-19",
+  "published": "2026-12-19T01:38:06+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "UK Prime Minister's Plan to Replace House of Lords Sparks Debate",
+    "url": "https://aa.com.tr/en/europe/uk-premier-s-plan-to-abolish-house-of-lords-raises-concerns-over-tradition-parliamentary-scrutiny/4164281",
+    "publisher": "aa.com.tr, aol.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/europe/uk-premier-s-plan-to-abolish-house-of-lords-raises-concerns-over-tradition-parliamentary-scrutiny/4164281",
+        "title": "UK premier's plan to abolish House of Lords raises concerns over tradition, parliamentary scrutiny"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/king-charles-andy-burnham-row-210700000.html",
+        "title": "King Charles and Andy Burnham row explodes as monarch 'upset'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newvision.co.ug",
+        "url": "https://www.newvision.co.ug/category/world/uk-pm-details-plan-to-reduce-house-of-lords-b-NV_246007_122026",
+        "title": "World: UK PM details plan to reduce House of Lords by 'at le"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/king-charles-seeks-assurances-andy-burnham-unveils-plans-400-member-senate-replace-lords-1839546",
+        "title": "King Charles Seeks Assurances as Andy Burnham Unveils Plans for a 400-Member Senate To Replace the Lords"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/united-kingdom/uk-pm-andy-burnham-vows-work-king-charles-replace-historic-house-lords-rcna615304",
+        "title": "U.K. PM Andy Burnham vows to work with King Charles to replace historic House of Lords"
+      },
+      {
+        "outlet": "cbs58.com",
+        "url": "https://www.cbs58.com/news/britain-s-medieval-house-of-lords-to-be-replaced-with-an-elected-senate-but-king-charles-has-some-questions",
+        "title": "Britain's medieval House of Lords to be replaced with an elected senate – but King Charles has some questions"
+      },
+      {
+        "outlet": "medicinehatnews.com",
+        "url": "https://medicinehatnews.com/entertainment/entertainment-news/2026/12/18/burnham-denies-rift-with-king-charles-iii-over-uk-leaders-plan-to-replace-house-of-lords/",
+        "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords"
+      },
+      {
+        "outlet": "dissexpress.co.uk",
+        "url": "https://www.dissexpress.co.uk/news/peer-warns-house-of-lords-abolition-plan-is-dangerous-for-d-9496222/",
+        "title": "South Norfolk peer warns House of Lords abolition plan is 'dangerous for democracy'"
+      },
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/world/burnham-denies-rift-with-king-charles-iii-over-uk-leaders-plan-to-replace-house-of/article_91593c9f-52fd-57aa-b1b1-be905ab0af09.html",
+        "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords"
+      },
+      {
+        "outlet": "thepeterboroughexaminer.com",
+        "url": "https://www.thepeterboroughexaminer.com/business/burnham-denies-rift-with-king-charles-iii-over-uk-leader-s-plan-to-replace-house-of-lords/article_f84bf8fe-e90a-575d-9815-9bf05d6a9531.html",
+        "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords"
+      }
+    ],
+    "outlets": 67
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

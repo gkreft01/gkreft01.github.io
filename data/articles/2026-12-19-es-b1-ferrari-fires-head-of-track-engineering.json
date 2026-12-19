@@ -1,0 +1,126 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Ferrari} {2|destituye} al {3|jefe de} {4|ingeniería} {5|de circuitos}.",
+    "native": "{1|Ferrari} {2|Fires} {3|Head of} {5|Track} {4|Engineering}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ferrari} {2|ha destituido} {3|a Matteo Togninalli} {4|de su cargo} {5|como jefe de ingeniería de pista}.",
+          "native": "{1|Ferrari} {2|has fired} {3|Matteo Togninalli} {4|from his role} {5|as head of track engineering}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La decisión} {2|se tomó} {3|tras} {4|conversaciones con} {5|los miembros} más {6|destacados} {7|del equipo}, {8|a raíz} de {9|la salida} {10|del antiguo director del equipo}, {10|Frédéric Vasseur}.",
+          "native": "{1|The decision} {2|came} {3|after} {4|discussions with} {6|senior} {7|team} {5|members} {8|following} {9|the departure} {10|of former team principal Frederic Vasseur}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ferrari} {2|anunció que} {3|Togninalli} {4|ha finalizado} {5|su colaboración} {6|con el equipo} {7|y} {8|le} {9|agradeció} {10|sus contribuciones anteriores}.",
+          "native": "{1|Ferrari} {2|said} {3|Togninalli} {4|ended} {5|his work} {6|with the team} {7|and} {9|thanked} {8|him} {9|for} {10|his past contributions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El director ejecutivo}, {1|Benedetto Vigna}, {2|está liderando} {3|los esfuerzos} {4|de reestructuración} {5|en Ferrari}.",
+          "native": "{1|Chief executive Benedetto Vigna} {2|is leading} {4|restructuring} {3|efforts} {5|at Ferrari}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|estado} {3|conversando con} {4|los miembros} {5|del equipo} {6|para mejorar} {7|las operaciones}.",
+          "native": "{1|He has} {2|been} {3|speaking with} {5|team} {4|members} {6|to improve} {7|operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vigna} {2|afirmó} {3|que} {4|desea} {5|fomentar} {6|más} {7|el trabajo en equipo} {8|y} {9|la eficiencia}.",
+          "native": "{1|Vigna} {2|said} {3|he} {4|wants} {6|more} {5|focus} on {7|teamwork} {8|and} {9|efficiency}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según} {2|fuentes}, {3|el nombre de Togninalli} {4|surgió} {5|durante estas conversaciones}.",
+          "native": "{3|Togninalli's name} {4|came up} {5|during these talks}, {2|sources} {1|say}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Togninalli} {2|se unió a} {3|Ferrari} {4|en 2008} {5|y} {6|ocupó} {7|diversos cargos técnicos}.",
+          "native": "{1|Togninalli} {2|joined} {3|Ferrari} {4|in 2008} {5|and} {6|held} {7|various technical roles}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En 2015}, {2|se convirtió} en {3|jefe del} departamento de {4|ingeniería} {5|de vías}.",
+          "native": "He {2|became} {3|head of} {5|track} {4|engineering} {1|in 2015}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su salida} se produce {2|después de} {3|la marcha de Vasseur}.",
+          "native": "{1|His departure} {2|follows} {3|Vasseur's exit}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ferrari} {2|está} {3|buscando} {4|actualmente} {5|un nuevo director de equipo} {6|para la temporada 2027}.",
+          "native": "{1|Ferrari} {2|is} {4|now} {3|looking for} {5|a new team principal} {6|for the 2027 season}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T11:30:00+00:00",
+  "id": "2026-12-19-es-b1-ferrari-fires-head-of-track-engineering",
+  "date": "2026-12-19",
+  "published": "2026-12-19T03:05:05+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Ferrari Fires Head of Track Engineering",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+    "publisher": "bbc.co.uk, ianslive.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+        "title": "Ferrari fire head of track engineering Matteo Togninalli"
+      },
+      {
+        "outlet": "ianslive.in",
+        "url": "https://ianslive.in/f1-ferraris-head-of-track-engineering-matteo-togninalli-departs-after-2026-season--20261218162958",
+        "title": "F1: Ferrari's Head of Track Engineering Matteo Togninalli departs after 2026 season"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ianslive.in",
+        "url": "https://ianslive.in/f1-ferraris-head-of-track-engineering-matteo-togninalli-departs-after-2026-season--20261218162958",
+        "title": "F1: Ferrari's Head of Track Engineering Matteo Togninalli departs after 2026 season"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850634.html",
+        "title": "F1: Ferrari's Head of Track Engineering Matteo Togninalli departs after 2026 season"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+        "title": "Ferrari fire head of track engineering Matteo Togninalli"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

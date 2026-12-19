@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Des centaines} de personnes {2|se sont rassemblées pour} {3|les funérailles} {4|d'un immigrant} {5|chinois}, {6|décédé} {7|lors} d'une {8|attaque} {7|dans} {9|le métro}.",
+    "native": "{1|Hundreds} {2|gather for} {3|funeral} {4|of} {5|Chinese} {4|immigrant} {6|killed} {7|in} {9|subway} {8|attack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Des centaines} {2|de personnes} {3|ont assisté} {4|aux funérailles} {5|de Jie Cai Liang}, {6|une immigrée chinoise} {7|décédée} {8|après} {9|avoir été attaquée} {10|dans une station} {11|de métro} {12|de} {13|New} {12|York}.",
+          "native": "{1|Hundreds} {2|of people} {3|attended} {4|the funeral} {5|of Jie Cai Liang}, {6|a Chinese immigrant} who {7|died} {8|after} {9|being attacked} {10|in a} {13|New} {12|York} {11|subway}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les personnes en deuil} {2|ont scandé} {3|son nom} {4|alors qu'elles} {5|se rassemblaient} {6|devant une maison funéraire à Brooklyn}.",
+          "native": "{1|Mourners} {2|chanted} {3|his name} {4|as they} {5|gathered} {6|outside a funeral home in Brooklyn}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attaque} {2|a eu lieu} {3|le 25 novembre} {4|et} {5|a} {6|provoqué} {7|des manifestations} {8|dans toute la ville}.",
+          "native": "{1|The attack} {2|happened} {3|on November 25}, {4|and} {5|has} {6|led to} {7|protests} {8|across the city}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le maire de New York}, {1|Zohran Mamdani}, {2|et} {3|la gouverneure Kathy Hochul} {4|ont prononcé} des discours {5|lors de l'enterrement}.",
+          "native": "{1|New York City Mayor Zohran Mamdani} {2|and} {3|Governor Kathy Hochul} {4|spoke} {5|at the funeral}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mamdani} {2|a déclaré} que {3|la ville} {4|devrait} rendre {5|hommage} à {6|la mémoire de Liang} {7|en améliorant} {8|la sécurité} {9|et en} {10|traitant} {11|tout le monde} {12|de manière équitable}.",
+          "native": "{1|Mamdani} {2|said} {3|the city} {4|should} {5|honor} {6|Liang’s life} {7|by improving} {8|safety} {9|and} {10|treating} {11|everyone} {12|fairly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hochul} {2|a déclaré} {3|qu'elle} {4|souhaite} {5|renforcer} {6|la sécurité} {7|des métros} {8|en installant} {9|davantage} {10|de caméras} {11|et} en {9|augmentant} le nombre {12|de policiers}.",
+          "native": "{1|Hochul} {2|said} {3|she} {4|wants to} {5|make} {7|subways} {6|safer} {8|by adding} {10|cameras} {11|and} {9|more} {12|police officers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La famille}, {2|les amis} {3|et} {4|les membres} de {5|la communauté} {6|de Liang} {7|ont assisté} {8|aux funérailles}.",
+          "native": "{6|Liang’s} {1|family}, {2|friends}, {3|and} {5|community} {4|members} {7|attended} {8|the funeral}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Son cousin}, {2|Jimmy Wu}, {3|a partagé} {4|des anecdotes} {5|sur} {6|l'amour de Liang} {7|pour sa famille} {8|et} {9|son rêve} {10|d'ouvrir un restaurant}.",
+          "native": "{1|His cousin} {2|Jimmy Wu} {3|shared} {4|stories} {5|about} {6|Liang’s love} {7|for his family} {8|and} {9|his dream} {10|of opening a restaurant}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De nombreux} personnes présentes {2|aux funérailles} {3|ont déclaré} {4|qu'elles} {5|se} {6|reconnaissaient} {7|dans} {8|l'histoire de} {9|Liang}, qui {10|avait travaillé} {11|dur} {12|pour construire} {13|une vie meilleure} {14|aux États-Unis}.",
+          "native": "{1|Many} {2|mourners} {3|said} {4|they} {6|saw} {5|themselves} {7|in} {9|Liang’s} {8|story of} {10|working} {11|hard} {12|to build} {13|a better life} {14|in the US}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T13:45:00+00:00",
+  "id": "2026-12-19-fr-b2-hundreds-gather-for-funeral-of-chinese-immigrant-killed-in-s",
+  "date": "2026-12-19",
+  "published": "2026-12-19T01:42:13+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Hundreds gather for funeral of Chinese immigrant killed in subway attack",
+    "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/hundreds-attend-funeral-for-chinese-immigrant-killed-on-subway/",
+    "publisher": "staradvertiser.com, 10news.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "staradvertiser.com",
+        "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/hundreds-attend-funeral-for-chinese-immigrant-killed-on-subway/",
+        "title": "Hundreds attend funeral for Chinese immigrant killed on subway"
+      },
+      {
+        "outlet": "10news.com",
+        "url": "https://www.10news.com/chinese-chef-who-was-fatally-beaten-in-nyc-subway-mourned-as-family-man-striving-for-american-dream",
+        "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ky3.com",
+        "url": "https://www.ky3.com/2026/12/18/family-nyc-leaders-mourn-chef-fatally-beaten-subway-funeral-friday/",
+        "title": "Family, NYC leaders to mourn chef fatally beaten in subway at funeral on Friday"
+      },
+      {
+        "outlet": "chicoer.com",
+        "url": "https://www.chicoer.com/2026/12/18/liang-jiecai-funeral-new-york/",
+        "title": "Family and NYC leaders will mourn Chinese chef Liang Jiecai at funeral"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+        "title": "Funeral to be held for Liang 'Jacky' Jie Cai, Chinese immigrant chef fatally beaten on NYC subway platform"
+      },
+      {
+        "outlet": "bangordailynews.com",
+        "url": "https://www.bangordailynews.com/2026/12/17/nation/family-and-nyc-leaders-will-mourn-chinese-chef-fatally-beaten-in-subway-at-funeral-on-friday/",
+        "title": "Family and NYC leaders will mourn Chinese chef fatally beaten in subway at funeral on Friday"
+      },
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/national/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-beaten-in-subway-station/article_e6d199ec-def6-5c0b-8bae-3fead3794e7b.html",
+        "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station"
+      },
+      {
+        "outlet": "abc11.com",
+        "url": "https://abc11.com/story/profound-sadness-funeral-set-jie-cai-jacky-liang-amid-national-outrage-fatal-subway-beating/20174514/",
+        "title": "'Profound sadness': Funeral set for Jie Cai 'Jacky' Liang amid national outrage over fatal subway beating"
+      },
+      {
+        "outlet": "bhpioneer.com",
+        "url": "https://www.bhpioneer.com/national_news/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-beaten-in-subway-station/article_8f932474-a727-57ba-9d9d-e45ca4dfddc6.html",
+        "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station"
+      },
+      {
+        "outlet": "couriernews.com",
+        "url": "https://www.couriernews.com/news/national/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-beaten-in-subway-station/article_46f1ebcd-1d67-5b3d-84da-b574f32001bf.html",
+        "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station"
+      }
+    ],
+    "outlets": 70
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

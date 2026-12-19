@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Quebecs} {2|statsminister} {3|har suspendert} {4|ministeren} for {5|kunstig intelligens} på grunn av {6|påstander} om falske opplysninger {7|i} {8|hans CV}.",
+    "native": "{1|Quebec} {2|Premier} {3|Suspends} {5|AI} {4|Minister} {7|Over} {8|CV} {6|Claims}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Premierministeren i Quebec} {2|har suspendert} {3|sin} {4|minister} {5|for kunstig intelligens}, {6|Anne Nguyen}, {7|etter påstander} om at {8|hun} {9|har overdrevet} {10|sin akademiske bakgrunn}.",
+          "native": "{1|Quebec's premier} {2|has suspended} {3|his} {5|AI} {4|minister}, {6|Anne Nguyen}, {7|after claims} {8|she} {9|overstated} {10|her academic background}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Statsministeren} {2|sa at} {3|saken} {4|hadde blitt} {5|en distraksjon} {6|for regjeringen hans} {7|og} {8|gjorde} {9|det} {10|vanskelig} {11|for Nguyen} {12|å utføre} {13|sine oppgaver}.",
+          "native": "{1|The premier} {2|said} {3|the issue} {4|had become} {5|a distraction} {6|for his government} {7|and} {8|made} {9|it} {10|hard} {11|for Nguyen} {12|to carry out} {13|her duties}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|ba} {3|valgembetet i Quebec} {4|om å undersøke} {5|om} {6|hun} {7|hadde gitt} {8|falske opplysninger} {9|i strid med} {10|valgloven}.",
+          "native": "{1|He} {2|asked} {3|Quebec's elections authority} {4|to check} {5|if} {6|she} {7|made} {8|false statements} {9|under} {10|election law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Nguyen} {2|benekter} å {3|ha overdrevet} {4|sine kvalifikasjoner}, {5|og} {1|hun} {6|sier} at {7|kritikere} {8|forsøker} {9|å skade} {10|hennes rykte}.",
+          "native": "{1|Nguyen} {2|denies} {3|exaggerating} {4|her qualifications} {5|and} {6|says} {7|critics} {8|are trying} {9|to damage} {10|her reputation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hun} {2|hevder} at {3|hun} {4|alltid} {5|har gjort} {6|det} {7|klart} at {8|utdanningen hennes} {9|tilsvarer} {10|en bachelorgrad}.",
+          "native": "{1|She} {2|claims} {3|she} {4|always} {5|made} {6|it} {7|clear} {8|her education} {9|was equivalent to} {10|a bachelor's degree}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hun} {2|sa} {3|også} {2|at} {4|programmet} {5|hun} deltok på {6|ved Harvard} {7|ikke ga} {8|studiepoeng}.",
+          "native": "{1|She} {3|also} {2|said} {5|her} {6|Harvard} {4|program} {7|did not give} {8|university credits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Partiet} {2|endret} {3|beskrivelsen} {4|av henne} {5|på} {6|sine} {5|nettsider} {7|etter at} {8|kontroversen} {9|startet}.",
+          "native": "{1|The party} {2|changed} {6|its} {5|online} {3|description} {4|of her} {7|after} {8|the controversy} {9|started}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Valgkommisjonens leder} {2|har igangsatt} {3|en etterforskning} {4|for} å undersøke {5|anklagene}.",
+          "native": "{1|The chief electoral officer} {2|has started} {3|an investigation} {4|into} {5|the allegations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Loven} {2|sier at} {3|hvis} {4|noen} {5|har løyet} {6|om sine kvalifikasjoner} {7|for å påvirke} {8|et valg}, {9|kan} {10|de} {11|miste} {12|sitt mandat} {13|og} {14|bli ilagt} {15|bøter}.",
+          "native": "{1|The law} {2|says} {3|if} {4|someone} {5|lied} {6|about their qualifications} {7|to influence} {8|an election}, {10|they} {9|could} {11|lose} {12|their seat} {13|and} {14|face} {15|fines}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nguyen} {2|sa at} {3|hun} {4|ville fortsette å} {5|jobbe} {6|for innbyggerne i Quebec} {7|mens} {8|etterforskningen} {9|pågår}.",
+          "native": "{1|Nguyen} {2|said} {3|she} {4|would continue} {5|working} {6|for Quebecers} {7|while} {8|the investigation} {9|is ongoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hun} {2|delte} {3|bilder} {4|av} {5|utmerkelsene} {6|hun} hadde fått {7|på skolen}, {8|og} {9|et delvis skjult vitnesbyrd fra Harvard}.",
+          "native": "{1|She} {2|shared} {3|photos} {4|of} {6|her} {7|school} {5|awards} {8|and} {9|a partly hidden Harvard certificate}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T13:45:00+00:00",
+  "id": "2026-12-19-no-b2-quebec-premier-suspends-ai-minister-over-cv-claims",
+  "date": "2026-12-19",
+  "published": "2026-12-19T02:48:19+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Quebec Premier Suspends AI Minister Over CV Claims",
+    "url": "https://www.prokerala.com/news/articles/a1850847.html",
+    "publisher": "prokerala.com, mtlblog.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850847.html",
+        "title": "Quebec suspends AI minister over credentials"
+      },
+      {
+        "outlet": "mtlblog.com",
+        "url": "https://www.mtlblog.com/quebec-premier-suspends-ai-minister",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cbc.ca",
+        "url": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
+        "title": "Quebec Premier suspends Quebec AI Minister Anne Nguyen from ministerial duties, for now"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/18/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "therecord.com",
+        "url": "https://www.therecord.com/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_19d0356d-38eb-5a48-84a2-44b0ad452e2e.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "thepeterboroughexaminer.com",
+        "url": "https://www.thepeterboroughexaminer.com/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_47d25c5b-95f1-50a5-82e9-c545f3979f03.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_5ae8249d-3a8a-5c6e-bad9-703c7e862b70.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "mtlblog.com",
+        "url": "https://www.mtlblog.com/quebec-premier-suspends-ai-minister",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850847.html",
+        "title": "Quebec suspends AI minister over credentials"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

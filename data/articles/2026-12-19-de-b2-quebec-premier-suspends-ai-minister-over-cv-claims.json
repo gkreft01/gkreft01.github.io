@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Der Premierminister} {2|von Quebec} {3|hat} {4|den Minister} für {5|Künstliche Intelligenz} aufgrund von {6|Behauptungen} {7|bezüglich} dessen {8|Lebenslauf} {3|suspendiert}.",
+    "native": "{2|Quebec} {1|Premier} {3|Suspends} {5|AI} {4|Minister} {7|Over} {8|CV} {6|Claims}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Premierminister} {2|von Quebec} {3|hat} {4|seine} {5|Ministerin} für {6|Künstliche Intelligenz}, {7|Anne Nguyen}, {8|suspendiert}, {9|nachdem Behauptungen} laut geworden waren, {10|sie} habe {11|ihre akademische Ausbildung} {12|übertrieben} dargestellt.",
+          "native": "{2|Quebec's} {1|premier} {3|has} {8|suspended} {4|his} {6|AI} {5|minister}, {7|Anne Nguyen}, {9|after claims} {10|she} {12|overstated} {11|her academic background}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Premierminister} {2|sagte}, {3|die Angelegenheit} {4|habe zu} {5|einer Ablenkung} {6|für seine Regierung} geführt {7|und} {8|es} {9|Nguyen} {10|erschwert}, {11|ihre Aufgaben} {12|zu erfüllen}.",
+          "native": "{1|The premier} {2|said} {3|the issue} {4|had become} {5|a distraction} {6|for his government} {7|and} {10|made} {8|it} {10|hard} for {9|Nguyen} {12|to carry out} {11|her duties}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|bat} {3|die Wahlbehörde von Quebec}, {4|zu prüfen}, {5|ob} {6|sie} {7|im Rahmen} {8|des Wahlrechts} {9|falsche Angaben} {10|gemacht} hat.",
+          "native": "{1|He} {2|asked} {3|Quebec's elections authority} {4|to check} {5|if} {6|she} {10|made} {9|false statements} {7|under} {8|election law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Nguyen} {2|bestreitet}, {3|ihre Qualifikationen} {4|übertrieben} dargestellt zu haben, {5|und} {6|sagt}, {7|Kritiker} {8|versuchten}, {9|ihren Ruf} {10|zu schädigen}.",
+          "native": "{1|Nguyen} {2|denies} {4|exaggerating} {3|her qualifications} {5|and} {6|says} {7|critics} {8|are trying} {10|to damage} {9|her reputation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|behauptet}, {3|sie} habe {4|stets} {5|betont}, dass {6|ihre Ausbildung} {7|einem Bachelor-Abschluss} {8|gleichwertig} {9|sei}.",
+          "native": "{1|She} {2|claims} {3|she} {4|always} {5|made it clear} {6|her education} {9|was} {8|equivalent to} {7|a bachelor's degree}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte} {3|außerdem}, {2|dass ihr} {4|Programm} an {5|der Harvard-Universität} {6|keine} {7|Hochschulcredits} {8|verlieh}.",
+          "native": "{1|She} {3|also} {2|said her} {5|Harvard} {4|program} {8|did} {6|not} {8|give} {7|university credits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Partei} {2|hat} {3|ihre Online-Beschreibung} {4|von ihr} {2|geändert}, {5|nachdem} {6|die Kontroverse} {7|begonnen hatte}.",
+          "native": "{1|The party} {2|changed} {3|its online description} {4|of her} {5|after} {6|the controversy} {7|started}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Leiter} {2|der Wahlkommission} {3|hat} {4|eine Untersuchung} {5|zu den Vorwürfen} {6|eingeleitet}.",
+          "native": "{1|The chief} {2|electoral} {1|officer} {3|has} {6|started} {4|an investigation} {5|into the allegations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Gesetz} {2|besagt}, dass {3|Personen}, {4|die} {5|falsche Angaben} {6|über ihre Qualifikationen} gemacht haben, {7|um} {8|eine Wahl} {9|zu beeinflussen}, {10|ihren} {11|Sitz} {12|verlieren} {13|und} {14|mit} {15|Geldstrafen} {14|belegt} werden {16|können}.",
+          "native": "{1|The law} {2|says} {4|if} {3|someone} {5|lied} {6|about their qualifications} {7|to} {9|influence} {8|an election}, {10|they} {16|could} {12|lose} {11|their seat} {13|and} {14|face} {15|fines}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nguyen} {2|sagte}, {3|sie} {4|werde weiterhin} {5|für} {6|die Bürger von Quebec} {7|arbeiten}, {8|solange} {9|die Untersuchung} {10|andauert}.",
+          "native": "{1|Nguyen} {2|said} {3|she} {4|would continue} {7|working} {5|for} {6|Quebecers} {8|while} {9|the investigation} {10|is ongoing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|teilte} {3|Fotos} {4|von ihren Schulpreisen} {5|und} {6|einem teilweise verdeckten Harvard-Abschlusszeugnis}.",
+          "native": "{1|She} {2|shared} {3|photos} {4|of her school awards} {5|and} {6|a partly hidden Harvard certificate}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-18T13:45:00+00:00",
+  "id": "2026-12-19-de-b2-quebec-premier-suspends-ai-minister-over-cv-claims",
+  "date": "2026-12-19",
+  "published": "2026-12-19T02:34:48+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Quebec Premier Suspends AI Minister Over CV Claims",
+    "url": "https://www.prokerala.com/news/articles/a1850847.html",
+    "publisher": "prokerala.com, mtlblog.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850847.html",
+        "title": "Quebec suspends AI minister over credentials"
+      },
+      {
+        "outlet": "mtlblog.com",
+        "url": "https://www.mtlblog.com/quebec-premier-suspends-ai-minister",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cbc.ca",
+        "url": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
+        "title": "Quebec Premier suspends Quebec AI Minister Anne Nguyen from ministerial duties, for now"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/18/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "therecord.com",
+        "url": "https://www.therecord.com/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_19d0356d-38eb-5a48-84a2-44b0ad452e2e.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "thepeterboroughexaminer.com",
+        "url": "https://www.thepeterboroughexaminer.com/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_47d25c5b-95f1-50a5-82e9-c545f3979f03.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/politics/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv/article_5ae8249d-3a8a-5c6e-bad9-703c7e862b70.html",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "mtlblog.com",
+        "url": "https://www.mtlblog.com/quebec-premier-suspends-ai-minister",
+        "title": "Quebec premier suspends artificial intelligence minister over allegations about CV"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1850847.html",
+        "title": "Quebec suspends AI minister over credentials"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
