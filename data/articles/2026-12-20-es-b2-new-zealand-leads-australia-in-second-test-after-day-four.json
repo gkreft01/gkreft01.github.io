@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Nueva Zelanda} {2|lidera} {3|a Australia en} {4|el segundo partido} {5|después} de la {6|cuarta} {7|jornada}.",
+    "native": "{1|New Zealand} {2|leads} {3|Australia in} {4|second test} {5|after} {7|day} {6|four}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nueva Zelanda} {2|terminó} {3|la} {4|cuarta} {5|jornada} {6|del} {7|segundo partido} {8|de prueba} {9|contra Australia} {10|con una} {11|ventaja} {12|de 46 carreras}.",
+          "native": "{1|New Zealand} {2|ended} {5|day} {4|four} {6|of} {3|the} {7|second} {8|test} {9|against Australia} {10|with a} {12|46-run} {11|lead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Black Caps} {2|llevan} {3|25 carreras} sin perder ningún wicket {4|en su segunda entrada}, {5|después de} que {6|Australia} {7|haya anotado} {8|363}.",
+          "native": "{1|The Black Caps} {2|are} {3|25-0} {4|in their second innings} {5|after} {6|Australia} {7|scored} {8|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los lanzadores de Nueva Zelanda} {2|mantuvieron} {3|a los locales} {4|bajo presión}, {5|pero} {6|la parte baja del orden australiano} {7|reaccionó} y {8|logró mantener} {9|el partido} {10|disputado}.",
+          "native": "{1|New Zealand’s bowlers} {2|kept} {3|the hosts} {4|under pressure}, {5|but} {6|Australia’s lower order} {7|fought back} {8|to keep} {9|the match} {10|close}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "El {1|abridor} {2|australiano}, {3|Travis} {4|Head}, {5|anotó} {6|151 puntos}, {7|lo que ayudó} {8|a su equipo} {9|a alcanzar} {10|un total de 363}.",
+          "native": "{2|Australia’s} {1|opener} {3|Travis} {4|Head} {5|made} {6|151} {7|to help} {8|his team} {9|reach} {10|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Head} {2|se convirtió} {3|en el segundo jugador} {4|en lograr} {5|cinco siglos de} {4|puntos} {6|en el mismo estadio}.",
+          "native": "{1|Head} {2|became} {3|only the second player} {4|to score} {5|five centuries} {6|at the same ground}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Durante su} {2|participación}, {2|anotó} {3|16 cuatros} {4|y} {5|dos seises}.",
+          "native": "He {2|hit} {3|16 fours} {4|and} {5|two sixes} {1|during his} {2|innings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Josh Inglis} estuvo a {2|punto} de {3|alcanzar} {4|su propio centenar}, {5|pero} {6|fue} {7|eliminado} {8|con 99 carreras} {9|después} de que {10|se desperdiciara} {11|una} {12|oportunidad} de hacerlo.",
+          "native": "{1|Josh Inglis} {2|nearly} {3|made} {4|his own century} {5|but} {6|was} {7|out} {8|for 99} {9|after} {11|a} {10|missed} {12|chance}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El neozelandés Nathan Smith} {2|tomó} {3|5 wickets} {4|por 45 carreras}, {5|logrando su} {6|tercer} \"{7|hat-trick}\" ({7|tomar 5 wickets} en una entrada).",
+          "native": "{1|New Zealand’s Nathan Smith} {2|took} {3|5 wickets} {4|for 45 runs}, {5|his} {6|third} {7|five-wicket haul}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Michael Rae} {2|también} {3|jugó} muy {4|bien}, {5|tomando} {6|4 wickets}.",
+          "native": "{1|Michael Rae} {2|also} {3|bowled} {4|well}, {5|taking} {6|4 wickets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los} {2|abridores} {1|del} equipo {3|Black} {4|Caps}, {5|Tom Latham} {6|y} {7|Devon Conway}, {8|están} a {9|punto} {10|de continuar} {11|bateando}, lo que le {12|dará} {13|a su equipo} {14|la oportunidad} {15|de aumentar} {16|la ventaja}.",
+          "native": "{1|The} {3|Black} {4|Caps}’ {2|openers} {5|Tom Latham} {6|and} {7|Devon Conway} {8|are} {9|set} {10|to continue} {11|batting}, {12|giving} {13|their team} {14|a chance} {15|to increase} {16|the lead}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T00:00:00+00:00",
+  "id": "2026-12-20-es-b2-new-zealand-leads-australia-in-second-test-after-day-four",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:54:55+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "New Zealand leads Australia in second test after day four",
+    "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+    "publisher": "nzherald.co.nz, rnz.co.nz",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      },
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      },
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,156 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Una tempesta} {2|minaccia} {3|i} {4|viaggi} {3|natalizi} {5|in diverse zone} {6|degli Stati Uniti}.",
+    "native": "{1|Storm} {2|threatens} {3|holiday} {4|travel} {5|across} {6|US} ahead {3|of Christmas}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Si prevede} {2|che} {3|una forte tempesta} {4|possa influire} sui {5|piani di viaggio} {6|di molte persone negli Stati Uniti} {7|prima del Natale}.",
+          "native": "{3|A big storm} {1|is expected} {2|to} {4|affect} {5|travel plans} {6|for many people in the US} {7|before Christmas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo} {2|le previsioni}, {3|piogge intense}, {4|neve} {5|e} {6|forti venti} {7|potrebbero causare} {8|ritardi} {9|e} {10|cancellazioni}.",
+          "native": "{2|Forecasters} {1|say} {3|heavy rain}, {4|snow}, {5|and} {6|strong winds} {7|could cause} {8|delays} {9|and} {10|cancellations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La tempesta} {2|potrebbe colpire} {3|diverse regioni} {4|del paese} {5|in modi differenti}, {6|con nevicate} {7|al} {8|nord} {9|e} {10|piogge} {11|al sud}.",
+          "native": "{1|The storm} {2|may hit} {3|different parts} {4|of the country} {5|in different ways}, {6|with snow} {7|in the} {8|north} {9|and} {10|rain} {11|in the south}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ai viaggiatori} {2|viene consigliato} {3|di essere} {4|preparati} {5|a possibili modifiche ai loro piani}.",
+          "native": "{1|Travelers} {2|are being told} {3|to be} {4|ready} {5|for changes to their plans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un meteorologo} {2|ha dichiarato} che {3|il} {4|23} {3|dicembre}, {5|giorno} previsto per {6|il maggior numero} {7|di spostamenti}, {8|potrebbe essere} {9|particolarmente problematico}.",
+          "native": "{1|A meteorologist} {2|said} {6|the busiest} {7|travel} {5|day}, {3|Dec}. {4|23}, {8|might be} {9|very difficult}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Potrebbero} {2|verificarsi} {3|ritardi}, {4|cancellazioni} {5|e} {6|condizioni stradali avverse}.",
+          "native": "{2|There} {1|could} {2|be} {3|delays}, {4|cancellations}, {5|and} {6|bad road conditions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si prevede} {2|un elevato numero} {3|di voli} {4|sia martedì che mercoledì}, {5|ma} {6|alcuni} {7|potrebbero essere interessati da} {8|condizioni meteorologiche} avverse.",
+          "native": "{2|Many} {3|flights} {1|are expected} {4|on Tuesday and Wednesday}, {5|but} {6|some} {7|may be affected by} {8|the weather}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La tempesta} {2|sta} {3|già} {4|interessando} {5|alcune zone} {6|dell'ovest}, {7|con forti piogge} {8|e} {9|nevicate nella} {10|regione nordoccidentale del Pacifico}.",
+          "native": "{1|The storm} {2|is} {3|already} {4|affecting} {5|parts} {6|of the West}, {7|with heavy rain} {8|and} {9|snow in} {10|the Pacific Northwest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In alcune zone}, {2|le nevicate} {3|potrebbero} {4|raggiungere} i {5|90} {6|centimetri}.",
+          "native": "{1|Some areas} {3|may} {4|get up to} {5|3} {6|feet} {2|of snow}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le zone} {2|costiere} {3|del nord} {4|della California} {5|e} {6|dell'Oregon} {7|potrebbero} essere {8|interessate} {9|da inondazioni}.",
+          "native": "{2|Coastal} {1|areas} {3|in Northern} {4|California} {5|and} {6|Oregon} {7|could} {8|face} {9|flooding}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La tempesta} {2|potrebbe portare} {3|pioggia} {4|nelle} zone {5|a est} {6|del fiume Mississippi}, {7|ma} {8|è} {9|improbabile} che ci sia {10|un} {11|Natale} {12|con la neve}.",
+          "native": "{1|The storm} {2|may bring} {3|rain} {4|to} {5|the east} {6|of the Mississippi River}, {7|but} {10|a} {12|white} {11|Christmas} {8|is} {9|unlikely}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli esperti} {2|prevedono} che {3|presto} {4|saranno disponibili} {5|maggiori dettagli} {6|sulle} {7|aree} in cui {8|le} {9|condizioni meteorologiche} {10|saranno} più {11|avverse}.",
+          "native": "{1|Forecasters} {2|say} {5|more details} {4|will be known} {3|soon} {6|about} {7|where} {8|the} {11|worst} {9|weather} {10|will be}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T14:45:00+00:00",
+  "id": "2026-12-20-it-b2-storm-threatens-holiday-travel-across-us-ahead-of-christmas",
+  "date": "2026-12-20",
+  "published": "2026-12-20T01:51:39+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Storm threatens holiday travel across US ahead of Christmas",
+    "url": "https://www.ksl.com:443/article/51653268/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us",
+    "publisher": "ksl.com, cbsnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ksl.com",
+        "url": "https://www.ksl.com:443/article/51653268/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us",
+        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+        "title": "Potential cross-country storm threatens holiday travel ahead of Christmas. Maps show latest forecast"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/christmas-week-storm-threatens-travel-across-35-us-states-with-snow-flooding-and-severe-weather-check-alerts-and-warnings-101797686434370.html",
+        "title": "Christmas week storm threatens travel across 35 US states with snow, flooding and severe weather: Check alerts and warnings"
+      },
+      {
+        "outlet": "ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/christmas-week-storm-us-travel-disruptions-1881077",
+        "title": "Powerful Christmas Week Storm Threatens 35 States With Snow, Tornadoes And Flooding As 121 Million Travel"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1851169.html",
+        "title": "Storm threatens Christmas travel in 35 US states"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/world/us/massive-christmas-storm-could-threaten-holiday-travel-in-nearly-35-states-with-snow-and-heavy-rain-across-the-us-heres-how-to-plan-ahead/articleshow/136881218.cms",
+        "title": "Massive Christmas storm could threaten holiday travel in nearly 35 states with snow and heavy rain across the US: Here's how to plan ahead"
+      },
+      {
+        "outlet": "gazettextra.com",
+        "url": "http://www.gazettextra.com/news/nation_world/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/article_a0e324b2-a936-5d11-99cb-d5b0c3d5f9cb.html",
+        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US"
+      },
+      {
+        "outlet": "weather.com",
+        "url": "https://weather.com/2026/12/19/travel/christmas-travel-forecast-storm",
+        "title": "Christmas travel weather: Holiday storm threatens flight delays"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "https://www.idahostatejournal.com/news/national/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/article_13c12d22-3b06-555a-be2d-132e0426cd5b.html",
+        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US"
+      },
+      {
+        "outlet": "mymotherlode.com",
+        "url": "https://mymotherlode.com/news/national/11402873/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us.html",
+        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US"
+      }
+    ],
+    "outlets": 46
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|El presidente rumano} {2|culpa} {3|a Rusia por} {4|los ataques} con {5|drones} {6|contra barcos en el Mar Negro}.",
+    "native": "{1|Romanian President} {2|Blames} {3|Russia for} {5|Drone} {4|Strikes} {6|on Ships in Black Sea}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El presidente rumano}, {1|Nicusor Dan}, {2|declaró} {3|el sábado} {4|que} {5|Rusia} {6|es} {7|responsable de} {8|los ataques} con {9|drones} {10|contra} {11|tres buques mercantes} {12|en el Mar Negro}.",
+          "native": "{1|Romanian President Nicusor Dan} {2|said} {3|Saturday} {4|that} {5|Russia} {6|is} {7|responsible for} {9|drone} {8|attacks} {10|on} {11|three commercial ships} {12|in the Black Sea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Afirmó} que {2|los drones} {3|provenían} {4|de la península de Crimea} {5|y que} {6|formaban} {7|parte} {8|de la agresión rusa}.",
+          "native": "He {1|claimed} {2|the drones} {3|came} {4|from the Crimean Peninsula} {5|and} {6|were} {7|part} {8|of Russian aggression}.",
+          "notes": []
+        },
+        {
+          "target": "El {1|Ministerio de Defensa de Rumanía} {2|confirmó} {3|que} {4|aviones F-16} {5|derribaron} {6|un dron} {7|en la zona} {8|el sábado} {9|por la tarde}.",
+          "native": "{1|Romania’s Defense Ministry} {2|confirmed} {3|that} {4|F-16 jets} {5|shot down} {6|a drone} {7|in the area} {8|on Saturday} {9|afternoon}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El viernes}, {2|tres barcos} {3|fueron alcanzados} {4|por drones en} {5|aguas territoriales} {6|de Rumanía}.",
+          "native": "{2|Three ships} {3|were hit} {4|by drones in} {6|Romanian} {5|waters} {1|on Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dos} {2|de ellos} {3|fueron alcanzados} {4|durante la noche}, {5|y} {6|un tercero} {7|fue impactado} {8|fuera de} {9|las aguas territoriales} {10|de Rumanía}.",
+          "native": "{1|Two} {2|of them} {3|were struck} {4|in the evening}, {5|and} {6|a third} {7|was hit} {8|outside} {10|Romanian} {9|waters}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El capitán} {2|de uno} {3|de los barcos} {4|aún} {5|se encuentra desaparecido}.",
+          "native": "{1|The captain} {2|of one} {3|ship} {5|is} {4|still} {5|missing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una embarcación de rescate} {2|está} {3|intentando} establecer {4|contacto} con {5|la tripulación} {6|de otro barco} {7|que} {8|ha sufrido} {9|daños}.",
+          "native": "{1|A rescue vessel} {2|is} {3|trying to} {4|contact} {5|the crew} {6|of another ship} {7|that} {8|was} {9|damaged}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los ataques} {2|se han producido} {3|en el Mar Negro}, {4|cerca de} {5|los países miembros} {6|de la OTAN}, {7|Rumanía} {8|y} {9|Bulgaria}, {10|desde} {11|el mes de octubre}.",
+          "native": "{1|The attacks} {2|have happened} {3|in the Black Sea} {4|near} {6|NATO} {5|members} {7|Romania} {8|and} {9|Bulgaria} {10|since} {11|October}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La presidenta} de {2|la} {3|Comisión} {2|Europea}, {4|Ursula} {5|von der} {6|Leyen}, {7|condenó} {8|los ataques}, {9|afirmando} que {10|estos} {11|representan una amenaza} {12|para la seguridad europea}.",
+          "native": "{2|European} {3|Commission} {1|President} {4|Ursula} {5|von der} {6|Leyen} {7|condemned} {8|the attacks}, {9|saying} {10|they} {11|threaten} {12|European security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|afirmó que} {3|Europa} {4|apoya a} {5|Rumanía} {6|y} {7|está ayudando} a {8|mejorar} {9|los esfuerzos} de {10|búsqueda} {11|y} {12|rescate}.",
+          "native": "{1|She} {2|said} {3|Europe} {4|supports} {5|Romania} {6|and} {7|is helping} {8|improve} {10|search} {11|and} {12|rescue} {9|efforts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rumanía} {2|ha reforzado} {3|la seguridad} {4|en zonas clave} {5|tras} {6|recientes} {7|intentos} {8|de sabotaje} {9|atribuidos} {10|a Rusia}.",
+          "native": "{1|Romania} {2|has increased} {3|security} {4|around key areas} {5|after} {6|recent} {8|sabotage} {7|attempts} {9|linked} {10|to Russia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|se han visto} {3|drones} {4|en} {5|el espacio aéreo rumano} {6|durante la guerra en Ucrania}.",
+          "native": "{3|Drones} {2|have} {1|also} {2|been seen} {4|in} {5|Romanian airspace} {6|during the war in Ukraine}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T14:00:00+00:00",
+  "id": "2026-12-20-es-b2-romanian-president-blames-russia-for-drone-strikes-on-ships-",
+  "date": "2026-12-20",
+  "published": "2026-12-20T01:32:57+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Romanian President Blames Russia for Drone Strikes on Ships in Black Sea",
+    "url": "https://www.clickorlando.com/news/2026/12/19/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/",
+    "publisher": "clickorlando.com, lbc.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/2026/12/19/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/",
+        "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
+      },
+      {
+        "outlet": "lbc.co.uk",
+        "url": "https://www.lbc.co.uk/article/romania-blames-russia-drone-strikes-5HjdphH_2/",
+        "title": "Russia 'without doubt' behind drone strikes in Nato waters, Romanian president says"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships-3017074",
+        "title": "Arab News | Romania accuses Russia over Black Sea drone attacks on ships"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/",
+        "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea",
+        "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/romania-accuses-russia-over-black-sea-drone-attacks-on-ships",
+        "title": "Romania accuses Russia over Black Sea drone attacks on ships"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/19/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea",
+        "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea"
+      },
+      {
+        "outlet": "hngn.com",
+        "url": "https://www.hngn.com/articles/274171/20261219/romania-blames-russian-drones-strikes-three-ships.htm",
+        "title": "Romania Blames Russian Drones for Strikes on Three Ships"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/19/Russia_accuses_Ukraine_of_Black_Sea_escalation_h/",
+        "title": "Russia accuses Ukraine of Black Sea escalation"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article_443a7018-9daf-5ea6-bbfd-a7c5fd7db9ff.html",
+        "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea"
+      }
+    ],
+    "outlets": 59
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

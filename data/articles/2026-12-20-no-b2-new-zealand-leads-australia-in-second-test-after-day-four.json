@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|New Zealand} {2|leder} {3|Australia} {4|i den andre testkampen} {5|etter dag fire}.",
+    "native": "{1|New Zealand} {2|leads} {3|Australia} {4|in second test} {5|after day four}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|New Zealand} {2|avsluttet} {3|den} {4|fjerde} {3|dagen} {5|i den andre testkampen} {6|mot Australia} {7|med et forsprang på 46 løp}.",
+          "native": "{1|New Zealand} {2|ended} {3|day} {4|four} {5|of the second test} {6|against Australia} {7|with a 46-run lead}.",
+          "notes": []
+        },
+        {
+          "target": "New {1|Zealand}, kjent som \"{2|Black} {3|Caps}\", {4|har scoret} {5|25 poeng} uten å miste noen {6|wicket} {7|i sin} {8|andre} {6|innings}, {9|etter at} {10|Australia} {11|scoret} {6|363}.",
+          "native": "{1|The} {2|Black} {3|Caps} {4|are} {5|25-0} {7|in their} {8|second} {6|innings} {9|after} {10|Australia} {11|scored} {6|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New Zealands bowlers} {2|holdt} {3|hjemmelaget} {4|under press}, {5|men} {6|Australias} spillere i {7|nedre} {8|rekke} {9|kjempet tilbake} {10|og holdt} {11|kampen} {12|jevn}.",
+          "native": "{1|New Zealand’s bowlers} {2|kept} {3|the hosts} {4|under pressure}, {5|but} {6|Australia’s} {7|lower} {8|order} {9|fought} back {10|to keep} {11|the match} {12|close}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Australias} {2|åpningsspiller Travis Head} {3|scoret} {4|151 poeng}, noe {5|som bidro til} {6|at laget} {7|nådde} {8|363}.",
+          "native": "{1|Australia’s} {2|opener Travis Head} {3|made} {4|151} {5|to help} {6|his team} {7|reach} {8|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Head} {2|ble} {3|bare den andre spilleren} {4|som scoret} {5|fem} \"{6|centuries}\" ({5|over 100} poeng) {7|på samme stadion}.",
+          "native": "{1|Head} {2|became} {3|only the second player} {4|to score} {5|five} {6|centuries} {7|at the same ground}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|scoret} {3|16 fireere} {4|og} {5|to seksere} {6|i} løpet {7|av sin innings}.",
+          "native": "{1|He} {2|hit} {3|16 fours} {4|and} {5|two sixes} {6|during} {7|his innings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Josh Inglis} {2|var nesten} i gang med å {3|score} {4|et hundre}, {5|men} {6|ble} {7|tatt} {8|for 99} {9|etter en bommet mulighet}.",
+          "native": "{1|Josh Inglis} {2|nearly} {3|made} {4|his own century} {5|but} {6|was} {7|out} {8|for 99} {9|after a missed chance}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|New Zealands Nathan Smith} {2|tok} {3|fem wickets} {4|for 45 løp}, og dette var {5|hans} {6|tredje} gang {7|han} tok {8|fem wickets} {7|i en kamp}.",
+          "native": "{1|New Zealand’s Nathan Smith} {2|took} {3|5 wickets} {4|for 45 runs}, {5|his} {6|third} {8|five-wicket} {7|haul}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Michael Rae} leverte {2|også} en {3|god} {4|bowlingprestasjon} og {5|tok} {6|4 wickets}.",
+          "native": "{1|Michael Rae} {2|also} {4|bowled} {3|well}, {5|taking} {6|4 wickets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New Zealands åpningsspillere}, {2|Tom Latham} {3|og} {4|Devon Conway}, {5|skal} {6|fortsette å} {7|slå}, noe som {8|gir} {9|laget} {10|en mulighet} {11|til å øke} {12|ledelsen}.",
+          "native": "{1|The Black Caps}’ {1|openers} {2|Tom Latham} {3|and} {4|Devon Conway} {5|are set} {6|to continue} {7|batting}, {8|giving} {9|their team} {10|a chance} {11|to increase} {12|the lead}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T00:00:00+00:00",
+  "id": "2026-12-20-no-b2-new-zealand-leads-australia-in-second-test-after-day-four",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:59:15+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "New Zealand leads Australia in second test after day four",
+    "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+    "publisher": "nzherald.co.nz, rnz.co.nz",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      },
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      },
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

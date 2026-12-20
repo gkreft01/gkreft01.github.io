@@ -1,0 +1,111 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Sydney} {2|skal være vertskap} {3|for Earthshot-prisen} {4|i 2027}.",
+    "native": "{1|Sydney} {2|to host} {3|Earthshot Prize} {4|in 2027}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Prins William} {2|har kunngjort} at {3|Sydney} {4|vil være vertskap} {5|for Earthshot-prisen} {6|i 2027}.",
+          "native": "{1|Prince William} {2|has announced} {3|Sydney} {4|will host} {5|the Earthshot Prize} {6|in 2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|sa at} {3|byen} {4|og} {5|omlandet} {6|står overfor} {7|mange miljøutfordringer}.",
+          "native": "{1|He} {2|said} {3|the city} {4|and} {5|its area} {6|are facing} {7|many environmental challenges}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Arrangementet} {2|vil fokusere på} {3|Australia}, {4|New Zealand} {5|og} {6|Stillehavsøyene}, {7|som} {8|har} {9|viktige naturområder}.",
+          "native": "{1|The event} {2|will highlight} {3|Australia}, {4|New Zealand}, {5|and} {6|the Pacific Islands}, {7|which} {8|have} {9|important natural areas}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|William} {2|bekreftet} {3|nyheten} {4|i en video} som {5|inkluderte} {6|Cate Blanchett}, {7|Robert Irwin} {8|og} {9|Kylie Minogue}.",
+          "native": "{1|William} {2|confirmed} {3|the news} {4|in a video} {5|with} {6|Cate Blanchett}, {7|Robert Irwin}, {8|and} {9|Kylie Minogue}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ledere} {2|fra} {3|urfolkssamfunn} {4|og} {5|miljøorganisasjoner} {2|fra} {6|regionen} {7|var} {8|også} til {7|stede}.",
+          "native": "{3|Indigenous} {1|leaders} {4|and} {5|environmental groups} {2|from} {6|the region} {8|also} {7|appeared}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Prisen} {2|har som mål} {3|å belønne} {4|ideer} {5|som} {6|bidrar til} {7|å beskytte} {8|planeten}.",
+          "native": "{1|The prize} {2|aims} {3|to reward} {4|ideas} {5|that} {6|help} {7|protect} {8|the planet}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Den {1|tidligere} {2|statsministeren} i {3|New} {4|Zealand}, {5|Jacinda} {6|Ardern}, {7|roste} {8|avgjørelsen}.",
+          "native": "{1|Former} {3|New} {4|Zealand} {2|prime minister} {5|Jacinda} {6|Ardern} {7|praised} {8|the decision}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hun} {2|sa at} {3|regionen} {4|har} {5|sterke lokalsamfunn} {6|som jobber} {7|med løsninger for klimaendringer}.",
+          "native": "{1|She} {2|said} {3|the region} {4|has} {5|strong communities} {6|working} {7|on climate solutions}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Prisen} {2|vil gi} {3|fem vinnere} {4|1} {5|million} {4|pund} {6|for å støtte} {7|prosjektene deres}.",
+          "native": "{1|The prize} {2|will give} {3|five winners} £{4|1} {5|million} {6|to support} {7|their projects}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T18:45:00+00:00",
+  "id": "2026-12-20-no-b1-sydney-to-host-earthshot-prize-in-2027",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:18:35+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Sydney to host Earthshot Prize in 2027",
+    "url": "https://www.standard.co.uk/news/environment/new-zealand-australia-pacific-islands-prince-of-wales-jacinda-ardern-b1309633.html",
+    "publisher": "standard.co.uk, perthnow.com.au",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "standard.co.uk",
+        "url": "https://www.standard.co.uk/news/environment/new-zealand-australia-pacific-islands-prince-of-wales-jacinda-ardern-b1309633.html",
+        "title": "Sydney named as host city of William's Earthshot Prize awards"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/environment/australian-city-announced-as-2027-earthshot-prize-host-c-23322474",
+        "title": "Australian city announced as 2027 Earthshot Prize host"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "standard.co.uk",
+        "url": "https://www.standard.co.uk/news/environment/australia-new-zealand-prince-of-wales-kate-jacinda-ardern-b1309633.html",
+        "title": "Sydney named as host city of William's Earthshot Prize awards"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/environment/australian-city-announced-as-2027-earthshot-prize-host-c-23322474",
+        "title": "Australian city announced as 2027 Earthshot Prize host"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

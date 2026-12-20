@@ -1,0 +1,111 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Truffatori} {2|informatici} {3|hanno sottratto} {4|92 crore} di {3|rupie} {5|dai} conti {6|della BCCI} (Board of Control for Cricket in India) {7|e} da {8|quelli} {9|governativi}.",
+    "native": "{2|Cyber} {1|Fraudsters} {3|Siphoned} Rs {4|92 Crore} {5|From} {6|BCCI} {7|and} {9|Government} {8|Accounts}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|I truffatori informatici} {2|hanno sottratto} {3|92} {4|milioni di rupie} {5|da due conti} {6|collegati} {7|alla BCCI} ({7|Board} of Control for Cricket in India) {8|e al programma} \"{9|Gram} {10|Sadak} {11|Yojana}\" {12|del governo} {13|del Maharashtra}.",
+          "native": "{1|Cyber fraudsters} {2|took} {4|Rs} {3|92} {4|crore} {5|from two accounts} {6|linked to} {7|the BCCI} {8|and} {13|the Maharashtra} {12|government's} {9|Gram} {10|Sadak} {11|Yojana}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La frode} {2|è avvenuta} {3|tra} il {4|14} {5|e} il {6|17} {7|dicembre}.",
+          "native": "{1|The fraud} {2|happened} {3|between} {7|December} {4|14} {5|and} {6|17}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La polizia} {2|ha dichiarato} che {3|gli aggressori} {4|hanno sfruttato} {5|delle vulnerabilità} {6|nel sistema online della Banca del Maharashtra} {7|per rubare} {8|i fondi}.",
+          "native": "{1|Police} {2|said} {3|the attackers} {4|used} {5|weaknesses} {6|in the Bank of Maharashtra's online system} {7|to steal} {8|the money}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Sono stati prelevati} {2|3},{3|5 crore} di {4|rupie} {5|dal conto della BCCI}, {6|mentre} {7|quasi} {8|88} {9|crore} {10|di rupie} {11|sono stati trasferiti} {12|da un conto collegato al governo}.",
+          "native": "{4|Rs} {2|3}.{3|5 crore} {1|was taken} {5|from the BCCI account}, {6|while} {7|nearly} {10|Rs} {8|88} {9|crore} {11|was transferred} {12|from the government-linked account}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La polizia} {2|ha dichiarato} che {3|gli aggressori} {4|hanno sfruttato} {5|delle vulnerabilità} {6|nel} {5|sistema} {7|di sicurezza} {8|del portale online della banca} {9|per accedere} {10|ai conti} {11|e} {12|trasferire} {13|i fondi}.",
+          "native": "{1|Police} {2|said} {3|the attackers} {4|used} {7|security} {5|flaws} {6|in} {8|the bank's online portal} {9|to access} {10|the accounts} {11|and} {12|move} {13|the funds}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|È stata aperta} {2|un'indagine} {3|presso} {4|l'unità} {5|di polizia} {6|informatica} della {7|città} {8|di Pune}.",
+          "native": "{2|A case} {1|was registered} {3|at} {8|Pune} {7|City} {5|Police's} {6|Cyber Crime} {4|Cell}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banca} {2|ha dichiarato} {3|di} {4|aver adottato} {5|misure} {6|per gestire} {7|l'incidente} {8|e} {9|non prevede} {10|problemi significativi per} {11|le sue attività}.",
+          "native": "{1|The bank} {2|said} {3|it} {4|has taken} {5|steps} {6|to deal with} {7|the incident} {8|and} {9|does not expect} {10|major problems with} {11|its operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È} in {2|corso} {3|un'indagine} {4|approfondita} {5|per identificare} {6|i responsabili}.",
+          "native": "{3|A} {4|full} {3|investigation} {1|is} {2|ongoing} {5|to find} {6|those involved}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T20:15:00+00:00",
+  "id": "2026-12-20-it-b2-cyber-fraudsters-siphoned-rs-92-crore-from-bcci-and-governme",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:29:58+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Cyber Fraudsters Siphoned Rs 92 Crore From BCCI and Government Accounts",
+    "url": "https://news.webindia123.com/news/Articles/India/20261220/4535166.html",
+    "publisher": "webindia123.com, rediff.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/India/20261220/4535166.html",
+        "title": "Rs 92 crore cyber fraud at Bank of Maharashtra; BCCI, Maharashtra Government accounts targeted"
+      },
+      {
+        "outlet": "rediff.com",
+        "url": "https://www.rediff.com/news/report/rs-92-crore-siphoned-from-bank-of-maharashtra-by-cybercriminals/20261219.htm",
+        "title": "Bank Of Maharashtra Cyber Fraud: Rs 92 Crore Siphoned From BCCI, CM Gram Sadak Yojana Accounts"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/pune/bank-of-maharashtra-cyber-fraud-92-crore-stolen-from-bcci-maharashtra-govt-accounts",
+        "title": "Bank Of Maharashtra Cyber Fraud: ₹92 Crore Stolen From BCCI, Maharashtra Govt Accounts"
+      },
+      {
+        "outlet": "rediff.com",
+        "url": "https://www.rediff.com/news/report/rs-92-crore-siphoned-from-bank-of-maharashtra-by-cybercriminals/20261219.htm",
+        "title": "Bank Of Maharashtra Cyber Fraud: Rs 92 Crore Siphoned From BCCI, CM Gram Sadak Yojana Accounts"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/India/20261220/4535166.html",
+        "title": "Rs 92 crore cyber fraud at Bank of Maharashtra; BCCI, Maharashtra Government accounts targeted"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|La Nouvelle-Zélande} est {2|en tête} {3|de l'Australie} {4|lors du deuxième test} {5|après la quatrième journée}.",
+    "native": "{1|New Zealand} {2|leads} {3|Australia} {4|in second test} {5|after day four}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Nouvelle-Zélande} {2|a terminé} {3|la} {4|quatrième} {3|journée} {5|du} {6|deuxième} {7|test} {8|contre l'Australie} {9|avec une avance de 46 points}.",
+          "native": "{1|New Zealand} {2|ended} {3|day} {4|four} {5|of the} {6|second} {7|test} {8|against Australia} {9|with a 46-run lead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'équipe} {2|de Nouvelle-Zélande}, {1|les} \"{2|Black} {1|Caps}\", {3|a marqué} {4|25 points} sans perdre de wicket {5|lors} {6|de son deuxième प}ा{6|र}ी, {7|après que} {8|l'Australie} {9|ait totalisé} {10|363 points}.",
+          "native": "{1|The} {2|Black} {1|Caps} {3|are} {4|25-0} {5|in} {6|their second innings} {7|after} {8|Australia} {9|scored} {10|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les lanceurs de Nouvelle-Zélande} {2|ont mis} {3|les joueurs locaux} {4|sous pression}, {5|mais} {6|la partie basse de l'équipe australienne} {7|a réagi} {8|pour maintenir} {9|le match} {10|serré}.",
+          "native": "{1|New Zealand’s bowlers} {2|kept} {3|the hosts} {4|under pressure}, {5|but} {6|Australia’s lower order} {7|fought back} {8|to keep} {9|the match} {10|close}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'Australien} {2|Travis Head} {3|a marqué} {4|151 points}, {5|contribuant} ainsi {6|à} ce que {7|son équipe} {8|atteigne} un total {9|de 363}.",
+          "native": "{1|Australia’s} {2|opener Travis Head} {3|made} {4|151} {6|to} {5|help} {7|his team} {8|reach} {9|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Head} {2|est devenu} {3|le deuxième joueur} {4|à marquer} {5|cinq centenaires} {6|sur le même terrain}.",
+          "native": "{1|Head} {2|became} {3|only the second player} {4|to score} {5|five centuries} {6|at the same ground}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a marqué} {3|16 points} grâce à des coups simples {4|et} {5|2 points} grâce à des {6|coups} au-dessus de la limite {7|pendant son passage} au bâton.",
+          "native": "{1|He} {2|hit} {3|16 fours} {4|and} {5|two} {6|sixes} {7|during his innings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Josh Inglis} {2|a failli} {3|marquer} {4|un} {5|siècle}, {6|mais} il {7|a été} {8|éliminé} {9|pour 99} {10|après une occasion manquée}.",
+          "native": "{1|Josh Inglis} {2|nearly} {3|made} {4|his} {3|own} {5|century} {6|but} {7|was} {8|out} {9|for 99} {10|after a missed chance}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le Néo-Zélandais Nathan Smith} {2|a pris} {3|5 wickets} {4|pour 45 runs}, {5|ce} qui constitue son {6|troisième} \"{7|five-wicket} {8|haul}\".",
+          "native": "{1|New Zealand’s Nathan Smith} {2|took} {3|5 wickets} {4|for 45 runs}, {5|his} {6|third} {7|five-wicket} {8|haul}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Michael Rae} a {2|également} réalisé {3|une bonne performance} {4|au lancer}, en {5|prenant} {6|4 wickets}.",
+          "native": "{1|Michael Rae} {2|also} {4|bowled} {3|well}, {5|taking} {6|4 wickets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les ouvreurs} de {2|l'équipe} {3|de Nouvelle-Zélande}, {4|Tom Latham} {5|et} {6|Devon Conway}, {7|vont} {8|continuer à} {9|frapper}, {10|offrant} {11|à leur équipe} {12|la possibilité} {13|d'augmenter} {14|son avance}.",
+          "native": "{2|The} {3|Black} {2|Caps}’ {1|openers} {4|Tom Latham} {5|and} {6|Devon Conway} {7|are set} {8|to continue} {9|batting}, {10|giving} {11|their team} {12|a chance} {13|to increase} {14|the lead}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T00:00:00+00:00",
+  "id": "2026-12-20-fr-b2-new-zealand-leads-australia-in-second-test-after-day-four",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:42:05+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "New Zealand leads Australia in second test after day four",
+    "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+    "publisher": "nzherald.co.nz, rnz.co.nz",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      },
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      },
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

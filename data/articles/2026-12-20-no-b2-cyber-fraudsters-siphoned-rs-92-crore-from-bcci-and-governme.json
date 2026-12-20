@@ -1,0 +1,111 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Cyberkriminelle} {2|har tappet} {3|92 crore} {4|rupier} {5|fra} {6|kontoer} tillagt {5|av} {7|BCCI} ({7|Det indiske cricketforbundet}) {8|og} {9|statlige} institusjoner.",
+    "native": "{1|Cyber Fraudsters} {2|Siphoned} {4|Rs} {3|92 Crore} {5|From} {7|BCCI} {8|and} {9|Government} {6|Accounts}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Cyberkriminelle} {2|har tatt ut} {3|92 crore} {4|rupees} {5|fra} {6|to kontoer} som {7|er knyttet} {8|til} {9|det} indiske cricketforbundet ({10|BCCI}) {11|og} {12|Maharashtra-regjeringens} \"{13|Gram} {14|Sadak} {15|Yojana}\"-program.",
+          "native": "{1|Cyber fraudsters} {2|took} {4|Rs} {3|92 crore} {5|from} {6|two accounts} {7|linked} {8|to} {9|the} {10|BCCI} {11|and} {12|the Maharashtra government's} {13|Gram} {14|Sadak} {15|Yojana}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Svindelen} {2|fant sted} {3|mellom 14}. {3|og 17}. {3|desember}.",
+          "native": "{1|The fraud} {2|happened} {3|between December 14 and 17}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politiet} {2|opplyste} at {3|angriperne} {4|utnyttet} {5|svakheter} {6|i Bank of Maharashtras online-system} {7|for å stjele} {8|pengene}.",
+          "native": "{1|Police} {2|said} {3|the attackers} {4|used} {5|weaknesses} {6|in the Bank of Maharashtra's online system} {7|to steal} {8|the money}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|3},{2|5 crore} {3|rupier} {4|ble tatt} {5|fra BCCI-kontoen}, {6|mens} {7|nesten 88 crore rupier} {8|ble overført} {9|fra en konto knyttet til staten}.",
+          "native": "{3|Rs} {1|3}.{2|5 crore} {4|was taken} {5|from the BCCI account}, {6|while} {7|nearly Rs 88 crore} {8|was transferred} {9|from the government-linked account}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politiet} {2|opplyste} at {3|angriperne} {4|utnyttet} {5|sikkerhetshull} {6|i bankens nettbaserte plattform} {7|for å få tilgang} {8|til kontoene} {9|og} {10|overføre} {11|midlene}.",
+          "native": "{1|Police} {2|said} {3|the attackers} {4|used} {5|security flaws} {6|in the bank's online portal} {7|to access} {8|the accounts} {9|and} {10|move} {11|the funds}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En sak} {2|ble registrert} {3|hos} {4|politiets} {5|avdeling} {6|for cyberkriminalitet} {7|i} {8|Pune}.",
+          "native": "{1|A case} {2|was registered} {3|at} {8|Pune} {7|City} {4|Police's} {6|Cyber Crime} {5|Cell}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Banken} {2|opplyste} at {3|de} {4|har iverksatt} {5|tiltak} {6|for å} {7|håndtere} {8|hendelsen}, {9|og} at {10|de ikke forventer} {11|store problemer} {12|knyttet til driften}.",
+          "native": "{1|The bank} {2|said} {3|it} {4|has taken} {5|steps} {6|to} {7|deal with} {8|the incident} {9|and} {10|does not expect} {11|major problems} {12|with its operations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En fullstendig etterforskning} {2|pågår} {3|for å finne} {4|de som} {5|er involvert}.",
+          "native": "{1|A full investigation} {2|is ongoing} {3|to find} {4|those} {5|involved}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-19T20:15:00+00:00",
+  "id": "2026-12-20-no-b2-cyber-fraudsters-siphoned-rs-92-crore-from-bcci-and-governme",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:37:36+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Cyber Fraudsters Siphoned Rs 92 Crore From BCCI and Government Accounts",
+    "url": "https://news.webindia123.com/news/Articles/India/20261220/4535166.html",
+    "publisher": "webindia123.com, rediff.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/India/20261220/4535166.html",
+        "title": "Rs 92 crore cyber fraud at Bank of Maharashtra; BCCI, Maharashtra Government accounts targeted"
+      },
+      {
+        "outlet": "rediff.com",
+        "url": "https://www.rediff.com/news/report/rs-92-crore-siphoned-from-bank-of-maharashtra-by-cybercriminals/20261219.htm",
+        "title": "Bank Of Maharashtra Cyber Fraud: Rs 92 Crore Siphoned From BCCI, CM Gram Sadak Yojana Accounts"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/pune/bank-of-maharashtra-cyber-fraud-92-crore-stolen-from-bcci-maharashtra-govt-accounts",
+        "title": "Bank Of Maharashtra Cyber Fraud: ₹92 Crore Stolen From BCCI, Maharashtra Govt Accounts"
+      },
+      {
+        "outlet": "rediff.com",
+        "url": "https://www.rediff.com/news/report/rs-92-crore-siphoned-from-bank-of-maharashtra-by-cybercriminals/20261219.htm",
+        "title": "Bank Of Maharashtra Cyber Fraud: Rs 92 Crore Siphoned From BCCI, CM Gram Sadak Yojana Accounts"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/India/20261220/4535166.html",
+        "title": "Rs 92 crore cyber fraud at Bank of Maharashtra; BCCI, Maharashtra Government accounts targeted"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

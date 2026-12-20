@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Neuseeland} {2|führt} {3|im zweiten Testspiel} {2|gegen} {4|Australien} {5|nach} dem {6|vierten} {7|Spieltag}.",
+    "native": "{1|New Zealand} {2|leads} {4|Australia} {3|in second test} {5|after} {7|day} {6|four}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Neuseeland} {2|beendete} {3|den} {4|vierten} {5|Spieltag} {6|des} {4|zweiten} {7|Testspiels} {8|gegen Australien} {9|mit einem} {10|Vorsprung} von {11|46 Runs}.",
+          "native": "{1|New Zealand} {2|ended} {5|day} {4|four} {3|of} {6|the} {4|second} {7|test} {8|against Australia} {9|with a} {11|46-run} {10|lead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Black Caps} {2|haben} {3|im zweiten Innings} {4|25 Punkte} erzielt, {5|nachdem} {6|Australien} {7|363 Punkte} {8|erreicht hatte}.",
+          "native": "{1|The Black Caps} {2|are} {4|25-0} {3|in their second innings} {5|after} {6|Australia} {8|scored} {7|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bowler Neuseelands} {2|setzten} {3|die Heimmannschaft} {4|unter Druck}, {5|aber} {6|die unteren Reihen Australiens} {7|wehrten sich} und {8|sorgten} dafür, dass {9|das Spiel} {10|spannend} {11|blieb}.",
+          "native": "{1|New Zealand’s bowlers} {2|kept} {3|the hosts} {4|under pressure}, {5|but} {6|Australia’s lower order} {7|fought back} {8|to} {11|keep} {9|the match} {10|close}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Der {1|australische} {2|Eröffner Travis Head} {3|erzielte} {4|151 Runs} {5|und trug} damit {6|dazu} {5|bei}, dass {7|sein Team} {8|363 Runs} {9|erreichte}.",
+          "native": "{1|Australia’s} {2|opener Travis Head} {3|made} {4|151} {5|to} {6|help} {7|his team} {9|reach} {8|363}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Head} {2|wurde} {3|erst der zweite Spieler}, {3|der} {4|an demselben Ort} {5|fünf Hunderter} {6|erzielt} hat.",
+          "native": "{1|Head} {2|became} {3|only the second player to} {6|score} {5|five centuries} {4|at the same ground}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|erzielte} {3|während seiner Innings} {4|16 Vierer} {5|und} {6|zwei Sechser}.",
+          "native": "{1|He} {2|hit} {4|16 fours} {5|and} {6|two sixes} {3|during his innings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Josh Inglis} {2|erzielte} {3|fast} {4|ein Jahrhundert}, {5|wurde} {6|aber} {7|nach einer vergebenen Chance} {8|für} {9|99 Runs} {5|aus}.",
+          "native": "{1|Josh Inglis} {3|nearly} {2|made} {4|his own century} {6|but} {5|was} {9|out} {8|for} {9|99} {7|after a missed chance}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Neuseeländer Nathan Smith} {2|nahm} {3|fünf} {4|Wickets} {5|für 45} {4|Runs} und erzielte damit {6|seinen dritten Fünferpack}.",
+          "native": "{1|New Zealand’s Nathan Smith} {2|took} {3|5} {4|wickets} {5|for 45} {4|runs}, {6|his third five-wicket haul}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Michael Rae} {2|warf} {3|ebenfalls} {4|gut} {5|und nahm} {6|4 Wickets}.",
+          "native": "{1|Michael Rae} {3|also} {2|bowled} {4|well}, {5|taking} {6|4 wickets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Eröffner der Black Caps}, {2|Tom Latham} {3|und} {4|Devon Conway}, {5|werden voraussichtlich} {6|weiterhin} {7|am Schlag} sein, {8|was} {9|ihrem Team} {10|die Möglichkeit} {8|gibt}, {11|den Vorsprung} {12|auszubauen}.",
+          "native": "{1|The Black Caps}’ {1|openers} {2|Tom Latham} {3|and} {4|Devon Conway} {5|are set} {6|to continue} {7|batting}, {8|giving} {9|their team} {10|a chance} {12|to increase} {11|the lead}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T00:00:00+00:00",
+  "id": "2026-12-20-de-b2-new-zealand-leads-australia-in-second-test-after-day-four",
+  "date": "2026-12-20",
+  "published": "2026-12-20T02:46:15+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "New Zealand leads Australia in second test after day four",
+    "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+    "publisher": "nzherald.co.nz, rnz.co.nz",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      },
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/sport/3273258/black-caps-topple-australia-for-first-innings-lead-in-adelaide-test",
+        "title": "Black Caps topple Australia for first innings lead in Adelaide test"
+      },
+      {
+        "outlet": "nzherald.co.nz",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-live-updates-second-test-day-four-from-adelaide-oval/2ULUTNXPTZCZVEX5UWQUVMGT4M/",
+        "title": "Black Caps v Australia live updates: Second test, day four from Adelaide Oval"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
