@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Las violentas protestas} {2|en Tel Aviv} {3|dejan} a {4|43 policías} {5|heridos}.",
+    "native": "{1|Violent protests} {2|in Tel Aviv} {3|leave} {4|43 police} {5|injured}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Las violentas protestas} que tuvieron lugar {2|en Tel Aviv} {3|el sábado} {4|dejaron} a {5|43} {6|agentes} de {7|policía} {8|heridos}.",
+          "native": "{1|Violent protests} {2|in Tel Aviv} {4|left} {5|43} {7|police} {6|officers} {8|injured} {3|on Saturday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los seguidores} {2|del ex primer ministro Benjamin Netanyahu} {3|se enfrentaron} {4|a la policía} {5|después de} {6|reunirse} {7|para protestar} {8|contra} {9|el nuevo gobierno} {10|liderado} {11|por Gadi Eisenkot}.",
+          "native": "{1|Supporters} {2|of former Prime Minister Benjamin Netanyahu} {3|clashed} {4|with police} {5|after} {6|gathering} {7|to protest} {8|against} {9|the new government} {10|led} {11|by Gadi Eisenkot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según} {2|los informes policiales}, {3|las manifestaciones} {4|se tornaron} {5|violentas}, {6|con manifestantes} que {7|lanzaban} {8|piedras} {9|e} {10|iniciaban} {11|incendios}.",
+          "native": "{3|The demonstrations} {4|turned} {5|violent}, {6|with protesters} {7|throwing} {8|stones} {9|and} {10|setting} {11|fires}, {1|according to} {2|police reports}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El Primer Ministro israelí}, {1|Gadi Eisenkot}, {2|instó} {3|a los líderes políticos} {4|a actuar} {5|con responsabilidad} {6|y} {7|evitar} {8|la violencia}.",
+          "native": "{1|Israeli Prime Minister Gadi Eisenkot} {2|called on} {3|political leaders} {4|to act} {5|responsibly} {6|and} {7|avoid} {8|violence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|las palabras} {3|tienen} {4|significado} {5|y} {6|advirtió} {7|que} {8|las declaraciones incendiarias} {9|podrían} {10|tener} {11|consecuencias peligrosas}.",
+          "native": "{1|He said} {2|words} {3|have} {4|meaning} {5|and} {6|warned} {7|that} {8|inflammatory statements} {9|could} {10|lead to} {11|dangerous consequences}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot} {2|instó} {3|a la oposición} {4|y} a {5|los manifestantes} {6|a mostrar} {7|moderación}, {8|afirmando} que {9|la violencia} que {10|se ha visto} {11|en las calles} {12|tiene} {13|efectos graves}.",
+          "native": "{1|Eisenkot} {2|urged} {3|the opposition} {4|and} {5|protesters} {6|to show} {7|restraint}, {8|saying} {9|the violence} {10|seen} {11|in the streets} {12|had} {13|serious effects}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El ministro de Seguridad}, {1|Yair Golan}, {2|culpó} a {3|Netanyahu} {4|de los disturbios}, {5|acusándolo} {6|de incitar al odio contra la policía}.",
+          "native": "{1|Security Minister Yair Golan} {2|blamed} {3|Netanyahu} {4|for the unrest}, {5|accusing him} {6|of inciting hatred against police}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Netanyahu}, en {2|un} {3|mensaje} {4|en video}, {5|instó} a {6|la continuación} de {7|las protestas} {8|contra el nuevo gobierno}.",
+          "native": "{1|Netanyahu}, in {2|a} {4|video} {3|message}, {5|called for} {6|continued} {7|protests} {8|against the new government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el gobierno} {3|no tenía} {4|una} \"{4|mayoría judía}\" {5|y}, {5|por} lo tanto, {6|no era} {7|legítimo}.",
+          "native": "{1|He said} {2|the government} {3|did not have} {4|a} '{4|Jewish majority}' {5|and} {6|was not} {7|legitimate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La policía} {2|declaró} {3|que} {4|estaba trabajando} {5|para restablecer} {6|el orden} {7|y} {8|proteger} {9|la seguridad pública}.",
+          "native": "{1|Police} {2|said} {3|they} {4|were working} {5|to restore} {6|order} {7|and} {8|protect} {9|public safety}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T00:45:00+00:00",
+  "id": "2026-12-20-es-b2-violent-protests-in-tel-aviv-leave-43-police-injured",
+  "date": "2026-12-20",
+  "published": "2026-12-20T12:56:14+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Violent protests in Tel Aviv leave 43 police injured",
+    "url": "http://www.theusnews.com/news/279514815/words-have-meaning-eisenkot-urges-netanyahu-opposition-to-act-responsibly-after-violent-protests-in-tel-aviv",
+    "publisher": "theusnews.com, ghanamma.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "theusnews.com",
+        "url": "http://www.theusnews.com/news/279514815/words-have-meaning-eisenkot-urges-netanyahu-opposition-to-act-responsibly-after-violent-protests-in-tel-aviv",
+        "title": "\"Words have meaning\": Eisenkot urges Netanyahu, opposition to act responsibly after violent protests in Tel Aviv"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/20/netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured-2/",
+        "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "sbs.com.au",
+        "url": "https://www.sbs.com.au/news/article/police-injured-at-protests-in-israel-as-netanyahu-calls-for-new-government-to-be-toppled/dz2kfac8r",
+        "title": "Police injured at protests in Israel as Netanyahu calls for new government to be toppled"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+        "title": "Netanyahu calls for toppling of Eisenkot government as violent Israeli protests reignite"
+      },
+      {
+        "outlet": "whbl.com",
+        "url": "https://whbl.com/2026/12/19/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent/",
+        "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent"
+      },
+      {
+        "outlet": "odt.co.nz",
+        "url": "https://www.odt.co.nz/news/world/hundreds-arrested-in-latest-wave-of-anti-government-protests-in-france-jbtmpqx9",
+        "title": "Hundreds arrested in latest wave of anti-government protests in France"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/six-police-officers-injured-at-protests-against-new-israeli-govt",
+        "title": "Twenty-nine police officers injured at protests against new Israeli govt"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16382889/Chaos-erupts-Tel-Aviv-thousands-protesters-clash-police.html",
+        "title": "Chaos erupts in Tel Aviv as thousands of protesters clash with riot police in demonstration against Israel's new government"
+      },
+      {
+        "outlet": "bgnes.com",
+        "url": "http://www.bgnes.com/society/29-police-officers-injured-in-tel-aviv-riots",
+        "title": "29 police officers injured in Tel Aviv riots"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/twenty-nine-police-wounded-protests-against-new-israeli-govt-turns-violent",
+        "title": "Twenty-nine police wounded as protests against new Israeli govt turns violent"
+      }
+    ],
+    "outlets": 80
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

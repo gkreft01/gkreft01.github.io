@@ -1,0 +1,145 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Los ataques militares estadounidenses} causaron {2|la muerte} {3|de cuatro personas en} {4|el Caribe}, mientras que {5|tres} {6|sobrevivieron en} {7|el Pacífico}.",
+    "native": "{1|US military strikes} {2|kill} {3|four in} {4|Caribbean}, {5|three} {6|survive in} {7|Pacific}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Las} {2|fuerzas} armadas {3|estadounidenses} {4|mataron} {5|a cuatro personas} {6|en un ataque} {7|contra una embarcación en el mar Caribe}, {8|mientras que} {9|tres sobrevivientes} {10|fueron encontrados} {11|en el océano Pacífico oriental}.",
+          "native": "{1|The} {3|US} {2|military} {4|killed} {5|four people} {6|in a strike} {7|on a boat in the Caribbean Sea}, {8|while} {9|three survivors} {10|were found} {11|in the eastern Pacific Ocean}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ambos ataques} {2|formaron} {3|parte de} {4|los esfuerzos} {5|del gobierno} {6|de Trump} {7|contra} {8|los traficantes de drogas} {9|en América Latina}.",
+          "native": "{1|Both attacks} {2|were} {3|part of} the {6|Trump} {5|administration’s} {4|efforts} {7|against} {8|drug traffickers} {9|in Latin America}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "El {1|Comando} {2|Sur} {3|de Estados Unidos} {4|declaró que} {5|las embarcaciones} {6|fueron utilizadas para} {7|el tráfico} {8|de drogas} {9|y} que {10|se compartió} {11|información de inteligencia} {12|antes de los ataques}.",
+          "native": "{3|US} {2|Southern} {1|Command} {4|said} {5|the boats} {6|were used for} {8|drug} {7|smuggling} {9|and} {10|shared} {11|intelligence} {12|before the strikes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El comunicado} {2|indicó que} {3|los ataques} {4|ocurrieron} {5|en aguas internacionales}, {6|y que} {7|los supervivientes} {8|fueron trasladados} {9|a Colombia}.",
+          "native": "{1|The command} {2|said} {3|the attacks} {4|happened} {5|in international waters}, {6|with} {7|survivors} {8|taken} {9|to Colombia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Guardia Costera} {2|ayudó} a {3|rescatar} {4|a las tres personas} {5|después del impacto}.",
+          "native": "{1|The Coast Guard} {2|helped} {3|rescue} {4|the three people} {5|after the strike}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El presidente Trump} {2|afirmó que} {3|los ataques} {4|forman} {5|parte} {6|de un conflicto armado con} los {7|cárteles} {8|y} {9|que} {10|contribuyen} a {11|reducir} {12|el suministro de drogas} {13|y} {14|las sobredosis} {15|en Estados Unidos}.",
+          "native": "{1|President Trump} {2|claimed} {3|the attacks} {4|are} {5|part} {6|of an armed conflict with} {7|cartels} {8|and} {10|said} {9|they} {11|reduce} {12|drug supply} {13|and} {14|overdoses} {15|in the US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sin embargo}, {2|los críticos} {3|argumentan} que {4|las operaciones} {5|son} {6|ilegales} {7|e} {8|ineficaces}, {9|ya que gran parte} {10|del fentanilo} {11|ingresa} {12|a Estados Unidos} {13|a través} de {14|rutas terrestres} {15|provenientes de México}.",
+          "native": "{1|However}, {2|critics} {3|say} {4|the strikes} {5|are} {6|illegal} {7|and} {8|ineffective}, {9|as much} {10|fentanyl} {11|enters} {12|the US} {13|through} {14|land routes} {15|from Mexico}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los ataques} {2|han} {3|provocado} {4|desafíos legales}, {5|incluyendo} {6|demandas presentadas} {7|por pescadores ecuatorianos} {8|y} {9|familiares} {10|de trinitarios fallecidos}.",
+          "native": "{1|The attacks} {2|have} {3|led to} {4|legal challenges}, {5|including} {6|lawsuits} {7|from Ecuadorian fishermen} {8|and} {9|families} {10|of killed Trinidadians}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El número de víctimas mortales} {2|de estos ataques} {3|asciende} {4|actualmente} {5|a 257} {6|desde septiembre de 2025}.",
+          "native": "{1|The death toll} {2|from such strikes} {4|now} {3|stands} {5|at 257} {6|since September 2025}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T00:45:00+00:00",
+  "id": "2026-12-20-es-b2-us-military-strikes-kill-four-in-caribbean-three-survive-in-",
+  "date": "2026-12-20",
+  "published": "2026-12-20T13:17:49+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "US military strikes kill four in Caribbean, three survive in Pacific",
+    "url": "https://www.standard.net.au/story/9412301/us-kills-four-in-strike-on-alleged-caribbean-drug-boat/",
+    "publisher": "standard.net.au, theintelligencer.net",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "standard.net.au",
+        "url": "https://www.standard.net.au/story/9412301/us-kills-four-in-strike-on-alleged-caribbean-drug-boat/",
+        "title": "US kills four in strike on alleged Caribbean drug boat"
+      },
+      {
+        "outlet": "theintelligencer.net",
+        "url": "https://www.theintelligencer.net/news/top-headlines/2026/12/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/",
+        "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "kxl.com",
+        "url": "https://www.kxl.com/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/",
+        "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/politics/3-people-survive-us/6T6I5TBXLAYT7D4QWPXGLUC34M/",
+        "title": "3 survive US strike on alleged drug-smuggling vessel in eastern Pacific"
+      },
+      {
+        "outlet": "singletonargus.com.au",
+        "url": "https://www.singletonargus.com.au/story/9412301/three-survive-us-strike-on-drug-boat-in-pacific/",
+        "title": "Three survive US strike on drug boat in Pacific"
+      },
+      {
+        "outlet": "wlky.com",
+        "url": "https://www.wlky.com/article/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel/74750829",
+        "title": "3 people survive US military strike on alleged drug-smuggling vessel"
+      },
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific,194398",
+        "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+      },
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/northamerica/20261220/5bfed099842245399aa3f5cbe3f9d1a3/c.html",
+        "title": "3 rescued after U.S. military strike on suspected drug boat off South America: media-Xinhua"
+      },
+      {
+        "outlet": "foxreno.com",
+        "url": "https://foxreno.com/news/nation-world/three-survive-us-strike-on-alleged-drug-smuggling-boat-in-pacific",
+        "title": "Three survive US strike on alleged drug-smuggling boat in Pacific"
+      },
+      {
+        "outlet": "abc30.com",
+        "url": "https://abc30.com/story/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-eastern-pacific/20179591/",
+        "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+      }
+    ],
+    "outlets": 42
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
