@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Les partisans} {2|du Hezbollah} {3|manifestent} contre {4|le gouvernement} {5|à cause} {6|de l'affaire des explosifs}.",
+    "native": "{2|Hezbollah} {1|Supporters} {3|Protest} {4|Government} {5|Over} {6|Explosives Case}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Des milliers de} {2|partisans} {3|du Hezbollah} {4|se sont rassemblés} {5|devant} {6|le bâtiment} du {7|gouvernement} {8|libanais} {9|à Beyrouth}, {10|pour protester} contre {11|la décision du gouvernement} {12|d'envoyer une} {13|affaire} impliquant {14|des explosifs} {15|au Conseil de justice}.",
+          "native": "{1|Thousands of} {3|Hezbollah} {2|supporters} {4|gathered} {5|outside} {8|Lebanon’s} {7|government} {6|building} {9|in Beirut}, {10|protesting} {11|the government’s decision} {12|to send an} {14|explosives} {13|case} {15|to the Judicial Council}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le groupe} {2|affirme que} {3|cet envoi} {4|était destiné} {5|à être utilisé} {6|contre} {7|les forces} {8|israéliennes} {9|dans} {10|le sud} {11|du Liban}.",
+          "native": "{1|The group} {2|claims} {3|the shipment} {4|was meant} {5|for use} {6|against} {8|Israeli} {7|forces} {9|in} {10|southern} {11|Lebanon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Des manifestants} {2|ont brandi} {3|des drapeaux du Hezbollah} {4|et} {5|des photos} {6|de personnes} {7|tuées} {8|lors de la guerre avec Israël}, {9|scandant des slogans} de {10|protestation contre la décision du gouvernement}.",
+          "native": "{1|Demonstrators} {2|carried} {3|Hezbollah flags} {4|and} {5|photos} {6|of people} {7|killed} {8|in the war with Israel}, {9|chanting} {10|against the government’s decision}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les manifestations}, {2|qui} {3|ont inclus} {4|des blocages} {5|de routes} {6|et} {7|l'interdiction} {8|d'accès} {9|à une décharge}, {10|marquent} {11|la première fois} {12|depuis} {13|le début} du mois {14|de décembre} {15|que} {16|le Hezbollah} {17|mobilise} {18|directement} ses {19|partisans} {20|près du siège du gouvernement}.",
+          "native": "{1|The protests}, {2|which} {3|included} {5|road} {4|closures} {6|and} {7|blocked} {8|entrances} {9|to a landfill}, {10|mark} {11|the first time} {16|Hezbollah} {15|has} {18|directly} {17|mobilized} {19|supporters} {20|near the government headquarters} {12|since} {13|early} {14|December}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Premier ministre Nawaf Salam} {2|et} {3|le Président Joseph Aoun} {4|supervisent} les mesures {5|de sécurité} {6|et} {7|la sécurité publique} {8|pendant les manifestations}.",
+          "native": "{1|Prime Minister Nawaf Salam} {2|and} {3|President Joseph Aoun} {4|are overseeing} {5|security} {6|and} {7|public safety} {8|during the demonstrations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Hezbollah} {2|a exigé} que {3|le gouvernement} {4|revienne sur} {5|sa décision} {6|de transmettre} {7|l'affaire} {8|au Conseil de Justice}.",
+          "native": "{1|Hezbollah} {2|has demanded} {3|the government} {4|reverse} {5|its decision} {6|to refer} {7|the case} {8|to the Judicial Council}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les dirigeants du Hezbollah} {2|affirment} que {3|les manifestations} {4|visent} {5|à protéger la communauté musulmane chiite}.",
+          "native": "{1|Hezbollah leaders} {2|say} {3|the protests} {4|are} {5|about protecting the Shiite Muslim community}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont bloqué} {3|les principales routes} {4|et} {5|érigé} {6|des barricades} {7|près du bâtiment gouvernemental}.",
+          "native": "{1|They} {2|have blocked} {3|main roads} {4|and} {5|set up} {6|barricades} {7|near the government building}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le président Aoun} {2|a} {3|appelé} {4|les manifestants} {5|à cesser} {6|leurs actions}, {7|soulignant} {8|qu'elles} {9|nuisent} à {10|des personnes} {11|de différentes origines}, {12|y compris à sa propre communauté}.",
+          "native": "{1|President Aoun} {3|called} {2|on} {4|protesters} {5|to stop} {6|their actions}, {7|saying} {8|they} {9|harm} {10|people} {11|from different backgrounds}, {12|including his own community}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains alliés du Hezbollah} {2|n'ont pas participé} {3|aux manifestations}.",
+          "native": "{1|Some Hezbollah allies} {2|did not join} {3|the demonstrations}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T10:30:00+00:00",
+  "id": "2026-12-20-fr-b2-hezbollah-supporters-protest-government-over-explosives-case",
+  "date": "2026-12-20",
+  "published": "2026-12-20T18:09:45+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Hezbollah Supporters Protest Government Over Explosives Case",
+    "url": "https://www.arabtimesonline.com/news/thousands-of-iranian-backed-hezbollah-supporters-protest-outside-lebanese-government-headquarters-in-beirut/",
+    "publisher": "arabtimesonline.com, wboi.org",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "arabtimesonline.com",
+        "url": "https://www.arabtimesonline.com/news/thousands-of-iranian-backed-hezbollah-supporters-protest-outside-lebanese-government-headquarters-in-beirut/",
+        "title": "Thousands of Iranian-backed Hezbollah Supporters Protest Outside Lebanese Government Headquarters in Beirut"
+      },
+      {
+        "outlet": "wboi.org",
+        "url": "https://www.wboi.org/npr-news/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+        "title": "Hezbollah supporters stream into Beirut for anti-government protest"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/arab-world/5354756-hezbollah-supporters-set-show-force-major-beirut-rally",
+        "title": "Hezbollah Supporters Set for Show of Force in Major Beirut Rally"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/article_a5f8fc22-9685-5d75-bcf3-f0eb96087170.html",
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+      },
+      {
+        "outlet": "news4jax.com",
+        "url": "https://www.news4jax.com/news/world/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+      },
+      {
+        "outlet": "the-messenger.com",
+        "url": "https://www.the-messenger.com/news/world/article_927341b9-8ff7-56c6-a8ab-2f42a7021403.html",
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/article_cc1f4a89-433e-5ffe-98b9-430d4d8edc06.html",
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+      },
+      {
+        "outlet": "ottumwacourier.com",
+        "url": "https://www.ottumwacourier.com/news/national_news/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/article_dd5540a0-8e16-5a7e-bb92-1130a167c642.html",
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+      },
+      {
+        "outlet": "bendigoadvertiser.com.au",
+        "url": "https://www.bendigoadvertiser.com.au/story/9412554/hezbollah-supporters-stage-huge-protest-in-beirut/",
+        "title": "Hezbollah supporters stage huge protest in Beirut"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-gathers-show-force-major-beirut-rally",
+        "title": "Hezbollah gathers for show of force in major Beirut rally"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
