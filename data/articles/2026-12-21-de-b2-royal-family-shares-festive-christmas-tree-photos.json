@@ -1,0 +1,175 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Die {1|königliche} {2|Familie} {3|veröffentlicht} {4|festliche} {5|Fotos} vom {6|Weihnachtsbaum}.",
+    "native": "{1|Royal} {2|Family} {3|Shares} {4|Festive} {6|Christmas Tree} {5|Photos}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Prinz William} {2|und} {3|Prinzessin Catherine} {4|veröffentlichten} {5|sechs festliche Fotos} {6|ihrer} {7|Familie}, die {6|sie} {8|bei} {9|einem Ausflug zu} {10|einem Weihnachtsbaum} aufgenommen hatten.",
+          "native": "{1|Prince William} {2|and} {3|Princess Catherine} {4|shared} {5|six festive photos} {6|of their} {7|family} {8|during} a {10|Christmas tree} {9|outing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bilder} {2|zeigen} {3|die Familie}, {3|wie sie} {4|durch den Windsor Great Park} {5|spazieren}, {6|wobei} {7|William} {8|den Baum} hinter sich {9|herzieht}.",
+          "native": "{1|The pictures} {2|show} {3|the family} {5|walking} {4|through Windsor Great Park}, {6|with} {7|William} {9|dragging} {8|the tree}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Fotos} {2|wurden} {3|von Patrick Newnham} {4|aufgenommen}, {5|einem Fotografen}, {6|der} {7|zum ersten Mal} {8|für die königliche Familie} {9|arbeitet}.",
+          "native": "{1|The photos} {2|were} {4|taken} {3|by Patrick Newnham}, {5|a photographer} {6|who} {9|works} {8|with the royal family} {7|for the first time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein Bild} {2|zeigt} {3|die Familie}, wie sie {4|auf einem umgestürzten Baum} {5|sitzt}, zusammen {6|mit ihren Hunden}, {6|Orla und Otto}.",
+          "native": "{1|One image} {2|shows} {3|the family} {5|sitting} {4|on a fallen tree} {6|with their dogs}, {6|Orla and Otto}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Fotos} {2|zeigen unter anderem} {3|Prinz Louis}, der {4|versucht}, {5|den Weihnachtsbaum} {6|alleine} {7|zu tragen}, {8|sowie} {9|Prinzessin Charlotte}, die {10|mit ihrer Mutter} {11|zusammengeht}.",
+          "native": "{1|The photos} {2|include} {3|Prince Louis} {4|trying} {7|to carry} {5|the tree} {6|alone} {8|and} {9|Princess Charlotte} {11|walking} {10|with her mother}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die} von {2|der Familie} {3|ausgewählten}, {4|informellen} {5|Aufnahmen}, die im {6|Freien} entstanden sind, {7|passen zum} {8|Schwerpunkt}, {9|den Prinzessin} {10|von Wales} {11|auf Natur und Wohlbefinden} legt.",
+          "native": "{1|The} {2|family’s} {3|choice of} {4|informal}, {6|outdoor} {5|images} {7|matches} {9|the Princess} {10|of Wales}’ {8|focus} {11|on nature and wellbeing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In einer BBC-Dokumentation} {2|mit dem Titel} \"{3|Heal}\" {4|sprach} {5|sie} {6|darüber}, wie {7|die Natur} {8|ihr} {9|ein Zufluchtsort} {10|sei}.",
+          "native": "{5|She} {4|spoke} {6|about} {7|nature} {10|being} {8|her} {9|refuge} {1|in a BBC documentary} {2|called} {3|Heal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Dokumentarfilm} {2|unterstützt} {3|die Krebsforschung} {4|durch die Royal Marsden Cancer Charity}.",
+          "native": "{1|The documentary} {2|helps fund} {3|cancer research} {4|through the Royal Marsden Cancer Charity}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die königliche Familie} {2|wird} {3|Weihnachten} {4|in ihrem} {5|Anwesen} {6|Anmer} {7|Hall} in {8|Norfolk} {9|verbringen}.",
+          "native": "{1|The royal family} {2|will} {9|spend} {3|Christmas} {4|at their} {8|Norfolk} {5|home}, {6|Anmer} {7|Hall}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|werden} {3|am Weihnachtstag} {4|König Charles III}. {5|und} {6|Königin Camilla} {7|in Sandringham} {8|begleiten}.",
+          "native": "{1|They} {2|will} {8|join} {4|King Charles III} {5|and} {6|Queen Camilla} {7|at Sandringham} {3|on Christmas Day}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Prinzessin Catherine}, {2|die} {3|sich} {4|in Remission} {3|befindet}, hat {5|in einer Dokumentation} {6|ihren} {7|Weg} durch {8|die Krebsbehandlung} {9|geschildert}.",
+          "native": "{1|Princess Catherine}, {2|who} {3|is} {4|in remission}, {9|shared} {6|her} {8|cancer} {7|journey} {5|in the documentary}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte}, {3|die Krebserkrankung} habe {4|sie} {5|tiefgreifend} {6|verändert}, {7|aber} {8|ihr} {9|auch} {10|geholfen}, {11|Hoffnung} {12|und} {13|Freude} {14|zu finden}.",
+          "native": "{1|She} {2|said} {3|cancer} {6|changed} {4|her} {5|deeply} {7|but} {9|also} {10|helped} {8|her} {14|find} {11|hope} {12|and} {13|joy}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Earthshot-Preis} von {2|Prinz William} {3|wird} {4|im Jahr 2027} {5|in Sydney} {6|stattfinden}.",
+          "native": "{2|Prince William’s} {1|Earthshot Prize} {3|will} {6|be held} {5|in Sydney} {4|in 2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|könnte} {3|sein erster Besuch} {4|in Australien} {5|seit 2014} {6|sein}.",
+          "native": "{1|The event} {2|may} {6|be} {3|his first visit} {4|to Australia} {5|since 2014}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die festlichen Fotos der Familie} {2|wurden} {3|auf ihrem Instagram-Account} {4|veröffentlicht}, {5|begleitet von} {6|einer Nachricht}, in der {7|allen} {8|eine frohe} {9|Weihnachtszeit} {10|gewünscht wurde}.",
+          "native": "{1|The family’s festive photos} {2|were} {4|posted} {3|on their Instagram account} {5|with} {6|a message} {10|wishing} {7|everyone} {8|a Merry} {9|Christmas}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T14:00:00+00:00",
+  "id": "2026-12-21-de-b2-royal-family-shares-festive-christmas-tree-photos",
+  "date": "2026-12-21",
+  "published": "2026-12-21T01:25:13+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Royal Family Shares Festive Christmas Tree Photos",
+    "url": "https://www.ghanamma.com/2026/12/20/william-drags-christmas-tree-as-family-laugh-in-festive-photos-22/",
+    "publisher": "ghanamma.com, abc.net.au",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/20/william-drags-christmas-tree-as-family-laugh-in-festive-photos-22/",
+        "title": "William drags Christmas tree as family laugh in festive photos"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520",
+        "title": "Prince William and Princess Catherine release festive photos of family Christmas tree outing"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16383533/William-Kate-Christmas-card-George-Charlotte-Louis-tree.html",
+        "title": "Prince William and Kate release their 2026 Christmas card featuring George, Charlotte and Louis in the festive spirit by carrying home Christmas tree"
+      },
+      {
+        "outlet": "express.co.uk",
+        "url": "https://www.express.co.uk/news/royal/2275696/princess-kate-prince-william-christmas-card-picture",
+        "title": "Princess Kate and Prince William break tradition with Christmas card"
+      },
+      {
+        "outlet": "hellomagazine.com",
+        "url": "https://www.hellomagazine.com/royalty/940787/kate-middleton-prince-william-2026-christmas-card/",
+        "title": "Prince William and Kate Middleton get hands-on with their children in unconventional Christmas card"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/six-christmas-pictures-princess-kate-134600000.html",
+        "title": "All six Christmas pictures of Princess Kate, Prince William, George, Charlotte and Louis"
+      },
+      {
+        "outlet": "townandcountrymag.com",
+        "url": "https://www.townandcountrymag.com/society/tradition/a74752339/kate-middleton-prince-william-christmas-card-2026/",
+        "title": "Prince William and Kate Middleton Release Their 2026 Christmas Card"
+      },
+      {
+        "outlet": "bbc.com",
+        "url": "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
+        "title": "William drags Christmas tree as family laugh in festive photos"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/lifestyle/art-culture/prince-william-and-kate-middleton-release-2026-holiday-card-photos-show-royal-family-outdoors-getting-christmas-tree-101797778668447.html",
+        "title": "Prince William and Kate Middleton release 2026 holiday card: Photos show royal family outdoors getting Christmas tree"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://www.el-balad.com/17077629",
+        "title": "Kate Middleton Prince William Christmas Card: six family photos"
+      }
+    ],
+    "outlets": 29
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

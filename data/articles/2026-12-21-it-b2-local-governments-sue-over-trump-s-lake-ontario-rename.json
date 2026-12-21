@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Gli enti} {2|locali} {3|intentano} una causa {4|contro} la decisione {5|di Trump} di {6|cambiare il nome} {7|del lago} {8|Ontario}.",
+    "native": "{2|Local} {1|Governments} {3|Sue} {4|Over} {5|Trump's} {7|Lake} {8|Ontario} {6|Rename}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Due amministrazioni locali} {2|nello} {3|stato} di {4|New} {5|York}, nella {3|regione nordorientale} dello stato, {6|hanno} {7|intentato una causa contro} {8|l'amministrazione Trump} {9|per} la decisione di {10|cambiare il nome} {11|del lago Ontario} {12|in} \"{12|Lake America}\".",
+          "native": "{1|Two local governments} {2|in} {3|upstate} {4|New} {5|York} {6|are} {7|suing} {8|the Trump administration} {9|over} {10|renaming} {11|Lake Ontario} {12|to Lake America}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|dice} che {3|la modifica} {4|fosse} {5|illegale} {6|e} che {7|non} fosse stata {8|pianificata} {9|adeguatamente}.",
+          "native": "{1|They} {2|say} {3|the change} {4|was} {5|illegal} {6|and} {7|not} {9|properly} {8|planned}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I governi} {2|sostengono} che {3|il presidente} {4|non abbia seguito} {5|le corrette procedure legali}, che {6|includono} {7|la} {8|consultazione} {9|del pubblico} {10|e} {11|del Canada}.",
+          "native": "{1|The governments} {2|argue} {3|the president} {4|did not follow} {5|the correct legal steps}, {6|including} {7|getting} {8|input from} {9|the public} {10|and} {11|Canada}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Funzionari} {2|di Rochester} {3|e} {4|della contea} {5|di Monroe} {6|sostengono} che {7|il} {8|cambio} {9|di nome} sia {10|stato} {11|un errore} {12|e} che {13|abbia violato} {14|la legge}.",
+          "native": "{1|Officials} {2|from Rochester} {3|and} {5|Monroe} {4|County} {6|claim} {7|the} {9|name} {8|change} {10|was} {11|a mistake} {12|and} {13|broke} {14|the law}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|dice che} {3|il nome} \"{4|Lago Ontario}\" {5|abbia} {6|una storia lunga} {7|e} {8|significativa} {9|per la comunità}.",
+          "native": "{1|They} {2|say} {3|the name} '{4|Lake Ontario}' {5|has} {6|a long history} {7|and} {8|is important} {9|to the community}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il presidente} della {2|contea} {3|di Monroe}, {4|Adam} {5|Bello}, {6|ha dichiarato} che {7|la decisione} {8|ignorava} {9|le procedure legali} {10|e} {11|i diritti} {12|del pubblico}.",
+          "native": "{3|Monroe} {2|County} {1|Executive} {4|Adam} {5|Bello} {6|said} {7|the decision} {8|ignored} {9|the legal process} {10|and} {11|the rights} {12|of the public}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Casa Bianca} {2|ha dichiarato} che {3|il cambio di nome} {4|faceva} {5|parte} {6|del piano di Trump per onorare l'America}.",
+          "native": "{1|The White House} {2|said} {3|the name change} {4|was} {5|part} {6|of Trump’s plan to honor America}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tuttavia}, {2|la causa intentata} {3|chiede} {4|al tribunale} {5|di bloccare} {6|il cambio di nome} {7|e} di {8|dichiarare} {9|l'ordinanza} {10|illegale}.",
+          "native": "{1|However}, {2|the lawsuit} {3|asks} {4|a court} {5|to stop} {6|the name change} {7|and} {8|declare} {9|the order} {10|illegal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|e} {3|Apple} {4|hanno modificato} {5|le loro mappe} {6|per utilizzare} {7|il nuovo nome}, {8|ma} {9|l'Associated Press} {10|continua} {11|a utilizzare} {12|il nome originale} {13|nei suoi articoli}.",
+          "native": "{1|Google} {2|and} {3|Apple} {4|changed} {5|their maps} {6|to use} {7|the new name}, {8|but} {9|the Associated Press} {10|continues} {11|to use} {12|the original name} {13|in its reports}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T16:45:00+00:00",
+  "id": "2026-12-21-it-b2-local-governments-sue-over-trump-s-lake-ontario-rename",
+  "date": "2026-12-21",
+  "published": "2026-12-21T01:55:24+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Local Governments Sue Over Trump's Lake Ontario Rename",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "publisher": "theguardian.com, wishtv.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+        "title": "Trump sued over renaming Lake Ontario 'Lake America' in a fit of pique"
+      },
+      {
+        "outlet": "wishtv.com",
+        "url": "https://www.wishtv.com/news/politics/rochester-monroe-county-challenge-trumps-lake-ontario-name-change/",
+        "title": "Rochester, Monroe County challenge Trump's Lake Ontario name change"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/national/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/story/0001/20261220/cc6327ecb47a356e5dcb906949d7657e",
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario"
+      },
+      {
+        "outlet": "foxnews.com",
+        "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+        "title": "Rochester and Monroe County sue Trump over Lake Ontario name change"
+      },
+      {
+        "outlet": "khqa.com",
+        "url": "https://www.khqa.com/news/nation-world/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_93933418-64d2-5056-bb1b-0e5cb849c005.html",
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario"
+      },
+      {
+        "outlet": "dailygazette.com",
+        "url": "https://www.dailygazette.com/hv360/ap/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_31adf615-9708-58c4-91c8-573d0eb40803.html",
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario"
+      },
+      {
+        "outlet": "rockymounttelegram.com",
+        "url": "http://www.rockymounttelegram.com/news/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_169bbe6f-b921-582d-9942-f037e106b712.html",
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/national/upstate-new-york/ZXBFOUZOUI46LCP6BIXOAJCE6M/",
+        "title": "Rochester sues Trump over changing Lake Ontario name to Lake America"
+      },
+      {
+        "outlet": "wfmz.com",
+        "url": "https://www.wfmz.com/news/ap/ap-national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_5608e16d-ecc5-5908-acab-b20ca809ea65.html",
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario"
+      }
+    ],
+    "outlets": 35
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

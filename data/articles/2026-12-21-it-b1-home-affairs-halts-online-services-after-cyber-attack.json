@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Il Ministero dell'Interno} {2|sospende} {3|i servizi online} {4|a seguito} {5|di un attacco informatico}.",
+    "native": "{1|Home Affairs} {2|halts} {3|online services} {4|after} {5|cyber attack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Ministero} {2|degli Affari Interni} {3|ha sospeso} temporaneamente {4|alcuni servizi online} {5|a seguito} {6|di un attacco informatico}.",
+          "native": "{1|The Department} {2|of Home Affairs} {3|has stopped} {4|some online services} {5|after} {6|a cyber attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo} {2|riguarda} {3|le persone} {4|che richiedono} {5|un visto}, che {6|studiano} {7|in Australia} {8|o} che {9|si trasferiscono} {10|qui}.",
+          "native": "{1|This} {2|affects} {3|people} {4|applying} {5|for visas}, {6|studying} {7|in Australia}, {8|or} {9|moving} {10|here}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il dipartimento} {2|ha dichiarato} che {3|sta} {4|esaminando} {5|la questione}.",
+          "native": "{1|The department} {2|said} it {3|is} {4|looking into} {5|the issue}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il dipartimento} {2|non ha specificato} {3|quali} {4|servizi} {5|sono interessati} {6|né} {7|quando} {8|verranno} {9|ripristinati}.",
+          "native": "{1|The department} {2|did not say} {3|which} {4|services} {5|are affected} {6|or} {7|when} {9|they} {8|will} {9|return}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Non} {2|è} stato {3|inoltre} {4|specificato} {5|se} {6|siano stati compromessi} {7|dati personali}.",
+          "native": "It {3|also} {2|did} {1|not} {4|say} {5|if} {7|personal data} {6|was taken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcune persone} {2|sono preoccupate} {3|perché} {4|molte persone} {5|si affidano} {6|a questi servizi} {7|per le loro richieste} {8|e per} {9|i loro viaggi}.",
+          "native": "{1|Some people} {2|worry} {3|because} {4|many} {5|rely} {6|on these services} {7|for their applications} {8|and} {9|travel}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Questo attacco} {2|si verifica} {3|dopo che} {4|diverse} {5|altre} {6|aziende} {7|e} {8|agenzie governative} {9|australiane} {10|sono state} {11|prese di mira}.",
+          "native": "{1|This} {2|comes} {3|after} {4|several} {5|other} {9|Australian} {6|businesses} {7|and} {8|government agencies} {10|were} {11|attacked}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|ministro} degli {3|Affari} {4|Interni} {5|ha avvertito} {6|che} {7|gli attacchi informatici} {8|stanno diventando} sempre {9|più frequenti}.",
+          "native": "{1|The} {4|Home} {3|Affairs} {2|minister} {5|warned} {6|that} {7|cyber attacks} {8|are becoming} {9|more common}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tutti i dettagli} {2|relativi a questo incidente} {3|sono} {4|ancora} {5|in} fase {6|di verifica}.",
+          "native": "{1|The full details} {2|of this incident} {3|are} {4|still} {5|being} {6|checked}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-20T18:30:00+00:00",
+  "id": "2026-12-21-it-b1-home-affairs-halts-online-services-after-cyber-attack",
+  "date": "2026-12-21",
+  "published": "2026-12-21T02:13:56+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Home Affairs halts online services after cyber attack",
+    "url": "https://www.indusage.com.au/?p=100421",
+    "publisher": "indusage.com.au, manilatimes.net",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "indusage.com.au",
+        "url": "https://www.indusage.com.au/?p=100421",
+        "title": "Home Affairs takes online services offline after cyber incident"
+      },
+      {
+        "outlet": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/12/21/world/asia-oceania/australias-home-affairs-probing-cyber-incident/2494948",
+        "title": "Australia's Home Affairs probing 'cyber incident'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services",
+        "title": "Australia's Home Affairs hit by cyber attack on online services"
+      },
+      {
+        "outlet": "indiablooms.com",
+        "url": "https://www.indiablooms.com/world/australias-cyber-crisis-deepens-home-affairs-confirms-fresh-security-incident/details",
+        "title": "Australia's cyber crisis deepens: Home Affairs confirms fresh security incident"
+      },
+      {
+        "outlet": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/12/21/world/asia-oceania/australias-home-affairs-probing-cyber-incident/2494948",
+        "title": "Australia's Home Affairs probing 'cyber incident'"
+      },
+      {
+        "outlet": "itnews.com.au",
+        "url": "https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218",
+        "title": "Home Affairs \"non-core online services\" hit by cyber attack"
+      },
+      {
+        "outlet": "indusage.com.au",
+        "url": "https://www.indusage.com.au/?p=100421",
+        "title": "Home Affairs takes online services offline after cyber incident"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
