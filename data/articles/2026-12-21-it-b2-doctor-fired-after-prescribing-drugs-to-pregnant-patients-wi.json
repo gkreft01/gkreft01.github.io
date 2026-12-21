@@ -1,0 +1,146 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Un medico licenziato} {2|per} {3|aver prescritto} {4|farmaci} {5|a pazienti incinte} {6|senza} {7|il loro consenso}.",
+    "native": "{1|Doctor Fired} {2|After} {3|Prescribing} {4|Drugs} {5|to Pregnant Patients} {6|Without} {7|Consent}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|A New York}, {2|un medico} {3|è stato licenziato} {4|dopo che} {5|i funzionari sanitari} {6|hanno scoperto} che {7|aveva} {8|prescritto} {9|farmaci} {10|a decine di pazienti in gravidanza}, {11|senza} {12|informarli} {13|sui rischi} {14|o} {15|ottenere} {16|il loro consenso}.",
+          "native": "{2|A doctor} {1|in New York} {3|has been fired} {4|after} {5|health inspectors} {6|found} {7|he} {8|prescribed} {9|drugs} {10|to dozens of pregnant patients} {11|without} {12|telling them} {13|about the risks} {14|or} {15|getting} {16|their consent}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ospedale} {2|ha confermato} {3|il licenziamento} {4|e} {5|ha dichiarato} che {6|il medico} {7|era} {8|un ginecologo-ostetrico} {9|che} {10|guidava} {11|una commissione} {12|dedicata alla ricerca medica}.",
+          "native": "{1|The hospital} {2|confirmed} {3|the firing} {4|and} {5|said} {6|the doctor} {7|was} {8|an obstetrician-gynecologist} {9|who} {10|led} {11|a committee} {12|on medical research}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il medico} {2|non ha risposto} {3|alle richieste di commento}.",
+          "native": "{1|The doctor} {2|did not respond} {3|to calls for comment}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'ospedale}, {2|che} {3|serve} {4|una comunità a basso reddito}, {5|ha dichiarato} che {6|il medico} {7|ha ampliato} {8|un programma} {9|volto a ridurre} il numero {10|di visite} {11|al pronto soccorso} {12|senza autorizzazione}.",
+          "native": "{1|The hospital}, {2|which} {3|serves} {4|a low-income community}, {5|said} {6|the doctor} {7|expanded} {8|a program} {9|to reduce} {11|emergency room} {10|visits} {12|without permission}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli ispettori} {2|hanno scoperto} che {3|il medico} {4|prescriveva} {5|tre farmaci}, {6|tra cui} {7|uno} {8|per il mal di testa}, {9|a pazienti} {10|che} {11|erano} per {12|lo più} {13|di etnia nera} {14|e} {15|alcuni} dei quali {16|avevano} {17|solo 14 anni}.",
+          "native": "{1|Inspectors} {2|found} {3|he} {4|prescribed} {5|three drugs}, {6|including} {7|one} {8|for headaches}, {9|to patients} {10|who} {11|were} {12|mostly} {13|Black} {14|and} {15|some} {16|as young} {17|as 14}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ospedale} {2|ha dichiarato} di {3|aver sospeso} {4|le prescrizioni} {5|e} {6|sta} {7|ora} {8|cercando} {9|di informare} {10|tutti e 46 i pazienti}.",
+          "native": "{1|The hospital} {2|said} it {3|stopped} {4|the prescriptions} {5|and} {6|is} {7|now} {8|trying} {9|to inform} {10|all 46 patients}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I funzionari comunali} {2|e} {3|i leader statali} {4|hanno criticato} {5|la situazione}, {6|definendola} {7|una grave violazione} {8|della fiducia}.",
+          "native": "{1|City officials} {2|and} {3|state leaders} {4|criticized} {5|the situation}, {6|calling it} {7|a serious breach} {8|of trust}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ospedale}, {2|che} {3|è} {4|l'unico} presente {5|nella penisola di Rockaway}, {6|dipende} {7|dai finanziamenti statali}.",
+          "native": "{1|The hospital}, {2|which} {3|is} {4|the only} one {5|on the Rockaway Peninsula}, {6|depends} {7|on state funding}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli ispettori} {2|hanno dichiarato} che {3|non} {4|vi} {5|erano} {6|indicazioni} {7|mediche} che {8|giustificassero} {9|la prescrizione di tali farmaci} {10|e} {11|che} {12|i pazienti} {13|non erano stati informati} {14|dei possibili rischi}.",
+          "native": "{1|Inspectors} {2|said} {4|there} {5|was} {3|no} {7|medical} {6|reason} {8|for} {9|the drugs} {10|and} {11|that} {12|patients} {13|were not told} {14|about possible risks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ospedale} {2|ha dichiarato} di {3|non essere stato informato} {4|di alcun danno causato dai farmaci}.",
+          "native": "{1|The hospital} {2|said} it {3|has not been told} {4|of any harm caused by the medications}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T01:45:00+00:00",
+  "id": "2026-12-21-it-b2-doctor-fired-after-prescribing-drugs-to-pregnant-patients-wi",
+  "date": "2026-12-21",
+  "published": "2026-12-21T13:17:41+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Doctor Fired After Prescribing Drugs to Pregnant Patients Without Consent",
+    "url": "https://www.hindustantimes.com/world-news/us-news/daniel-martingano-new-york-doctor-fired-over-allegations-of-giving-pregnant-black-women-drugs-without-consent-and-risk-disclosure-101797850325634.html",
+    "publisher": "hindustantimes.com, abcnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/daniel-martingano-new-york-doctor-fired-over-allegations-of-giving-pregnant-black-women-drugs-without-consent-and-risk-disclosure-101797850325634.html",
+        "title": "New York doctor fired over allegations of giving pregnant patients drugs without risk disclosure: 'Mistreatment of Black women'"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/Health/wireStory/nyc-hospital-fires-doctor-after-dozens-pregnant-patients-139080706",
+        "title": "Doctor fired after dozens of pregnant patients were prescribed drugs without consent"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1313379/nyc-hospital-fires-doctor-dozens-pregnant-patients/",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/national/2026/12/21/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/community/health/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/article_48fc7e7b-2425-5eb0-8eb4-c587c5e0d8c4.html",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "http://www.idahostatejournal.com/news/national/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/article_a6d2abbd-4375-5dba-8865-8f9b21810067.html",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/st-johns-episcopal-fires-daniel-martingano/",
+        "title": "St. John's Episcopal fires doctor over drugs for 46 patients"
+      },
+      {
+        "outlet": "wfmz.com",
+        "url": "https://www.wfmz.com/news/ap/ap-national/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/article_7483905f-e2aa-5d88-a215-706400c33325.html",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      },
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/article_afdea434-ed05-5848-888a-298a88b3d8de.html",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/national/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/article_52b33c39-9dc7-5a8e-95e1-c07622f2f0d9.html",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+      }
+    ],
+    "outlets": 46
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

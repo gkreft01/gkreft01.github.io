@@ -1,0 +1,161 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Der Generaldirektor} {2|der Weltgesundheitsorganisation} ({2|WHO}) {3|fordert} {4|Frieden}, {5|um} {6|den Ebola-Ausbruch} {7|in der} Demokratischen {8|Republik Kongo} {9|zu beenden}.",
+    "native": "{2|WHO} {1|chief} {3|urges} {4|peace} {5|to} {9|stop} {6|Ebola outbreak} {7|in} {8|Congo}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Leiter} {2|der Weltgesundheitsorganisation} {3|sagte}, {3|dass} {4|die Gewalt in} der {5|Demokratischen} Republik {6|Kongo} {7|es} {8|erschwert}, {9|den Ebola-Ausbruch} {10|einzudämmen}.",
+          "native": "{1|The head of} {2|the World Health Organization} {3|said} {4|violence in} {5|eastern} {6|Congo} {8|is making} {7|it} {8|hard} {10|to stop} {9|the Ebola outbreak}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|forderte} {3|eine Waffenruhe}, {4|damit} {5|medizinische Helfer} {6|die betroffenen Gebiete} {7|erreichen können}.",
+          "native": "{1|He} {2|called for} {3|a pause in fighting} {4|so} {5|health workers} {7|can reach} {6|affected areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tedros Adhanom Ghebreyesus} {2|besuchte} {3|Bunia} {4|und} {5|erklärte}, dass {6|Frieden} {7|notwendig sei}, {8|um} {9|den Ausbruch} der Krankheit {10|zu beenden}.",
+          "native": "{1|Tedros Adhanom Ghebreyesus} {2|visited} {3|Bunia} {4|and} {5|said} {6|peace} {7|is needed} {8|to} {10|end} {9|the outbreak}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte}, dass {3|Angriffe} {4|auf Gesundheitseinrichtungen} {5|ein großes Problem} {6|darstellen}.",
+          "native": "{1|He} {2|said} {3|attacks} {4|on health facilities} {6|are} {5|a big problem}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Laut} {2|Daten} der {3|kongolesischen} {4|Regierung} {5|sind} {6|mehr} {7|als} {8|13}.{9|500 Menschen} {10|mit Ebola} {11|infiziert}, {12|und} {13|die Hälfte} von {14|ihnen ist gestorben}.",
+          "native": "{6|More} {7|than} {8|13},{9|500 people} {5|have} been {11|infected} {10|with Ebola}, {12|and} {13|half} {14|have died}, {1|according to} {3|Congolese} {4|government} {2|data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Krankheit} {2|breitet sich} {3|schnell} {2|aus}, {4|und} {5|es} {6|gibt} {7|bisher} {8|weder} einen {9|zugelassenen} {10|Impfstoff} {11|noch} {12|eine wirksame Behandlung}.",
+          "native": "{1|The disease} {2|is spreading} {3|quickly}, {4|and} {5|there} {6|is} {8|no} {9|approved} {10|vaccine} {11|or} {12|treatment} {7|yet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wissenschaftler} {2|testen} {3|mögliche Lösungen}, {4|aber} {5|es} {6|kann} {7|einige Zeit} {8|dauern}.",
+          "native": "{1|Scientists} {2|are testing} {3|possible solutions}, {4|but} {5|it} {6|may} {8|take} {7|time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tedros} {2|sagte}, dass {3|der Ausbruch} so lange {4|andauern könnte}, {5|bis} {6|diese Hilfsmittel} {7|verfügbar} {8|sind}.",
+          "native": "{1|Tedros} {2|said} {3|the outbreak} {4|could last} {5|until} {6|these tools} {8|are} {7|ready}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|In} {2|den Gebieten}, in {3|denen} {4|die Kämpfe} {5|andauern}, stehen {6|medizinische Fachkräfte} {7|vor} {8|zahlreichen Herausforderungen}.",
+          "native": "{1|In} {2|areas} {3|where} {4|fighting} {5|continues}, {6|health workers} {7|face} {8|many challenges}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Menschen} {2|haben} {3|Gesundheitszentren} {4|angegriffen}, {5|weil sie glauben}, {5|dass} {6|die Krankheit} {7|nicht} {8|real} {9|sei}.",
+          "native": "{1|Some people} {2|have} {4|attacked} {3|health centers}, {5|believing} {6|the disease} {9|is} {7|not} {8|real}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ärzte} {2|ohne Grenzen} {3|gab bekannt}, dass es in {4|letzter Zeit} {5|Angriffe} {6|auf ihre Einrichtungen} {7|gegeben habe}.",
+          "native": "{1|Doctors} {2|Without Borders} {3|said} {5|attacks} {6|on their centers} {7|happened} {4|recently}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|gaben an}, {3|sie} {4|versuchten}, {5|das Vertrauen} {6|der lokalen Gemeinschaften} {7|zu gewinnen}, {8|um dazu beizutragen}, {9|die Ausbreitung} [von etwas] {10|zu stoppen}.",
+          "native": "{1|They} {2|said} {3|they} {4|are trying} {7|to build} {5|trust} {6|with local communities} {8|to help} {10|stop} {9|the spread}.",
+          "notes": []
+        },
+        {
+          "target": "Es {1|bedarf} {2|weiterer Unterstützung}, {3|um} {4|neue Fälle} {5|zu identifizieren} {6|und} {7|Patienten} {8|effektiv} {9|zu behandeln}.",
+          "native": "{2|More support} {1|is needed} {3|to} {5|find} {4|new cases} {6|and} {9|treat} {7|patients} {8|effectively}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T01:15:00+00:00",
+  "id": "2026-12-21-de-b1-who-chief-urges-peace-to-stop-ebola-outbreak-in-congo",
+  "date": "2026-12-21",
+  "published": "2026-12-21T12:48:29+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "WHO chief urges peace to stop Ebola outbreak in Congo",
+    "url": "https://www.post-gazette.com/nation-world/who-tedros-congo-ebola-BXODG6CJTU6MYZUWQUJBONTQ34/",
+    "publisher": "post-gazette.com, irishexaminer.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "post-gazette.com",
+        "url": "https://www.post-gazette.com/nation-world/who-tedros-congo-ebola-BXODG6CJTU6MYZUWQUJBONTQ34/",
+        "title": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response"
+      },
+      {
+        "outlet": "irishexaminer.com",
+        "url": "https://www.irishexaminer.com/world/arid-41952862.html",
+        "title": "WHO chief says violence could prolong Ebola outbreak"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cp24.com",
+        "url": "https://www.cp24.com/news/world/2026/12/20/who-chief-visits-ebola-epicentre-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/",
+        "title": "WHO chief visits Ebola epicentre in eastern Congo"
+      },
+      {
+        "outlet": "ksat.com",
+        "url": "https://www.ksat.com/news/world/2026/12/20/who-chief-visits-ebola-epicenter-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/",
+        "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola"
+      },
+      {
+        "outlet": "manningrivertimes.com.au",
+        "url": "https://www.manningrivertimes.com.au/story/9412747/who-chief-visits-ebola-epicenter-in-congo/",
+        "title": "WHO chief visits Ebola epicenter in Congo"
+      },
+      {
+        "outlet": "goshennews.com",
+        "url": "https://www.goshennews.com/news/national_news/who-chief-visits-ebola-epicenter-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/article_12d58a71-dc56-5ad9-9ed7-2f85d32342ab.html",
+        "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/world/who-chief-visits-ebola-epicenter-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/article_57cb18dc-33cb-5e02-862c-dd5e49dd41e1.html",
+        "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola"
+      },
+      {
+        "outlet": "japantoday.com",
+        "url": "https://japantoday.com/category/world/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola",
+        "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola"
+      },
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/world/who-chief-visits-ebola-epicenter-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/article_618c07c0-5701-5d0b-b02e-ae984a53b35a.html",
+        "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola"
+      },
+      {
+        "outlet": "rockymounttelegram.com",
+        "url": "http://www.rockymounttelegram.com/news/world/who-chief-visits-ebola-epicenter-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/article_b043f15b-40c8-5ae6-9eb9-d941345de1d8.html",
+        "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola"
+      }
+    ],
+    "outlets": 44
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

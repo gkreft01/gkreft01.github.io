@@ -1,0 +1,156 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Le lancement de SpaceX} {2|a été reporté} {3|en raison} {4|d'une} {5|fuite de carburant} {6|et} {7|de problèmes météorologiques}.",
+    "native": "{1|SpaceX Launch} {2|Delayed} {3|Due} {4|to} {5|Fuel Leak} {6|and} {7|Weather Issues}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|SpaceX} {2|a reporté le lancement} de {3|sa} {4|fusée} {5|Starship}, prévu {6|dimanche}, {7|après qu'une} {8|fuite} {9|de carburant} {10|ait interrompu} {11|le compte à rebours}.",
+          "native": "{1|SpaceX} {2|postponed} {3|its} {5|Starship} {4|rocket} {2|launch} {6|on Sunday} {7|after a} {9|fuel} {8|leak} {10|stopped} {11|the countdown}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La fuite} {2|s'est produite} {3|dans} {4|le système souterrain} {5|qui} {6|sert à remplir} {7|la fusée} {8|en carburant}.",
+          "native": "{1|The leak} {2|happened} {3|in} {4|the ground system} {5|that} {6|fills} {7|the rocket} {8|with fuel}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|a déclaré} que {3|le problème} {4|était} {5|suffisamment grave pour} entraîner {6|l'annulation} {7|du lancement}.",
+          "native": "{1|SpaceX} {2|said} {3|the problem} {4|was} {5|serious enough to} {6|stop} {7|the launch}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La fusée} {2|était} {3|presque pleine} {4|lorsque} {5|la fuite} {6|a été détectée}.",
+          "native": "{1|The rocket} {2|was} {3|nearly full} {4|when} {5|the leak} {6|was found}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'entreprise} {2|prévoit} {3|de réessayer} {4|lundi}, {5|si} {6|les réparations} {7|ont été effectuées}.",
+          "native": "{1|The company} {2|plans} {3|to try again} {4|on Monday} {5|if} {6|repairs} {7|are done}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elon Musk} {2|a déclaré} que {3|plusieurs facteurs}, {4|notamment} les {5|conditions météorologiques} {6|défavorables} {7|et} la présence {8|de navires à proximité}, {9|rendaient} {10|préférable} {11|de reporter} l'opération.",
+          "native": "{1|Elon Musk} {2|said} {3|several issues}, {4|including} {6|bad} {5|weather} {7|and} {8|nearby ships}, {9|made} {10|it better} {11|to delay}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|souhaite} {3|utiliser} {4|des bras mécaniques}, {3|installés} {5|sur la tour de lancement}, {6|pour récupérer} {7|les deux parties} {8|de la fusée}.",
+          "native": "{1|He} {2|wants} {6|to catch} {7|both parts} {8|of the rocket} {3|with} {4|mechanical arms} {5|on the launch tower}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cela} {2|représenterait} {3|une avancée importante} {4|vers} {5|la réutilisation} {6|des fusées}.",
+          "native": "{1|This} {2|would be} {3|a big step} {4|toward} {5|reusing} {6|rockets}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Si} {2|la} {3|tentative} {2|de lundi} {4|échoue}, {5|SpaceX} {6|tentera} {7|à} {8|nouveau} {9|mardi}.",
+          "native": "{1|If} {2|Monday’s} {3|attempt} {4|fails}, {5|SpaceX} {6|will try} {8|again} {7|on} {9|Tuesday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|cela} {3|ne} {4|fonctionne} {3|pas}, {5|une nouvelle tentative} {6|sera prévue} {7|début janvier}.",
+          "native": "{1|If} {2|that} {3|doesn’t} {4|work}, {5|the next try} {6|is} {7|in early January}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La mission} a pour {2|objectif} {3|de récupérer} les {4|deux} {5|étages} {6|de la fusée} {7|et} {8|de tester} {9|la capacité} {10|de} {11|la} {10|tour} de {12|lancement} {13|à} {14|les} {15|réceptionner}.",
+          "native": "{1|The mission} {2|aims} {3|to recover} {4|both} {6|rocket} {5|stages} {7|and} {8|test} {11|the} {12|launch} {10|tower’s} {9|ability} {13|to} {15|catch} {14|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|prévoit} {3|également} {4|de lancer} {5|24 nouveaux satellites} {6|dans l'espace} {7|lors} {8|de cette mission}.",
+          "native": "{1|SpaceX} {3|also} {2|plans} {4|to send} {5|24 new satellites} {6|into space} {7|during} {8|the flight}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T00:45:00+00:00",
+  "id": "2026-12-21-fr-b1-spacex-launch-delayed-due-to-fuel-leak-and-weather-issues",
+  "date": "2026-12-21",
+  "published": "2026-12-21T13:31:41+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "SpaceX Launch Delayed Due to Fuel Leak and Weather Issues",
+    "url": "https://www.ibtimes.co.uk/spacex-starship-flight-16-delayed-fuel-leak-1839948",
+    "publisher": "ibtimes.co.uk, netscape.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/spacex-starship-flight-16-delayed-fuel-leak-1839948",
+        "title": "SpaceX's Biggest Rocket Aborts Historic Launch Attempt After Fuel Leak Halts Countdown"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/story/0001/20261221/f585cfb6b1850622b7a9dac5c770d985",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wtae.com",
+        "url": "https://www.wtae.com/article/spacex-super-sized-starship-launch/74753868",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "https://www.idahostatejournal.com/news/national/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/article_8df58a13-b1bd-53f6-821c-039411333ba7.html",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      },
+      {
+        "outlet": "dailygazette.com",
+        "url": "https://www.dailygazette.com/hv360/ap/business/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/article_62b24f2c-29af-5b32-a65c-0561f9048e72.html",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      },
+      {
+        "outlet": "mysuncoast.com",
+        "url": "https://www.mysuncoast.com/2026/12/20/fuel-leak-halts-launch-countdown-spacexs-super-sized-starship/",
+        "title": "Fuel leak delays SpaceX Starship launch in Texas"
+      },
+      {
+        "outlet": "toronto.citynews.ca",
+        "url": "https://toronto.citynews.ca/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      },
+      {
+        "outlet": "abc7chicago.com",
+        "url": "https://abc7chicago.com/post/fuel-leak-halts-launch-countdown-spacexs-super-sized-starship/20182694/",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      },
+      {
+        "outlet": "santamariatimes.com",
+        "url": "https://santamariatimes.com/ap/business/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/article_554ea092-5b32-55d8-90a0-a15e50e8e313.html",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      },
+      {
+        "outlet": "niagarafallsreview.ca",
+        "url": "https://www.niagarafallsreview.ca/business/fuel-leak-halts-launch-countdown-for-spacex-s-super-sized-starship/article_b070a4c4-894c-5193-ab8a-e1d55e5029b5.html",
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship"
+      }
+    ],
+    "outlets": 34
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
