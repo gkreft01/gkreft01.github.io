@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Libanon} {2|arresterer} {3|tjenestemenn} {4|i forbindelse med} {5|eksplosjonen} ved {6|havnen} {7|i 2020}.",
+    "native": "{1|Lebanon} {2|arrests} {3|officials} {4|over} {7|2020} {6|port} {5|blast}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Libanon} {2|har arrestert} {3|ni tidligere militære og sikkerhetsansatte} {4|i forbindelse} med {5|eksplosjonen} i {6|havnen} {7|i 2020}, {8|som} {9|kostet} {10|over 200 mennesker} {9|livet}.",
+          "native": "{1|Lebanon} {2|has arrested} {3|nine former military and security officials} {4|over} {7|the 2020} {6|port} {5|blast} {8|that} {9|killed} {10|more than 200 people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eksplosjonen}, som {2|ble forårsaket} {3|av} {4|lagret} {5|ammoniumnitrat}, {6|ødela} {7|deler} {8|av Beirut} {9|og} {10|forårsaket skader} {11|på tusenvis av mennesker}.",
+          "native": "{1|The blast}, {2|caused} {3|by} {4|stored} {5|ammonium nitrate}, {6|destroyed} {7|parts} {8|of Beirut} {9|and} {10|injured} {11|thousands}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dommer Tarek Bitar}, {2|som} {3|har ledet} {4|etterforskningen} {5|i flere år}, {6|offentliggjorde} {7|en tiltale} {8|mot flere tjenestemenn}.",
+          "native": "{1|Judge Tarek Bitar}, {2|who} {3|has led} {4|the investigation} {5|for years}, {6|unsealed} {7|an indictment} {8|against several officials}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|De pågrepne} {2|inkluderer} {3|tidligere} høytstående {4|militære} {5|og} {6|etterretningsoffiserer}, {7|samt} {8|en tidligere statsminister}.",
+          "native": "{1|The arrests} {2|include} {3|former} {4|army} {5|and} {6|intelligence chiefs}, {7|as well as} {8|a former prime minister}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dommer Bitar} {2|utstedte} {3|også} {4|arrestordrer} {5|for andre personer}, {6|inkludert en tidligere høytstående påtalefører}.",
+          "native": "{1|Judge Bitar} {3|also} {2|issued} {4|arrest warrants} {5|for others}, {6|including a former top prosecutor}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den nåværende statsministeren} {2|ønsket velkommen} {3|denne avgjørelsen}, {4|og sa} at {5|ingen} offentlig {6|tjenestemann} {7|bør være beskyttet} {8|fra straff}.",
+          "native": "{1|The current prime minister} {2|welcomed} {3|the move}, {4|saying} {5|no} {6|official} {7|should be protected} {8|from punishment}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Familier} til {2|ofrene} {3|og} {4|interesseorganisasjoner} {5|har} {6|lenge} {7|krevd} {8|rettferdighet} {9|for katastrofen}.",
+          "native": "{2|Victims}’ {1|families} {3|and} {4|rights groups} {5|have} {6|long} {7|demanded} {8|justice} {9|for the disaster}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dommer Bitar} {2|møtte} {3|mange hindringer}, {4|inkludert politisk press og juridiske utfordringer}, {5|før} han {6|kunne gjenoppta} {7|arbeidet sitt}.",
+          "native": "{1|Judge Bitar} {2|faced} {3|many obstacles}, {4|including political pressure and legal challenges}, {5|before} {6|resuming} {7|his work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De pågrepne} {2|markerer} {3|et viktig skritt} {4|i etterforskningen}, {5|selv om} {6|ingen} {7|ennå} {8|er} {9|formelt} {10|siktet}.",
+          "native": "{1|The arrests} {2|mark} {3|a major step} {4|in the case}, {5|though} {6|no one} {8|has} {7|yet} {8|been} {9|officially} {10|charged}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T08:45:00+00:00",
+  "id": "2026-12-21-no-b2-lebanon-arrests-officials-over-2020-port-blast",
+  "date": "2026-12-21",
+  "published": "2026-12-21T18:27:11+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Lebanon arrests officials over 2020 port blast",
+    "url": "https://www.al-monitor.com/originals/2026/12/lebanon-begins-legal-action-against-ex-president-over-2020-port-blast",
+    "publisher": "al-monitor.com, netscape.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2026/12/lebanon-begins-legal-action-against-ex-president-over-2020-port-blast",
+        "title": "Lebanon begins legal action against ex-president over 2020 port blast"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261221/e95caac5c437cadb5fb944f97ea02fab",
+        "title": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1314603/arrest-warrants-issued-former-army-chief-shafaq/",
+        "title": "Arrest warrants issued for former army chief — Shafaq News…Beirut port blast probe"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/arab-world/5355116-lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast",
+        "title": "Lebanon Arrests Ex-Army Chief Over 2020 Beirut Port Blast"
+      },
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/middle-east/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast-judicial-source-to-afp-3017251",
+        "title": "Arab News | Lebanon arrests ex-army chief over 2020 Beirut port blast: judicial source to AFP"
+      },
+      {
+        "outlet": "thenationalnews.com",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+        "title": "Lebanon arrests former army chief Kahwaji and others over Beirut port blast"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+        "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast"
+      },
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324576-ex-army-chief-qahwaji-arrested-over-2020-beirut-port-blast",
+        "title": "Ex-army chief Qahwaji arrested over 2020 Beirut port blast"
+      },
+      {
+        "outlet": "bgnes.com",
+        "url": "http://www.bgnes.com/society/former-lebanese-army-chief-arrested-over-2020-beirut-port-explosion",
+        "title": "Former Lebanese army chief arrested over 2020 Beirut port explosion"
+      },
+      {
+        "outlet": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/world/lebanon-arrests-ex-army-chief-2020-beirut-port-blast-6729436",
+        "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast"
+      }
+    ],
+    "outlets": 50
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
