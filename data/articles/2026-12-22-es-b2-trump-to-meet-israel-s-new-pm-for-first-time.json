@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Trump} {2|se reunirá con} {3|el nuevo primer ministro de Israel} {4|por primera vez}.",
+    "native": "{1|Trump} {2|to meet} {3|Israel's new PM} {4|for first time}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El presidente} {2|de Estados Unidos}, {3|Donald} {4|Trump}, {5|se reunirá} {6|por primera vez} con {7|el nuevo primer ministro de Israel}, {7|Gadi Eisenkot}.",
+          "native": "{2|US} {1|President} {3|Donald} {4|Trump} {5|will meet} {7|Israel’s new Prime Minister Gadi Eisenkot} {6|for the first time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La reunión} {2|tendrá lugar en} {3|la propiedad} de {4|Mar-a-Lago}, perteneciente {5|a Donald Trump}, {6|el 22 de diciembre}.",
+          "native": "{1|The meeting} {2|will happen at} {5|Trump’s} {4|Mar-a-Lago} {3|estate} {6|on December 22}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se espera} {2|que} {3|se discutan} {4|temas} {5|como Irán}, {5|Gaza y la seguridad regional}.",
+          "native": "It {1|is expected} {2|to} {3|discuss} {4|issues} {5|like Iran}, {5|Gaza}, {5|and regional security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot}, {2|quien} {3|se convirtió} {4|en primer ministro} {5|tras las elecciones de octubre}, {6|es} {7|el primer líder israelí} con quien {8|Trump} {9|ha trabajado}, {10|además de con Benjamin Netanyahu}.",
+          "native": "{1|Eisenkot}, {2|who} {3|became} {4|prime minister} {5|after the October election}, {6|is} {7|the first Israeli leader} {8|Trump} {9|has worked} {10|with other than Benjamin Netanyahu}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Eisenkot} {2|intentará} {3|establecer} {4|una relación de confianza} {5|con Trump} {6|y} le {7|solicitará} {8|que} {9|Estados Unidos} {10|continúe} {11|proporcionando ayuda} {12|militar} {13|a Israel}.",
+          "native": "{1|Eisenkot} {2|will try to} {3|build} {4|trust} {5|with Trump} {6|and} {7|ask} {8|for} {10|continued} {9|US} {12|military} {11|aid} {13|to Israel}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|desea} {3|continuar} {4|las conversaciones} {5|con Siria}.",
+          "native": "{1|He also} {2|wants to} {3|continue} {4|talks} {5|with Syria}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|ha elogiado} {3|a Eisenkot}, {4|calificándolo} de \"persona {5|muy} {6|respetada}\". {7|Eisenkot} {8|declaró que} {9|Irán} {10|será uno} de {11|los temas} {12|principales} {13|durante su reunión}.",
+          "native": "{1|Trump} {2|has praised} {3|Eisenkot}, {4|calling him} ‘{5|greatly} {6|respected}.’ {7|Eisenkot} {8|said} {9|Iran} {10|will be a} {12|main} {11|topic} {13|during their meeting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tiene} {2|una postura más cautelosa} {3|que} la {4|de Netanyahu} {5|en relación con Irán}, {6|y} {7|no apoya} que {8|Israel} {9|actúe} {10|solo} {11|contra Teherán}.",
+          "native": "{1|He has} {2|a more cautious approach} {3|than} {4|Netanyahu} {5|on Iran} {6|and} {7|does not support} {8|Israel} {9|acting} {10|alone} {11|against Tehran}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La reunión} {2|es} {3|importante} {4|porque} {5|podría afectar} {6|las relaciones} entre {7|Estados Unidos e Israel}, {8|así como} {9|la guerra} {10|con Irán}.",
+          "native": "{1|The meeting} {2|is} {3|important} {4|because} it {5|could affect} {7|US-Israel} {6|relations} {8|and} {9|the war} {10|with Iran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|y} {3|Eisenkot} {4|ya habían hablado} {5|por teléfono} {6|anteriormente}, {7|y} {8|Trump} {9|afirmó} {10|que} {11|están} {12|de acuerdo} {13|en} {14|muchos aspectos}.",
+          "native": "{1|Trump} {2|and} {3|Eisenkot} {4|have spoken} {5|by phone} {6|before}, {7|and} {8|Trump} {9|said} {10|they} {11|are} {13|on} {12|the same} {14|page}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eisenkot} {2|busca} {3|mejorar} {4|la imagen de Israel} {5|a nivel global}, {6|incluyendo su relación con Estados Unidos}.",
+          "native": "{1|Eisenkot} {2|wants to} {3|improve} {4|Israel’s image} {5|globally}, {6|including its relationship with the US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se} {2|ha comprometido con} {3|el plan} {4|de paz} {5|para Gaza} {6|propuesto por Trump}, {7|cuyo} {8|objetivo} {9|es poner fin} {10|al conflicto} {11|en esa región}.",
+          "native": "{1|He} {2|has committed to} {6|Trump’s} {5|Gaza} {4|peace} {3|plan}, {7|which} {8|aims} {9|to end} {10|the conflict} {11|there}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T02:30:00+00:00",
+  "id": "2026-12-22-es-b2-trump-to-meet-israel-s-new-pm-for-first-time",
+  "date": "2026-12-22",
+  "published": "2026-12-22T12:59:43+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Trump to meet Israel's new PM for first time",
+    "url": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
+    "publisher": "rappler.com, abcnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "rappler.com",
+        "url": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
+        "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+        "title": "Trump to have first face-to-face meeting with new Israeli PM Eisenkot since his coalition ousted Netanyahu"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/incoming-israeli-pm-gadi-eisenkot-heads-to-us-for-first-trump-meeting-with-iran-and-gaza-on-agenda/articleshow/136936484.cms",
+        "title": "Incoming Israeli PM Gadi Eisenkot heads to US for first Trump meeting, with Iran and Gaza on agenda"
+      },
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/world/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security-article-14108795.html",
+        "title": "Trump, Israel's Eisenkot set to discuss Iran, regional security"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/World/20261222/4535963.html",
+        "title": "Eisenkot sets out to meet Trump to \"advance shared interests\", calls him Israel's \"greatest friends\""
+      },
+      {
+        "outlet": "mangalorean.com",
+        "url": "https://www.mangalorean.com/israeli-pm-eisenkot-heads-to-us-for-first-trump-talks/",
+        "title": "Israeli PM Eisenkot heads to US for first Trump talks"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/west-asia/eisenkot-heads-to-meet-trump-calls-him-israels-greatest-friend-2016308",
+        "title": "Eisenkot Heads to Meet Trump, Calls Him Israel's Greatest Friend"
+      },
+      {
+        "outlet": "aurn.com",
+        "url": "https://aurn.com/gadi-eisenkot-trump-meeting-iran-war/",
+        "title": "Israel's Gadi Eisenkot to Meet Trump Amid Iran War"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "http://www.jpost.com/israel-news/article-918939",
+        "title": "Gadi Eisenkot questions Netanyahu's last-minute order to attack Iran"
+      },
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/world/2026/1222/1603730-eisenkot-trump-visit/",
+        "title": "Eisenkot to meet Trump in first US visit as PM"
+      }
+    ],
+    "outlets": 92
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

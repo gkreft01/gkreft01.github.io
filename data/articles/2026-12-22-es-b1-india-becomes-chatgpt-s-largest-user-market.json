@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|India} {2|se convierte en} {3|el mercado de usuarios más grande de ChatGPT}.",
+    "native": "{1|India} {2|Becomes} {3|ChatGPT's Largest User Market}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI} {2|ha declarado} que {3|India} {4|es} {5|ahora su} {6|mercado} más {7|grande} {8|en} términos de {9|usuarios} {10|semanales} {11|de ChatGPT}.",
+          "native": "{1|OpenAI} {2|said} {3|India} {4|is} {5|now its} {7|biggest} {6|market} {8|for} {10|weekly} {11|ChatGPT} {9|users}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|compartió} {3|esta información} {4|en su primer informe de impacto social}.",
+          "native": "{1|The company} {2|shared} {3|this} {4|in its first Public Benefit Impact Report}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|afirmó} {3|que} {4|suspendió} {5|el entrenamiento} {6|de algunos modelos avanzados} {7|en dos ocasiones} {8|este} {9|año} {10|para asegurarse} de que {11|fueran} {12|seguros}.",
+          "native": "{1|It also} {2|said} {3|it} {4|stopped} {5|training} {6|some advanced models} {7|twice} {8|this} {9|year} {10|to make sure} {11|they are} {12|safe}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|A octubre de 2026}, {2|más de 1}.{2|200 millones de personas} {3|utilizaban} {4|ChatGPT} {5|semanalmente}.",
+          "native": "{2|More than 1}.{2|2 billion people} {3|used} {4|ChatGPT} {5|weekly} {1|as of October 2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Más} del {2|90}% {3|de estos usuarios} {4|se encontraban} {5|fuera} {6|de los Estados Unidos}.",
+          "native": "{1|Over} {2|90}% {3|of these users} {4|were} {5|outside} {6|the US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En septiembre} {2|de 2026}, {3|la India} {4|tuvo} {5|el mayor número} {6|de usuarios}.",
+          "native": "{3|India} {4|had} {5|the most} {6|users} {1|in September} {2|2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los usuarios} {2|incluyen} a {3|estudiantes}, {4|profesores} {5|y} {6|emprendedores}.",
+          "native": "{1|Users} {2|include} {3|students}, {4|teachers}, {5|and} {6|entrepreneurs}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI} {2|está colaborando} {3|con socios locales en} {4|la India} {5|para mejorar} {6|el acceso} {7|y} {8|las habilidades}.",
+          "native": "{1|OpenAI} {2|is working} {3|with local partners in} {4|India} {5|to improve} {6|access} {7|and} {8|skills}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|inició} {3|proyectos educativos} {4|en colaboración con} {5|las} {6|principales} {5|universidades} {7|de la India}.",
+          "native": "{1|It also} {2|started} {3|education projects} {4|with} {6|top} {7|Indian} {5|universities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|planea} {3|ampliar} {4|sus programas de capacitación} {5|y} {6|sus controles de seguridad} {7|para garantizar} {8|la protección} {9|de sus usuarios}.",
+          "native": "{1|The company} {2|plans to} {3|expand} {4|its training programs} {5|and} {6|safety checks} {7|to keep} {9|users} {8|safe}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T03:15:00+00:00",
+  "id": "2026-12-22-es-b1-india-becomes-chatgpt-s-largest-user-market",
+  "date": "2026-12-22",
+  "published": "2026-12-22T13:48:54+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "India Becomes ChatGPT's Largest User Market",
+    "url": "https://www.freepressjournal.in/tech/india-emerges-as-chatgpts-largest-market-by-weekly-active-users",
+    "publisher": "freepressjournal.in, rozanaspokesman.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/india-emerges-as-chatgpts-largest-market-by-weekly-active-users",
+        "title": "India Emerges As ChatGPT's Largest Market By Weekly Active Users"
+      },
+      {
+        "outlet": "rozanaspokesman.com",
+        "url": "https://www.rozanaspokesman.com/news/nation/221226/india-emerges-as-chatgpts-largest-market-by-weekly-users.html",
+        "title": "India Is ChatGPT's Largest Market by Weekly Users: OpenAI"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/technology/artificial-intelligence/india-chatgpt-s-largest-market-by-weekly-active-users-openai-report-126122200004_1.html",
+        "title": "India ChatGPT's largest market by weekly active users: OpenAI report"
+      },
+      {
+        "outlet": "siasat.com",
+        "url": "https://www.siasat.com/india-chatgpts-largest-market-by-weekly-users-openai-3605761/",
+        "title": "India ChatGPT's largest market by weekly users: OpenAI"
+      },
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/info-tech/india-is-chatgpts-largest-market-by-weekly-users-openai/article71843637.ece",
+        "title": "India ChatGPT's largest market by weekly users: OpenAI"
+      },
+      {
+        "outlet": "rozanaspokesman.com",
+        "url": "https://www.rozanaspokesman.com/news/nation/221226/india-emerges-as-chatgpts-largest-market-by-weekly-users.html",
+        "title": "India Is ChatGPT's Largest Market by Weekly Users: OpenAI"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/india-emerges-as-chatgpts-largest-market-by-weekly-active-users",
+        "title": "India Emerges As ChatGPT's Largest Market By Weekly Active Users"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

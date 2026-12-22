@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|India} {2|blir} {3|ChatGTPs} {4|største} {5|marked} {6|for brukere}.",
+    "native": "{1|India} {2|Becomes} {3|ChatGPT's} {4|Largest} {6|User} {5|Market}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI} {2|opplyste} at {3|India} {4|nå} {5|er} {6|deres største marked for} {7|brukere} av {8|ChatGPT} som bruker tjenesten {9|ukentlig}.",
+          "native": "{1|OpenAI} {2|said} {3|India} {5|is} {4|now} {6|its biggest market for} {9|weekly} {8|ChatGPT} {7|users}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|delte} {3|denne informasjonen} {4|i sin} {5|første} {6|rapport om} {7|samfunnsmessig} {8|nytte} og {9|virkning}.",
+          "native": "{1|The company} {2|shared} {3|this} {4|in its} {5|first} {7|Public} {8|Benefit} {9|Impact} {6|Report}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|sa} {3|også} at {4|de} {5|har stoppet} {6|opplæringen} {7|av enkelte avanserte modeller} {8|to ganger} {9|i år for} å {10|forsikre} seg om at {11|de} {12|er} {13|trygge}.",
+          "native": "{1|It} {3|also} {2|said} {4|it} {5|stopped} {6|training} {7|some advanced models} {8|twice} {9|this year to} {10|make sure} {11|they} {12|are} {13|safe}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Mer enn 1},{1|2 milliarder mennesker} {2|brukte} {3|ChatGPT ukentlig} {4|per oktober 2026}.",
+          "native": "{1|More than 1}.{1|2 billion people} {2|used} {3|ChatGPT weekly} {4|as of October 2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Over 90} % {2|av disse brukerne} {3|befant} seg {4|utenfor USA}.",
+          "native": "{1|Over 90}% {2|of these users} {3|were} {4|outside the US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|India} {2|hadde} {3|flest brukere} {4|i september 2026}.",
+          "native": "{1|India} {2|had} {3|the most users} {4|in September 2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Brukere} {2|inkluderer} {3|studenter}, {4|lærere} {5|og} {6|gründere}.",
+          "native": "{1|Users} {2|include} {3|students}, {4|teachers}, {5|and} {6|entrepreneurs}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|OpenAI} {2|samarbeider} {3|med lokale partnere i India} {4|for å forbedre} {5|tilgangen} til ressurser {6|og} {7|kompetanse}.",
+          "native": "{1|OpenAI} {2|is working} {3|with local partners in India} {4|to improve} {5|access} {6|and} {7|skills}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|startet} {3|også} {4|utdanningsprosjekter} i samarbeid {5|med} de {6|beste indiske universitetene}.",
+          "native": "{1|It} {3|also} {2|started} {4|education projects} {5|with} {6|top Indian universities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|planlegger} {3|å utvide} {4|sine opplæringsprogrammer} {5|og} {6|sikkerhetskontroller} {7|for å sikre} {8|brukernes} {9|sikkerhet}.",
+          "native": "{1|The company} {2|plans} {3|to expand} {4|its training programs} {5|and} {6|safety checks} {7|to keep} {8|users} {9|safe}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T03:15:00+00:00",
+  "id": "2026-12-22-no-b1-india-becomes-chatgpt-s-largest-user-market",
+  "date": "2026-12-22",
+  "published": "2026-12-22T13:52:41+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "India Becomes ChatGPT's Largest User Market",
+    "url": "https://www.freepressjournal.in/tech/india-emerges-as-chatgpts-largest-market-by-weekly-active-users",
+    "publisher": "freepressjournal.in, rozanaspokesman.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/india-emerges-as-chatgpts-largest-market-by-weekly-active-users",
+        "title": "India Emerges As ChatGPT's Largest Market By Weekly Active Users"
+      },
+      {
+        "outlet": "rozanaspokesman.com",
+        "url": "https://www.rozanaspokesman.com/news/nation/221226/india-emerges-as-chatgpts-largest-market-by-weekly-users.html",
+        "title": "India Is ChatGPT's Largest Market by Weekly Users: OpenAI"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/technology/artificial-intelligence/india-chatgpt-s-largest-market-by-weekly-active-users-openai-report-126122200004_1.html",
+        "title": "India ChatGPT's largest market by weekly active users: OpenAI report"
+      },
+      {
+        "outlet": "siasat.com",
+        "url": "https://www.siasat.com/india-chatgpts-largest-market-by-weekly-users-openai-3605761/",
+        "title": "India ChatGPT's largest market by weekly users: OpenAI"
+      },
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/info-tech/india-is-chatgpts-largest-market-by-weekly-users-openai/article71843637.ece",
+        "title": "India ChatGPT's largest market by weekly users: OpenAI"
+      },
+      {
+        "outlet": "rozanaspokesman.com",
+        "url": "https://www.rozanaspokesman.com/news/nation/221226/india-emerges-as-chatgpts-largest-market-by-weekly-users.html",
+        "title": "India Is ChatGPT's Largest Market by Weekly Users: OpenAI"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/india-emerges-as-chatgpts-largest-market-by-weekly-active-users",
+        "title": "India Emerges As ChatGPT's Largest Market By Weekly Active Users"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
