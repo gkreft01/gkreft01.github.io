@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|L'assicuratore} {2|canadese} che protegge {3|i depositi} {4|spiega} {5|le coperture} {6|in caso di} {7|attacchi informatici}.",
+    "native": "{2|Canada’s} {3|deposit} {1|insurer} {4|explains} {5|coverage} {6|for} {7|cyberattacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il dirigente della} {2|società} {3|canadese} di {4|assicurazione} {5|dei depositi} {6|si è} {7|scusato per} {8|aver causato} {9|confusione} {10|riguardo a} {11|ciò che} {12|è coperto} {13|in caso} {14|di attacco informatico}.",
+          "native": "{1|The leader of} {3|Canada’s} {5|deposit} {4|insurance} {2|company} {6|is} {7|sorry for} {8|causing} {9|confusion} {10|about} {11|what} {12|is covered} {13|if} {14|a cyberattack} happens.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Canada Deposit and Insurance Corp}. {2|ha dichiarato} {3|che} {4|non copre} {5|direttamente} le {6|perdite} {7|finanziarie} {8|derivanti da frodi}, {9|truffe} {10|o} {11|furti}, {12|inclusi gli attacchi informatici}.",
+          "native": "{1|The Canada Deposit and Insurance Corp}. {2|said} {3|it} does {4|not} {5|directly} {4|cover} {7|money} {6|lost} {8|to fraud}, {9|scams}, {10|or} {11|theft}, {12|including cyberattacks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo} {2|ha provocato} {3|reazioni immediate} {4|sui social media}.",
+          "native": "{1|This} {2|caused} {3|quick reactions} {4|online}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La direttrice del CDIC}, {2|Gina Byrne}, {3|ha dichiarato} che {4|i depositi} {5|sono protetti} {6|anche} {7|in caso} di {8|fallimento} {9|di una banca}, {6|anche} {10|se} {11|tale fallimento} {12|è} {13|dovuto a un attacco informatico}.",
+          "native": "{1|The CDIC’s chief}, {2|Gina Byrne}, {3|said} {4|deposits} {5|are protected} {7|if} {9|a bank} {8|fails}, {6|even} {10|if} {11|the failure} {12|is} {13|because of a cyberattack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Si} {2|è scusata} {3|per eventuali confusione} {4|e} {5|ha affermato} che {6|i canadesi} {7|possono confidare} {8|nel sistema bancario} {9|e nelle} {10|sue garanzie} {11|per i depositi}.",
+          "native": "{1|She} {2|apologized} {3|for any confusion} {4|and} {5|said} {6|Canadians} {7|can trust} {8|the banking system} {9|and} {10|its protections} {11|for deposits}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il CDIC} ({1|Canada Deposit Insurance Corporation}) {2|copre} {3|fino} {4|a 100}.{5|000} {4|dollari} canadesi {6|dei depositi} {7|presso} {8|la maggior parte delle banche}.",
+          "native": "{1|The CDIC} {2|covers} {3|up} {4|to} ${4|100},{5|000} {6|in deposits} {7|at} {8|most banks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcune banche} {2|offrono} {3|una protezione aggiuntiva} {4|contro gli attacchi informatici}, {5|ma} {6|potrebbero non coprire} {7|le perdite} {8|se} {9|i clienti} {10|non rispettano} {11|le norme di sicurezza}.",
+          "native": "{1|Some banks} {2|offer} {3|extra protection} {4|for cyberattacks}, {5|but} they {6|may not cover} {7|losses} {8|if} {9|customers} {10|don’t follow} {11|security rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli esperti} {2|raccomandano} ai {3|canadesi} {4|di adottare} {5|misure} {6|per proteggere} {7|le proprie informazioni bancarie}.",
+          "native": "{1|Experts} {2|say} {3|Canadians} {4|should take} {5|steps} {6|to protect} {7|their banking information}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T16:45:00+00:00",
+  "id": "2026-12-22-it-b2-canada-s-deposit-insurer-explains-coverage-for-cyberattacks",
+  "date": "2026-12-22",
+  "published": "2026-12-22T02:37:50+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Canada’s deposit insurer explains coverage for cyberattacks",
+    "url": "https://www.cp24.com/news/money/2026/12/21/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats/",
+    "publisher": "cp24.com, stcatharinesstandard.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "cp24.com",
+        "url": "https://www.cp24.com/news/money/2026/12/21/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats/",
+        "title": "Federal deposit insurer reassures Canadians on cyber threats"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/business/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats/article_d5d0c469-0be2-5371-b177-13b7a5375e1f.html",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/business/2026/12/21/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      },
+      {
+        "outlet": "niagarafallsreview.ca",
+        "url": "https://www.niagarafallsreview.ca/business/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats/article_796d67c1-f4cd-58fb-815f-ff1a5485064d.html",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/business/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats/article_d5d0c469-0be2-5371-b177-13b7a5375e1f.html",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      },
+      {
+        "outlet": "kelownadailycourier.ca",
+        "url": "https://www.kelownadailycourier.ca/news/national_news/article_6b0651fa-6344-55ce-9eca-8d905f7df212.html",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      },
+      {
+        "outlet": "pentictonherald.ca",
+        "url": "https://www.pentictonherald.ca/news/national_news/article_68d97036-8858-5ed1-8da7-cabf02c55125.html",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      },
+      {
+        "outlet": "squamishchief.com",
+        "url": "https://www.squamishchief.com/national-news/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats-13155147",
+        "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

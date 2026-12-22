@@ -1,0 +1,150 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|SpaceX} {2|utsetter testflygingen} {3|av Starship} {4|på grunn av} {5|lekkasje} {6|i drivstoffsystemet}.",
+    "native": "{1|SpaceX} {2|delays} {3|Starship} {2|test flight} {4|after} {6|fuel} {5|leak}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|SpaceX} {2|har utsatt den} planlagte {3|testlanseringen} av {4|Starship}, {5|Flight} {6|16}, {7|etter at} det {8|oppsto} {9|en} {8|lekkasje} av {10|drivstoff} {11|under} {10|påfyllingen}.",
+          "native": "{1|SpaceX} {2|postponed its} {4|Starship} {5|Flight} {6|16} {3|test launch} {7|after} {9|a} {10|fuel} {8|leak} {11|during} {10|propellant loading}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Oppdraget} {2|var ment} {3|å forsøke å} {4|gjenvinne} {5|begge raketttrinnene} {6|for første gang}.",
+          "native": "{1|The mission} {2|was meant} {3|to try} {4|recovering} {5|both rocket stages} {6|for the first time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forsøket} på å {2|sende opp} raketten {3|20}. {3|desember} {4|ble avbrutt} {5|tidlig} {6|på grunn} {7|av} {8|et problem} {9|med drivstoffsystemet på bakken}.",
+          "native": "{1|The} {2|launch} {1|attempt} {3|on December 20} {4|was stopped} {5|early} {6|due} {7|to} {8|a problem} {9|with the ground-side fuel system}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Selskapets talsperson}, {2|Dan Huot}, {3|sa at} {4|lekkasjen} {5|oppsto} {6|mens} {7|drivstoff} {8|ble overført} {9|til raketten}.",
+          "native": "{1|The company’s spokesperson}, {2|Dan Huot}, {3|said} {4|the leak} {5|happened} {6|while} {7|fuel} {8|was being moved} {9|to the rocket}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nedtellingen} {2|ble stoppet} {3|omtrent} {4|15} {5|minutter} {6|inn i prosessen}.",
+          "native": "{1|The countdown} {2|stopped} {3|about} {4|15} {5|minutes} {6|into the process}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|planlegger} {3|å tømme} {4|drivstoffet} {5|nå} {6|og} {7|prøve} {8|igjen} {9|senere}.",
+          "native": "{1|SpaceX} {2|plans} {3|to offload} {4|the fuel} {5|now} {6|and} {7|try} {8|again} {9|later}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Testflygingen} {2|har som mål} {3|å bringe tilbake} {4|alle rakettkomponentene} {5|til} {6|oppskytingsplattformen}, {7|noe som er et} {8|viktig} {9|steg} {10|for fremtidige romoppdrag}.",
+          "native": "{1|The test flight} {2|aims} {3|to bring} {4|both rocket parts} back {5|to} {6|the launch pad}, {7|a} {8|key} {9|step} {10|for future space missions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Testen} {2|er} {3|en del} {4|av SpaceX's} {5|plan} {6|for å gjøre} {7|raketter} {8|gjenbrukbare}, {9|noe som} {10|er} {11|viktig} {12|for NASAs måneprogram}.",
+          "native": "{1|The test} {2|is} {3|part} {4|of SpaceX’s} {5|plan} {6|to make} {7|rockets} {8|reusable}, {9|which} {10|is} {11|important} {12|for NASA’s moon program}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|håper} {3|å sende} {4|Starship-raketten} {5|til} {6|Florida} {7|snart}, forutsatt {8|at} {9|denne testen} {10|går} {11|bra}.",
+          "native": "{1|The company} {2|hopes} {3|to send} {4|the Starship} {5|to} {6|Florida} {7|soon} {8|if} {9|this test} {10|goes} {11|well}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NASA} {2|samarbeider} {3|med SpaceX og Blue Origin} {4|for å forberede} {5|fremtidige månelandinger}.",
+          "native": "{1|NASA} {2|is working} {3|with SpaceX and Blue Origin} {4|to prepare} {5|for future moon landings}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Oppdraget} {2|er} {3|en del} {4|av} {5|en større satsning} {6|for å} {7|bringe} {8|mennesker} {7|tilbake} {9|til månen}.",
+          "native": "{1|The mission} {2|is} {3|part} {4|of} {5|a larger effort} {6|to} {7|return} {8|humans} {9|to the moon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|og} {3|Blue Origin} {4|tester} {5|begge} {6|månelandere} {7|for NASAs Artemis-program}.",
+          "native": "{1|SpaceX} {2|and} {3|Blue Origin} are {5|both} {4|testing} {6|lunar landers} {7|for NASA’s Artemis program}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Målet} {2|er} {3|å etablere} {4|en permanent månebase} {5|og}, {6|etter hvert}, {7|sende} {8|mennesker} {9|til Mars}.",
+          "native": "{1|The goal} {2|is} {3|to establish} {4|a permanent moon base} {5|and} {6|eventually} {7|send} {8|people} {9|to Mars}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T03:00:00+00:00",
+  "id": "2026-12-22-no-b2-spacex-delays-starship-test-flight-after-fuel-leak",
+  "date": "2026-12-22",
+  "published": "2026-12-22T02:26:11+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "SpaceX delays Starship test flight after fuel leak",
+    "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+    "publisher": "thehindu.com, flightglobal.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+        "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad"
+      },
+      {
+        "outlet": "flightglobal.com",
+        "url": "https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/",
+        "title": "SpaceX postpones Starship Flight 16 launch after issue during propellant loading"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "flightglobal.com",
+        "url": "https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/",
+        "title": "SpaceX postpones Starship Flight 16 launch after issue during propellant loading"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/science/space/spacex-postpones-starship-test-flight-launchpad-glitch-rcna615686",
+        "title": "SpaceX postpones Starship test flight over launchpad glitch"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/science/sg2e79p4sz",
+        "title": "SpaceX postpones Starship test flight over launchpad glitch"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+        "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad"
+      },
+      {
+        "outlet": "wokv.com",
+        "url": "https://www.wokv.com/news/science/spacex-starship/7EG6SAACGQ4KXGYDL3Z5343CKI/",
+        "title": "SpaceX's Starship blasts off on test flight redo with booster returning to pad"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

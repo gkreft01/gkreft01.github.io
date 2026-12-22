@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|El gobernador} {2|de Minnesota} {3|nombra} a {4|una ginecóloga} {5|como} {6|reemplazo} {7|en el Senado}.",
+    "native": "{2|Minnesota} {1|Governor} {3|Names} {4|OB-GYN} {5|as} {7|Senate} {6|Replacement}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La nueva gobernadora} {2|de Minnesota} {3|ha designado} {4|a un médico} {5|para que ocupe su} {6|escaño} {7|en el Senado} {8|hasta que} se celebren {9|unas elecciones especiales} {10|en 2027}.",
+          "native": "{2|Minnesota’s} {1|new governor} {3|has chosen} {4|a doctor} {5|to take over her} {7|Senate} {6|seat} {8|until} {9|a special election} {10|in 2027}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La representante} {2|Kelly Morrison}, {3|especialista} {4|en obstetricia y ginecología}, {5|representará} {6|al estado} {7|en el Senado}.",
+          "native": "{1|Rep}. {2|Kelly Morrison}, {3|an} {4|OB-GYN}, {5|will represent} {6|the state} {7|in the Senate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|es} {3|la primera médica} {4|en ocupar} {5|este cargo} {6|y} {7|cuenta con} {8|experiencia en} el ámbito {9|de la salud} {10|y} {11|el derecho}.",
+          "native": "{1|She} {2|is} {3|the first doctor} {4|to hold} {5|this position} {6|and} {7|has} {8|experience in} {9|healthcare} {10|and} {11|law}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Morrison}, {2|quien} {3|ganó} {4|las elecciones al Congreso}, {5|ha trabajado} {6|en temas} {7|como} {8|el apoyo} a {9|las} {10|pequeñas} {9|empresas} {11|y} {12|la supervisión de} {13|las instalaciones} {14|de inmigración}.",
+          "native": "{1|Morrison}, {2|who} {3|won} {4|her congressional race}, {5|has worked} {6|on issues} {7|like} {10|small} {9|business} {8|support} {11|and} {12|oversight of} {14|immigration} {13|facilities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|luchó} {3|para permitir que} {4|el Congreso} {5|supervisara} {6|los centros} {7|de ICE}.",
+          "native": "She {1|also} {2|fought} {3|to allow} {4|Congress} {5|to monitor} {7|ICE} {6|centers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobernador} {2|afirmó que} {3|Morrison} {4|está} {5|dispuesto} {6|a trabajar en} {7|temas} relacionados con la {8|atención médica} {9|y} {10|otras} {7|cuestiones} {11|importantes}.",
+          "native": "{1|The governor} {2|said} {3|Morrison} {4|is} {5|ready} {6|to work on} {8|healthcare} {9|and} {10|other} {11|important} {7|issues}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Algunos republicanos} {2|criticaron} {3|la elección}, {4|calificando} {5|a Morrison} {6|como} \"{6|la Doctora Muerte}\" {7|debido a} {8|su apoyo} {9|al acceso al aborto} {10|y a} {11|la ayuda médica} {12|para morir}.",
+          "native": "{1|Some Republicans} {2|criticized} {3|the choice}, {4|calling} {5|Morrison} ‘{6|Doctor Death}’ {7|over} {8|her support} {9|for abortion access} {10|and} {11|medical aid} {12|in dying}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Morrison} {2|ha expresado} {3|su oposición a} {4|los centros} de atención para mujeres {5|embarazadas} {6|en crisis}, {7|calificándolos} {8|de peligrosos}.",
+          "native": "{1|Morrison} {2|has spoken} {3|against} {6|crisis} {5|pregnancy} {4|centers}, {7|calling them} {8|dangerous}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se ha programado} {2|una elección especial} {3|para finales de mayo} {4|o} {5|principios de junio} {6|para elegir} a {7|un nuevo representante} {8|para su distrito}.",
+          "native": "{2|A special election} {1|is planned} {3|for late May} {4|or} {5|early June} {6|to choose} {7|a new representative} {8|for her district}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T14:45:00+00:00",
+  "id": "2026-12-22-es-b2-minnesota-governor-names-ob-gyn-as-senate-replacement",
+  "date": "2026-12-22",
+  "published": "2026-12-22T01:55:39+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Minnesota Governor Names OB-GYN as Senate Replacement",
+    "url": "https://www.jezebel.com/some-good-news-amy-klobuchar-appoints-ob-gyn-to-replace-her-senate-seat",
+    "publisher": "jezebel.com, lifenews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "jezebel.com",
+        "url": "https://www.jezebel.com/some-good-news-amy-klobuchar-appoints-ob-gyn-to-replace-her-senate-seat",
+        "title": "Some Good News! Amy Klobuchar Appoints OB-GYN to Replace Her Senate Seat"
+      },
+      {
+        "outlet": "lifenews.com",
+        "url": "https://www.lifenews.com/2026/12/21/amy-klobuchar-picks-doctor-death-to-replace-her-in-senate/",
+        "title": "Amy Klobuchar Picks \"Doctor Death\" to Replace Her in Senate"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/minnesota-gov-amy-klobuchar-appoints-democratic-us-rep-kelly-morrison-to-replace-her-in-the,194690",
+        "title": "Minnesota Gov. Amy Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in the Senate"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://www.el-balad.com/17077944",
+        "title": "Kelly Morrison: Amy Klobuchar picks her for U.S. Senate seat"
+      },
+      {
+        "outlet": "panow.com",
+        "url": "https://panow.com/2026/12/21/minnesota-gov-amy-klobuchar-appoints-democratic-us-rep-kelly-morrison-to-replace-her-in-the-senate/",
+        "title": "Minnesota Gov. Amy Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in the Senate"
+      },
+      {
+        "outlet": "wlky.com",
+        "url": "https://www.wlky.com/article/kelly-morrison-appointed-us-senate-minnesota/74759529",
+        "title": "Minnesota Sen. Amy Klobuchar appoints Rep. Kelly Morrison to replace her"
+      },
+      {
+        "outlet": "pilotonline.com",
+        "url": "https://www.pilotonline.com/2026/12/21/amy-klobuchar-kelly-morrison-minnesota-senate/",
+        "title": "Amy Klobuchar appoints Rep. Kelly Morrison to replace her in Senate"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/politics/minnesota-gov-amy/ZKSIVMLZF473TOB4EDE54UNKZM/",
+        "title": "Klobuchar picks Minnesota US Rep. Kelly Morrison to replace her in Senate"
+      },
+      {
+        "outlet": "fox21online.com",
+        "url": "https://www.fox21online.com/news/local/minnesota-sen-amy-klobuchar-appoints-democratic-us-rep-kelly-morrison-to-replace-her-in-senate/article_c568565a-eb21-4de4-8e08-11af7325732c.html",
+        "title": "Minnesota Sen. Amy Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/21/nation/minnesota-senate-klobuchar-morrison/",
+        "title": "Amy Klobuchar appoints Kelly Morrison to replace her in the Senate"
+      }
+    ],
+    "outlets": 85
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

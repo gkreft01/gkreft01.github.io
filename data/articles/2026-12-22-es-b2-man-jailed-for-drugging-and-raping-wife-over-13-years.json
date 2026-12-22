@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Hombre} {2|condenado a prisión} {3|por drogar} {4|y} {5|violar} {6|a su esposa} durante {7|más de 13 años}.",
+    "native": "{1|Man} {2|Jailed} {3|for Drugging} {4|and} {5|Raping} {6|Wife} {7|Over 13 Years}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un hombre británico} {2|ha} {3|sido} {4|condenado} a una pena de {4|prisión} {5|de al menos 24 años} {6|tras} {7|drogar} {8|y} {9|violar} {10|a su esposa} {11|durante 13 años}.",
+          "native": "{1|A British man} {2|has} {3|been} {4|jailed} {5|for at least 24 years} {6|after} {7|drugging} {8|and} {9|raping} {10|his wife} {11|over 13 years}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El tribunal} {2|escuchó} que {3|él} {4|invitó a} {5|desconocidos} {6|a través de internet} {7|a abusar} {8|sexualmente} {9|de ella} {10|mientras} {11|estaba} {12|inconsciente}.",
+          "native": "{1|The court} {2|heard} {3|he} {4|invited} {5|strangers} {6|online} {7|to} {8|sexually} {7|abuse} {9|her} {10|while} she {11|was} {12|unconscious}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El juez} {2|calificó} {3|sus acciones} como {4|un ataque grave y perjudicial} {5|a la confianza de su esposa}.",
+          "native": "{1|The judge} {2|called} {3|his actions} {4|a serious and harmful attack} {5|on his wife’s trust}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Joanne Young}, {2|la víctima}, {3|declaró} que {4|vivía} {5|con miedo} {6|y} que {7|no confiaba} {8|en nadie} {9|después de} {10|haber sufrido} {11|el} {10|abuso}.",
+          "native": "{1|Joanne Young}, {2|the victim}, {3|said} she {4|lived} {5|in fear} {6|and} {7|did not trust} {8|anyone} {9|after} {11|the} {10|abuse}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ella} {2|describió} {3|la experiencia} {4|como algo} que {5|la} {6|destrozó} {7|y} {8|dijo} {9|que} {10|nunca volvería} a {11|ser} {12|la misma}.",
+          "native": "{1|She} {2|described} {3|the experience} {4|as} {6|breaking} {5|her} {7|and} {8|said} {9|she} {10|would never} {11|be} {12|the same}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|advirtió} que {3|otras personas} {4|podrían estar} {5|en riesgo}, {6|de manera similar} {7|al caso} {8|de Gisele Pelicot en Francia}.",
+          "native": "She {1|also} {2|warned} {3|others} {4|could be} {5|at risk}, {6|similar} {7|to the case} {8|of Gisele Pelicot in France}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El juez} {2|declaró} que {3|Philip Young}, {4|de 50 años}, {5|representa} {6|un peligro grave} {7|para la sociedad} {8|y} {9|podría} no {10|ser} {11|liberado} {12|nunca}.",
+          "native": "{1|The judge} {2|said} {3|Philip Young}, {4|50}, {5|posed} {6|a serious danger} {7|to the public} {8|and} {9|may} {12|never} {10|be} {11|released}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cuatro hombres más} {2|también} {3|fueron encarcelados} {4|por violar} {5|o} {6|abusar} {7|de Joanne Young}.",
+          "native": "{1|Four other men} {3|were} {2|also} {3|jailed} {4|for raping} {5|or} {6|abusing} {7|Joanne Young}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El caso} {2|ha generado} {3|conciencia} {4|sobre} {5|los abusos sexuales organizados} {6|en el Reino Unido}, {7|y} {8|se} están {9|investigando} {10|más casos}.",
+          "native": "{1|The case} {2|has raised} {3|awareness} {4|of} {5|organized sexual abuse} {6|in the UK}, {7|with} {10|more cases} {8|being} {9|investigated}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T13:15:00+00:00",
+  "id": "2026-12-22-es-b2-man-jailed-for-drugging-and-raping-wife-over-13-years",
+  "date": "2026-12-22",
+  "published": "2026-12-22T01:35:23+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Man Jailed for Drugging and Raping Wife Over 13 Years",
+    "url": "https://arynews.tv/philip-young-uk-man-in-pelicot-type-rape-case-sentenced-to-jail",
+    "publisher": "arynews.tv, gulfnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "arynews.tv",
+        "url": "https://arynews.tv/philip-young-uk-man-in-pelicot-type-rape-case-sentenced-to-jail",
+        "title": "Philip Young Jailed for Drugging and Raping His Wife"
+      },
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/world/europe/british-man-jailed-for-life-for-drugging-and-raping-wife-1.500791686",
+        "title": "British Man Jailed for Life After Drugging and Raping Wife Over 13 Years"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/world/2026/12/21/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk/",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "thesunchronicle.com",
+        "url": "https://www.thesunchronicle.com/news/nation_world/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces/article_0eb49eb6-8653-5094-8278-d1c1ad7e2a9f.html",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces/article_62a0b537-98cd-5bb2-9552-1a90858ca8f6.html",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "niagarafallsreview.ca",
+        "url": "https://www.niagarafallsreview.ca/news/world/europe/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk/article_05f061e4-8624-5672-ad46-0ccc4bd966b6.html",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk,194699",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/news/world/europe/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk/article_37edb781-0d29-51ec-84ce-7e93a6ad3a24.html",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "therecord.com",
+        "url": "https://www.therecord.com/news/world/europe/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk/article_b86a3a50-ce08-52c2-bf09-1dd4c7e10a3d.html",
+        "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK"
+      },
+      {
+        "outlet": "jamaicaobserver.com",
+        "url": "https://www.jamaicaobserver.com/2026/12/21/uk-man-raped-wife-pelicot-like-case-sentenced/",
+        "title": "UK man who raped wife in Pelicot-like case to be sentenced"
+      }
+    ],
+    "outlets": 73
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

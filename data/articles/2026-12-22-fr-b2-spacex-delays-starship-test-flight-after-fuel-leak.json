@@ -1,0 +1,150 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|SpaceX} {2|reporte} {3|le vol d'essai de Starship} {4|en raison d'une fuite de carburant}.",
+    "native": "{1|SpaceX} {2|delays} {3|Starship test flight} {4|after fuel leak}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|SpaceX} {2|a reporté} {3|le lancement} {4|du} {5|premier test} {6|de Starship} ({7|vol} {8|16}) {9|suite à une} {10|fuite} de {11|carburant} détectée {12|lors de} la phase {13|de remplissage}.",
+          "native": "{1|SpaceX} {2|postponed} {4|its} {6|Starship} {7|Flight} {8|16} {5|test} {3|launch} {9|after a} {11|fuel} {10|leak} {12|during} {13|propellant loading}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La mission} {2|avait} pour {3|objectif} {4|de tenter} de {5|récupérer} les {6|deux} {7|étages} {8|de la fusée} {9|pour la première fois}.",
+          "native": "{1|The mission} {2|was} {3|meant} {4|to try} {5|recovering} {6|both} {8|rocket} {7|stages} {9|for the first time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La tentative de lancement} {2|du 20 décembre} {3|a été interrompue} {4|prématurément} {5|en raison} {6|d'un} {7|problème} {8|lié au} {9|système} {8|d'alimentation} en {10|carburant} {11|au sol}.",
+          "native": "{1|The launch attempt} {2|on December 20} {3|was stopped} {4|early} {5|due} {6|to a} {7|problem} {8|with the} {11|ground-side} {10|fuel} {9|system}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le porte-parole de l'entreprise}, {2|Dan Huot}, {3|a déclaré} que {4|la fuite} {5|s'était produite} {6|alors que} {7|du carburant} {8|était} {9|en cours} {10|de transfert} {11|vers la fusée}.",
+          "native": "{1|The company’s spokesperson}, {2|Dan Huot}, {3|said} {4|the leak} {5|happened} {6|while} {7|fuel} {8|was} {9|being} {10|moved} {11|to the rocket}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le compte à rebours} {2|s'est arrêté} {3|environ} {4|15} {5|minutes} {6|après} le début {7|du processus}.",
+          "native": "{1|The countdown} {2|stopped} {3|about} {4|15} {5|minutes} {6|into} {7|the process}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|prévoit} {3|de déverser} {4|le carburant} {5|actuellement} {6|et} de {7|réessayer} {8|ultérieurement}.",
+          "native": "{1|SpaceX} {2|plans} {3|to offload} {4|the fuel} {5|now} {6|and} {7|try again} {8|later}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ce vol d'essai} a {2|pour objectif} {3|de ramener} les {4|différentes} {5|pièces} {6|de la fusée} {7|à la} {8|base de lancement}, {9|une étape essentielle pour} {10|les futures missions spatiales}.",
+          "native": "{1|The test flight} {2|aims} {3|to bring} {4|both} {6|rocket} {5|parts} back {7|to the} {8|launch pad}, {9|a key step for} {10|future space missions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ce test} {2|s'inscrit} {3|dans} le {4|plan} {5|de SpaceX} {6|visant à rendre} les {7|fusées} {8|réutilisables}, {9|ce qui} {10|est} {11|essentiel pour} {12|le programme lunaire de la NASA}.",
+          "native": "{1|The test} {2|is part} {3|of} {5|SpaceX’s} {4|plan} {6|to make} {7|rockets} {8|reusable}, {9|which} {10|is} {11|important for} {12|NASA’s moon program}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'entreprise} {2|espère} pouvoir {3|envoyer} {4|le vaisseau Starship} {5|en Floride} {6|prochainement}, {7|si} {8|ce test} {9|se déroule} {10|favorablement}.",
+          "native": "{1|The company} {2|hopes} {3|to send} {4|the Starship} {5|to Florida} {6|soon} {7|if} {8|this test} {9|goes} {10|well}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La NASA} {2|collabore} {3|avec SpaceX et Blue Origin} {4|pour préparer} {5|les futures missions lunaires}.",
+          "native": "{1|NASA} {2|is working} {3|with SpaceX and Blue Origin} {4|to prepare} {5|for future moon landings}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cette mission} {2|s'inscrit} {3|dans} {4|un effort plus vaste} {5|visant à ramener} {6|les humains} {7|sur la Lune}.",
+          "native": "{1|The mission} {2|is part} {3|of} {4|a larger effort} {5|to return} {6|humans} {7|to the moon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|et} {3|Blue Origin} {4|effectuent} {5|tous deux} des {6|tests} {7|de modules d'atterrissage lunaire pour} le {8|programme} {9|Artemis} {10|de la NASA}.",
+          "native": "{1|SpaceX} {2|and} {3|Blue Origin} {4|are} {5|both} {6|testing} {7|lunar landers for} {10|NASA’s} {9|Artemis} {8|program}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'objectif} {2|est} {3|de créer} {4|une base lunaire permanente} {5|et}, {6|à terme}, {7|d'envoyer} {8|des personnes} {9|sur Mars}.",
+          "native": "{1|The goal} {2|is} {3|to establish} {4|a permanent moon base} {5|and} {6|eventually} {7|send} {8|people} {9|to Mars}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T03:00:00+00:00",
+  "id": "2026-12-22-fr-b2-spacex-delays-starship-test-flight-after-fuel-leak",
+  "date": "2026-12-22",
+  "published": "2026-12-22T02:05:44+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "SpaceX delays Starship test flight after fuel leak",
+    "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+    "publisher": "thehindu.com, flightglobal.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+        "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad"
+      },
+      {
+        "outlet": "flightglobal.com",
+        "url": "https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/",
+        "title": "SpaceX postpones Starship Flight 16 launch after issue during propellant loading"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "flightglobal.com",
+        "url": "https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/",
+        "title": "SpaceX postpones Starship Flight 16 launch after issue during propellant loading"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/science/space/spacex-postpones-starship-test-flight-launchpad-glitch-rcna615686",
+        "title": "SpaceX postpones Starship test flight over launchpad glitch"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/science/sg2e79p4sz",
+        "title": "SpaceX postpones Starship test flight over launchpad glitch"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+        "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad"
+      },
+      {
+        "outlet": "wokv.com",
+        "url": "https://www.wokv.com/news/science/spacex-starship/7EG6SAACGQ4KXGYDL3Z5343CKI/",
+        "title": "SpaceX's Starship blasts off on test flight redo with booster returning to pad"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

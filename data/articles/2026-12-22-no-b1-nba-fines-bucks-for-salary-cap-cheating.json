@@ -1,0 +1,131 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|NBA} {2|ilegger bøter} {3|til} {4|Bucks} {3|for} {5|brudd} {6|på lønnstaket}.",
+    "native": "{1|NBA} {2|fines} {4|Bucks} {3|for} {6|salary cap} {5|cheating}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|NBA} {2|har ilagt} {3|Milwaukee Bucks} en bot {4|etter at} {5|laget} {6|brøt} {7|reglene} {8|for lønnstaket} {9|for å signere} {10|Gary Trent Jr}. {10|I} {11|tillegg} {12|har} {13|laget} {12|blitt} {14|fratatt to} {15|fremtidige} {16|valg} i {17|første runde av} {16|draften}.",
+          "native": "{1|The NBA} {2|has fined} {3|the Milwaukee Bucks} {4|after} {5|they} {6|broke} {8|salary cap} {7|rules} {9|to sign} {10|Gary Trent Jr}. {10|The} {13|team} {12|was} {11|also} {14|stripped of} two {15|future} {17|first-round} {16|draft picks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trents} {2|fireårskontrakt}, som var verdt {3|64} {4|millioner dollar}, {5|ble endret} {6|til} {7|en ettårskontrakt} verdt {8|15} {9|millioner dollar}.",
+          "native": "{1|Trent’s} {2|four-year}, ${3|64} {4|million} {2|deal} {5|was changed} {6|to} {7|a one-year}, ${8|15} {9|million} {7|contract}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Generaldirektøren} {2|for Bucks}, {3|Jon Horst}, {4|fikk} {5|en ni måneder} lang {6|suspensjon} {7|uten lønn}.",
+          "native": "{2|The Bucks}’ {1|general manager}, {3|Jon Horst}, {4|got} {5|a nine-month} {7|unpaid} {6|suspension}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|ESPN-reporteren Shams Charania} {2|er} {3|nå} {4|i trøbbel}.",
+          "native": "{1|ESPN reporter Shams Charania} {2|is} {3|now} {4|in trouble}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|sa} {3|tidligere} {4|at Trent} {5|hadde fått} {6|interesse} fra {7|andre klubber} som {8|ønsket} å {9|signere} {10|ham}.",
+          "native": "{1|He} {2|said} {3|earlier} {4|that Trent} {5|had} {7|other teams} {6|interested} {8|in} {9|signing} {10|him}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NBA} {2|fant ut} at {3|dette} {4|ikke} {5|stemte}.",
+          "native": "{1|The NBA} {2|found} {3|this} {5|was} {4|not} {5|true}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Charanias rapport} {2|kan ha bidratt} til å {3|skjule} {4|Bucks}' {4|brudd på lønnsreglene}.",
+          "native": "{1|Charania’s report} {2|may have helped} {3|hide} {4|the Bucks}’ {4|cap cheating}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NBA} {2|opplyser at} {3|Bucks} {4|lovet} {5|Trent} {6|en bedre kontrakt} {7|hvis} {8|han} {9|signerte} {10|en mindre kontrakt} {11|i 2025}.",
+          "native": "{1|The NBA} {2|says} {3|the Bucks} {4|promised} {5|Trent} {6|a bigger deal} {7|if} {8|he} {9|signed} {10|a small contract} {11|in 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trent} {2|spilte} {3|deretter} {4|dårlig}, {5|og} {6|ingen av lagene} {7|ønsket} {8|å tilby} {9|ham} {10|en lukrativ kontrakt}.",
+          "native": "{1|Trent} {3|then} {2|played} {4|poorly} {5|and} {6|no team} {7|wanted} {8|to give} {9|him} {10|a big deal}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Bucks} {2|har} {3|nå} {4|mer enn 20} % {5|av sin lønnstakgrense} {6|bundet opp} {7|i spillere} {8|som} {9|ikke} {10|lenger} {11|er} {12|en del av laget}.",
+          "native": "{1|The Bucks} {3|now} {2|have} {4|more than 20}% {5|of their salary cap} {6|tied up} {7|in players} {8|who} {11|are} {9|no} {10|longer} {12|on the team}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|vil skade} {3|deres fremtidige planer}.",
+          "native": "{1|This} {2|will hurt} {3|their future plans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fansen} {2|er} {3|frustrerte} {4|fordi} {5|lagets fremtid} {6|virker} {7|usikker}.",
+          "native": "{1|Fans} {2|are} {3|upset} {4|because} {5|the team’s future} {6|looks} {7|uncertain}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Charanias omdømme} {2|er} {3|også} {4|truet} {5|på grunn av rapporten hans}.",
+          "native": "{1|Charania’s reputation} {2|is} {3|also} {4|at risk} {5|because of his report}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-21T17:15:00+00:00",
+  "id": "2026-12-22-no-b1-nba-fines-bucks-for-salary-cap-cheating",
+  "date": "2026-12-22",
+  "published": "2026-12-22T03:10:39+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "NBA fines Bucks for salary cap cheating",
+    "url": "https://www.sbnation.com/nba/1140571/shams-charania-got-caught-carrying-water-for-the-bucks-gary-trent-jr-scandal",
+    "publisher": "sbnation.com, tsn.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "sbnation.com",
+        "url": "https://www.sbnation.com/nba/1140571/shams-charania-got-caught-carrying-water-for-the-bucks-gary-trent-jr-scandal",
+        "title": "Shams Charania got caught carrying water for the Bucks' Gary Trent Jr. scandal"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nba/article/the-biggest-lesson-from-the-bucks-trent-jr-salary-cap-scandal-n1-50844076/",
+        "title": "The biggest lesson from the Bucks' Gary Trent Jr. salary cap scandal"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nba/article/the-biggest-lesson-from-the-bucks-trent-jr-salary-cap-scandal-n1-50844076/",
+        "title": "The biggest lesson from the Bucks' Gary Trent Jr. salary cap scandal"
+      },
+      {
+        "outlet": "sbnation.com",
+        "url": "https://www.sbnation.com/nba/1140571/shams-charania-got-caught-carrying-water-for-the-bucks-gary-trent-jr-scandal",
+        "title": "Shams Charania got caught carrying water for the Bucks' Gary Trent Jr. scandal"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
