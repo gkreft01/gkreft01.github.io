@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ukraina} {2|hevder å} ha oppnådd {3|suksess} {4|med} en {5|hjemmelaget ballistisk missil}.",
+    "native": "{1|Ukraine} {2|Claims} {3|Success} {4|with} {5|Homemade Ballistic Missile}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ukrainas president}, {2|Volodymyr Zelensky}, {3|sa at} {4|landet hans} {5|traff} {6|et russisk militært mål} {7|med en missil produsert i Ukraina}.",
+          "native": "{1|Ukraine's President}, {2|Volodymyr Zelensky}, {3|said} {4|his country} {5|hit} {6|a Russian military target} {7|with a missile made in Ukraine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|beskrev} {3|det} som {4|den første vellykkede angrepsaksjonen} {5|utført med en} {6|ballistisk} {7|missil} {8|produsert i Ukraina}.",
+          "native": "{1|He} {2|called} {3|it} {4|the first successful strike} {5|using a} {8|Ukrainian-made} {6|ballistic} {7|missile}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Zelensky} {2|delte} {3|en video} {4|som viste} {5|det} {6|som} {7|så ut} {6|som} {8|en missil} som {9|traff} {10|et mål}, {11|men} {12|ingen} {13|andre} {14|har bekreftet} {15|dette} {16|ennå}.",
+          "native": "{1|Zelensky} {2|shared} {3|a video} {4|showing} {5|what} {7|looked} {6|like} {8|a missile} {9|hitting} {10|a target}, {11|but} {12|no} {13|one else} {14|has confirmed} {15|this} {16|yet}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Zelensky} {2|sa at} {3|Ukraina} {4|jobber} {5|med å produsere} {6|flere} {7|av disse missilene}.",
+          "native": "{1|Zelensky} {2|said} {3|Ukraine} {4|is working} {5|to make} {6|more} {7|of these missiles}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fire Point}, {2|et ukrainsk selskap}, {3|produserer} {4|FP-7-missilet} som {5|ble brukt} {6|i angrepet}.",
+          "native": "{1|Fire Point}, {2|a Ukrainian company}, {3|makes} {4|the FP-7 missile} {5|used} {6|in the strike}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ukraina} {2|har forsøkt} {3|å forhindre} {4|at} {5|russiske missiler} {6|treffer} {7|landets byer}.",
+          "native": "{1|Ukraine} {2|has been trying} {3|to stop} {5|Russian missiles} {4|from} {6|hitting} {7|its cities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|har} {3|også} {4|ventet} {5|på hjelp fra Vesten} {6|for å} {7|kunne stoppe} {8|disse angrepene}.",
+          "native": "{1|It} {2|has} {3|also} {2|been} {4|waiting} {5|for help from the West} {6|to} {7|stop} {8|these attacks}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ukraina} {2|angrep} {3|også} {4|en bro} {5|i nærheten} {6|av Krim}.",
+          "native": "{1|Ukraine} {3|also} {2|attacked} {4|a bridge} {5|near} {6|Crimea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Denne handlingen} {2|er ment} {3|å hindre} {4|tilgangen} {5|til området}, {5|som Russland kontrollerer}.",
+          "native": "{1|This move} {2|is meant} {3|to cut off} {4|access} {5|to the area}, {5|which Russia controls}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Broen} {2|er} {3|en viktig forbindelse} {4|mellom} {5|Krim} {6|og} {7|resten} {8|av} {9|Ukraina} som {10|er okkupert av Russland}.",
+          "native": "{1|The bridge} {2|is} {3|a key link} {4|between} {5|Crimea} {6|and} {7|the rest} {8|of} {10|Russia-occupied} {9|Ukraine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ukraina} {2|har} {3|hatt} som {4|mål å angripe} {5|denne broen} {6|for å svekke} {7|Russlands posisjon} {8|i regionen}.",
+          "native": "{1|Ukraine} {2|has} {3|been} {4|targeting} {5|this bridge} {6|to weaken} {7|Russia's position} {8|in the region}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T10:00:00+00:00",
+  "id": "2026-12-22-no-b1-ukraine-claims-success-with-homemade-ballistic-missile",
+  "date": "2026-12-22",
+  "published": "2026-12-22T18:54:05+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Ukraine Claims Success with Homemade Ballistic Missile",
+    "url": "https://www.naharnet.com/stories/en/324611-zelensky-claims-first-successful-strike-using-ukrainian-made-ballistic-missile",
+    "publisher": "naharnet.com, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324611-zelensky-claims-first-successful-strike-using-ukrainian-made-ballistic-missile",
+        "title": "Zelensky claims first successful strike using Ukrainian-made ballistic missile"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/zelenskyy-ukraine-domestic-ballistic-missile-strike-3811184",
+        "title": "Ukraine Used its Own Ballistic Missile to Target Russian Military Targets For the First Time: Zelenskyy"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-ballistic-missile-fp7-37940312",
+        "title": "Ukraine hits Russian target with new ballistic missile as Zelensky hails 'warriors' behind strike"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/breaking-ukraine-hits-russian-target-092808000.html",
+        "title": "Ukraine hits Russian target with new ballistic missile as Zelensky hails 'warriors' behind strike"
+      },
+      {
+        "outlet": "interfax.com.ua",
+        "url": "https://en.interfax.com.ua/news/general/1256110.html",
+        "title": "Ukrainian FP-7 ballistic missile scores 100% successful hit on Russian military target"
+      },
+      {
+        "outlet": "kyivpost.com",
+        "url": "https://www.kyivpost.com/post/93644",
+        "title": "Ukraine's FP-7 Ballistic Missile Scores First Clean Hit on Russian Forces"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/ap_business/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/article_9a8489db-6d45-5b44-8163-448a566eef75.html",
+        "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/business/2026/12/22/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile",
+        "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/europe/zelenskyy-announces-successful-strike-on-russian-military-target-using-ukrainian-fp-7-ballistic-missile-543726",
+        "title": "Zelenskyy announces successful strike on Russian military target using Ukrainian FP-7 ballistic missile"
+      },
+      {
+        "outlet": "somersetcountygazette.co.uk",
+        "url": "https://www.somersetcountygazette.co.uk/news/national/26839148.zelensky-claims-first-successful-strike-using-ukrainian-made-ballistic-missile/",
+        "title": "Zelensky claims first successful strike using Ukrainian-made ballistic missile"
+      }
+    ],
+    "outlets": 43
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

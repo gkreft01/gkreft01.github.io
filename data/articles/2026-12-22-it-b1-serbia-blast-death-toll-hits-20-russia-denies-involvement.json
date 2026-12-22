@@ -1,0 +1,160 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Il bilancio} delle {2|vittime} {3|dell'esplosione} {4|in Serbia} {5|sale a} {6|20}; {7|la Russia} {8|nega} {9|qualsiasi coinvolgimento}.",
+    "native": "{4|Serbia} {3|blast} {2|death} {1|toll} {5|hits} {6|20}; {7|Russia} {8|denies} {9|involvement}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Secondo il ministro dell'interno ad interim}, {2|un'esplosione} {3|in una} {4|fabbrica} di {5|esplosivi} {6|serba} {7|ha causato} {8|la morte} {9|di 20 persone}.",
+          "native": "{2|A blast} {3|at a} {6|Serbian} {5|explosives} {4|factory} {7|has} {8|killed} {9|20 people}, {1|according to the acting interior minister}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I funzionari russi} {2|hanno negato} di {3|essere} {4|responsabili dell'esplosione}.",
+          "native": "{1|Russian officials} {2|have denied} {3|being} {4|behind the explosion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'esplosione} {2|si è verificata} {3|all'inizio} {4|di questo} {5|mese} {6|e} ha causato {7|danni} {8|a numerose abitazioni}, {9|costringendo} {10|migliaia di persone} {11|a trasferirsi}.",
+          "native": "{1|The blast} {2|happened} {3|earlier} {4|this} {5|month} {6|and} {7|damaged} {8|many homes}, {9|forcing} {10|thousands} {11|to move}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le autorità serbe} {2|stanno indagando} {3|sulle} {4|cause} {5|dell'esplosione} avvenuta {6|in un} {7|impianto} {8|di proprietà statale}.",
+          "native": "{1|Serbian authorities} {2|are looking} {3|into} {4|the cause} {5|of the explosion} {6|at a} {8|state-owned} {7|plant}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Stanno} {2|collaborando con} {3|i pubblici ministeri} {4|dell'Unione} {5|Europea}.",
+          "native": "{1|They are} {2|working with} {5|European} {4|Union} {3|prosecutors}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La comunità di intelligence statunitense} {2|ha affermato} che {3|i} {4|servizi di intelligence} {5|militari} {6|russi} {7|potrebbero essere} {8|responsabili}, {9|ma} {10|la Russia} {11|ha negato} {12|queste accuse}.",
+          "native": "{1|The US intelligence community} {2|said} {3|the} {6|Russian} {5|military} {4|intelligence} {7|might be} {8|responsible}, {9|but} {10|Russia} {11|has denied} {12|these claims}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il ministro dell'economia russo} {2|ha dichiarato} che {3|il paese} {4|non} {5|aveva} {4|alcun} {6|motivo} {7|per attaccare} {8|la fabbrica}.",
+          "native": "{1|Russia's economy minister} {2|said} {3|the country} {5|had} {4|no} {6|reason} {7|to attack} {8|the factory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|dichiarato che} {3|la Russia} {4|è} {5|pronta} {6|a collaborare} {7|alle indagini}.",
+          "native": "{1|He} {2|said} {3|Russia} {4|was} {5|ready} {6|to help} {7|with the investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il governo serbo} {2|ha dichiarato} che {3|la fabbrica} {4|non esporta} {5|armi} {6|in Ucraina}.",
+          "native": "{1|The Serbian government} {2|said} {3|the factory} {4|did not export} {5|weapons} {6|to Ukraine}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|In un altro incidente}, {2|il numero di vittime} {3|di un incidente stradale} avvenuto {4|a Sharjah}, {4|negli Emirati Arabi Uniti}, {5|è salito} {6|a 11} {7|persone di origine indiana}.",
+          "native": "{1|In another incident}, {2|the death toll} {3|from a road accident} {4|in the UAE's Sharjah} {5|has risen} {6|to 11} {7|Indians}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il governo indiano} {2|sta fornendo} {3|assistenza} {4|alle famiglie} {5|e} {6|garantendo} {7|cure mediche}.",
+          "native": "{1|The Indian government} {2|is} {3|helping} {4|families} {5|and} {6|providing} {7|medical care}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incidente} {2|ha coinvolto} {3|un camion} {4|e} {5|un autobus}, {6|e} {7|la polizia} {8|ha liberato} {9|la strada} {10|dopo lo scontro}.",
+          "native": "{1|The accident} {2|involved} {3|a truck} {4|and} {5|a bus}, {6|and} {7|police} {8|cleared} {9|the road} {10|after the crash}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T07:45:00+00:00",
+  "id": "2026-12-22-it-b1-serbia-blast-death-toll-hits-20-russia-denies-involvement",
+  "date": "2026-12-22",
+  "published": "2026-12-22T18:24:07+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbia blast death toll hits 20; Russia denies involvement",
+    "url": "https://www.centralwesterndaily.com.au/story/9413413/death-toll-in-serbia-explosives-blast-rises-to-20/",
+    "publisher": "centralwesterndaily.com.au, ianslive.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "centralwesterndaily.com.au",
+        "url": "https://www.centralwesterndaily.com.au/story/9413413/death-toll-in-serbia-explosives-blast-rises-to-20/",
+        "title": "Death toll in Serbia explosives blast rises to 20"
+      },
+      {
+        "outlet": "ianslive.in",
+        "url": "https://ianslive.in/indian-death-toll-in-sharjah-road-accident-rises-to-11-mea--20261222212142",
+        "title": "Indian death toll in Sharjah road accident rises to 11: MEA"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279517915/russia-denies-role-in-deadly-serbian-factory-blasts",
+        "title": "Russia denies role in deadly Serbian factory blasts"
+      },
+      {
+        "outlet": "jamaica-gleaner.com",
+        "url": "https://jamaica-gleaner.com/article/world-news/20261222/european-investigators-visit-after-explosives-factory-blasts",
+        "title": "European investigators visit after explosives factory blasts"
+      },
+      {
+        "outlet": "the-messenger.com",
+        "url": "https://www.the-messenger.com/news/world/article_96961461-fb50-514f-a1dc-96f3e37417d6.html",
+        "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19"
+      },
+      {
+        "outlet": "thejournal.ie",
+        "url": "https://www.thejournal.ie:443/serbia-explosives-factory-blast-2-7265692-Dec2026/",
+        "title": "EU 'deeply concerned' by US reports of Russia being behind Serbia factory explosion"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/business/2026/12/22/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article_3c614718-2419-59cb-8911-3d38d9ef202a.html",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/business/death-toll-serbias/NEYSI3DGEU2EHDVVC6R22PA6O4/",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      },
+      {
+        "outlet": "dailygazette.com",
+        "url": "https://www.dailygazette.com/ade/ap/business/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article_0cf3d0f8-a76c-5e7b-8115-01e4dddc1a4c.html",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      }
+    ],
+    "outlets": 46
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

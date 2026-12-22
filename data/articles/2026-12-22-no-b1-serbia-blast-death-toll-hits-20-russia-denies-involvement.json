@@ -1,0 +1,160 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Eksplosjonen} {2|i Serbia} {3|har kostet} {4|minst 20 mennesker} {5|livet}; {6|Russland} {7|benekter} {8|involvering}.",
+    "native": "{2|Serbia} {1|blast} {5|death} {1|toll} {3|hits} {4|20}; {6|Russia} {7|denies} {8|involvement}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En eksplosjon} {2|ved} {3|en serbisk} {4|fabrikk} som produserer {5|sprengstoff} {6|har drept} {7|20 personer}, {8|ifølge den fungerende innenriksministeren}.",
+          "native": "{1|A blast} {2|at} {3|a Serbian} {5|explosives} {4|factory} {6|has killed} {7|20 people}, {8|according to the acting interior minister}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russiske tjenestemenn} {2|har avvist anklager} om at {3|de sto} {4|bak eksplosjonen}.",
+          "native": "{1|Russian officials} {2|have denied} {3|being} {4|behind the explosion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eksplosjonen} {2|skjedde} {3|tidligere} {4|denne} {5|måneden} {6|og} {7|forårsaket skader} {8|på mange boliger}, noe som førte til at {9|tusenvis av mennesker} {10|ble tvunget} {11|til å flytte}.",
+          "native": "{1|The blast} {2|happened} {3|earlier} {4|this} {5|month} {6|and} {7|damaged} {8|many homes}, {10|forcing} {9|thousands} {11|to move}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Serbiske myndigheter} {2|undersøker} {3|årsaken} {4|til} {5|eksplosjonen} som fant sted {6|ved et statseid anlegg}.",
+          "native": "{1|Serbian authorities} {2|are looking} into {3|the cause} {4|of} {5|the explosion} {6|at a state-owned plant}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|samarbeider} {3|med påtalemyndigheten i EU}.",
+          "native": "{1|They} {2|are working} {3|with European Union prosecutors}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det amerikanske etterretningsmiljøet} {2|har uttalt} at {3|det russiske militære etterretningstjenesten} {4|kan være} {5|ansvarlig}, {6|men} {7|Russland} {8|har tilbakevist} {9|disse påstandene}.",
+          "native": "{1|The US intelligence community} {2|said} {3|the Russian military intelligence} {4|might be} {5|responsible}, {6|but} {7|Russia} {8|has denied} {9|these claims}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Russlands økonomiminister} {2|sa at} {3|landet} {4|ikke} {5|hadde} {4|noen} {6|grunn} {7|til å angripe} {8|fabrikken}.",
+          "native": "{1|Russia's economy minister} {2|said} {3|the country} {5|had} {4|no} {6|reason} {7|to attack} {8|the factory}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|sa at} {3|Russland} {4|var} {5|klare} {6|til å bidra} {7|til etterforskningen}.",
+          "native": "{1|He} {2|said} {3|Russia} {4|was} {5|ready} {6|to help} {7|with the investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den serbiske regjeringen} {2|opplyste} at {3|fabrikken} {4|ikke eksporterte} {5|våpen} {6|til Ukraina}.",
+          "native": "{1|The Serbian government} {2|said} {3|the factory} {4|did not export} {5|weapons} {6|to Ukraine}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I en annen hendelse} {2|har} {3|antallet} {4|døde} {5|fra} {6|en trafikkulykke} {7|i} {8|Sharjah}, {7|i De} forente arabiske {9|emirater}, {10|steget} {11|til 11 indere}.",
+          "native": "{1|In another incident}, {3|the} {4|death} {3|toll} {5|from} {6|a road accident} {7|in the} {9|UAE's} {8|Sharjah} {2|has} {10|risen} {11|to 11 Indians}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den indiske regjeringen} {2|hjelper} {3|familier} {4|og} {5|tilbyr} {6|medisinsk behandling}.",
+          "native": "{1|The Indian government} {2|is helping} {3|families} {4|and} {5|providing} {6|medical care}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ulykken} {2|involverte} {3|en lastebil} {4|og} {5|en buss}, {6|og} {7|politiet} {8|ryddet} {9|veien} {10|etter kollisjonen}.",
+          "native": "{1|The accident} {2|involved} {3|a truck} {4|and} {5|a bus}, {6|and} {7|police} {8|cleared} {9|the road} {10|after the crash}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T07:45:00+00:00",
+  "id": "2026-12-22-no-b1-serbia-blast-death-toll-hits-20-russia-denies-involvement",
+  "date": "2026-12-22",
+  "published": "2026-12-22T18:33:21+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbia blast death toll hits 20; Russia denies involvement",
+    "url": "https://www.centralwesterndaily.com.au/story/9413413/death-toll-in-serbia-explosives-blast-rises-to-20/",
+    "publisher": "centralwesterndaily.com.au, ianslive.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "centralwesterndaily.com.au",
+        "url": "https://www.centralwesterndaily.com.au/story/9413413/death-toll-in-serbia-explosives-blast-rises-to-20/",
+        "title": "Death toll in Serbia explosives blast rises to 20"
+      },
+      {
+        "outlet": "ianslive.in",
+        "url": "https://ianslive.in/indian-death-toll-in-sharjah-road-accident-rises-to-11-mea--20261222212142",
+        "title": "Indian death toll in Sharjah road accident rises to 11: MEA"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279517915/russia-denies-role-in-deadly-serbian-factory-blasts",
+        "title": "Russia denies role in deadly Serbian factory blasts"
+      },
+      {
+        "outlet": "jamaica-gleaner.com",
+        "url": "https://jamaica-gleaner.com/article/world-news/20261222/european-investigators-visit-after-explosives-factory-blasts",
+        "title": "European investigators visit after explosives factory blasts"
+      },
+      {
+        "outlet": "the-messenger.com",
+        "url": "https://www.the-messenger.com/news/world/article_96961461-fb50-514f-a1dc-96f3e37417d6.html",
+        "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19"
+      },
+      {
+        "outlet": "thejournal.ie",
+        "url": "https://www.thejournal.ie:443/serbia-explosives-factory-blast-2-7265692-Dec2026/",
+        "title": "EU 'deeply concerned' by US reports of Russia being behind Serbia factory explosion"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/business/2026/12/22/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article_3c614718-2419-59cb-8911-3d38d9ef202a.html",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/business/death-toll-serbias/NEYSI3DGEU2EHDVVC6R22PA6O4/",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      },
+      {
+        "outlet": "dailygazette.com",
+        "url": "https://www.dailygazette.com/ade/ap/business/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article_0cf3d0f8-a76c-5e7b-8115-01e4dddc1a4c.html",
+        "title": "Death toll from Serbia's explosives factory blasts climbs to 20"
+      }
+    ],
+    "outlets": 46
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
