@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "Le {1|titre} {2|féminin} {3|intercontinental} {4|de la WWE} {5|est vacant}, et {6|un nouveau champion} {7|sera couronné} {8|lors d'un match} {9|à échelles}.",
+    "native": "{4|WWE} {2|Women's} {3|IC} {1|Title} {5|Vacated}, {6|New Champion} {7|To Be Crowned} {8|In} {9|Ladder} {8|Match}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Le {1|championnat} {2|intercontinental} {3|féminin} {4|de la WWE} {5|a} {6|été} déclaré {7|vacant} {8|suite à} {9|l'absence} {10|prolongée} {11|d'Iyo Sky}.",
+          "native": "The {4|WWE} {3|Women's} {2|Intercontinental} {1|Championship} {5|has} {6|been} {7|vacated} {8|after} {11|Iyo Sky} {9|is out} {10|for a long time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le directeur général}, {1|Adam Pearce}, {2|a déclaré} que {3|le titre} {4|serait remis} {5|à un nouveau champion} {6|lors d'un} {7|match} {8|à échelles}.",
+          "native": "{1|General Manager Adam Pearce} {2|said} {3|the title} {4|will be given} {5|to a new champion} {6|in a} {8|ladder} {7|match}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sky} {2|a été} {3|victime d'une blessure} {4|lors} d'un événement {5|de NXT} {6|et} {7|ne} {8|devrait} {7|pas} {9|revenir} {10|avant fin 2027}.",
+          "native": "{1|Sky} {2|was} {3|attacked} {4|on} {5|NXT} {6|and} is {7|not} {8|expected to} {9|return} {10|until late 2027}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Pearce} {2|a annoncé} que {3|le nouveau} {4|match} {5|pour le titre} {6|se déroulera} {7|le 11 janvier 2027} {8|à Chicago}.",
+          "native": "{1|Pearce} {2|announced} {3|the new} {5|title} {4|match} {6|will take place} {7|on January 11}, {7|2027}, {8|in Chicago}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|n'a pas précisé} {3|qui} {4|participera}, {5|mais} {6|a mentionné} {7|que Lyra Valkyria} {8|et} {9|Lola Vice} {10|pourraient être impliquées}.",
+          "native": "{1|He} {2|did not say} {3|who} {4|will compete}, {5|but} {6|mentioned} {7|Lyra Valkyria} {8|and} {9|Lola Vice} {10|might be involved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Valkyria} {2|et} {3|Vice} {4|ont discuté} {5|de cette décision} {6|et} {7|se retrouveront} {8|plus tard} {9|pour un match}.",
+          "native": "{1|Valkyria} {2|and} {3|Vice} {4|argued} {5|about the decision} {6|and} {7|will have} {9|a match} {8|later}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Sky} {2|a remporté} {3|le titre} {4|en novembre} {5|après avoir battu Raquel Rodriguez}.",
+          "native": "{1|Sky} {2|won} {3|the title} {4|in November} {5|after defeating Raquel Rodriguez}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|avait} déjà {3|défendu} {4|son titre} {5|une fois} {6|avant cette attaque}.",
+          "native": "{1|She} {2|had} {5|one} {4|title} {3|defense} {6|before the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pearce} {2|a déclaré} {3|qu'ils} {4|cherchaient} {5|à} identifier {6|les personnes qui} {7|ont attaqué} {8|Sky}.",
+          "native": "{1|Pearce} {2|said} {3|they} {4|are looking} {5|into} {6|who} {7|attacked} {8|Sky}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|n'a pas précisé} {3|s'il y} {4|aura} {5|un match de qualification} {6|pour le nouveau champion}.",
+          "native": "{1|He} {2|did not say} {3|if there} {4|will be} {5|a qualifying match} {6|for the new champion}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T03:15:00+00:00",
+  "id": "2026-12-23-fr-b1-wwe-women-s-ic-title-vacated-new-champion-to-be-crowned-in-l",
+  "date": "2026-12-23",
+  "published": "2026-12-23T02:56:43+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "WWE Women's IC Title Vacated, New Champion To Be Crowned In Ladder Match",
+    "url": "https://www.cagesideseats.com/wwe/493237/womens-intercontinental-title-vacated-ladder-match-will-crown-new-champion-wwe-raw-iyo-sky",
+    "publisher": "cagesideseats.com, wrestlinginc.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "cagesideseats.com",
+        "url": "https://www.cagesideseats.com/wwe/493237/womens-intercontinental-title-vacated-ladder-match-will-crown-new-champion-wwe-raw-iyo-sky",
+        "title": "Women's Intercontinental title vacated, ladder match will crown new champion"
+      },
+      {
+        "outlet": "wrestlinginc.com",
+        "url": "https://www.wrestlinginc.com/2353581/wwe-womens-ic-title-vacated-new-champion-ladder-match-iyo-sky-raw/",
+        "title": "WWE Women's IC Title Vacated, New Champion To Be Crowned In Multi-Woman Ladder Match"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cagesideseats.com",
+        "url": "https://www.cagesideseats.com/wwe/493237/womens-intercontinental-title-vacated-ladder-match-will-crown-new-champion-wwe-raw-iyo-sky",
+        "title": "Women's Intercontinental title vacated, ladder match will crown new champion"
+      },
+      {
+        "outlet": "wrestlinginc.com",
+        "url": "https://www.wrestlinginc.com/2353581/wwe-womens-ic-title-vacated-new-champion-ladder-match-iyo-sky-raw/",
+        "title": "WWE Women's IC Title Vacated, New Champion To Be Crowned In Multi-Woman Ladder Match"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

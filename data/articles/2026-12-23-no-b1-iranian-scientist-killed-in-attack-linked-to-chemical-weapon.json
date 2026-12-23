@@ -1,0 +1,165 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Iransk forsker} {2|drept} {3|i angrep} som {4|er knyttet} {5|til kjemiske våpen}.",
+    "native": "{1|Iranian Scientist} {2|Killed} {3|in Attack} {4|Linked} {5|to Chemical Weapons}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En iransk forsker} {2|ble drept} {3|i et angrep nær Teheran}.",
+          "native": "{1|An Iranian scientist} {2|was killed} {3|in an attack near Tehran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ifølge iranske myndigheter} {2|var} {3|han} {4|leder for} {5|Irans} {6|program} {7|for kjemiske våpen}.",
+          "native": "{3|He} {2|was} {4|leading} {5|Iran’s} {7|chemical weapons} {6|program}, {1|according to Iranian authorities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepet} {2|skjedde} {3|søndag}, {4|og} {5|mannen} {6|ble} {7|også} {8|drept} {9|i eksplosjonen}.",
+          "native": "{1|The attack} {2|happened} {3|on Sunday}, {4|and} {5|the man} {6|was} {7|also} {8|killed} {9|in the explosion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hans sjåfør} {2|omkom} {3|også}.",
+          "native": "{1|His driver} {2|died} {3|as well}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Israelske tjenestemenn} {2|har advart} {3|USA} {4|om} {5|Irans} {6|forsøk på} å utvikle {7|kjemiske våpen}.",
+          "native": "{1|Israeli officials} {2|have warned} {3|the U}.S. {4|about} {5|Iran’s} {7|chemical weapons} {6|efforts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|sa at} {3|Iran} {4|kan bruke} {5|disse våpnene} {6|dersom} {7|en krig} {8|skulle bryte ut}.",
+          "native": "{1|They} {2|said} {3|Iran} {4|might use} {5|these weapons} {6|if} {7|war} {8|started}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen} {2|amerikanske} {3|tjenestemenn} {4|tvilte på} {5|etterretningen}.",
+          "native": "{1|Some} {2|U}.{2|S}. {3|officials} {4|doubted} {5|the intelligence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den israelske regjeringen} {2|kommenterte} {3|ikke} {4|angrepet}.",
+          "native": "{1|The Israeli government} did {3|not} {2|comment on} {4|the attack}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ingen gruppe} {2|har} {3|tatt på seg} {4|ansvaret} {5|for drapet}.",
+          "native": "{1|No group} {2|has} {3|claimed} {4|responsibility} {5|for the killing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lokale kommentatorer} {2|i Iran} {3|pekte} {4|på Israel} {5|som en mulig mistenkt}.",
+          "native": "{1|Local commentators} {2|in Iran} {3|pointed} {4|to Israel} {5|as a possible suspect}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den tidligere statsministeren Netanyahu} {2|instruerte} {3|det israelske militæret} {4|om å forberede} seg {5|på} {6|angrep} {7|mot} {8|Irans} {9|program} {10|for kjemiske våpen} {11|før} han {12|forlot} {13|stillingen}.",
+          "native": "{1|Former Prime Minister Netanyahu} {2|told} {3|the Israeli military} {4|to prepare} {5|for} {6|strikes} {7|against} {8|Iran’s} {10|chemical weapons} {9|program} {11|before} {12|leaving} {13|office}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En amerikansk tjenestemann} {2|bekreftet at} {3|et angrep} {4|i Irak} {5|hadde drept} {6|tre iranske offiserer}.",
+          "native": "{1|A U}.{1|S}. {1|official} {2|confirmed} {3|a strike} {4|in Iraq} {5|killed} {6|three Iranian officers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepet} {2|var rettet mot} {3|en militsgruppe} som {4|er knyttet} {5|til Iran}.",
+          "native": "{1|The attack} {2|targeted} {3|a militia} {4|linked} {5|to Iran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|USA} {2|og} {3|Israel} {4|har} {5|lenge} {6|vært} {7|bekymret} {8|for} {9|Irans} {10|utvikling} {11|av våpen}.",
+          "native": "{1|The U}.S. {2|and} {3|Israel} {4|have} {6|been} {7|concerned} {8|about} {9|Iran’s} {11|weapons} {10|development} {5|for some time}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T10:45:00+00:00",
+  "id": "2026-12-23-no-b1-iranian-scientist-killed-in-attack-linked-to-chemical-weapon",
+  "date": "2026-12-23",
+  "published": "2026-12-23T02:34:27+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Iranian Scientist Killed in Attack Linked to Chemical Weapons",
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2640098/mysterious-assassination-slain-iranian-scientist-was-head-of-tehrans-chemical-weapons-program.html",
+    "publisher": "theyeshivaworld.com, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "theyeshivaworld.com",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640098/mysterious-assassination-slain-iranian-scientist-was-head-of-tehrans-chemical-weapons-program.html",
+        "title": "MYSTERIOUS ASSASSINATION: Slain Iranian Scientist Was Head of Tehran's Chemical Weapons Program"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/report-assassinated-iranian-scientist-chemical-weapons-project-3811172",
+        "title": "An Iranian Scientist Was Assassinated in Tehran. He Was Reportedly Leading the Country's Chemical Weapons Project."
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "i24news.tv",
+        "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iranian-scientist-assassinated-near-tehran-was-leading-iran-s-chemical-weapons-project-report",
+        "title": "Iranian Scientist Assassinated Near Tehran Was Leading Iran's Chemical Weapons Project"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/middle-east/iranian-scientist-kiled-in-car-explosion-was-leading-alleged-chemical-program-report/4166765",
+        "title": "Iranian scientist kiled in car explosion was leading alleged chemical program: Report"
+      },
+      {
+        "outlet": "haaretz.com",
+        "url": "https://www.haaretz.com/middle-east-news/iran/2026-12-22/ty-article/report-iranian-scientist-killed-in-tehran-led-chemical-weapons-program/000001a2-9ca9-d738-adb7-feeb55170000",
+        "title": "Report: Iranian Scientist Killed in Tehran Led Chemical Weapons Program"
+      },
+      {
+        "outlet": "arabtimesonline.com",
+        "url": "https://www.arabtimesonline.com/news/iranian-scientist-killed-in-tehran-blast-was-leading-chemical-weapons-programme/",
+        "title": "Iranian Scientist Killed in Tehran Blast Was Leading Chemical Weapons Programme"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/22/Scientist_killed_in_Iran_car_explosion_was_leading_alleged_c/",
+        "title": "Scientist killed in Iran car explosion was leading alleged chemical program: Axios"
+      },
+      {
+        "outlet": "theyeshivaworld.com",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640098/mysterious-assassination-slain-iranian-scientist-was-head-of-tehrans-chemical-weapons-program.html",
+        "title": "MYSTERIOUS ASSASSINATION: Slain Iranian Scientist Was Head of Tehran's Chemical Weapons Program"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/report-assassinated-iranian-scientist-chemical-weapons-project-3811172",
+        "title": "An Iranian Scientist Was Assassinated in Tehran. He Was Reportedly Leading the Country's Chemical Weapons Project."
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

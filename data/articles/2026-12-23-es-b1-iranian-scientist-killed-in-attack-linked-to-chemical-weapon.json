@@ -1,0 +1,165 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Científico iraní} {2|asesinado} {3|en un ataque} {4|relacionado} {5|con armas químicas}.",
+    "native": "{1|Iranian Scientist} {2|Killed} {3|in Attack} {4|Linked} {5|to Chemical Weapons}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un científico iraní} {2|murió} {3|en un ataque cerca de Teherán}.",
+          "native": "{1|An Iranian scientist} {2|was killed} {3|in an attack near Tehran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según} {2|las autoridades iraníes}, {3|él} {4|era el responsable} del {5|programa} de {6|armas químicas} {7|de Irán}.",
+          "native": "{3|He} {4|was leading} {7|Iran’s} {6|chemical weapons} {5|program}, {1|according to} {2|Iranian authorities}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El ataque} {2|ocurrió} {3|el domingo}, {4|y} {5|el hombre} {6|también} {7|falleció} {8|a causa de} {9|la explosión}.",
+          "native": "{1|The attack} {2|happened} {3|on Sunday}, {4|and} {5|the man} {7|was} {6|also} {7|killed} {8|in} {9|the explosion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su conductor} {2|también} {3|falleció}.",
+          "native": "{1|His driver} {3|died} {2|as well}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Funcionarios israelíes} {2|han advertido} {3|a Estados Unidos} {4|sobre} {5|los esfuerzos} {6|de Irán} en {7|materia de armas químicas}.",
+          "native": "{1|Israeli officials} {2|have warned} {3|the U}.S. {4|about} {6|Iran’s} {7|chemical weapons} {5|efforts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijeron} que {2|Irán} {3|podría utilizar} {4|estas armas} {5|si} {6|se iniciaba} {7|una guerra}.",
+          "native": "{1|They said} {2|Iran} {3|might use} {4|these weapons} {5|if} {7|war} {6|started}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos} {2|funcionarios} {3|estadounidenses} {4|pusieron en duda} la veracidad de {5|la información de inteligencia}.",
+          "native": "{1|Some} {3|U}.{3|S}. {2|officials} {4|doubted} {5|the intelligence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno israelí} {2|no hizo comentarios} {3|sobre el ataque}.",
+          "native": "{1|The Israeli government} {2|did not comment} {3|on the attack}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ningún grupo} {2|se ha atribuido} {3|la responsabilidad} {4|del asesinato}.",
+          "native": "{1|No group} {2|has claimed} {3|responsibility} {4|for the killing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Analistas locales} {2|en Irán} {3|señalaron} {4|a Israel} {5|como un posible sospechoso}.",
+          "native": "{1|Local commentators} {2|in Iran} {3|pointed} {4|to Israel} {5|as a possible suspect}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El ex primer ministro Netanyahu} {2|instruyó} a {3|las} {4|fuerzas} armadas {5|israelíes} {6|que} {7|se prepararan para} {8|posibles ataques} {9|contra} {10|el programa} de {11|armas químicas} {12|de Irán}, {13|antes de dejar su cargo}.",
+          "native": "{1|Former Prime Minister Netanyahu} {2|told} {3|the} {5|Israeli} {4|military} {6|to} {7|prepare for} {8|strikes} {9|against} {12|Iran’s} {11|chemical weapons} {10|program} {13|before leaving office}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Un funcionario estadounidense} {2|confirmó que} {3|un ataque} {4|en Irak} causó {5|la muerte} {6|de tres oficiales iraníes}.",
+          "native": "{1|A U}.{1|S}. {1|official} {2|confirmed} {3|a strike} {4|in Iraq} {5|killed} {6|three Iranian officers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El ataque} {2|tuvo como objetivo} a {3|una milicia} {4|vinculada} {5|a Irán}.",
+          "native": "{1|The attack} {2|targeted} {3|a militia} {4|linked} {5|to Iran}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Estados Unidos} {2|e} {3|Israel} {4|han expresado} {5|su preocupación} {6|por} {7|el desarrollo} {8|de armas} {9|en Irán} {10|durante algún tiempo}.",
+          "native": "{1|The U}.S. {2|and} {3|Israel} {4|have been} {5|concerned} {6|about} {9|Iran’s} {8|weapons} {7|development} {10|for some time}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T10:45:00+00:00",
+  "id": "2026-12-23-es-b1-iranian-scientist-killed-in-attack-linked-to-chemical-weapon",
+  "date": "2026-12-23",
+  "published": "2026-12-23T02:29:40+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Iranian Scientist Killed in Attack Linked to Chemical Weapons",
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2640098/mysterious-assassination-slain-iranian-scientist-was-head-of-tehrans-chemical-weapons-program.html",
+    "publisher": "theyeshivaworld.com, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "theyeshivaworld.com",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640098/mysterious-assassination-slain-iranian-scientist-was-head-of-tehrans-chemical-weapons-program.html",
+        "title": "MYSTERIOUS ASSASSINATION: Slain Iranian Scientist Was Head of Tehran's Chemical Weapons Program"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/report-assassinated-iranian-scientist-chemical-weapons-project-3811172",
+        "title": "An Iranian Scientist Was Assassinated in Tehran. He Was Reportedly Leading the Country's Chemical Weapons Project."
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "i24news.tv",
+        "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iranian-scientist-assassinated-near-tehran-was-leading-iran-s-chemical-weapons-project-report",
+        "title": "Iranian Scientist Assassinated Near Tehran Was Leading Iran's Chemical Weapons Project"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/middle-east/iranian-scientist-kiled-in-car-explosion-was-leading-alleged-chemical-program-report/4166765",
+        "title": "Iranian scientist kiled in car explosion was leading alleged chemical program: Report"
+      },
+      {
+        "outlet": "haaretz.com",
+        "url": "https://www.haaretz.com/middle-east-news/iran/2026-12-22/ty-article/report-iranian-scientist-killed-in-tehran-led-chemical-weapons-program/000001a2-9ca9-d738-adb7-feeb55170000",
+        "title": "Report: Iranian Scientist Killed in Tehran Led Chemical Weapons Program"
+      },
+      {
+        "outlet": "arabtimesonline.com",
+        "url": "https://www.arabtimesonline.com/news/iranian-scientist-killed-in-tehran-blast-was-leading-chemical-weapons-programme/",
+        "title": "Iranian Scientist Killed in Tehran Blast Was Leading Chemical Weapons Programme"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/22/Scientist_killed_in_Iran_car_explosion_was_leading_alleged_c/",
+        "title": "Scientist killed in Iran car explosion was leading alleged chemical program: Axios"
+      },
+      {
+        "outlet": "theyeshivaworld.com",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640098/mysterious-assassination-slain-iranian-scientist-was-head-of-tehrans-chemical-weapons-program.html",
+        "title": "MYSTERIOUS ASSASSINATION: Slain Iranian Scientist Was Head of Tehran's Chemical Weapons Program"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/report-assassinated-iranian-scientist-chemical-weapons-project-3811172",
+        "title": "An Iranian Scientist Was Assassinated in Tehran. He Was Reportedly Leading the Country's Chemical Weapons Project."
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

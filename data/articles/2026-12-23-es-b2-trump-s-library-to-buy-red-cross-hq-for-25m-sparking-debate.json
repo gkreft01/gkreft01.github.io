@@ -1,0 +1,171 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|La biblioteca de Trump} {2|comprará} {3|la sede} de la {4|Cruz} {5|Roja} {6|por 25 millones} de dólares, lo que {7|ha generado} {8|un debate}.",
+    "native": "{1|Trump's Library} {2|to Buy} {5|Red} {4|Cross} {3|HQ} {6|for} ${6|25M}, {7|Sparking} {8|Debate}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La administración Trump} {2|ha llegado} {3|a un acuerdo} {4|para vender la} {5|sede} de la {6|Cruz Roja} {7|Americana} {8|a la biblioteca presidencial} {9|por 25 millones de dólares}.",
+          "native": "{1|The Trump administration} {2|has} {3|agreed} {4|to sell the} {7|American} {6|Red Cross} {5|headquarters} {8|to the president's library} {9|for} ${9|25 million}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El acuerdo}, {2|confirmado} {3|por el presidente Donald Trump}, {4|tiene} como {5|objetivo} {6|utilizar} {7|el edificio} {8|como} {9|parte} {10|del complejo de la Casa Blanca}.",
+          "native": "{1|The deal}, {2|confirmed} {3|by President Donald Trump}, {5|aims} {4|to} {6|use} {7|the building} {8|as} {9|part} {10|of the White House complex}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|afirmó que} {3|la Casa Blanca} {4|necesita} {5|más espacio}, {6|especialmente en el ala oeste}.",
+          "native": "{1|Trump} {2|said} {3|the White House} {4|needs} {5|more space}, {6|especially in the West Wing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Cruz Roja} {2|afirma que} {3|la venta} {4|carece} de {5|fundamento} {6|legal}, {7|ya que} {8|sus estatutos} {9|establecen que} {10|el gobierno} {11|debe mantener} {12|la propiedad}.",
+          "native": "{1|The Red Cross} {2|claims} {3|the sale} {4|has no} {6|legal} {5|basis}, {7|as} {8|its charter} {9|says} {10|the government} {11|must keep} {12|the property}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Congreso} {2|concedió} {3|a la Cruz Roja} {4|el} {5|uso} {6|permanente} {7|del} {8|terreno} {9|en 1917}, {10|y} {11|este} {12|se encuentra} {13|cerca de} {14|los terrenos} de {15|la} {16|Casa} {17|Blanca}.",
+          "native": "{1|Congress} {2|gave} {3|the Red Cross} {6|permanent} {5|use} {7|of} {4|the} {8|site} {9|in 191}, {10|and} {11|it} {12|is located} {13|near} {15|the} {17|White} {16|House} {14|grounds}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Administración de Servicios Generales}, {2|que} {3|gestiona} los {4|bienes federales}, {5|aprobó} {6|la venta} {7|después de} {8|recibir} {9|una oferta no solicitada de} la {10|fundación} {11|de la biblioteca} {12|Trump}.",
+          "native": "{1|The General Services Administration}, {2|which} {3|manages} {4|federal property}, {5|approved} {6|the sale} {7|after} {8|receiving} {9|an unsolicited offer from} the {12|Trump} {11|library} {10|foundation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La agencia} {2|indicó que} {3|el valor} {4|estimado} {5|del edificio} {6|era} {7|de 17},{8|2} {9|millones de dólares}, {10|pero} {11|el precio final} {12|es} {13|un 45}% {13|superior}.",
+          "native": "{1|The agency} {2|said} {5|the building's} {3|value} {6|was} {4|estimated} {7|at} ${7|17}.{8|2} {9|million}, {10|but} {11|the final price} {12|is} {13|45}% {13|higher}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los demócratas} {2|criticaron} {3|el acuerdo}, {4|calificándolo de} {5|un acto de tráfico de influencias}, {6|argumentando} que {7|la familia Trump} {8|está adquiriendo} {9|un activo gubernamental}.",
+          "native": "{1|Democrats} {2|criticized} {3|the deal} {4|as} {5|self-dealing}, {6|saying} {7|the Trump family} {8|is buying} {9|a government asset}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El candidato a líder} de {1|la Cámara de Representantes}, {2|Hakeem} {3|Jeffries}, {4|lo} {5|calificó} como un \"acto {6|de corrupción} y {7|tráfico de influencias}\" {8|y} {9|prometió} {10|bloquear} {11|la venta}.",
+          "native": "{1|Speaker-designate} {2|Hakeem} {3|Jeffries} {5|called} {4|it} '{6|corrupt} {7|self-dealing}' {8|and} {9|promised to} {10|block} {11|the sale}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El líder del Senado}, {1|Chuck Schumer}, {2|también} {3|lo} {4|calificó} de \"{5|flagrantemente corrupto}\" {6|y} {7|afirmó} que {8|los demócratas} {9|llevarán} a cabo {10|una investigación}.",
+          "native": "{1|Senate Leader Chuck Schumer} {2|also} {4|called} {3|it} '{5|blatantly corrupt}' {6|and} {7|said} {8|Democrats} {9|will} {10|investigate}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Según la} Asociación de Estudiantes {2|de Posgrado} ({2|GSA}), {3|la Cruz Roja} {4|permanecerá} {5|en el campus}, {6|aunque} {7|los detalles} aún {8|no} {9|están} {8|claros}.",
+          "native": "{3|The Red Cross} {4|will stay} {5|on the campus}, {1|according to the} {2|GSA}, {6|but} {7|details} {9|are} {8|unclear}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La venta} {2|aún} {3|no está} {4|definitiva}, {5|y} {6|el proceso} {7|podría} {8|durar} {9|hasta} {10|90} {11|días}.",
+          "native": "{1|The sale} {3|is not} {4|final} {2|yet}, {5|and} {6|the process} {7|could} {8|take up} {9|to} {10|90} {11|days}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos legisladores} {2|argumentan que} {3|el gobierno} {4|no} {5|tiene} {6|derecho} {7|a vender} {8|la propiedad}, {9|ya que} {10|esta} {11|es de propiedad} {12|federal}.",
+          "native": "{1|Some lawmakers} {2|argue} {3|the government} {5|has} {4|no} {6|right} {7|to sell} {8|the property}, {9|as} {10|it} {11|is} {12|federally} {11|owned}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El representante} {2|Jamie Raskin} {3|afirmó que} {4|el acuerdo} {5|es} {6|injusto}, y {7|lo} {8|comparó} {9|con la venta del Monumento a Lincoln}.",
+          "native": "{1|Rep}. {2|Jamie Raskin} {3|said} {4|the deal} {5|is} {6|unfair}, {8|comparing} {7|it} {9|to selling the Lincoln Memorial}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Casa Blanca} {2|aún} {3|no ha explicado} {4|qué} {5|empresa de valoración} {6|se utilizó para} determinar {7|el valor} de {8|la propiedad}, que {9|se fijó en 17},{10|2} {11|millones de dólares}.",
+          "native": "{1|The White House} {3|has not} {2|yet} {3|explained} {4|which} {5|appraisal firm} {6|was used to} {7|value} {8|the property} {9|at} ${9|17}.{10|2} {11|million}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T14:45:00+00:00",
+  "id": "2026-12-23-es-b2-trump-s-library-to-buy-red-cross-hq-for-25m-sparking-debate",
+  "date": "2026-12-23",
+  "published": "2026-12-23T02:03:26+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Trump's Library to Buy Red Cross HQ for $25M, Sparking Debate",
+    "url": "https://abc30.com/story/trump-administrations-deal-sell-red-cross-hq-presidents-library-25m-sparks-backlash/20188680/",
+    "publisher": "abc30.com, legalinsurrection.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "abc30.com",
+        "url": "https://abc30.com/story/trump-administrations-deal-sell-red-cross-hq-presidents-library-25m-sparks-backlash/20188680/",
+        "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash"
+      },
+      {
+        "outlet": "legalinsurrection.com",
+        "url": "https://legalinsurrection.com/2026/12/trump-confirms-25-million-sale-of-red-cross-headquarters-to-his-library-foundation/",
+        "title": "Trump Announces Red Cross Headquarters Deal to Expand White House Complex"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bbc.com",
+        "url": "https://www.bbc.com/news/articles/ck5yy3p0py7qo",
+        "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation"
+      },
+      {
+        "outlet": "fox32chicago.com",
+        "url": "https://www.fox32chicago.com/news/trump-administration-sell-red-cross-hq-presidents-library-foundation-below-assessed-value-report-says",
+        "title": "Trump administration to sell Red Cross HQ to president's library foundation below assessed value, report says"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+        "title": "Red Cross unaware of potential deal to sell D.C. headquarters to Trump library foundation"
+      },
+      {
+        "outlet": "newrepublic.com",
+        "url": "https://newrepublic.com/post/219315/democrats-vow-stop-trump-seizing-red-cross-headquarters",
+        "title": "Democrats Vow to Stop Trump From Seizing Red Cross Headquarters"
+      },
+      {
+        "outlet": "wptv.com",
+        "url": "https://www.wptv.com/politics/the-president/red-cross-seeks-answers-on-reported-sale-of-dc-headquarters-to-trump-foundation",
+        "title": "Red Cross seeks answers on reported sale of DC headquarters to Trump foundation"
+      },
+      {
+        "outlet": "wlwt.com",
+        "url": "https://www.wlwt.com/article/red-cross-building-trump-presidential-library/74771067",
+        "title": "Top Democrats vow to stop plan to sell historic Red Cross HQ to Trump's library foundation"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/red-cross-seeks-answers-reported-144552000.html",
+        "title": "Red Cross seeks answers on reported sale of DC headquarters to Trump foundation"
+      },
+      {
+        "outlet": "talkingpointsmemo.com",
+        "url": "https://talkingpointsmemo.com/news/democrats-republicans-red-cross-building-trump",
+        "title": "Democrats Vow to Go All In On Opposing Deal to Sell Red Cross Building to Trump"
+      }
+    ],
+    "outlets": 114
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Mann} {2|dømt} {3|for å ha truet} en {4|kongelig} {5|slektning}.",
+    "native": "{1|Man} {2|Convicted} {3|of Threatening} {4|Royal} {5|Relative}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En mann} {2|ble dømt for} å {3|ha truet} {4|Andrew Mountbatten-Windsor}, {5|kongens yngre bror}, {6|og} {7|hans livvakt}.",
+          "native": "{1|A man} {2|was convicted of} {3|threatening} {4|Andrew Mountbatten-Windsor}, {5|the king's younger brother}, {6|and} {7|his protection officer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hendelsen} {2|fant sted} {3|nær} {4|hans} {3|hjem} {5|på Sandringham-godset i Norfolk} {6|i mai}.",
+          "native": "{1|The incident} {2|happened} {3|near} {4|his home} {5|on the Sandringham estate in Norfolk} {6|in May}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politiet} {2|opplyste} at {3|mannen} {4|hadde på seg} {5|en balaklava} {6|og} en {7|hettegenser} {8|under} {7|jakten}.",
+          "native": "{1|Police} {2|said} {3|the man} {4|wore} {5|a balaclava} {6|and} {7|hoodie} {8|during} {7|the chase}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Mountbatten-Windsor} {2|fortalte} {3|retten} at {4|han} {5|følte seg} {6|truet} {7|av} {8|mannen}, {9|som} {10|løp} {11|etter bilen hans}.",
+          "native": "{1|Mountbatten-Windsor} {2|told} {3|the court} {4|he} {5|felt} {6|threatened} {7|by} {8|the man}, {9|who} {10|ran} {11|after his car}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|sa at} {3|han} {4|mente at} {5|mannen} {6|utgjorde} {7|en} \"{7|fiendtlig trussel}\".",
+          "native": "{1|He} {2|said} {3|he} {4|believed} {5|the man} {6|was} {7|a} '{7|hostile threat}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hans beskyttelsesoffiser} {2|sa} {3|også} {2|at} {4|de} {5|trodde} {6|de} {7|var} i {8|ferd med} {9|å bli angrepet}.",
+          "native": "{1|His protection officer} {3|also} {2|said} {4|they} {5|thought} {6|they} {7|were} {8|about} {9|to be attacked}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Retten} {2|ble opplyst} {3|om at} {4|Jenkinson} {5|hadde søkt} {6|på internett} {7|etter} \"{8|hvordan} man {9|kan drepe} {10|noen}\" {11|og} \"{12|Sandringham}\".",
+          "native": "{1|The court} {2|heard} {3|that} {4|Jenkinson} {5|had searched} {6|the internet} {7|for} '{8|how} {9|to kill} {10|someone}' {11|and} '{12|Sandringham}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|En påtalefullmektig} {2|sa at} {3|mannen} {4|hadde planlagt} {5|å skape} {6|frykt}.",
+          "native": "{1|A prosecutor} {2|said} {3|the man} {4|had planned} {5|to cause} {6|fear}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Jenkinson} {2|hadde} {3|allerede} {4|tilstått} {5|skyld} {6|i en annen anklage} som {7|var knyttet} {8|til hans arrestasjon}.",
+          "native": "{1|Jenkinson} {2|had} {3|already} {4|pleaded} {5|guilty} {6|to another charge} {7|related} {8|to his arrest}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T13:15:00+00:00",
+  "id": "2026-12-23-no-b1-man-convicted-of-threatening-royal-relative",
+  "date": "2026-12-23",
+  "published": "2026-12-23T01:34:43+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Man Convicted of Threatening Royal Relative",
+    "url": "https://bdnews24.com/world/fyjry4yupy",
+    "publisher": "bdnews24.com, film-news.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/world/fyjry4yupy",
+        "title": "Man convicted of threatening King Charles' younger brother Andrew"
+      },
+      {
+        "outlet": "film-news.co.uk",
+        "url": "https://www.film-news.co.uk/news/UK/131223/Man-found-guilty-of-threatening-Andrew-Mountbatten-Windsor",
+        "title": "Man found guilty of threatening Andrew Mountbatten-Windsor"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bordertelegraph.com",
+        "url": "https://www.bordertelegraph.com/news/national/26838984.man-chased-andrew-mountbatten-windsor-claims-ex-duke-drove-car-dog/",
+        "title": "Man who chased Andrew Mountbatten-Windsor claims ex-Duke drove car at his dog"
+      },
+      {
+        "outlet": "kentonline.co.uk",
+        "url": "https://www.kentonline.co.uk/news/national/man-who-chased-andrew-mountbatten-windsor-claims-ex-duke-drove-car-at-his-dog-175831/",
+        "title": "Man who chased Andrew Mountbatten-Windsor claims ex-Duke drove car at his dog"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/former-prince-andrew-masked-man-court-evidence-1840247",
+        "title": "Former Prince Andrew Tells Court He Feared 'Hostile Threat' as Masked Man Allegedly Chased His Car"
+      },
+      {
+        "outlet": "lynnnews.co.uk",
+        "url": "https://www.lynnnews.co.uk/news/man-who-chased-andrew-mountbatten-windsor-claims-ex-duke-dro-9496709/",
+        "title": "Man who chased Andrew Mountbatten-Windsor on Sandringham Estate claims ex-Duke drove car at his dog"
+      },
+      {
+        "outlet": "bridgwatermercury.co.uk",
+        "url": "https://www.bridgwatermercury.co.uk/news/national/26840460.masked-man-guilty-causing-andrew-mountbatten-windsor-fear-estate-chase/",
+        "title": "Masked man guilty of causing Andrew Mountbatten-Windsor fear in estate chase"
+      },
+      {
+        "outlet": "standard.co.uk",
+        "url": "https://www.standard.co.uk/news/crime/andrew-mountbattenwindsor-prince-sandringham-princess-police-b1309960.html",
+        "title": "Masked man guilty of causing Andrew Mountbatten-Windsor fear in estate chase"
+      },
+      {
+        "outlet": "dailystar.co.uk",
+        "url": "https://www.dailystar.co.uk/news/latest-news/breaking-masked-man-found-guilty-38004145",
+        "title": "Masked man found guilty of chasing ex-prince Andrew and causing fear of violence"
+      },
+      {
+        "outlet": "sthelensstar.co.uk",
+        "url": "https://www.sthelensstar.co.uk/news/national/26840578.man-chased-andrew-mountbatten-windsor-sinister-pursuit-faces-jail/",
+        "title": "Man who chased Andrew Mountbatten-Windsor in 'sinister' pursuit faces jail"
+      }
+    ],
+    "outlets": 51
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

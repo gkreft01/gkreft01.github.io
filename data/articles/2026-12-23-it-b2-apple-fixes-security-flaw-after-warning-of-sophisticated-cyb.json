@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Apple} {2|risolve} {3|una vulnerabilità di sicurezza} {4|dopo} aver lanciato {5|un avviso su} {6|un sofisticato attacco informatico}.",
+    "native": "{1|Apple} {2|fixes} {3|security flaw} {4|after} {5|warning of} {6|sophisticated cyberattack}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Apple} {2|ha risolto} {3|un problema di sicurezza} {4|dopo} {5|essere stata avvisata} {6|di un attacco informatico particolarmente sofisticato}.",
+          "native": "{1|Apple} {2|has fixed} {3|a security problem} {4|after} {5|being warned} {6|of a very advanced cyberattack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attacco} {2|potrebbe} {3|aver} {4|preso di mira} {5|alcuni utenti} che {6|utilizzano} {7|versioni} più {8|vecchie} {9|del sistema operativo iOS}.",
+          "native": "{1|The attack} {2|may} {3|have} {4|targeted} {5|some users} {6|on} {8|older} {7|versions} {9|of its iOS system}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'azienda} {2|ha dichiarato} di {3|aver} {4|risolto} {5|il problema} {6|con l'ultimo} {7|aggiornamento} del sistema {8|iOS}, {9|versione} {10|27}.{11|3}.{12|1}.",
+          "native": "{1|The company} {2|said} {3|it} {4|fixed} {5|the issue} {6|in its latest} {8|iOS} {7|update}, {9|version} {10|27}.{11|3}.{12|1}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'azienda} {2|non ha specificato} {3|chi} {4|fosse} {5|responsabile dell'attacco} {6|né} {7|quali} {8|fossero} le persone o {7|le entità} {9|coinvolte}.",
+          "native": "{1|The company} {2|did not say} {3|who} {4|was} {5|behind the attack} {6|or} {7|who} {8|was} {9|affected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Apple} {2|ha ringraziato} {3|Maddie Stone} {4|di OpenAI e Bill Marczak} {5|di The Citizen Lab per} {6|aver individuato} {7|il problema}.",
+          "native": "{1|Apple} {2|thanked} {3|Maddie Stone} {4|from OpenAI and Bill Marczak} {5|from The Citizen Lab for} {6|finding} {7|the problem}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|segnalato} {3|il difetto} {4|all'azienda}.",
+          "native": "{1|They} {2|reported} {3|the flaw} {4|to the company}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La vulnerabilità di sicurezza}, {2|identificata} {3|con il codice CVE-2026-145459}, {4|potrebbe consentire} {5|a degli hacker} di {6|eseguire} {7|codice dannoso} {8|se} {9|riuscissero} a {10|indurre} {11|gli utenti} {12|a} {13|effettuare un backup} di {14|un} {15|database} {16|SQLite} {17|compromesso}.",
+          "native": "{1|The security flaw}, {2|called} {3|CVE-2026-145459}, {4|could let} {5|hackers} {6|run} {7|harmful code} {8|if} {9|they} {10|tricked} {11|users} {12|into} {13|backing up} {14|a} {17|bad} {16|SQLite} {15|database}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Apple} {2|ha corretto} {3|anche} {4|altri problemi} {5|con lo stesso aggiornamento}, {6|tra cui} {7|problematiche} {8|relative ai} {9|controlli} {10|dei certificati} {11|e} {12|una vulnerabilità in WebKit} {13|che} {14|avrebbe potuto rivelare} {15|l'indirizzo} {16|IP} {17|di un utente}.",
+          "native": "{1|Apple} {3|also} {2|fixed} {4|other issues} {5|in the same update}, {6|including} {7|problems} {8|with} {10|certificate} {9|checks} {11|and} {12|a WebKit flaw} {13|that} {14|could reveal} {17|a user’s} {16|IP} {15|address}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-22T15:15:00+00:00",
+  "id": "2026-12-23-it-b2-apple-fixes-security-flaw-after-warning-of-sophisticated-cyb",
+  "date": "2026-12-23",
+  "published": "2026-12-23T02:45:33+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Apple fixes security flaw after warning of sophisticated cyberattack",
+    "url": "https://www.thehindubusinessline.com/info-tech/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71846827.ece",
+    "publisher": "thehindubusinessline.com, thenews.com.pk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/info-tech/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71846827.ece",
+        "title": "Apple fixes security flaw after warning of sophisticated cyberattack targeting users"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1428730-apple-warns-of-extremely-sophisticated-attack-as-it-patches-ios-zero-day",
+        "title": "Apple warns of 'extremely sophisticated attack' as it patches iOS zero-day"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/apple-ios-27-3-1-update-mobilebackup-flaw-1840381",
+        "title": "Apple Issues iPhone Security Update Over Flaw That May Have Been Used in an 'Extremely Sophisticated Attack'"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/sciencetech/article-16388367/iphone-security-flaw-hackers-warning.html",
+        "title": "iPhone users told to act now as Apple uncovers 'extremely sophisticated attack'"
+      },
+      {
+        "outlet": "nypost.com",
+        "url": "https://nypost.com/2026/12/22/business/apple-warns-iphone-users-of-security-flaw-linked-to-extremely-sophisticated-attack/",
+        "title": "Apple warns iPhone users of security flaw linked to 'extremely sophisticated attack'"
+      },
+      {
+        "outlet": "933thedrive.com",
+        "url": "https://www.933thedrive.com/2026/12/22/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/",
+        "title": "Apple says security flaw exploited in 'extremely sophisticated attack'"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/technology/apple-warning-to-iphone-users-over-extremely-sophisticated-attack-c-23334023",
+        "title": "Apple warning to iPhone users over 'extremely sophisticated attack'"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1428730-apple-warns-of-extremely-sophisticated-attack-as-it-patches-ios-zero-day",
+        "title": "Apple warns of 'extremely sophisticated attack' as it patches iOS zero-day"
+      },
+      {
+        "outlet": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/info-tech/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71846827.ece",
+        "title": "Apple fixes security flaw after warning of sophisticated cyberattack targeting users"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
