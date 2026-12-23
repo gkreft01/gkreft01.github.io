@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Clint Eastwood}, {2|acteur} {3|et} {4|réalisateur}, {5|est décédé à} l'âge {6|de 96 ans}.",
+    "native": "{1|Clint Eastwood}, {2|Actor} {3|and} {4|Director}, {5|Dies at} {6|96}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Clint Eastwood}, {1|un} {2|acteur} {3|et} {4|réalisateur} {5|célèbre}, {6|est décédé à} l'âge {7|de 96 ans}.",
+          "native": "{1|Clint Eastwood}, {1|a} {5|famous} {2|actor} {3|and} {4|director}, {6|has died at} {7|96}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sa famille} {2|a annoncé} {3|qu'il} {4|était décédé} {5|paisiblement} {6|dans sa ranch en Californie}.",
+          "native": "{1|His family} {2|said} {3|he} {4|passed away} {5|peacefully} {6|at his ranch in California}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|est décédé} des suites {3|de causes naturelles}.",
+          "native": "{1|He} {2|died} {3|of natural causes}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Eastwood} {2|était connu} {3|pour interpréter} {4|des personnages rudes} {5|dans} {6|des films} {7|comme} \"{8|Dirty Harry}\" {9|et} \"{10|L'homme} {11|sans nom}\".",
+          "native": "{1|Eastwood} {2|was known} {3|for playing} {4|tough characters} {5|in} {6|movies} {7|like} {8|Dirty Harry} {9|and} {10|the Man} {11|with No Name}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a} {3|également} {2|réalisé} {4|de nombreux films}, {5|dont} \"{6|Sans pardon}\" {6|et} \"{6|Million Dollar Baby}\", {7|qui} {8|ont remporté} {9|des Oscars}.",
+          "native": "{1|He} {3|also} {2|directed} {4|many films}, {5|including} {6|Unforgiven and Million Dollar Baby}, {7|which} {8|won} {9|Oscars}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a remporté} {3|plusieurs prix} {4|pour son travail}.",
+          "native": "{1|He} {2|won} {3|several awards} {4|for his work}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il} {2|a débuté} {3|sa carrière} {4|dans les années 1950} {5|et} {6|est devenu} {7|une star du cinéma} {8|grâce aux films westerns}.",
+          "native": "{1|He} {2|started} {3|his career} {4|in the 1950s} {5|and} {6|became} {7|a movie star} {8|with Western films}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eastwood} a {2|également} {3|réalisé} {4|des films} {5|dans différents genres}, {6|tels que} des {7|drames} {8|et} des {9|comédies}.",
+          "native": "{1|Eastwood} {2|also} {3|made} {4|films} {5|in different genres}, {6|like} {7|dramas} {8|and} {9|comedies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|est resté} {3|actif} {4|dans} le métier {5|de comédien} {6|et} {7|de metteur en scène}, {8|même après ses 90 ans}.",
+          "native": "{1|He} {2|stayed} {3|active} {4|in} {5|acting} {6|and} {7|directing} {8|even in his 90s}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T02:45:00+00:00",
+  "id": "2026-12-23-fr-b1-clint-eastwood-actor-and-director-dies-at-96",
+  "date": "2026-12-23",
+  "published": "2026-12-23T12:43:07+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Clint Eastwood, Actor and Director, Dies at 96",
+    "url": "https://www.ghanamma.com/2026/12/23/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96-22/",
+    "publisher": "ghanamma.com, panorama.am",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/23/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96-22/",
+        "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
+      },
+      {
+        "outlet": "panorama.am",
+        "url": "https://www.panorama.am/en/news/2026/12/23/Clint-Eastwood/3176334",
+        "title": "Legendary actor and director Clint Eastwood dies at 96"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/12/23/world/americas-emea/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/2496567",
+        "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96"
+      },
+      {
+        "outlet": "abc13.com",
+        "url": "https://abc13.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/",
+        "title": "Clint Eastwood, legendary actor and director, dies at 96"
+      },
+      {
+        "outlet": "wxerfm.com",
+        "url": "https://wxerfm.com/2026/12/22/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
+        "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
+      },
+      {
+        "outlet": "business-standard.com",
+        "url": "https://www.business-standard.com/world-news/clint-eastwood-hollywood-icon-and-oscar-winning-director-dies-at-96-126122300088_1.html",
+        "title": "Clint Eastwood, Hollywood icon and Oscar-winning director, dies at 96"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96-101797994271724.html",
+        "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
+      },
+      {
+        "outlet": "thewrap.com",
+        "url": "https://www.thewrap.com/creative-content/movies/clint-eastwood-hollywood-legend-and-oscar-winning-director-dies-at-96/",
+        "title": "Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96"
+      },
+      {
+        "outlet": "whas11.com",
+        "url": "https://www.whas11.com/article/news/nation-world/clint-eastwood-movies-biggest-roles-actor-director/507-678d5eaf-096d-48f9-9c82-824d6155f929",
+        "title": "Outlaws, cowboys and cops: Here's a look back at Clint Eastwood's biggest movies as actor and director"
+      },
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/world/20261223/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96",
+        "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96"
+      }
+    ],
+    "outlets": 53
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
