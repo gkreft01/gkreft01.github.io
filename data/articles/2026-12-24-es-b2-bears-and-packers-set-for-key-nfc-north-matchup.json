@@ -1,0 +1,130 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "Los equipos de {1|los Bears} {2|y} {3|los Packers} {4|se enfrentarán} {5|en} {4|un partido} {6|clave} de la División {7|Norte} {8|de la Conferencia Nacional}.",
+    "native": "{1|Bears} {2|and} {3|Packers} {4|Set} {5|for} {6|Key} {8|NFC} {7|North} {4|Matchup}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Los Chicago Bears} {2|y} los {3|Green Bay Packers} {4|se enfrentarán} en {5|un} {6|partido} {7|decisivo} {8|dentro} de {6|la división} {9|NFC} {10|Norte}.",
+          "native": "{1|The Chicago Bears} {2|and} {3|Green Bay Packers} {4|will face off} {8|in} {5|a} {7|crucial} {9|NFC} {10|North} {6|matchup}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una victoria} {2|para los Bears} {3|podría} {4|ayudarles} a {5|mantener} {6|el primer puesto}, {7|mientras que una} {8|victoria} {9|para los Packers} {10|podría acabar con sus} {11|esperanzas de} llegar {12|a los playoffs}.",
+          "native": "{1|A win} {2|for the Bears} {3|could} {4|help them} {5|stay} {6|in first place}, {7|while a} {9|Packers} {8|win} {10|might end their} {12|playoff} {11|hopes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El partido} {2|está programado para} {3|comenzar} a las {4|12 del mediodía} {5|en} {6|el estadio Soldier Field}.",
+          "native": "{1|The game} {2|is set for} {4|a noon} {3|kickoff} {5|at} {6|Soldier Field}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los Packers} {2|han tenido dificultades} para detener {3|el juego terrestre}, {4|ocupando el puesto 27} en cuanto a su capacidad para {5|frenar las carreras}.",
+          "native": "{1|The Packers} {2|have struggled} {3|against the run}, {4|ranking 27th} {5|in stopping the run}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Bears}, {2|sin embargo}, {3|tienen una} {4|defensa} {5|sólida} {6|contra el juego terrestre} {7|y} {8|podrían aprovechar} {9|esta debilidad}.",
+          "native": "{1|The Bears}, {2|however}, {3|have a} {5|strong} {6|run} {4|defense} {7|and} {8|could take} {9|advantage}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La defensa} contra {2|el juego terrestre} {3|de} {4|los} {3|Bears} {5|ha sido} {6|un problema} {7|esta} {8|temporada}, {9|pero} {10|cuentan con} {11|Jeffery Simmons} {12|para ayudar a} {13|detener} {14|el avance del oponente}.",
+          "native": "{4|The} {3|Bears}’ {2|run} {1|defense} {5|has been} {6|a problem} {7|this} {8|season}, {9|but} {10|they have} {11|Jeffery Simmons} {12|to help} {13|stop} {14|the run}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La defensa de los Packers} {2|ha sido} {3|un factor clave} {4|en partidos anteriores}, {5|especialmente gracias a su dupla de defensores}, {6|Xavier McKinney} {7|y} {8|Evan Williams}, que han ejercido {9|presión sobre} {10|el quarterback} {11|de los Bears}.",
+          "native": "{1|The Packers}’ {1|defense} {2|has been} {3|a key factor} {4|in past games}, {5|especially with their safety duo}, {6|Xavier McKinney} {7|and} {8|Evan Williams}, {9|pressuring} {11|the Bears}’ {10|quarterback}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Bears} {2|podrían} {3|necesitar} {4|limitar} {5|los pases largos} {6|para evitar} {7|pérdidas} de balón.",
+          "native": "{1|The Bears} {2|might} {3|need to} {4|limit} {5|deep passes} {6|to avoid} {7|turnovers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Packers} {2|también} {3|buscan} {4|superar} {5|las derrotas} de {6|la temporada} {7|pasada} {8|contra los Bears} {9|y} {10|concentrarse} {11|en el presente}.",
+          "native": "{1|The Packers} are {2|also} {3|looking to} {4|move} {7|past last} {6|season’s} {5|losses} {8|to the Bears} {9|and} {10|focus} {11|on the present}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ambos equipos} {2|tienen} {3|mucho} {4|que ganar} {5|con este partido}.",
+          "native": "{1|Both teams} {2|have} {3|a lot} {4|to gain} {5|from this game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Packers} {2|necesitan} {3|una victoria} {4|para mantenerse en} {5|la lucha} por los puestos de clasificación {6|para los playoffs}, {7|mientras que} {8|los Bears} {9|quieren} {10|mantener} {11|su liderazgo} {12|en la división}.",
+          "native": "{1|The Packers} {2|need} {3|a win} {4|to stay in} the {6|playoff} {5|race}, {7|while} {8|the Bears} {9|want to} {10|keep} their {12|division} {11|lead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El resultado} {2|podría definir} {3|el resto} {4|de la temporada} {5|para ambos equipos}.",
+          "native": "{1|The outcome} {2|could shape} {3|the rest} {4|of the season} {5|for both teams}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T14:15:00+00:00",
+  "id": "2026-12-24-es-b2-bears-and-packers-set-for-key-nfc-north-matchup",
+  "date": "2026-12-24",
+  "published": "2026-12-24T18:49:54+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Bears and Packers Set for Key NFC North Matchup",
+    "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-and-green-bay-packers-who-wins-and-why-for-week-16",
+    "publisher": "si.com, tsn.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-and-green-bay-packers-who-wins-and-why-for-week-16",
+        "title": "Chicago Bears and Green Bay Packers: Who Wins and Why for Week 16"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/packers-trying-to-avoid-another-embarrassing-loss-to-bears-at-soldier-field-n1-50861731/",
+        "title": "Can Green Bay Packers avoid another embarrassing loss to Chicago Bears at Soldier Field?"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/packers-trying-to-avoid-another-embarrassing-loss-to-bears-at-soldier-field-n1-50861731/",
+        "title": "Can Green Bay Packers avoid another embarrassing loss to Chicago Bears at Soldier Field?"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-and-green-bay-packers-who-wins-and-why-for-week-16",
+        "title": "Chicago Bears and Green Bay Packers: Who Wins and Why for Week 16"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

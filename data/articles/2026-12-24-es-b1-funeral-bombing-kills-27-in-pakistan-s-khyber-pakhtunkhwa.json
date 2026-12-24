@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Un atentado con bomba} {2|durante un funeral} {3|deja} {4|27} {3|muertos} {5|en Khyber Pakhtunkhwa}, {5|Pakistán}.",
+    "native": "{2|Funeral} {1|Bombing} {3|Kills} {4|27} {5|in Pakistan's Khyber Pakhtunkhwa}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un atacante suicida} {2|perpetró un atentado} durante {3|un funeral} {4|en} la provincia de {5|Khyber} {6|Pakhtunkhwa}, {7|en Pakistán}, {8|causando la muerte} de {9|al menos 27 personas} {10|y} {11|heridas} a {12|más de} {13|50}.",
+          "native": "{1|A suicide bomber} {2|attacked} {3|a funeral gathering} {4|in} {7|Pakistan’s} {5|Khyber} {6|Pakhtunkhwa}, {8|killing} {9|at least 27 people} {10|and} {11|injuring} {12|over} {13|50}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La explosión} {2|ocurrió en} {3|la zona} de {4|Jargo} {5|Kalay}, {6|cerca de Peshawar}.",
+          "native": "{1|The blast} {2|happened in} {4|Jargo} {5|Kalay} {3|area}, {6|near Peshawar}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|confirmaron} que {3|se trató} de {4|un ataque suicida} {5|dirigido contra} {6|el funeral}.",
+          "native": "{1|Officials} {2|confirmed} {3|it was} {4|a suicide attack} {5|targeting} {6|the funeral}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los cuerpos} {2|de dos de las víctimas} {3|fueron trasladados} {4|a un hospital para recibir atención médica}.",
+          "native": "{1|The bodies} {2|of two victims} {3|were taken} {4|to a hospital for treatment}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las fuerzas de seguridad} {2|y} {3|los equipos de emergencia} {4|se desplazaron} rápidamente {5|al lugar}.",
+          "native": "{1|Security forces} {2|and} {3|emergency teams} {4|rushed} {5|to the scene}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se enviaron} {2|ocho ambulancias} {3|y un} {4|vehículo} de {5|respuesta} {6|a emergencias} {7|para prestar ayuda}.",
+          "native": "{2|Eight ambulances} {3|and a} {6|disaster} {5|response} {4|vehicle} {1|were sent} {7|to help}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno provincial} {2|declaró que} {3|el ataque} {4|tuvo como objetivo una ceremonia} de {5|oración} {6|fúnebre}, {7|causando} {8|daños generalizados} {9|y} sembrando {10|el miedo} {11|entre los asistentes}.",
+          "native": "{1|The provincial government} {2|said} {3|the attack} {4|targeted a} {6|funeral} {5|prayer}, {7|causing} {8|widespread damage} {9|and} {10|fear} {11|among attendees}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los testigos} {2|describieron} {3|el caos} {4|y} {5|la angustia} {6|mientras} {7|las personas} {8|buscaban} {9|a sus seres queridos}.",
+          "native": "{1|Witnesses} {2|described} {3|chaos} {4|and} {5|distress} {6|as} {7|people} {8|searched} {9|for loved ones}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las autoridades} {2|atribuyeron} {3|el ataque} {4|a un grupo militante prohibido}, {5|vinculado} {6|a los talibanes}.",
+          "native": "{1|Authorities} {2|blamed} {3|the attack} {4|on a banned militant group} {5|linked} {6|to the Taliban}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sin embargo}, {2|los talibanes} {3|y} {4|otro grupo} {5|negaron} {6|su participación}.",
+          "native": "{1|However}, {2|the Taliban} {3|and} {4|another group} {5|denied} {6|involvement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Ministro del Interior de Pakistán} {2|y} el {3|Gobernador} de {4|Khyber} {5|Pakhtunkhwa} {6|condenaron} {7|ambos} {8|el ataque}, {9|calificándolo} {10|como un crimen} {11|contra la humanidad}.",
+          "native": "{1|Pakistan’s Interior Minister} {2|and} {4|Khyber} {5|Pakhtunkhwa} {3|Governor} {7|both} {6|condemned} {8|the attack}, {9|calling it} {10|a crime} {11|against humanity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El incidente} {2|agrava} {3|las tensiones existentes} {4|entre} {5|Pakistán} {6|y} {7|Afganistán}, {8|donde} {9|la violencia} {10|ha aumentado} {11|recientemente}.",
+          "native": "{1|The incident} {2|adds} to {3|ongoing tensions} {4|between} {5|Pakistan} {6|and} {7|Afghanistan}, {8|where} {9|violence} {10|has increased} {11|recently}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T08:00:00+00:00",
+  "id": "2026-12-24-es-b1-funeral-bombing-kills-27-in-pakistan-s-khyber-pakhtunkhwa",
+  "date": "2026-12-24",
+  "published": "2026-12-24T18:25:54+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Funeral Bombing Kills 27 in Pakistan's Khyber Pakhtunkhwa",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/24/suicide-bomber-kills-27-wounds-over-50-at-funeral-in-pakistans-khyber-pakhtunkhwa",
+    "publisher": "newindianexpress.com, omanobserver.om",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/24/suicide-bomber-kills-27-wounds-over-50-at-funeral-in-pakistans-khyber-pakhtunkhwa",
+        "title": "Suicide bomber kills 27, wounds over 50 at funeral in Pakistan's Khyber Pakhtunkhwa"
+      },
+      {
+        "outlet": "omanobserver.om",
+        "url": "https://www.omanobserver.om/article/1201614/world/asia/funeral-bombing-kills-27-in-northwest-pakistan",
+        "title": "Funeral bombing kills 27 in northwest Pakistan"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "gazettextra.com",
+        "url": "http://www.gazettextra.com/news/nation_world/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/article_61ebe66f-6e3e-59d3-abe3-7f86dc406918.html",
+        "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan"
+      },
+      {
+        "outlet": "thefrontierpost.com",
+        "url": "https://thefrontierpost.com/at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber/",
+        "title": "At least 12 killed in blast during funeral prayer in KP's Khyber"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/crime/bomb-kills-10-people-at-pakistan-funeral-c-23339522",
+        "title": "Bomb kills 10 people at Pakistan funeral"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/pakistan-several-killed-suspected-suicide-bombing-khyber-pakhtunkhwa-funeral-afghan-border-death-toll-101798096960886.html",
+        "title": "13 killed in suspected suicide bombing at a funeral in northwestern Pakistan, toll likely to rise"
+      },
+      {
+        "outlet": "corsicanadailysun.com",
+        "url": "https://www.corsicanadailysun.com/national/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/article_a6d94946-e41d-5d0b-9acd-414a18fb6177.html",
+        "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/24/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan",
+        "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/asia/explosion-at-funeral-in-pakistan-kills-12-544149",
+        "title": "Explosion at funeral in Pakistan kills 12"
+      },
+      {
+        "outlet": "goshennews.com",
+        "url": "https://www.goshennews.com/news/national_news/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/article_d95c19a6-f886-57de-ac41-9e5f8fdc66af.html",
+        "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan"
+      }
+    ],
+    "outlets": 132
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
