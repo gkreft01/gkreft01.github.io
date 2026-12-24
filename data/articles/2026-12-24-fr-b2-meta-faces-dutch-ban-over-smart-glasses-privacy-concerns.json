@@ -1,0 +1,111 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Meta} {2|fait face} à une possible {3|interdiction} {4|aux Pays-Bas} en raison de {5|préoccupations} {6|concernant} {7|la confidentialité} liées à ses {8|lunettes} {9|connectées}.",
+    "native": "{1|Meta} {2|faces} {4|Dutch} {3|ban} {6|over} {9|smart} {8|glasses} {7|privacy} {5|concerns}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Meta} {2|pourrait} {3|bientôt} {4|être} {5|interdite} {6|aux Pays-Bas} en raison de {7|préoccupations} {8|concernant} la protection {9|de la vie privée} {10|liées à ses lunettes intelligentes}.",
+          "native": "{1|Meta} {2|may} {3|soon} {4|face} {5|a ban} {6|in the Netherlands} {8|over} {9|privacy} {7|concerns} {10|about its smart glasses}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les groupes} de défense des {2|droits} {3|numériques} {4|affirment} que {5|ces appareils} {6|peuvent filmer} {7|secrètement} {8|des personnes}, {9|y compris des femmes et des enfants}, {10|et} {11|collecter} {12|des données} {13|sans autorisation}.",
+          "native": "{3|Digital} {2|rights} {1|groups} {4|argue} {5|the devices} {6|can} {7|secretly} {6|film} {8|people}, {9|including women and children}, {10|and} {11|collect} {12|data} {13|without permission}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La justice néerlandaise} {2|décidera} {3|si} {4|Meta} {5|peut continuer} à {6|vendre} {7|ses lunettes} {8|dans le pays}.",
+          "native": "{1|The Dutch court} {2|will decide} {3|if} {4|Meta} {5|can continue} {6|selling} {7|its glasses} {8|in the country}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les défenseurs} {2|de la vie privée} {3|affirment} que {4|ces lunettes} {5|rendent} {6|trop} {7|facile} {8|le fait} {9|de filmer} {10|des personnes} {11|sans qu'elles le sachent}.",
+          "native": "{2|Privacy} {1|advocates} {3|say} {4|the glasses} {5|make} {8|it} {6|too} {7|easy} {9|to film} {10|people} {11|without them knowing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un avocat} {2|représentant The Firewall}, {2|l'une des parties plaignantes}, {3|a déclaré} : « {4|Les gens} {5|se surveillent} {6|mutuellement} {7|sans réaliser que Meta} {8|les observe} {9|également}. » {10|Meta} {11|affirme que} {12|ses lunettes} {13|disposent} {14|d'un voyant lumineux} qui s'allume {15|lors de} {16|l'enregistrement} {17|et} qu'elles {18|s'arrêtent} {19|si} elles {20|sont bloquées}, {21|mais} {22|des associations} {23|de consommateurs} {24|affirment} {25|qu'il} {26|est} {27|toujours} {26|possible} de les utiliser pour {28|filmer}, même en {29|recouvrant le voyant avec un autocollant}.",
+          "native": "{1|A lawyer} {2|for The Firewall}, {2|one of the complainants}, {3|said}, '{4|People} {5|watch} {6|each other} {7|without realizing Meta} {8|is} {9|also} {8|watching}.' {10|Meta} {11|claims} {12|its glasses} {13|have} {14|a warning light} {15|when} {16|recording} {17|and} {18|stop} {19|if} {20|blocked}, {21|but} {23|consumer} {22|groups} {24|say} {25|they} {26|can} {27|still} {28|film} {29|with a sticker over the light}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'année dernière}, {2|Meta} {3|a expédié} {4|7},{4|4 millions de paires} {5|de lunettes connectées}, {6|principalement} {7|vers} {8|l'Amérique du Nord} {9|et} {10|l'Europe occidentale}.",
+          "native": "{2|Meta} {3|shipped} {4|7},{4|400},{4|000 pairs} {5|of smart glasses} {1|last year}, {6|mostly} {7|to} {8|North America} {9|and} {10|Western Europe}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les analystes} {2|estiment} que {3|la manière dont} {4|l'Europe} {5|réglemente} {6|ce produit} {7|pourrait} avoir {8|un impact sur} {9|la croissance de Meta}.",
+          "native": "{1|Analysts} {2|say} {3|how} {4|Europe} {5|regulates} {6|the product} {7|could} {8|affect} {9|Meta’s growth}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une enquête} {2|a révélé} {3|que 76} % {4|des personnes} {5|s'opposent à} ce que leurs images {6|soient enregistrées avec} des {7|lunettes intelligentes}, ce qui {8|témoigne} d'une {9|inquiétude} {10|croissante} concernant la protection de la vie {11|privée}.",
+          "native": "{1|A survey} {2|found} {3|76}% {4|of people} {5|object to} {6|being recorded with} {7|smart glasses}, {8|showing} {10|growing} {11|privacy} {9|concerns}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T15:15:00+00:00",
+  "id": "2026-12-24-fr-b2-meta-faces-dutch-ban-over-smart-glasses-privacy-concerns",
+  "date": "2026-12-24",
+  "published": "2026-12-24T02:30:23+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Meta faces Dutch ban over smart glasses privacy concerns",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/23/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash",
+    "publisher": "thestar.com.my, theverge.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/23/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash",
+        "title": "Meta smart glasses could face Dutch ban over privacy backlash"
+      },
+      {
+        "outlet": "theverge.com",
+        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+        "title": "Meta is 'glasslighting' me on smart glasses privacy"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/technology/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-11798033273805.html",
+        "title": "Meta smart glasses could face Dutch ban over privacy backlash"
+      },
+      {
+        "outlet": "theverge.com",
+        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+        "title": "Meta is 'glasslighting' me on smart glasses privacy"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/23/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash",
+        "title": "Meta smart glasses could face Dutch ban over privacy backlash"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

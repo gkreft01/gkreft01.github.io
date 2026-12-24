@@ -1,0 +1,151 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|NASAs} {2|Curiosity-rover} {3|setter} {4|ny} {5|driftsrekord} {6|på Mars}.",
+    "native": "{1|NASA's} {2|Curiosity Rover} {3|Breaks} {4|Longest} {5|Operating Record} {6|on Mars}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|NASA-roveren} {2|Curiosity}, som {1|er stasjonert} {3|på Mars}, {4|har} {5|nå} {6|vært i drift} {7|i over 5112 dager}, og {8|satt dermed} {9|en ny rekord} {10|for den lengste driftsperioden} for et fartøy {11|på en annen planet}.",
+          "native": "{1|NASA's} {2|Curiosity} {1|rover} {3|on Mars} {4|has} {5|now} {6|worked} {7|for more than 5},{7|112 days}, {8|setting} {9|a new record} for {10|the longest operating time} {11|on another planet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|slår} {3|den tidligere rekorden} som {4|ble satt} {5|av} {6|roveren Opportunity}.",
+          "native": "{1|This} {2|beats} {3|the previous record} {4|held} {5|by} {6|the Opportunity rover}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Curiosity-roveren} {2|har utforsket} {3|Mars} {4|siden august 2012}, og {5|har tatt} {6|mange} \"{7|selfies}\" {8|for å vise frem} {9|fremgangen den} har gjort {10|gjennom årene}.",
+          "native": "{1|Curiosity} {2|has been exploring} {3|Mars} {4|since August 2012}, {5|taking} {6|many} {7|selfies} {8|to show} {9|its progress} {10|over the years}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|For å feire} {2|denne prestasjonen}, {3|tok} {4|roveren} {5|et} \"{5|selfie}\" {6|ved hjelp} {7|av et spesielt kamera}.",
+          "native": "{1|To celebrate} {2|this achievement}, {4|the rover} {3|took} {5|a selfie} {6|using} {7|a special camera}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette bildet} {2|er satt} sammen {3|av} {4|mange mindre fotografier} som {5|ble tatt over} {6|to dager}.",
+          "native": "{1|This image} {2|was made} {3|from} {4|many smaller photos} {5|taken over} {6|two days}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Teamet} som {2|styrer roveren} {3|her på jorden} {4|har} {5|nøye} {4|satt} {6|sammen} {7|disse dataene} {8|for å danne} {9|et komplett bilde}.",
+          "native": "{1|The} {2|rover's} {1|team} {3|on Earth} {5|carefully} {4|put} {7|these} {6|together} {8|to create} {9|a full picture}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|viser} {3|hvor vanskelig} {4|det} {5|er} {6|å utføre} {7|oppgaver} {8|på} {9|Mars}, {10|der} {11|hver oppgave} {12|krever} {13|mye} {14|planlegging} {15|og} {16|innsats}.",
+          "native": "{1|This} {2|shows} {3|how hard} {4|it} {5|is} {6|to do} {7|anything} {8|on} {9|Mars}, {10|where} {11|every task} {12|needs} {13|a lot of} {14|planning} {15|and} {16|effort}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Curiosity} {2|har gjort} {3|mer} {4|enn} {5|bare} å {6|ta} {7|bilder}.",
+          "native": "{1|Curiosity} {2|has done} {3|more} {4|than} {5|just} {6|take} {7|pictures}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|har klatret opp} {3|et fjell} {4|på Mars}, {4|studert bergarter} {5|og} {6|funnet} {7|tegn som indikerer at} det en {8|gang} {9|fantes} {10|vann} {11|der}.",
+          "native": "{1|It} {2|has climbed} {3|a mountain} {4|on Mars}, {4|studied rocks}, {5|and} {6|found} {7|signs that} {10|water} {8|once} {9|existed} {11|there}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forskere} {2|sier at} {3|dette} {4|bidrar til} {5|å forstå} {6|hvordan} {7|Mars} {8|har endret} seg {9|over tid}.",
+          "native": "{1|Scientists} {2|say} {3|this} {4|helps} {5|understand} {6|how} {7|Mars} {8|changed} {9|over time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Roveren} {2|blir} {3|imidlertid} {4|eldre}, {5|og} {6|noen} {7|av dens deler} {8|fungerer ikke} {9|like godt} lenger.",
+          "native": "{3|However}, {1|the rover} {2|is getting} {4|older}, {5|and} {6|some} {7|of its parts} {8|are not working} {9|as well}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NASA} {2|planlegger} {3|å} gradvis {4|redusere} {5|hastigheten} {6|over tid} {7|for å spare} {8|energi} {9|og} {10|forlenge} {11|levetiden} {12|til utstyret}.",
+          "native": "{1|NASA} {2|plans} {3|to} {4|slow} {5|it down} {6|over time} {7|to save} {8|energy} {9|and} {10|keep} {12|it} {11|running} {10|as long} as possible.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T17:00:00+00:00",
+  "id": "2026-12-24-no-b2-nasa-s-curiosity-rover-breaks-longest-operating-record-on-ma",
+  "date": "2026-12-24",
+  "published": "2026-12-24T02:25:52+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "NASA's Curiosity Rover Breaks Longest Operating Record on Mars",
+    "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
+    "publisher": "jalopnik.com, dailygalaxy.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "jalopnik.com",
+        "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
+        "title": "NASA's Curiosity Mars Rover Sets Record For Longest-Operating Robot On Another Planet"
+      },
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/5253-days-on-mars-nasas-curiosity-rover/",
+        "title": "After 5,253 Days On Mars, NASA's Curiosity Rover Just Did Something No Other Spacecraft Has Ever Achieved"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newsweek.com",
+        "url": "https://www.newsweek.com/nasas-curiosity-rover-breaks-record-after-14-years-on-mars-12859571",
+        "title": "NASA's Curiosity Rover Breaks Record After 14 Years on Mars"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/NASA-s-Curiosity-Rover-Breaks-Mars-Surface-Mission-Endurance-Record-1789327",
+        "title": "NASA's Curiosity Rover Breaks Mars Surface Mission Endurance Record"
+      },
+      {
+        "outlet": "space.com",
+        "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+        "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
+      },
+      {
+        "outlet": "nasa.gov",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
+      },
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/5253-days-on-mars-nasas-curiosity-rover/",
+        "title": "After 5,253 Days On Mars, NASA's Curiosity Rover Just Did Something No Other Spacecraft Has Ever Achieved"
+      },
+      {
+        "outlet": "nationalgeographic.com",
+        "url": "https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars",
+        "title": "5,000 Days on Mars: Curiosity Is Now the Longest-Operating Rover on the Red Planet"
+      },
+      {
+        "outlet": "jalopnik.com",
+        "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
+        "title": "NASA's Curiosity Mars Rover Sets Record For Longest-Operating Robot On Another Planet"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

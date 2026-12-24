@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Estados Unidos} {2|ordena a} {3|los refugiados} {4|somalíes} {5|que abandonen} el país {6|antes} del {7|15 de} {8|febrero}, {9|o} {10|enfrentarán} {11|la deportación}.",
+    "native": "{1|U}.{1|S}. {2|Orders} {4|Somali} {3|Refugees} {5|to Leave} {6|by} {8|Feb} {7|15} {9|or} {10|Face} {11|Deportation}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El} {2|Departamento} {3|de Seguridad Nacional} de {4|Estados} {5|Unidos} ({6|DHS}) {7|ha notificado} {8|a más de 4}.{8|400 refugiados somalíes} {9|que deben abandonar} {10|el país} {11|antes del 15 de febrero}, {12|de lo contrario}, {13|serán deportados}.",
+          "native": "{1|The} {4|U}.{5|S}. {2|Department} {3|of Homeland Security} ({6|DHS}) {7|has told} {8|more than 4},{8|400 Somali refugees} {9|to leave} {10|the country} {11|by February 15} {12|or} {13|be deported}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pueden} {2|optar} {3|por abandonar} {4|el programa} {5|y} {6|recibir} {7|3}.{8|000} {7|dólares} {9|y un billete} {10|de avión} {11|gratuito} para regresar {12|a casa}.",
+          "native": "{1|They can} {2|choose} {3|to leave} {4|themselves} {5|and} {6|get} ${7|3},{8|000} {9|and a} {11|free} {10|flight} {12|home}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El} Departamento de Seguridad Nacional ({2|DHS}) {3|indica} que {4|deben utilizar} {5|un sitio web específico} {6|para organizar} {7|su salida} del país.",
+          "native": "{2|DHS} {3|says} {1|they} {4|must use} {5|a special website} {6|to arrange} {7|their departure}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Un juez federal} {2|ha suspendido} {3|temporalmente} {4|el plan}.",
+          "native": "{1|A federal judge} {2|has stopped} {4|the plan} {3|for now}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El juez} {2|señaló que} {3|el plan} {4|podría violar} {5|la ley} {6|y} {7|perjudicar} {8|los derechos} {9|de las personas}.",
+          "native": "{1|The judge} {2|said} {3|the plan} {4|might break} {5|the law} {6|and} {7|hurt} {9|people’s} {8|rights}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las organizaciones} {2|que} {3|ayudan} {4|a los refugiados} {5|afirman} que {6|esta orden} {7|es} {8|injusta}, {9|ya que} {10|muchas} {11|de estas personas} {12|superaron} {13|rigurosos controles} {14|antes de llegar a Estados} {15|Unidos} {16|y} {17|están esperando} {18|obtener} {19|la residencia permanente} {20|debido a largas demoras}.",
+          "native": "{1|Groups} {2|that} {3|help} {4|refugees} {5|say} {6|the order} {7|is} {8|unfair} {9|because} {10|many} {11|of these people} {12|passed} {13|strict checks} {14|before coming to the U}.{15|S}. {16|and} {17|are waiting} {18|for} {19|green cards} {20|due to long delays}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El Departamento de Estado} {2|afirma que} {3|Somalia} {4|es} {5|un lugar peligroso} {6|y} que {7|es} {8|difícil} {9|verificar} {10|si} {11|las personas} que {12|provienen de allí} {13|están} {14|seguras}.",
+          "native": "{1|The State Department} {2|says} {3|Somalia} {4|is} {5|a dangerous place} {6|and} {7|it’s} {8|hard} {9|to check} {10|if} {11|people} {12|from there} {13|are} {14|safe}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos grupos} {2|argumentan} que {3|esto} {4|es} {5|similar} a lo {6|que} les {7|ocurrió a} los {8|estadounidenses} {9|de origen japonés} {10|durante} {11|la Segunda Guerra Mundial}.",
+          "native": "{1|Some groups} {2|argue} {3|this} {4|is} {5|like} {6|what} {7|happened to} {9|Japanese} {8|Americans} {10|during} {11|World War II}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La} {2|orden} {3|del juez} {4|suspende} {5|el plan} {6|hasta} el {7|8 de} {8|enero}. {9|El} {10|gobierno} {11|de Estados Unidos} {12|también} {13|está enviando} {14|a algunos refugiados} {15|a otros países en lugar de Somalia}.",
+          "native": "{1|The} {3|judge’s} {2|order} {4|stops} {5|the plan} {6|until} {8|January} {7|8}. {9|The} {11|U}.{11|S}. {10|government} {13|is} {12|also} {13|sending} {14|some refugees} {15|to other countries instead of Somalia}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T16:15:00+00:00",
+  "id": "2026-12-24-es-b2-u-s-orders-somali-refugees-to-leave-by-feb-15-or-face-deport",
+  "date": "2026-12-24",
+  "published": "2026-12-24T01:32:48+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Orders Somali Refugees to Leave by Feb 15 or Face Deportation",
+    "url": "https://hapakenya.com/2026/12/23/dhs-orders-somali-refugees-in-the-us-to-self-deport-by-feb-15-or-face-immediate-deportation/",
+    "publisher": "hapakenya.com, clickondetroit.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "hapakenya.com",
+        "url": "https://hapakenya.com/2026/12/23/dhs-orders-somali-refugees-in-the-us-to-self-deport-by-feb-15-or-face-immediate-deportation/",
+        "title": "DHS orders Somali refugees in the US to self-deport by Feb 15 or face immediate deportation"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+        "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "perhamfocus.com",
+        "url": "https://www.perhamfocus.com/community/somali-refugees-in-red-river-valley-face-uncertain-futures-amid-threat-of-deportation",
+        "title": "Somali refugees in Red River Valley face uncertain futures amid threat of deportation"
+      },
+      {
+        "outlet": "africanews.com",
+        "url": "https://www.africanews.com/2026/12/23/advocates-file-lawsuit-against-trump-plan-to-deport-somali-refugees-from-us/",
+        "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US"
+      },
+      {
+        "outlet": "klkntv.com",
+        "url": "https://www.klkntv.com/i/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/",
+        "title": "Advocates file lawsuit challenging Trump administration's plan to deport Somali refugees"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/24/metro/maine-somali-trump-deportation-reaction/",
+        "title": "Trump's plan to deport Somali refugees faces legal challenge in Mass."
+      },
+      {
+        "outlet": "horseedmedia.net",
+        "url": "https://horseedmedia.net/en/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/429015/",
+        "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/national/federal-judge-halts/VMT5ELW2HY6H5I42OVU6BFJBXQ/",
+        "title": "Trump administration's plan to deport thousands of Somali refugees put on hold"
+      },
+      {
+        "outlet": "democracynow.org",
+        "url": "https://www.democracynow.org/2026/12/23/headlines/irap_and_democracy_forward_file_emergency_lawsuit_challenging_deportation_of_4_400_somali_refugees",
+        "title": "IRAP and Democracy Forward File Emergency Lawsuit Challenging Deportation of 4,400 Somali Refugees"
+      },
+      {
+        "outlet": "dailycamera.com",
+        "url": "https://www.dailycamera.com/2026/12/23/judge-halts-somali-refugee-deportations/",
+        "title": "Federal judge halts Trump's plan to deport thousands of Somali refugees"
+      }
+    ],
+    "outlets": 55
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

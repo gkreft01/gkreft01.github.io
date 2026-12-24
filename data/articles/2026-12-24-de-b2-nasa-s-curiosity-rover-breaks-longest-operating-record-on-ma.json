@@ -1,0 +1,151 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Der Rover} {2|Curiosity} {3|der NASA} {4|stellt} {5|auf dem Mars} {6|einen neuen Rekord} für die {7|längste} {8|Betriebsdauer} {4|auf}.",
+    "native": "{3|NASA's} {2|Curiosity} {1|Rover} {4|Breaks} {7|Longest} {8|Operating} {6|Record} {5|on Mars}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Der {1|Mars-Rover} {2|Curiosity} {3|der NASA} {4|ist} {5|nun} {6|seit über 5}.{6|112 Tagen} {7|im} {8|Einsatz} und hat damit {9|einen neuen Rekord} {10|für die längste Betriebsdauer} {11|auf einem anderen Planeten} {12|aufgestellt}.",
+          "native": "{3|NASA's} {2|Curiosity} {1|rover} {7|on} {1|Mars} {4|has} {5|now} {8|worked} {6|for more than 5},{6|112 days}, {12|setting} {9|a new record} {10|for the longest operating time} {11|on another planet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das übertrifft} {2|den bisherigen Rekord}, {3|der} {4|vom} {5|Rover} {6|Opportunity} {5|gehalten} wurde.",
+          "native": "{1|This beats} {2|the previous record} {5|held} {4|by} {3|the} {6|Opportunity} {5|rover}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Rover Curiosity} {2|erforscht} {3|den Mars} {4|seit August 2012} und {5|hat} {6|im Laufe der Jahre} {7|zahlreiche Selbstporträts} {8|aufgenommen}, {9|um} {10|seine Fortschritte} {11|zu dokumentieren}.",
+          "native": "{1|Curiosity} {5|has} been {2|exploring} {3|Mars} {4|since August 2012}, {8|taking} {7|many selfies} {9|to} {11|show} {10|its progress} {6|over the years}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Um} {2|diese Leistung} {3|zu feiern}, {4|machte} {5|der Rover} {6|ein Selfie} {7|mit} {8|einer speziellen Kamera}.",
+          "native": "{1|To} {3|celebrate} {2|this achievement}, {5|the rover} {4|took} {6|a selfie} {7|using} {8|a special camera}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dieses Bild} {2|wurde} {3|aus vielen kleineren Fotos} {4|zusammengesetzt}, die {5|im} Laufe von {6|zwei Tagen} {7|aufgenommen} wurden.",
+          "native": "{1|This image} {2|was} {4|made} {3|from many smaller photos} {7|taken} {5|over} {6|two days}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das} {2|Team}, das {3|den Rover} {4|von} {5|der Erde} aus {3|steuert}, {6|hat} {7|diese Informationen} {8|sorgfältig} {6|zusammengetragen}, {9|um} {10|ein umfassendes Bild} {11|zu erstellen}.",
+          "native": "{1|The} {3|rover's} {2|team} {4|on} {5|Earth} {8|carefully} {6|put} {7|these} {6|together} {9|to} {11|create} {10|a full picture}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das zeigt}, {2|wie schwierig} {3|es} {4|ist}, {5|irgendetwas} {6|auf dem Mars} {7|zu tun}, {8|wo} {9|jede Aufgabe} {10|eine große Menge} {11|an Planung und Einsatz} {12|erfordert}.",
+          "native": "{1|This shows} {2|how hard} {3|it} {4|is} {7|to do} {5|anything} {6|on Mars}, {8|where} {9|every task} {12|needs} {10|a lot} {11|of planning and effort}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Raumschiff Curiosity} {2|hat} {3|mehr} {4|getan} {5|als} {6|nur} {7|Fotos} {8|gemacht}.",
+          "native": "{1|Curiosity} {2|has} {4|done} {3|more} {5|than} {6|just} {8|take} {7|pictures}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|ist} {3|einen Berg auf} {4|dem Mars} {5|erklommen}, {6|Gesteinsproben untersucht} {7|und} {8|Hinweise darauf} {9|gefunden}, {10|dass} {11|dort} {12|einst} {13|Wasser} {14|vorhanden war}.",
+          "native": "{1|It} {2|has} {5|climbed} {3|a mountain on} {4|Mars}, {6|studied rocks}, {7|and} {9|found} {8|signs} {10|that} {13|water} {12|once} {14|existed} {11|there}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wissenschaftler} {2|sagen}, {2|dass} {3|dies} {4|hilft}, {4|besser} {5|zu verstehen}, {6|wie} {7|sich} {8|der Mars} {9|im Laufe} {10|der Zeit} {7|verändert hat}.",
+          "native": "{1|Scientists} {2|say} {3|this} {4|helps} {5|understand} {6|how} {8|Mars} {7|changed} {9|over} {10|time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Allerdings} {2|wird} {3|der Rover} {4|älter}, {5|und} {6|einige} {7|seiner Komponenten} {8|funktionieren nicht mehr} {9|so gut}.",
+          "native": "{1|However}, {3|the rover} {2|is getting} {4|older}, {5|and} {6|some} {7|of its parts} {8|are not working} {9|as well}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die NASA} {2|plant}, die Geschwindigkeit {3|des Geräts} {4|im Laufe} {5|der Zeit} {6|zu reduzieren}, {7|um} {8|Energie} {7|zu} {9|sparen} {10|und} {11|seine} {12|Betriebsdauer} {13|so lange} {14|wie} {15|möglich} {16|zu verlängern}.",
+          "native": "{1|NASA} {2|plans} {6|to slow} {3|it} {6|down} {4|over} {5|time} {7|to} {9|save} {8|energy} {10|and} {16|keep} {11|it} {12|running} {13|as long} {14|as} {15|possible}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T17:00:00+00:00",
+  "id": "2026-12-24-de-b2-nasa-s-curiosity-rover-breaks-longest-operating-record-on-ma",
+  "date": "2026-12-24",
+  "published": "2026-12-24T02:11:33+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "NASA's Curiosity Rover Breaks Longest Operating Record on Mars",
+    "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
+    "publisher": "jalopnik.com, dailygalaxy.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "jalopnik.com",
+        "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
+        "title": "NASA's Curiosity Mars Rover Sets Record For Longest-Operating Robot On Another Planet"
+      },
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/5253-days-on-mars-nasas-curiosity-rover/",
+        "title": "After 5,253 Days On Mars, NASA's Curiosity Rover Just Did Something No Other Spacecraft Has Ever Achieved"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newsweek.com",
+        "url": "https://www.newsweek.com/nasas-curiosity-rover-breaks-record-after-14-years-on-mars-12859571",
+        "title": "NASA's Curiosity Rover Breaks Record After 14 Years on Mars"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/NASA-s-Curiosity-Rover-Breaks-Mars-Surface-Mission-Endurance-Record-1789327",
+        "title": "NASA's Curiosity Rover Breaks Mars Surface Mission Endurance Record"
+      },
+      {
+        "outlet": "space.com",
+        "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+        "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
+      },
+      {
+        "outlet": "nasa.gov",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
+      },
+      {
+        "outlet": "dailygalaxy.com",
+        "url": "https://dailygalaxy.com/2026/12/5253-days-on-mars-nasas-curiosity-rover/",
+        "title": "After 5,253 Days On Mars, NASA's Curiosity Rover Just Did Something No Other Spacecraft Has Ever Achieved"
+      },
+      {
+        "outlet": "nationalgeographic.com",
+        "url": "https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars",
+        "title": "5,000 Days on Mars: Curiosity Is Now the Longest-Operating Rover on the Red Planet"
+      },
+      {
+        "outlet": "jalopnik.com",
+        "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
+        "title": "NASA's Curiosity Mars Rover Sets Record For Longest-Operating Robot On Another Planet"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Agente} de {2|la agencia ICE} {3|destituido} {4|tras matar a un hombre en Maine}.",
+    "native": "{2|ICE} {1|officer} {3|fired} {4|after killing man in Maine}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un} {2|agente} de la agencia de Control de {3|Inmigración} {4|y} {5|Aduanas} (ICE) {6|fue despedido} {7|después de} {8|disparar} {9|y} {10|matar a} {11|un hombre} en el estado {12|de Maine}.",
+          "native": "{1|An} {3|Immigration} {4|and} {5|Customs} Enforcement {2|officer} {6|has been fired} {7|after} he {8|shot} {9|and} {10|killed} {11|a man} {12|in Maine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Departamento} {2|de Seguridad Nacional} {3|declaró que} {4|el agente}, {5|David Brouillette}, {6|utilizó una} {7|base de datos} {8|oficial} {9|de manera inapropiada}, {10|lo que} {11|provocó} {12|su despido}.",
+          "native": "{1|The Department} {2|of Homeland Security} {3|said} {4|the officer}, {5|David Brouillette}, {6|used an} {8|official} {7|database} {9|improperly}, {10|which} {11|led to} {12|his dismissal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El hombre}, {1|identificado} como {2|Johan Sebastián Durán Guerrero}, {3|no era} {4|el objetivo} de {5|una operación de la Agencia} de Control de Inmigración {6|y} Control de Fronteras ({7|ICE}) {6|y} {8|no tenía} {9|una orden final} {10|de deportación} {11|de los Estados Unidos}.",
+          "native": "{1|The man}, {2|Johan Sebastián Durán Guerrero}, {3|was not} {4|the target} of an {7|ICE} {5|operation} {6|and} {8|did not have} {9|a final order} {10|to be removed} {11|from the U}.{11|S}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El incidente}, {1|que} involucró el uso de armas, {2|provocó} {3|protestas} {4|en Maine} {5|y} generó {6|nuevas críticas} {7|hacia} {8|la agencia ICE}.",
+          "native": "{1|The shooting} {2|caused} {3|protests} {4|in Maine} {5|and} {6|new criticism} {7|of} {8|ICE}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los familiares} {2|de Brouillette} {3|declararon} que {4|este} {5|tenía} {6|antecedentes} {7|de comportamiento violento} {8|y} {9|problemas de salud mental}.",
+          "native": "{1|Relatives} {2|of Brouillette} {3|said} {4|he} {5|had} {6|a history} {7|of violent behavior} {8|and} {9|mental health problems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|afirmaron} que {3|en el pasado} {4|había} {5|agredido} {6|a mujeres}.",
+          "native": "{2|They} {1|also} {2|said} {4|he} {5|attacked} {6|women} {3|in the past}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su despido} {2|se produjo} {3|más de cinco meses después del incidente}, {4|y} {5|su abogado} {6|solicitó} {7|más detalles} {8|sobre sus acciones}.",
+          "native": "{1|His firing} {2|came} {3|more than five months after the shooting}, {4|and} {5|his lawyer} {6|asked for} {7|more details} {8|about his actions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Durán} {2|Guerrero} {3|era un} {4|conductor de} {5|reparto} {6|colombiano} que {7|contaba con un permiso de trabajo válido}.",
+          "native": "{1|Durán} {2|Guerrero} {3|was a} {5|delivery} {4|driver from} {6|Colombia} {7|with a valid work permit}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Su familia} {2|exigió} que {3|la agencia} {4|ICE} (Servicio de Inmigración y Control de Fronteras) rinda {5|cuentas} {6|de manera más efectiva}.",
+          "native": "{1|His family} {2|called for} {6|greater} {5|accountability} {3|from} {4|ICE}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un abogado} {2|afirmó que} {3|el despido} {4|se produjo} {5|demasiado tarde} {6|y} {7|exigió} {8|más información} {9|sobre} {10|el pasado de Brouillette}.",
+          "native": "{1|A lawyer} {2|said} {3|the firing} {4|was} {5|too late} {6|and} {7|demanded} {8|more information} {9|about} {10|Brouillette’s past}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El tiroteo} {2|ocurrió} {3|durante} {4|una operación de ICE} ({4|Servicio} de Inmigración y Control de Aduanas de los Estados Unidos) {5|que} {6|no tenía como objetivo} {7|a Durán Guerrero}.",
+          "native": "{1|The shooting} {2|happened} {3|during} {4|an ICE operation} {5|that} {6|was not targeting} {7|Durán Guerrero}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T13:15:00+00:00",
+  "id": "2026-12-24-es-b2-ice-officer-fired-after-killing-man-in-maine",
+  "date": "2026-12-24",
+  "published": "2026-12-24T01:56:27+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "ICE officer fired after killing man in Maine",
+    "url": "https://www.kbtx.com/2026/12/23/department-homeland-security-fired-ice-officer-who-fatally-shot-man-maine/",
+    "publisher": "kbtx.com, abcnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "kbtx.com",
+        "url": "https://www.kbtx.com/2026/12/23/department-homeland-security-fired-ice-officer-who-fatally-shot-man-maine/",
+        "title": "Department of Homeland Security fired ICE officer who fatally shot a man in Maine"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/US/wireStory/venezuelan-man-shot-ice-officer-texas-pleaded-guilty-139155819",
+        "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "foxreno.com",
+        "url": "https://foxreno.com/news/nation-world/nyt-report-ice-fires-agent-accused-of-shooting-killing-man-in-biddeford-maine-new-york-times-immigration-customs-enforcement",
+        "title": "NYT report: ICE fires agent accused of shooting, killing man in Biddeford"
+      },
+      {
+        "outlet": "connectradio.fm",
+        "url": "https://www.connectradio.fm/abc-national/ice-officer-involved-in-maine-shooting-terminated/",
+        "title": "ICE officer involved in Maine shooting terminated"
+      },
+      {
+        "outlet": "ktbb.com",
+        "url": "https://ktbb.com/post/?p=1570800",
+        "title": "ICE officer involved in Maine shooting terminated"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/national/ice-officer-involved-maine-shooting-terminated/TQCUWWT7Y465PENMLZNXLHHUUA/",
+        "title": "ICE officer involved in Maine shooting terminated"
+      },
+      {
+        "outlet": "themainewire.com",
+        "url": "https://www.themainewire.com/2026/12/ice-fires-agent-in-fatal-biddeford-shooting-for-misuse-of-federal-database/",
+        "title": "ICE Fires Agent in Fatal Biddeford Shooting for Misuse of Federal Database"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/",
+        "title": "ICE fires officer who fatally shot man in Maine, citing misuse of database"
+      },
+      {
+        "outlet": "cbs58.com",
+        "url": "https://www.cbs58.com/news/TX3tqicSsdGgGroV",
+        "title": "Family of 25-year-old Colombian man fatally shot by ICE calls for greater accountability after officer involved is fired"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/politics/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man/article_008892d5-178b-5c56-bb33-0991ec4b75f1.html",
+        "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine"
+      }
+    ],
+    "outlets": 60
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

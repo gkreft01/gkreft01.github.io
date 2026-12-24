@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|USA} {2|krever at} {3|somaliske flyktninger} {4|forlater} landet {5|innen} {6|15}. {7|februar}, {8|eller} vil {9|bli} {10|utvist}.",
+    "native": "{1|U}.{1|S}. {2|Orders} {3|Somali Refugees} {4|to Leave} {5|by} {7|Feb} {6|15} {8|or} {9|Face} {10|Deportation}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Det amerikanske departementet} {2|for innenlandssikkerhet} ({2|DHS}) {3|har informert} {4|over 4400 somaliske flyktninger} om {5|at de må} {6|forlate} {7|landet} {8|innen 15}. {8|februar}, {9|eller} {10|vil bli utvist}.",
+          "native": "{1|The U}.{1|S}. {1|Department} {2|of Homeland Security} ({2|DHS}) {3|has told} {4|more than 4},{4|400 Somali refugees} {5|to} {6|leave} {7|the country} {8|by February 15} {9|or} {10|be deported}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|kan velge} {3|å} {4|trekke} {5|seg} {4|fra konkurransen} {6|og} {7|motta} {8|3000} {9|dollar} {10|samt} {11|en gratis flybillett hjem}.",
+          "native": "{1|They} {2|can choose} {3|to} {4|leave} {5|themselves} {6|and} {7|get} ${8|3},{9|000} {10|and} {11|a free flight home}.",
+          "notes": []
+        },
+        {
+          "target": "{1|DHS} ({1|Det amerikanske innenriksdepartementet}) {2|sier at} {3|de} {4|må bruke} {5|en spesiell nettside} {6|for å ordne} {7|avreise}.",
+          "native": "{1|DHS} {2|says} {3|they} {4|must use} {5|a special website} {6|to arrange} {7|their departure}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En føderal dommer} {2|har} {3|satt} {4|planen} på {3|vent} {5|for øyeblikket}.",
+          "native": "{1|A federal judge} {2|has} {3|stopped} {4|the plan} {5|for now}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dommeren} {2|sa} at {3|planen} {4|kan} være {5|i strid} {6|med loven} {7|og} {8|skade} {9|folks rettigheter}.",
+          "native": "{1|The judge} {2|said} {3|the plan} {4|might} {5|break} {6|the law} {7|and} {8|hurt} {9|people’s rights}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Organisasjoner} {2|som} {3|hjelper} {4|flyktninger} {5|sier} at {6|ordren} {7|er} {8|urettferdig}, {9|fordi} {10|mange} {11|av disse menneskene} {12|gjennomgikk} {13|strenge kontroller} {14|før} {15|de kom} {16|til} {17|USA}, {18|og} {19|de venter} {20|på oppholdstillatelse} {21|på grunn av lange ventetider}.",
+          "native": "{1|Groups} {2|that} {3|help} {4|refugees} {5|say} {6|the order} {7|is} {8|unfair} {9|because} {10|many} {11|of these people} {12|passed} {13|strict checks} {14|before} {15|coming} {16|to} {17|the U}.{17|S}. {18|and} {19|are waiting} {20|for green cards} {21|due to long delays}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Utenriksdepartementet} {2|sier at} {3|Somalia} {4|er} {5|et farlig sted}, {6|og} {7|det er} {8|vanskelig} {9|å bekrefte} {10|om} {11|personer} som kommer {12|derfra} {13|er} {14|trygge}.",
+          "native": "{1|The State Department} {2|says} {3|Somalia} {4|is} {5|a dangerous place} {6|and} {7|it’s} {8|hard} {9|to check} {10|if} {11|people} {12|from there} {13|are} {14|safe}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen grupper} {2|hevder} at {3|dette} {4|er} {5|som} {6|det som} {7|skjedde} {8|med japansk-amerikanere} {9|under andre verdenskrig}.",
+          "native": "{1|Some groups} {2|argue} {3|this} {4|is} {5|like} {6|what} {7|happened} {8|to Japanese Americans} {9|during World War II}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dommerens avgjørelse} {2|stopper} {3|planen} {4|inntil 8}. {4|januar}. {5|Den amerikanske regjeringen} {6|sender} {7|også} {8|noen flyktninger} {9|til andre land i stedet for Somalia}.",
+          "native": "{1|The judge’s order} {2|stops} {3|the plan} {4|until January 8}. {5|The U}.{5|S}. {5|government} {6|is} {7|also} {6|sending} {8|some refugees} {9|to other countries instead of Somalia}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-23T16:15:00+00:00",
+  "id": "2026-12-24-no-b2-u-s-orders-somali-refugees-to-leave-by-feb-15-or-face-deport",
+  "date": "2026-12-24",
+  "published": "2026-12-24T01:37:11+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Orders Somali Refugees to Leave by Feb 15 or Face Deportation",
+    "url": "https://hapakenya.com/2026/12/23/dhs-orders-somali-refugees-in-the-us-to-self-deport-by-feb-15-or-face-immediate-deportation/",
+    "publisher": "hapakenya.com, clickondetroit.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "hapakenya.com",
+        "url": "https://hapakenya.com/2026/12/23/dhs-orders-somali-refugees-in-the-us-to-self-deport-by-feb-15-or-face-immediate-deportation/",
+        "title": "DHS orders Somali refugees in the US to self-deport by Feb 15 or face immediate deportation"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+        "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "perhamfocus.com",
+        "url": "https://www.perhamfocus.com/community/somali-refugees-in-red-river-valley-face-uncertain-futures-amid-threat-of-deportation",
+        "title": "Somali refugees in Red River Valley face uncertain futures amid threat of deportation"
+      },
+      {
+        "outlet": "africanews.com",
+        "url": "https://www.africanews.com/2026/12/23/advocates-file-lawsuit-against-trump-plan-to-deport-somali-refugees-from-us/",
+        "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US"
+      },
+      {
+        "outlet": "klkntv.com",
+        "url": "https://www.klkntv.com/i/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/",
+        "title": "Advocates file lawsuit challenging Trump administration's plan to deport Somali refugees"
+      },
+      {
+        "outlet": "bostonglobe.com",
+        "url": "https://www.bostonglobe.com/2026/12/24/metro/maine-somali-trump-deportation-reaction/",
+        "title": "Trump's plan to deport Somali refugees faces legal challenge in Mass."
+      },
+      {
+        "outlet": "horseedmedia.net",
+        "url": "https://horseedmedia.net/en/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/429015/",
+        "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/national/federal-judge-halts/VMT5ELW2HY6H5I42OVU6BFJBXQ/",
+        "title": "Trump administration's plan to deport thousands of Somali refugees put on hold"
+      },
+      {
+        "outlet": "democracynow.org",
+        "url": "https://www.democracynow.org/2026/12/23/headlines/irap_and_democracy_forward_file_emergency_lawsuit_challenging_deportation_of_4_400_somali_refugees",
+        "title": "IRAP and Democracy Forward File Emergency Lawsuit Challenging Deportation of 4,400 Somali Refugees"
+      },
+      {
+        "outlet": "dailycamera.com",
+        "url": "https://www.dailycamera.com/2026/12/23/judge-halts-somali-refugee-deportations/",
+        "title": "Federal judge halts Trump's plan to deport thousands of Somali refugees"
+      }
+    ],
+    "outlets": 55
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
