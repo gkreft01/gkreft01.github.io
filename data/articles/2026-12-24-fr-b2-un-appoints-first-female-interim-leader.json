@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|L'ONU} {2|nomme} sa {3|première} {4|dirigeante} {5|par intérim}.",
+    "native": "{1|UN} {2|Appoints} {3|First} Female {5|Interim} {4|Leader}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Les Nations Unies} {2|ont nommé} {3|Catherine Pollard} à la fonction {4|de} {5|dirigeante} {6|intérimaire}, marquant ainsi {7|la première fois} {8|qu'une femme} occupe ce poste.",
+          "native": "{1|The United Nations} {2|has named} {3|Catherine Pollard} {4|as} {7|its first} {8|female} {6|interim} {5|leader}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|prendra} {3|ses fonctions} {4|le 1er janvier} {5|et} {6|dirigera} {7|l'organisation} {8|jusqu'au 28 février}.",
+          "native": "{1|She} {2|will take} {3|over} {4|on January 1} {5|and} {6|lead} {7|the organisation} {8|until February 28}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'Assemblée générale} {2|a approuvé} {3|sa nomination} {4|après que} {5|le Conseil de sécurité} {6|n'ait} {7|pas} réussi à {8|s'accorder} {9|sur} {10|un successeur permanent} {11|pour le secrétaire général sortant}, {11|Antonio Guterres}.",
+          "native": "{1|The General Assembly} {2|approved} {3|her appointment} {4|after} {5|the Security Council} {6|could} {7|not} {8|agree} {9|on} {10|a permanent successor} {11|to the outgoing secretary-general}, {11|Antonio Guterres}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Pollard}, {2|une haute} {3|fonctionnaire} {4|de l'ONU} {5|originaire du Guyana}, {6|a déclaré} {7|qu'elle} {8|était} {9|consciente} {10|de la nature particulière de son rôle}.",
+          "native": "{1|Pollard}, {2|a senior} {4|UN} {3|official} {5|from Guyana}, {6|said} {7|she} {8|is} {9|aware} {10|of the special nature of her role}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Elle} {2|a souligné} {3|que} {4|cette transition} {5|ne devait pas interrompre} {6|les activités de l'organisation}.",
+          "native": "{1|She} {2|stressed} {3|that} {4|the transition} {5|should not stop} {6|the organisation’s work}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le Conseil de sécurité} {2|tente} {3|de désigner} {4|un nouveau dirigeant} {5|depuis juillet}, {6|mais} {7|n'est pas parvenu à} {8|un accord} {9|en raison} {10|de désaccords} {11|entre} {12|les grandes puissances} {13|dotées} {14|du droit de veto}.",
+          "native": "{1|The Security Council} {2|has been trying} {3|to pick} {4|a new leader} {5|since July} {6|but} {7|has not reached} {8|an agreement} {9|because} {10|of disagreements} {11|among} {12|the major powers} {13|with} {14|veto power}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les candidates} et candidats {2|incluaient} {3|Rebeca Grynspan}, {4|Rafael Grossi} {5|et} {6|Lana Nusseibeh}.",
+          "native": "{1|The candidates} {2|included} {3|Rebeca Grynspan}, {4|Rafael Grossi} {5|and} {6|Lana Nusseibeh}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Grynspan} {2|a bénéficié} {3|du plus grand soutien}, {4|mais} {5|pourrait faire face à} {6|des objections}.",
+          "native": "{1|Grynspan} {2|had} {3|most support} {4|but} {5|might face} {6|vetoes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nusseibeh} {2|pourrait} se voir {3|opposer} {4|un veto britannique} {5|en raison} {6|de l'implication d'Abou Dhabi} {7|au Soudan}.",
+          "native": "{1|Nusseibeh} {2|could} {3|face} {4|a British veto} {5|due} {6|to Abu Dhabi’s involvement} {7|in Sudan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le rôle de Pollard} {2|est} {3|temporaire}, {4|et} {5|elle} {6|ne peut pas} {7|se présenter} {8|pour le poste permanent}.",
+          "native": "{1|Pollard’s role} {2|is} {3|temporary}, {4|and} {5|she} {6|cannot} {7|run} {8|for the permanent position}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ONU} {2|recherche} {3|un nouveau dirigeant} {4|pour succéder} {5|à Guterres}, dont {6|le mandat} {7|se termine} {8|le 31 décembre}.",
+          "native": "{1|The UN} {2|is looking for} {3|a new leader} {4|to replace} {5|Guterres} after {6|his term} {7|ends} {8|on December 31}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T00:45:00+00:00",
+  "id": "2026-12-24-fr-b2-un-appoints-first-female-interim-leader",
+  "date": "2026-12-24",
+  "published": "2026-12-24T12:46:32+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "UN Appoints First Female Interim Leader",
+    "url": "http://www.thejakartapost.com/world/2026/12/24/catherine-pollard-sworn-in-as-un-interim-leader",
+    "publisher": "thejakartapost.com, blueprint.ng",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thejakartapost.com",
+        "url": "http://www.thejakartapost.com/world/2026/12/24/catherine-pollard-sworn-in-as-un-interim-leader",
+        "title": "Catherine Pollard sworn in as UN interim leader"
+      },
+      {
+        "outlet": "blueprint.ng",
+        "url": "https://blueprint.ng/united-nations-catherine-pollard-becomes-first-female-secretary-general/",
+        "title": "United Nations: Catherine Pollard becomes first female Secretary-General"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "theadvocate.com.au",
+        "url": "https://www.theadvocate.com.au/story/9413892/un-confirms-catherine-pollard-as-interim-chief/",
+        "title": "UN confirms Catherine Pollard as interim chief"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/World/20261224/4536929.html",
+        "title": "First woman to lead UN: Catherine Pollard sworn in as Caretaker Secretary-General"
+      },
+      {
+        "outlet": "nydailynews.com",
+        "url": "https://www.nydailynews.com/2026/12/23/un-caretaker-secretary-general-approved/",
+        "title": "UN approves Catherine Pollard as caretaker secretary-general"
+      },
+      {
+        "outlet": "dw.com",
+        "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-uns-first-female-interim-leader/a-80290283",
+        "title": "UN names Guyana's Catherine Pollard interim chief"
+      },
+      {
+        "outlet": "whec.com",
+        "url": "https://www.whec.com/ap-top-news/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
+        "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961"
+      },
+      {
+        "outlet": "inquisitr.com",
+        "url": "https://www.inquisitr.com/catherine-pollard-un-first-woman-leader/",
+        "title": "UN names Catherine Pollard first woman leader in 81 years"
+      },
+      {
+        "outlet": "emirates247.com",
+        "url": "https://www.emirates247.com/world/catherine-pollard-appointed-caretaker-un-secretary-general-for-two-months/9159",
+        "title": "Catherine Pollard appointed Caretaker UN Secretary-General for two months"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/politics/un-confirms-catherine-pollard-as-interim-chief-c-23338227",
+        "title": "UN confirms Catherine Pollard as interim chief"
+      }
+    ],
+    "outlets": 78
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

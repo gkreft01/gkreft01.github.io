@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "Gli {1|Stati Uniti} {2|e} {3|la Cina} {4|prorogano} {5|l'accordo} {6|commerciale} {7|per sei mesi}, {8|in un clima} {9|di tensioni}.",
+    "native": "{1|US} {2|and} {3|China} {4|Extend} {6|Trade} {5|Deal} {7|for Six Months} {8|Amid} {9|Tensions}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Gli Stati Uniti} {2|e} {3|la Cina} {4|hanno concordato} {5|di prorogare} {6|il loro accordo commerciale} {7|per sei mesi}.",
+          "native": "{1|The United States} {2|and} {3|China} {4|have agreed} {5|to extend} {6|their trade deal} {7|for six more months}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'accordo}, {2|che} {3|limita} {4|le tariffe} {5|e} {6|consente} alle {7|aziende} {8|cinesi} {9|di} {7|fornire} {10|importanti minerali}, {11|avrà} {12|ora} {13|una durata} {14|fino al 10 luglio}.",
+          "native": "{1|The agreement}, {2|which} {3|limits} {4|tariffs} {5|and} {6|allows} {8|Chinese} {7|supplies} {9|of} {10|important minerals}, {11|will} {12|now} {13|last} {14|until July 10}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Entrambe le parti} {2|hanno dichiarato} che {3|continueranno} a {4|collaborare} {5|per migliorare} {6|i rapporti commerciali} {7|e} {8|proteggere} {9|la sicurezza nazionale}.",
+          "native": "{1|Both sides} {2|said} they {3|will continue} {4|working together} {5|to improve} {6|trade} {7|and} {8|protect} {9|national security}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Cina} {2|ha confermato} {3|l'accordo} {4|giovedì}.",
+          "native": "{1|China} {2|confirmed} {3|the deal} {4|on Thursday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I} {2|funzionari} {3|hanno dichiarato} che {4|annunceranno} {5|i propri piani} {6|relativi all'accordo} {7|in un momento successivo}.",
+          "native": "{2|Officials} {3|said} {1|they} {4|will announce} {5|their own plans} {6|for the agreement} {7|later}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hanno} {2|inoltre} {3|dichiarato} che {4|continueranno} {5|i colloqui} {6|attraverso un} {7|gruppo} {8|di lavoro} {9|dedicato} {10|al commercio}, {11|al fine di} {12|contribuire} a {13|mantenere} {14|stabili} {15|le relazioni commerciali}.",
+          "native": "{1|They} {2|also} {3|said} {1|they} {4|will keep} {5|talking} {6|through a} {9|special} {10|trade} {8|discussion} {7|group} {11|to} {12|help} {15|trade relations} {13|stay} {14|stable}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Tuttavia}, {2|potrebbero sorgere} {3|nuove tensioni commerciali}.",
+          "native": "{1|However}, {3|new trade tensions} {2|may arise}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Cina} {2|sta valutando} {3|l'introduzione di nuove} {4|normative} {5|sull'esportazione} {6|di minerali rari}, {7|utilizzati nel} {8|settore tecnologico}.",
+          "native": "{1|China} {2|is considering} {3|new} {4|rules} {5|on exporting} {6|rare earth minerals}, which {7|are used in} {8|technology}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questo} {2|potrebbe verificarsi} {3|se} {4|gli Stati Uniti} {5|approvassero} {6|nuove leggi} {7|per limitare} {8|l'accesso della Cina} {9|a chip avanzati}.",
+          "native": "{1|This} {2|could happen} {3|if} {4|the US} {5|passes} {6|new laws} {7|to limit} {8|China’s access} {9|to advanced chips}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli Stati Uniti} {2|hanno dichiarato} che {3|la} {4|legge} {5|sui semiconduttori} {6|non fa} {7|parte} {8|dell'accordo}, {9|ma} {10|rimane} {11|una potenziale fonte} {12|di conflitto}.",
+          "native": "{1|The US} {2|said} {3|the} {5|chip} {4|law} {6|was not} {7|part} {8|of the deal}, {9|but} it {10|remains} {11|a possible source} {12|of conflict}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T03:15:00+00:00",
+  "id": "2026-12-24-it-b2-us-and-china-extend-trade-deal-for-six-months-amid-tensions",
+  "date": "2026-12-24",
+  "published": "2026-12-24T13:36:42+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "US and China Extend Trade Deal for Six Months Amid Tensions",
+    "url": "https://www.businesstimes.com.sg/international/global/us-china-agree-extend-trade-truce-six-months-despite-chip-tensions",
+    "publisher": "businesstimes.com.sg, en.apa.az",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "businesstimes.com.sg",
+        "url": "https://www.businesstimes.com.sg/international/global/us-china-agree-extend-trade-truce-six-months-despite-chip-tensions",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/america/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions-544121",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "asiaone.com",
+        "url": "https://www.asiaone.com/world/us-china-extend-trade-truce-six-months-despite-chip-tensions",
+        "title": "US, China to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "thejakartapost.com",
+        "url": "http://www.thejakartapost.com/business/2026/12/24/us-china-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+        "title": "US, China to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2647195/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "thedailystar.net",
+        "url": "https://www.thedailystar.net/business/news/us-china-extend-trade-truce-six-months-despite-chip-tensions-4368381",
+        "title": "US, China to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/business/222d7m9exm",
+        "title": "US, China to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/america/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions-544121",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "lufkindailynews.com",
+        "url": "https://lufkindailynews.com/news_reuters/top_news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/article_fdf6c339-1859-5997-901f-5ce1c153ad4d.html",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions"
+      },
+      {
+        "outlet": "businesstimes.com.sg",
+        "url": "https://www.businesstimes.com.sg/international/global/us-china-agree-extend-trade-truce-six-months-despite-chip-tensions",
+        "title": "US, China agree to extend trade truce for six months despite chip tensions"
+      }
+    ],
+    "outlets": 8
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

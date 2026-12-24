@@ -1,0 +1,146 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Starker Regen} {2|und} {3|Schnee} {4|behindern} {5|die Weihnachtsreisepläne} {6|in den gesamten} {7|USA}.",
+    "native": "{1|Heavy rain} {2|and} {3|snow} {4|disrupt} {5|Christmas travel} {6|across} {7|US}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Starker Regen} {2|und} {3|Schnee} {4|verursachen} {5|am Heiligabend} {6|in den gesamten} {7|östlichen Teilen} {8|der USA} {9|erhebliche Probleme} im {10|Straßenverkehr}.",
+          "native": "{1|Heavy rain} {2|and} {3|snow} {4|are causing} {10|travel} {9|problems} {5|on Christmas Eve} {6|across} the {7|eastern} {8|US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Flüge} {2|wurden} {3|aufgrund des Wetters} {4|verspätet}, {5|und} {6|Straßen} {7|wurden gesperrt}.",
+          "native": "{1|Many flights} {2|were} {4|delayed}, {5|and} {6|roads} {7|were closed} {3|because of the weather}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Nationale Wetterdienst} {2|gab bekannt}, dass in {3|einigen Gebieten} {4|mehr} {5|als 30 Zentimeter Schnee} {6|gefallen sind}.",
+          "native": "{1|The National Weather Service} {2|said} {3|some areas} {6|got} {4|more} {5|than a foot of snow}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Im Nordosten} {2|könnten} {3|starke Regenfälle} {4|zu Überschwemmungen von New York bis Maine} {5|führen}.",
+          "native": "{1|In the Northeast}, {3|heavy rain} {2|could} {5|lead} {4|to flooding from New York to Maine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Starke Winde} {2|und} {3|Gewitter} {4|waren} {5|für die Region der} {6|Großen} {7|Seen} {8|sowie} für den südlichen Teil {9|der Vereinigten Staaten} {10|bis} {11|nach} {9|Florida} {12|erwartet}.",
+          "native": "{1|Strong winds} {2|and} {3|thunderstorms} {4|were} {12|expected} {5|in the} {6|Great} {7|Lakes} {8|and} {10|down} {11|to} {9|Florida}.",
+          "notes": []
+        },
+        {
+          "target": "In {1|den zentralen Teilen} {2|von Iowa} {3|und} im {4|südlichen Minnesota} führten {5|schneebedeckte} {6|Straßen}, die an {5|einen Schneesturm} erinnerten, dazu, dass {7|Autofahrer} {8|liegen blieben} {9|und} {10|zahlreiche Verkehrsunfälle} {11|verursacht} wurden.",
+          "native": "In {1|central} {2|Iowa} {3|and} {4|southern Minnesota}, {5|blizzard-like} {6|conditions} left {7|drivers} {8|stranded} {9|and} {11|caused} {10|many car accidents}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Behörden} {2|warnten}, {3|dass} {4|Schnee} {5|und} {6|Wind} {7|die Straßen} {8|im Mittleren Westen} {9|gefährlich} {10|machen könnten}.",
+          "native": "{1|Authorities} {2|warned} {3|that} {4|snow} {5|and} {6|wind} {10|could make} {7|roads} {9|dangerous} {8|in the Midwest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Flughäfen} {2|bereiten sich} {3|auf weitere Verspätungen} {2|vor}.",
+          "native": "{1|Some airports} {2|are preparing} {3|for more delays}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte in New York} {2|gaben an}, dass {3|bis Freitag} {4|bis zu 7},{4|5 Zentimeter} {5|Regen} {6|fallen könnten}.",
+          "native": "{1|New York officials} {2|said} {5|rain} {6|could reach} {4|up to 3 inches} {3|by Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Menschen} {2|werden aufgefordert}, {3|zu reisen}, {4|bevor} {5|das Wetter} {6|seinen Höhepunkt} {7|erreicht}.",
+          "native": "{1|Many people} {2|are being asked} {3|to travel} {4|before} {6|the worst} {5|of the weather} {7|hits}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T01:30:00+00:00",
+  "id": "2026-12-24-de-b1-heavy-rain-and-snow-disrupt-christmas-travel-across-us",
+  "date": "2026-12-24",
+  "published": "2026-12-24T13:12:44+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Heavy rain and snow disrupt Christmas travel across US",
+    "url": "https://www.wdio.com/ap-top-news/ap-top-news-us-headlines/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+    "publisher": "wdio.com, nwaonline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wdio.com",
+        "url": "https://www.wdio.com/ap-top-news/ap-top-news-us-headlines/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+        "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US"
+      },
+      {
+        "outlet": "nwaonline.com",
+        "url": "https://www.nwaonline.com/news/2026/dec/24/snow-heavy-rains-make-mess-of-christmas-travel/",
+        "title": "Snow, heavy rains make mess of Christmas travel | Northwest Arkansas Democrat-Gazette"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/24/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel-15/",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://el-balad.com/17078674",
+        "title": "Lake effect snow warning Buffalo: how much snow on Christmas, when it starts and travel impact"
+      },
+      {
+        "outlet": "journalgazette.net",
+        "url": "https://www.journalgazette.net/news/national/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/article_2ec11fc2-b3ef-5685-a01f-c55e9a7d0a61.html",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+      },
+      {
+        "outlet": "kztv10.com",
+        "url": "https://www.kztv10.com/weather/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+      },
+      {
+        "outlet": "fox13seattle.com",
+        "url": "https://www.fox13seattle.com/weather/seattle-weather-incoming-storm-brings-more-wind-rain-snow",
+        "title": "Incoming storm brings more wind, rain and snow"
+      },
+      {
+        "outlet": "weaa.org",
+        "url": "https://www.weaa.org/2026-12-23/a-powerful-storm-system-brings-heavy-snow-and-rain-on-the-busiest-holiday-travel-day",
+        "title": "A powerful storm system brings heavy snow and rain on the busiest holiday travel day"
+      },
+      {
+        "outlet": "cbs58.com",
+        "url": "https://www.cbs58.com/news/F21OflYBm4ZUwTBb",
+        "title": "Milwaukee airport, train station busy as holiday travelers face rain, wind and snow across the country"
+      },
+      {
+        "outlet": "kiro7.com",
+        "url": "https://www.kiro7.com/news/local/rain-wind-snow-continue-expect-another-cold-front-christmas-eve/YWB7FQJWQZG6LJX6P74RMV7Q6Y/",
+        "title": "As rain, wind, and snow continue expect another cold front Christmas Eve"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

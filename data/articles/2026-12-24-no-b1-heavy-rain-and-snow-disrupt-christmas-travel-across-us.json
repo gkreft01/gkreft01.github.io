@@ -1,0 +1,146 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Kraftig regn} {2|og} {3|snø} {4|forstyrrer} {5|juleferden} for mange {6|i USA}.",
+    "native": "{1|Heavy rain} {2|and} {3|snow} {4|disrupt} {5|Christmas travel} {6|across US}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Kraftig regn} {2|og} {3|snø} {4|forårsaker} {5|trafikkproblemer} {6|julaften} {7|over store deler av} {8|det østlige USA}.",
+          "native": "{1|Heavy rain} {2|and} {3|snow} {4|are causing} {5|travel problems} {6|on Christmas Eve} {7|across} {8|the eastern US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mange flyvninger} {2|ble forsinket}, {3|og} {4|veier} {5|ble stengt} {6|på grunn av været}.",
+          "native": "{1|Many flights} {2|were delayed}, {3|and} {4|roads} {5|were closed} {6|because of the weather}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det nasjonale værvakten} {2|meldte} at {3|enkelte områder} {4|fikk} {5|mer} {6|enn 30 centimeter snø}.",
+          "native": "{1|The National Weather Service} {2|said} {3|some areas} {4|got} {5|more} {6|than a foot of snow}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I nordøst} {2|kan} {3|kraftig regn} {4|føre} {5|til oversvømmelser fra New York til Maine}.",
+          "native": "{1|In the Northeast}, {3|heavy rain} {2|could} {4|lead} {5|to flooding from New York to Maine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sterk vind} {2|og} {3|tordenvær} {4|var forventet i} området {5|rundt Great Lakes} {6|og} {7|helt ned} {8|til Florida}.",
+          "native": "{1|Strong winds} {2|and} {3|thunderstorms} {4|were expected in} {5|the Great Lakes} {6|and} {7|down} {8|to Florida}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I} det {2|sentrale Iowa} {3|og} {4|det sørlige Minnesota} førte {5|forholdene}, som {6|minnet om en snøstorm}, {7|til} at {8|bilister} ble {9|stående fast} {10|og} {11|forårsaket} {12|mange trafikkulykker}.",
+          "native": "{1|In} {2|central Iowa} {3|and} {4|southern Minnesota}, {6|blizzard-like} {5|conditions} {7|left} {8|drivers} {9|stranded} {10|and} {11|caused} {12|many car accidents}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Myndighetene} {2|advarte} om {3|at snø} {4|og} {5|vind} {6|kunne gjøre} {7|veiene} {8|farlige} {9|i Midtvesten}.",
+          "native": "{1|Authorities} {2|warned} {3|that snow} {4|and} {5|wind} {6|could make} {7|roads} {8|dangerous} {9|in the Midwest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen flyplasser} {2|forbereder} seg {3|på ytterligere forsinkelser}.",
+          "native": "{1|Some airports} {2|are preparing} {3|for more delays}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Myndighetene i New York} {2|opplyste} at {3|nedbøren} {4|kunne nå} {5|opptil} {6|7},6 {7|centimeter} {8|innen fredag}.",
+          "native": "{1|New York officials} {2|said} {3|rain} {4|could reach} {5|up to} {6|3} {7|inches} {8|by Friday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mange mennesker} {2|blir bedt} om {3|å reise} {4|før det verste været inntreffer}.",
+          "native": "{1|Many people} {2|are being asked} {3|to travel} {4|before the worst of the weather hits}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T01:30:00+00:00",
+  "id": "2026-12-24-no-b1-heavy-rain-and-snow-disrupt-christmas-travel-across-us",
+  "date": "2026-12-24",
+  "published": "2026-12-24T13:24:36+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Heavy rain and snow disrupt Christmas travel across US",
+    "url": "https://www.wdio.com/ap-top-news/ap-top-news-us-headlines/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+    "publisher": "wdio.com, nwaonline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wdio.com",
+        "url": "https://www.wdio.com/ap-top-news/ap-top-news-us-headlines/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+        "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US"
+      },
+      {
+        "outlet": "nwaonline.com",
+        "url": "https://www.nwaonline.com/news/2026/dec/24/snow-heavy-rains-make-mess-of-christmas-travel/",
+        "title": "Snow, heavy rains make mess of Christmas travel | Northwest Arkansas Democrat-Gazette"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/24/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel-15/",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://el-balad.com/17078674",
+        "title": "Lake effect snow warning Buffalo: how much snow on Christmas, when it starts and travel impact"
+      },
+      {
+        "outlet": "journalgazette.net",
+        "url": "https://www.journalgazette.net/news/national/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/article_2ec11fc2-b3ef-5685-a01f-c55e9a7d0a61.html",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+      },
+      {
+        "outlet": "kztv10.com",
+        "url": "https://www.kztv10.com/weather/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+      },
+      {
+        "outlet": "fox13seattle.com",
+        "url": "https://www.fox13seattle.com/weather/seattle-weather-incoming-storm-brings-more-wind-rain-snow",
+        "title": "Incoming storm brings more wind, rain and snow"
+      },
+      {
+        "outlet": "weaa.org",
+        "url": "https://www.weaa.org/2026-12-23/a-powerful-storm-system-brings-heavy-snow-and-rain-on-the-busiest-holiday-travel-day",
+        "title": "A powerful storm system brings heavy snow and rain on the busiest holiday travel day"
+      },
+      {
+        "outlet": "cbs58.com",
+        "url": "https://www.cbs58.com/news/F21OflYBm4ZUwTBb",
+        "title": "Milwaukee airport, train station busy as holiday travelers face rain, wind and snow across the country"
+      },
+      {
+        "outlet": "kiro7.com",
+        "url": "https://www.kiro7.com/news/local/rain-wind-snow-continue-expect-another-cold-front-christmas-eve/YWB7FQJWQZG6LJX6P74RMV7Q6Y/",
+        "title": "As rain, wind, and snow continue expect another cold front Christmas Eve"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
