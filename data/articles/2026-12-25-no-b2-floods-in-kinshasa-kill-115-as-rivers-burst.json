@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Oversvømmelser} {2|i Kinshasa} {3|har drept} {4|115 mennesker} {5|etter at} {6|elvene} {7|gikk over} sine {6|bredder}.",
+    "native": "{1|Floods} {2|in Kinshasa} {3|kill} {4|115} {5|as} {6|rivers} {7|burst}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ifølge} {2|helsemyndighetene} {3|i Kinshasa} {4|har} {5|oversvømmelser i} {6|byen} {7|drept} {8|minst 115 mennesker} {9|i løpet} {10|av fire dager}.",
+          "native": "{5|Floods in} {3|Kinshasa} {4|have} {7|killed} {8|at least 115 people} {9|over} {10|four days}, {1|according to} {6|city} {2|health officials}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De verste dødsfallene} {2|skjedde} {3|onsdag kveld}, {4|da} {5|tre elver} {6|samtidig} {7|oversvømmet} {8|sine bredder}.",
+          "native": "{1|The worst deaths} {2|happened} {3|on Wednesday night} {4|when} {5|three rivers} {7|burst} {8|their banks} {6|at the same time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Helsepersonell} {2|advarer} {3|om at} {4|kolera} {5|kan spre seg} {6|på grunn av oversvømmelsene}.",
+          "native": "{1|Health workers} {2|warn} {3|that} {4|cholera} {5|may spread} {6|because of the flooding}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Overflommene} {2|begynte} {3|med kraftig regn} {4|mandag og tirsdag}, og {5|har kostet} {6|34 menneskeliv}.",
+          "native": "{1|The flooding} {2|started} {3|with heavy rain} {4|on Monday and Tuesday}, {5|killing} {6|34 people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Onsdag kveld} {2|omkom} {3|81 personer}, {4|hovedsakelig} {5|i områder} {6|som Binza Ozone og Mont-Ngafula}.",
+          "native": "{1|On Wednesday night}, {3|81 people} {2|died}, {4|mostly} {5|in areas} {6|like Binza Ozone and Mont-Ngafula}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tolv personer} {2|er} {3|savnet}, og {4|alle} {2|er} {5|fra} {6|Binza Ozone}.",
+          "native": "{1|Twelve people} {2|are} {3|missing}, {4|all} {5|from} {6|Binza Ozone}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mer} {2|enn} {3|5600} {4|boliger} {5|er berørt}, {6|og} {7|enkelte områder} {8|jobber} {9|fortsatt} med å {10|kartlegge} {11|omfanget av skadene}.",
+          "native": "{1|More} {2|than} {3|5},{3|600} {4|homes} {5|are affected}, {6|and} {7|some areas} {8|are} {9|still} {10|counting} {11|the damage}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Myndighetene} {2|opplyser at} {3|flommen} {4|forårsaket} {5|mange problemer}, {6|inkludert} {7|skader} på {8|toaletter} {9|og} {10|forurenset vann}.",
+          "native": "{1|Officials} {2|say} {3|the flood} {4|caused} {5|many problems}, {6|including} {7|damaged} {8|latrines} {9|and} {10|polluted water}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Helsepersonell} {2|forsøker} {3|å rense} {4|brønner} {5|og} {6|dele ut} {7|produkter} {8|for vannrensing}.",
+          "native": "{1|Health workers} {2|are trying} {3|to clean} {4|wells} {5|and} {6|give out} {8|water purification} {7|products}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Guvernøren} {2|beskrev} {3|oversvømmelsen} som {4|en katastrofe} {5|og} {6|sa at} {7|det} {8|vil ta} {9|tid} {10|å løse} {11|byens problemer}.",
+          "native": "{1|The governor} {2|called} {3|the flooding} {4|a disaster} {5|and} {6|said} {7|it} {8|will take} {9|time} {10|to fix} {11|the city’s problems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Flommene} {2|forverrer} {3|andre utfordringer} {4|i landet}, {5|som for eksempel} {6|et pågående utbrudd av ebola} {7|og} {8|nylig} {9|aktivitet} {10|fra opprørsgrupper}.",
+          "native": "{1|The floods} {2|add to} {3|other challenges} {4|in the country}, {5|like} {6|an ongoing Ebola outbreak} {7|and} {8|recent} {10|rebel} {9|activity}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T18:15:00+00:00",
+  "id": "2026-12-25-no-b2-floods-in-kinshasa-kill-115-as-rivers-burst",
+  "date": "2026-12-25",
+  "published": "2026-12-25T01:49:25+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Floods in Kinshasa kill 115 as rivers burst",
+    "url": "https://www.ghanamma.com/2026/12/24/kinshasa-floods-kill-115-as-three-rivers-burst-at-once/",
+    "publisher": "ghanamma.com, nbcnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/24/kinshasa-floods-kill-115-as-three-rivers-burst-at-once/",
+        "title": "Kinshasa floods kill 115 as three rivers burst at once"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/africa/least-115-people-killed-congo-days-flooding-capital-kinshasa-rcna616344",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279523348/at-least-115-killed-in-floods-in-dr-congo-capital-local-media",
+        "title": "At least 115 killed in floods in DR Congo's capital: local media"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows/",
+        "title": "Floods kill 115 in Congo's capital this week, health ministry report shows"
+      },
+      {
+        "outlet": "messenger-inquirer.com",
+        "url": "https://www.messenger-inquirer.com/ap/ap_international_news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/article_f0a93fb8-b74c-5111-b9fd-9702bf8baa32.html",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/article_47cc8a8a-d16a-5e8b-9542-c97ce4578709.html",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/world/2026/12/24/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa/",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/congo-flooding-kinshasa-f54954",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "ketv.com",
+        "url": "https://www.ketv.com/article/at-least-115-people-killed-flooding-congo/74791266",
+        "title": "At least 115 people killed in Congo during days of flooding"
+      }
+    ],
+    "outlets": 39
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

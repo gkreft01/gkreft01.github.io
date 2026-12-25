@@ -1,0 +1,121 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "Un joueur {1|des Cowboys} {2|est frustré par} {3|les amendes} imposées {4|par la NFL}.",
+    "native": "{1|Cowboys} Star {2|Frustrated With} {4|NFL} {3|Fines}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|CeeDee Lamb}, {2|un receveur des Dallas Cowboys}, {3|est} {4|mécontent} {5|du} {6|nombre} {7|d'amendes} {8|qu'il} {9|a reçues} de la part {10|de la NFL}.",
+          "native": "{1|CeeDee Lamb}, {2|a Dallas Cowboys receiver}, {3|is} {4|upset} {5|about the} {6|number} {7|of fines} {8|he} {9|has received} {10|from the NFL}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} {3|qu'il} {4|avait déjà} {5|été} contraint de payer {6|plus} {7|de} {8|200} {9|000 dollars} {10|d'amendes} {11|cette} {12|saison} {13|pour diverses infractions}, {14|notamment concernant} {15|les crampons}, {16|les chaussettes} {17|et} {18|les protections}.",
+          "native": "{1|He} {2|said} {3|he} {4|has} {5|been} {10|fined} {6|more} {7|than} ${8|200},{9|000} {11|this} {12|season} {13|for different reasons}, {14|like} {15|cleats}, {16|socks}, {17|and} {18|blocks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lamb} {2|a exprimé} {3|sa frustration} {4|sur} {5|les réseaux sociaux}, {6|affirmant} {7|qu'il} {8|estime que} {9|la ligue} {10|le} {11|cible} {12|de manière injuste}.",
+          "native": "{1|Lamb} {2|shared} {3|his frustration} {4|on} {5|social media}, {6|saying} {7|he} {8|feels} {9|the league} {11|is targeting} {10|him} {12|unfairly}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lamb} {2|a déclaré} {3|qu'il} {4|respecte} {5|les règles} {6|et} {7|porte} {8|son uniforme} {9|correctement}.",
+          "native": "{1|Lamb} {2|said} {3|he} {4|follows} {5|the rules} {6|and} {7|wears} {8|his uniform} {9|correctly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|ne sait pas} {3|pourquoi} {4|il} {5|continue de} {6|recevoir des amendes}.",
+          "native": "{1|He} {2|does not know} {3|why} {4|he} {5|keeps} {6|getting fined}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a mentionné} {3|qu'il} {4|avait l'habitude} de {5|changer} {6|de vêtements} {7|avant} {8|les matchs} {9|et} qu'il {10|avait été pénalisé} {11|pour cela}, {12|mais} {13|qu'aujourd'hui}, {14|il} {15|ne reçoit} {16|plus d'avertissements} {17|concernant sa tenue}.",
+          "native": "{1|He} {2|mentioned} {3|that he} {4|used to} {5|change} {6|his clothes} {7|before} {8|games} {9|and} {10|got fined} {11|for that}, {12|but} {13|now} {14|he} {15|does not get} {16|any warnings} {17|about what he is wearing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} {3|qu'il} {4|en} {5|avait} {6|assez} {7|des amendes} {8|et} qu'il {9|voulait} {10|savoir} {11|pourquoi} {12|il} {13|était puni}.",
+          "native": "{1|He} {2|said} {3|he} {5|is} {6|tired} {4|of} {7|the fines} {8|and} {9|wants to} {10|know} {11|why} {12|he} {13|is being punished}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|D'autres joueurs}, {2|comme} le {3|quarterback Dak Prescott}, sont également {4|d'accord} pour dire {5|que} {6|ces amendes} {7|semblent} {8|injustes}.",
+          "native": "{1|Other players}, {2|like} {3|quarterback Dak Prescott}, {4|agree} {5|that} {6|the fines} {7|seem} {8|unfair}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Prescott} {2|a déclaré} que {3|la ligue} {4|surveille} {5|de plus près} {6|les joueurs} {7|qui} {8|ont} {9|déjà} {10|fait} l'objet {11|d'une amende}.",
+          "native": "{1|Prescott} {2|said} {3|the league} {4|watches} {6|players} {5|more closely} if {7|they} {8|have} {10|been} {11|fined} {9|before}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lamb} {2|réalise} {3|une bonne saison}, {4|mais} {5|il} {6|affirme que} {7|les amendes} {8|lui} {9|causent} {10|beaucoup de stress}.",
+          "native": "{1|Lamb} {2|is having} {3|a good season}, {4|but} {5|he} {6|says} {7|the fines} {9|are taking} {10|a lot} {8|out of him}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|n'est pas} {3|le seul joueur des Cowboys} à {4|évoquer} {5|ce sujet} {6|sur les réseaux sociaux}.",
+          "native": "{1|He} {2|is not} {3|the only Cowboys player} {4|talking about} {5|the issue} {6|on social media}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T23:15:00+00:00",
+  "id": "2026-12-25-fr-b2-cowboys-star-frustrated-with-nfl-fines",
+  "date": "2026-12-25",
+  "published": "2026-12-25T02:31:30+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Cowboys Star Frustrated With NFL Fines",
+    "url": "https://www.tsn.ca/nfl/article/cowboys-star-lamb-lets-his-frustation-known-over-what-he-calls-constant-nfl-fines/",
+    "publisher": "tsn.ca, si.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/cowboys-star-lamb-lets-his-frustation-known-over-what-he-calls-constant-nfl-fines/",
+        "title": "Dallas Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/cowboys/ceedee-lamb-calls-out-nfl-fines",
+        "title": "CeeDee Lamb Calls Out NFL For Number of Fines He's Received"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/cowboys/ceedee-lamb-calls-out-nfl-fines",
+        "title": "CeeDee Lamb Calls Out NFL For Number of Fines He's Received"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/cowboys-star-lamb-lets-his-frustation-known-over-what-he-calls-constant-nfl-fines/",
+        "title": "Dallas Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

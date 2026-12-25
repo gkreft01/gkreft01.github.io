@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Le NORAD} {2|suit} {3|le Père Noël} {4|grâce à} {5|des technologies} {6|le soir de Noël}.",
+    "native": "{1|NORAD} {2|tracks} {3|Santa} {4|with} {5|tech} {6|on Christmas Eve}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le} {2|Commandement} {3|de défense} {4|aérospatiale} {5|de l'Amérique} {6|du Nord} ({7|NORAD}) {8|suivra} {9|le voyage du Père Noël} {10|le soir de Noël} {11|grâce à} {12|la technologie}.",
+          "native": "{1|The} {6|North} {5|American} {4|Aerospace} {3|Defense} {2|Command} ({7|NORAD}) {8|will track} {9|Santa's journey} {10|on Christmas Eve} {11|using} {12|technology}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les familles} {2|peuvent suivre} le {3|Père} Noël {4|en ligne} {5|grâce à} {6|une carte interactive} {7|ou} {8|en appelant un} numéro {9|de téléphone spécial}.",
+          "native": "{1|Families} {2|can follow} {3|Santa} {4|online} {5|through} {6|a map} {7|or} {8|by calling a} {9|hotline}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NORAD} {2|utilise} des {3|radars} {4|et} {5|des satellites} {6|pour suivre} {7|le traîneau} {8|de Santa Claus} {9|pendant qu'il} {10|effectue son voyage} autour {11|du monde}.",
+          "native": "{1|NORAD} {2|uses} {3|radar} {4|and} {5|satellites} {6|to monitor} {8|Santa's} {7|sleigh} {9|as he} {10|travels} {11|the world}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les enfants} {2|peuvent profiter} {3|de jeux}, de {4|musique} {5|et} {6|de vidéos} {7|sur le site} {8|web} {9|de NORAD}.",
+          "native": "{1|Children} {2|can enjoy} {3|games}, {4|music}, {5|and} {6|videos} {7|on the} {9|NORAD} {8|website}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le site} {2|est} {3|accessible} {4|dans} {5|de nombreuses langues}, {6|sur} {7|les ordinateurs}, les {8|téléphones} {9|et} les {10|tablettes}.",
+          "native": "{1|The site} {2|is} {3|available} {4|in} {5|many languages} {6|on} {7|computers}, {8|phones}, {9|and} {10|tablets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une application} {2|est} {3|également} disponible {4|gratuitement} {5|en téléchargement} {6|pour les smartphones}.",
+          "native": "{1|An app} {2|is} {3|also} {4|free} {5|to download} {6|for smartphones}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|PETA} {2|a demandé} {3|à NORAD} {4|de cesser} {5|d'utiliser} {6|des rennes} {7|dans} {8|le programme de suivi} {9|du Père Noël} {10|et} {11|a suggéré} de {12|remplacer} {13|le traîneau traditionnel} par {14|un} modèle {15|électrique}.",
+          "native": "{1|PETA} {2|asked} {3|NORAD} {4|to stop} {5|using} {6|reindeer} {7|in} the {9|Santa} {8|Tracker} {10|and} {11|suggested} {14|an} {15|electric} {13|sleigh} {12|instead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NORAD} {2|a refusé} {3|la demande}, {4|affirmant} {5|qu'elle} {6|continuerait d'utiliser} de {7|vrais rennes}.",
+          "native": "{1|NORAD} {2|refused} {3|the request}, {4|saying} {5|it} {6|would keep using} {7|real reindeer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|PETA} {2|affirme} que {3|les traditions} ne {4|doivent} {5|pas} servir {6|de justification} à {7|la cruauté} envers {8|les animaux}.",
+          "native": "{1|PETA} {2|says} {3|traditions} {4|should} {5|not} {6|excuse} {8|animal} {7|cruelty}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T13:15:00+00:00",
+  "id": "2026-12-25-fr-b1-norad-tracks-santa-with-tech-on-christmas-eve",
+  "date": "2026-12-25",
+  "published": "2026-12-25T01:53:08+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "NORAD tracks Santa with tech on Christmas Eve",
+    "url": "https://www.nbcsandiego.com/holidays/track-santa-live-norad-christmas-eve/4117684/",
+    "publisher": "nbcsandiego.com, local21news.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcsandiego.com",
+        "url": "https://www.nbcsandiego.com/holidays/track-santa-live-norad-christmas-eve/4117684/",
+        "title": "How to track Santa live with NORAD on Christmas Eve"
+      },
+      {
+        "outlet": "local21news.com",
+        "url": "https://local21news.com/news/local/traditions-are-no-excuse-for-cruelty-why-peta-speaks-out-against-norads-santa-tracker_pennsylvania-pa-animal-cruelty-santa-santa-tracker-holiday-season-reindeer-christmas-advocates-animals-traditions-",
+        "title": "'Traditions are no excuse for cruelty': Why PETA speaks out against NORAD's Santa Tracker"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "discoverestevan.com",
+        "url": "https://discoverestevan.com/articles/norad-tracking-santa-claus-as-christmas-approaches",
+        "title": "NORAD tracking Santa Claus as Christmas approaches - DiscoverEstevan.com - Local news, Weather, Sports, Free Classifieds and Business Listings for the Estevan, Saskatchewan"
+      },
+      {
+        "outlet": "cambridge-news.co.uk",
+        "url": "https://www.cambridge-news.co.uk/news/uk-world-news/norad-santa-tracker-2026-live-35101626",
+        "title": "NORAD Santa tracker 2026 live updates and when Father Christmas will arrive"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/local/2026/12/24/wheres-santa-follow-his-journey-this-christmas-eve-with-norads-santa-tracker/",
+        "title": "Where's Santa? Follow his journey this Christmas Eve with NORAD's Santa tracker"
+      },
+      {
+        "outlet": "wfmz.com",
+        "url": "https://www.wfmz.com/news/livestream/watch-live-cnn-newsource-3-please-duplicate-copy-copy/article_24d64e17-48ea-48ce-871e-9ea1990be4b8.html",
+        "title": "WATCH LIVE: NORAD Santa Tracker"
+      },
+      {
+        "outlet": "theepochtimes.com",
+        "url": "https://www.theepochtimes.com/epochtv/live-now-norad-tracks-santa-claus-on-his-annual-christmas-eve-journey-6141025",
+        "title": "LIVE NOW: NORAD Tracks Santa Claus on His Annual Christmas Eve Journey"
+      },
+      {
+        "outlet": "walb.com",
+        "url": "https://www.walb.com/2026/12/24/waving-santa-along-highway-82-continues-albany-christmas-display-tradition/",
+        "title": "Waving Santa along Highway 82 continues Albany Christmas display tradition"
+      },
+      {
+        "outlet": "atlantanewsfirst.com",
+        "url": "https://www.atlantanewsfirst.com/2026/12/24/norad-santa-tracker-where-is-st-nick-right-now/",
+        "title": "STREAM LIVE | NORAD Santa tracker: Where is St. Nick right now?"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/peta-asks-norad-electric-sleigh-santa-tracker-1840759",
+        "title": "'Let Santa Have His Reindeer': PETA Ridiculed for Asking NORAD to Replace Reindeer With Electric Sleigh"
+      }
+    ],
+    "outlets": 44
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

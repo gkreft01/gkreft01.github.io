@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Due banche indiane} {2|sospendono} {3|i servizi digitali} {4|a seguito} {5|di presunti attacchi informatici}.",
+    "native": "{1|Two Indian banks} {2|suspend} {3|digital services} {4|after} {5|suspected cyberattacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La Bank} {2|of India} {3|e} {4|la SBI Life Insurance} {5|hanno} temporaneamente {6|sospeso} {7|alcuni servizi di online banking} {8|a seguito} della {9|rilevazione di} {10|possibili} {11|problemi} {12|di sicurezza informatica}.",
+          "native": "{1|Bank} {2|of India} {3|and} {4|SBI Life Insurance} {5|have} {6|paused} {7|some digital banking services} {8|after} {9|detecting} {10|possible} {12|cybersecurity} {11|issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le banche} {2|hanno dichiarato} di {3|aver rilevato} {4|attività insolite} {5|che} {6|potrebbero aver avuto ripercussioni} {7|sui conti dei clienti}.",
+          "native": "{1|The banks} {2|said} they {3|found} {4|unusual activity} {5|that} {6|might have affected} {7|customer accounts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Stanno} {2|verificando} {3|cosa} {4|è successo} {5|e} {6|hanno adottato} {7|misure} {8|per proteggere} {9|i clienti}.",
+          "native": "{1|They are} {2|checking} {3|what} {4|happened} {5|and} {6|have taken} {7|steps} {8|to protect} {9|customers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|BOI} {2|ha sospeso} {3|i trasferimenti di fondi} {4|e} {5|l'aggiunta} {6|di nuovi beneficiari} {7|a seguito} di {8|una presunta violazione} della sicurezza.",
+          "native": "{1|BOI} {2|stopped} {3|fund transfers} {4|and} {5|adding} {6|new beneficiaries} {7|after} {8|a suspected breach}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SBI Life} {2|ha bloccato} {3|alcuni indirizzi IP} {4|a seguito} di {5|un numero elevato} {6|di richieste}.",
+          "native": "{1|SBI Life} {2|blocked} {3|some IP addresses} {4|after seeing} {5|a high number} {6|of requests}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Entrambe le aziende} {2|hanno dichiarato} che le {3|loro} {4|attività} {5|normali} {4|proseguono} senza interruzioni {6|e che}, {7|finora}, {8|non} {9|sono stati riscontrati} {10|problemi} {11|significativi}.",
+          "native": "{1|Both} {2|said} {3|their} {5|normal} {4|operations continue} {6|and} {8|no} {11|major} {10|problems} {9|have been found} {7|so far}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Gli episodi} {2|si verificano} {3|in seguito} a {4|segnalazioni} {5|di problemi simili} da parte {6|di altre banche} {7|in India}.",
+          "native": "{1|The incidents} {2|come} {3|after} {6|other banks} {7|in India} {4|reported} {5|similar issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|CERT-In} {2|ha} {3|recentemente} {2|organizzato} {4|un'esercitazione} {5|sulla sicurezza informatica} {6|per aiutare} {7|le istituzioni finanziarie} a {8|prepararsi} {9|alle nuove minacce}.",
+          "native": "{1|CERT-In} {3|recently} {2|held} {4|a} {5|cybersecurity} {4|exercise} {6|to help} {7|financial institutions} {8|prepare} {9|for new threats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Entrambe le banche} {2|stanno} {3|esaminando} {4|gli eventi} {5|e} {6|forniranno} {7|ulteriori dettagli}, {8|se} {9|necessario}.",
+          "native": "{1|Both banks} {2|are} {3|looking into} {4|the events} {5|and} {6|will share} {7|more details} {8|if} {9|needed}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T17:45:00+00:00",
+  "id": "2026-12-25-it-b1-two-indian-banks-suspend-digital-services-after-suspected-cy",
+  "date": "2026-12-25",
+  "published": "2026-12-25T02:19:28+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Two Indian banks suspend digital services after suspected cyberattacks",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event",
+    "publisher": "newindianexpress.com, dailypioneer.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event",
+        "title": "BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event"
+      },
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/sbi-life-flags-suspected-cyber-incident-involving-internet-facing-application",
+        "title": "SBI Life flags suspected cyber incident involving internet-facing application"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/news/business/banks/bank-of-india-temporarily-suspends-digital-banking-services-amid-suspected-cyber-breach-14111142.html",
+        "title": "Bank of India temporarily suspends digital banking services amid suspected cyber breach"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/Business/20261224/4537304.html",
+        "title": "Bank of India temporarily suspends fund transfer services after suspected cyber incident; SBI Life flags security event"
+      },
+      {
+        "outlet": "pakistantelegraph.com",
+        "url": "http://www.pakistantelegraph.com/news/279523478/bank-of-india-temporarily-suspends-fund-transfer-services-after-suspected-cyber-incident-sbi-life-flags-security-event",
+        "title": "Bank of India temporarily suspends fund transfer services after suspected cyber incident; SBI Life flags security event"
+      },
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/sbi-life-flags-suspected-cyber-incident-involving-internet-facing-application",
+        "title": "SBI Life flags suspected cyber incident involving internet-facing application"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event",
+        "title": "BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

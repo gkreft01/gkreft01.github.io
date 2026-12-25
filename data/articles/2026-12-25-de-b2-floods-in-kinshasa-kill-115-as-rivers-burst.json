@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Überschwemmungen} {2|in Kinshasa} fordern {3|115} {4|Todesopfer}, {5|nachdem} {6|Flüsse} über die Ufer {7|getreten} sind.",
+    "native": "{1|Floods} {2|in Kinshasa} {4|kill} {3|115} {5|as} {6|rivers} {7|burst}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nach} {2|Angaben} von {3|Gesundheitsbehörden} {4|der} {5|Stadt} {6|Kinshasa} {7|haben} {8|Überschwemmungen} {9|in den vergangenen} {10|vier Tagen} {11|mindestens 115 Menschen} {12|das Leben gekostet}.",
+          "native": "{8|Floods} {4|in} {6|Kinshasa} {7|have} {12|killed} {11|at least 115 people} {9|over} {10|four days}, {1|according} {2|to} {5|city} {3|health officials}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die schlimmsten Todesfälle} {2|ereigneten sich} {3|in der Nacht zum Mittwoch}, {4|als} {5|drei Flüsse} {6|gleichzeitig} {7|ihre Ufer} {8|überschwappten}.",
+          "native": "{1|The worst deaths} {2|happened} {3|on Wednesday night} {4|when} {5|three rivers} {8|burst} {7|their banks} {6|at the same time}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gesundheitshelfer} {2|warnen davor}, {3|dass} {4|die Überschwemmungen} {5|möglicherweise} {6|zur} {7|Ausbreitung} von {8|Cholera} führen {5|könnten}.",
+          "native": "{1|Health workers} {2|warn} {3|that} {8|cholera} {5|may} {7|spread} because {6|of} {4|the flooding}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Überschwemmungen} {2|begannen} {3|mit starken Regenfällen} {4|am Montag und Dienstag} und {5|forderten} {6|34} {5|Todesopfer}.",
+          "native": "{1|The flooding} {2|started} {3|with heavy rain} {4|on Monday and Tuesday}, {5|killing} {6|34} {5|people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Am Mittwochabend} {2|starben} {3|81 Menschen}, {4|hauptsächlich} {5|in Stadtteilen} {6|wie Binza Ozone und Mont-Ngafula}.",
+          "native": "{1|On Wednesday night}, {3|81 people} {2|died}, {4|mostly} {5|in areas} {6|like Binza Ozone and Mont-Ngafula}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Zwölf Personen} {2|werden vermisst}, {3|alle} {4|stammen aus} {5|dem Ort Binza Ozone}.",
+          "native": "{1|Twelve people} {2|are missing}, {3|all} {4|from} {5|Binza Ozone}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mehr} {2|als} {3|5}.{4|600 Haushalte} {5|sind betroffen}, {6|und} in {7|einigen Gebieten} {8|werden} {9|die Schäden} {10|noch} {11|untersucht}.",
+          "native": "{1|More} {2|than} {3|5},{4|600 homes} {5|are affected}, {6|and} {7|some areas} {8|are} {10|still} {11|counting} {9|the damage}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Beamte} {2|geben an}, dass {3|die Überschwemmung} {4|zahlreiche Probleme} {5|verursacht hat}, {6|darunter beschädigte Toiletten und verschmutztes Wasser}.",
+          "native": "{1|Officials} {2|say} {3|the flood} {5|caused} {4|many problems}, {6|including damaged latrines and polluted water}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gesundheitshelfer} {2|versuchen}, {3|Brunnen} {4|zu reinigen} {5|und} {6|Wasseraufbereitungsprodukte} {7|zu verteilen}.",
+          "native": "{1|Health workers} {2|are trying} {4|to clean} {3|wells} {5|and} {7|give out} {6|water purification products}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Gouverneur} {2|bezeichnete} {3|die Überschwemmungen} als {4|eine Katastrophe} {5|und} {6|sagte}, {7|es} {8|werde} {9|Zeit} {10|brauchen}, {11|um} {12|die Probleme der Stadt} {13|zu lösen}.",
+          "native": "{1|The governor} {2|called} {3|the flooding} {4|a disaster} {5|and} {6|said} {7|it} {8|will} {10|take} {9|time} {11|to} {13|fix} {12|the city’s problems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Überschwemmungen} {2|verschärfen} {3|andere Herausforderungen} {4|im Land}, {5|wie beispielsweise} {6|den andauernden Ebola-Ausbruch} {7|und} die {8|kürzlich} wieder aufgeflammten {9|Aktivitäten} von {10|Rebellen}.",
+          "native": "{1|The floods} {2|add to} {3|other challenges} {4|in the country}, {5|like} {6|an ongoing Ebola outbreak} {7|and} {8|recent} {10|rebel} {9|activity}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-24T18:15:00+00:00",
+  "id": "2026-12-25-de-b2-floods-in-kinshasa-kill-115-as-rivers-burst",
+  "date": "2026-12-25",
+  "published": "2026-12-25T01:35:34+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Floods in Kinshasa kill 115 as rivers burst",
+    "url": "https://www.ghanamma.com/2026/12/24/kinshasa-floods-kill-115-as-three-rivers-burst-at-once/",
+    "publisher": "ghanamma.com, nbcnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/24/kinshasa-floods-kill-115-as-three-rivers-burst-at-once/",
+        "title": "Kinshasa floods kill 115 as three rivers burst at once"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/africa/least-115-people-killed-congo-days-flooding-capital-kinshasa-rcna616344",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279523348/at-least-115-killed-in-floods-in-dr-congo-capital-local-media",
+        "title": "At least 115 killed in floods in DR Congo's capital: local media"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows/",
+        "title": "Floods kill 115 in Congo's capital this week, health ministry report shows"
+      },
+      {
+        "outlet": "messenger-inquirer.com",
+        "url": "https://www.messenger-inquirer.com/ap/ap_international_news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/article_f0a93fb8-b74c-5111-b9fd-9702bf8baa32.html",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/article_47cc8a8a-d16a-5e8b-9542-c97ce4578709.html",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/world/2026/12/24/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa/",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/congo-flooding-kinshasa-f54954",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "outlet": "ketv.com",
+        "url": "https://www.ketv.com/article/at-least-115-people-killed-flooding-congo/74791266",
+        "title": "At least 115 people killed in Congo during days of flooding"
+      }
+    ],
+    "outlets": 39
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
