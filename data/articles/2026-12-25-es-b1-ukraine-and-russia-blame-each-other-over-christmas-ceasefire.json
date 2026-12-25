@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ucrania} {2|y} {3|Rusia} {4|se culpan} {5|mutuamente} {6|por} {7|las violaciones} {8|del alto el fuego} {9|navideño}.",
+    "native": "{1|Ukraine} {2|and} {3|Russia} {4|blame} {5|each other} {6|over} {9|Christmas} {8|ceasefire} {7|violations}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ucrania} {2|y} {3|Rusia} {4|se acusaron} {5|mutuamente} de {6|haber roto el} {7|alto el fuego} de {8|dos días} establecido con motivo de la {9|Navidad}, causando {10|la muerte} {11|y} {12|heridas} {13|a civiles} {14|a lo largo de} {15|la línea de frente}.",
+          "native": "{1|Ukraine} {2|and} {3|Russia} {4|said} {5|each other} {6|broke a} {8|two-day} {9|Christmas} {7|ceasefire}, {10|killing} {11|and} {12|wounding} {13|civilians} {14|along} {15|the front line}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ambas partes} {2|se culparon} {3|mutuamente} {4|por los ataques} que se produjeron {5|durante} {6|la tregua en} {7|los combates}.",
+          "native": "{1|Both sides} {2|blamed} {3|the other} {4|for attacks} {5|during} {6|the pause in} {7|fighting}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La policía ucraniana} {2|informó que} {3|los ataques rusos} {4|en la víspera de Navidad} causaron {5|la muerte} de {6|dos personas} {7|y} {8|heridas} {9|a seis en} la región {10|de Donetsk}.",
+          "native": "{1|Ukrainian police} {2|said} {3|Russian attacks} {4|on Christmas Eve} {5|killed} {6|two people} {7|and} {8|hurt} {9|six in} {10|Donetsk}.",
+          "notes": []
+        },
+        {
+          "target": "Un {1|ataque} con un {2|dron} {3|en Jersón} {4|también} {5|causó heridas} {6|a dos personas}.",
+          "native": "A {2|drone} {1|strike} {3|in Kherson} {4|also} {5|injured} {6|two}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Según funcionarios locales}, {2|un} {3|dron} {4|ucraniano} {5|impactó} {6|a un niño en} {7|Zaporizhzhia}, una región {8|ocupada por Rusia}.",
+          "native": "{2|A} {4|Ukrainian} {3|drone} {5|hit} {6|a boy in} {8|Russia-occupied} {7|Zaporizhzhia}, {1|according to local officials}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "El {1|Ministerio de Defensa de Rusia} {2|afirmó que} {3|las fuerzas ucranianas} {4|violaron} {5|el alto el fuego} {6|3}.{7|210} {8|veces} {9|en un período} {10|de 24 horas}.",
+          "native": "{1|Russia’s Defence Ministry} {2|claimed} {3|Ukrainian forces} {4|broke} {5|the ceasefire} {6|3},{7|210} {8|times} {9|in} {10|24 hours}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ucrania} {2|afirmó} {3|haber} {4|registrado} {5|más de} {6|100} {7|violaciones} {8|por parte de Rusia}.",
+          "native": "{1|Ukraine} {2|said} {3|it} {4|recorded} {5|over} {6|100} {8|Russian} {7|violations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ambas partes} {2|afirmaron} {3|que} {4|estaban protegiendo} {5|sus posiciones} {6|durante la pausa}.",
+          "native": "{1|Both sides} {2|said} {3|they} {4|were protecting} {5|their positions} {6|during the pause}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El alto el fuego} {2|está previsto} {3|que continúe} {4|durante} el {5|Año Nuevo} {6|y} {7|la Navidad ortodoxa}.",
+          "native": "{1|The ceasefire} {2|is set} {3|to continue} {4|for} {5|New Year} {6|and} {7|Orthodox Christmas}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T00:45:00+00:00",
+  "id": "2026-12-25-es-b1-ukraine-and-russia-blame-each-other-over-christmas-ceasefire",
+  "date": "2026-12-25",
+  "published": "2026-12-25T12:55:46+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Ukraine and Russia blame each other over Christmas ceasefire violations",
+    "url": "https://www.clickorlando.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "publisher": "clickorlando.com, dailyliberal.com.au",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+        "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+      },
+      {
+        "outlet": "dailyliberal.com.au",
+        "url": "https://www.dailyliberal.com.au/story/9414037/ukraine-russia-trade-blame-amid-christmas-truce/",
+        "title": "Ukraine, Russia trade blame amid Christmas truce"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newser.com",
+        "url": "https://www.newser.com/story/402275/ukraine-russia-trade-charges-as-holiday-truce-mostly-holds.html",
+        "title": "Ukraine, Russia Trade Charges as Holiday Truce Mostly Holds"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/25/ukraine-russia-say-christmas-truce-largely-holding-despite-violations-reported-by-both-sides-9/",
+        "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides"
+      },
+      {
+        "outlet": "dailyadvertiser.com.au",
+        "url": "https://www.dailyadvertiser.com.au/story/9414037/ukraine-russia-trade-blame-as-christmas-truce-begins/",
+        "title": "Ukraine, Russia trade blame as Christmas truce begins"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+      },
+      {
+        "outlet": "myjoyonline.com",
+        "url": "https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/",
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/25/Christmas_truce_begins_but_Ukraine_and_Russia_trade_accusati/",
+        "title": "Christmas truce begins, but Ukraine and Russia trade accusations of violations"
+      },
+      {
+        "outlet": "thejakartapost.com",
+        "url": "http://www.thejakartapost.com/world/2026/12/25/ukraine-and-russia-say-christmas-truce-holds-despite-violations",
+        "title": "Ukraine and Russia say Christmas truce holds despite violations"
+      },
+      {
+        "outlet": "winnipegsun.com",
+        "url": "https://www.winnipegsun.com/news/world/ukraine-and-russia-say-christmas-truce-holds-despite-violations/article_741159b9-02a3-5797-b01b-d61b7f6d3934.html",
+        "title": "Ukraine and Russia say Christmas truce holds despite violations"
+      }
+    ],
+    "outlets": 59
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

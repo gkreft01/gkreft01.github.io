@@ -1,0 +1,190 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Trump} {2|firmerà} {3|una legge} che {4|limita} {5|l'accesso della Cina} {6|ai} {7|chip} {8|di intelligenza artificiale} prodotti {9|negli Stati Uniti}.",
+    "native": "{1|Trump} {2|to sign} {3|bill} {4|limiting} {5|China's access} {6|to} {9|US} {8|AI} {7|chips}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il presidente Donald Trump} {2|ha dichiarato} {3|che} {4|firmerà} {5|una legge} {6|che} {7|limita} {8|l'accesso della Cina a} {9|chip} {10|informatici} {11|avanzati} prodotti {12|negli Stati Uniti}.",
+          "native": "{1|President Donald Trump} {2|said} {3|he} {4|will sign} {5|a bill} {6|that} {7|limits} {8|China's access to} {11|advanced} {12|US} {10|computing} {9|chips}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|dichiarato} {3|che} {4|leggerà} {5|la proposta di legge} {6|prima di firmarla}.",
+          "native": "{1|He} {2|said} {3|he} {4|will read} {5|the bill} {6|before signing it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|ha dichiarato} {3|che} {4|utilizzerà} {5|il proprio giudizio} {6|per decidere} {7|quali chip} {8|mettere} {9|in vendita}.",
+          "native": "{1|Trump} {2|said} {3|he} {4|will use} {5|his own judgment} {6|to decide} {7|which chips} {8|to} {9|sell}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|affermato} che {3|alcuni componenti} {4|sono} {5|standard} {6|e} {7|possono essere venduti} {8|liberamente}.",
+          "native": "{1|He} {2|said} {3|some chips} {4|are} {5|standard} {6|and} {7|can be sold} {8|freely}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La proposta} di legge {2|è stata approvata} {3|dal Congresso con} {4|il pieno sostegno} di tutti i membri.",
+          "native": "{1|The bill} {2|passed} {3|Congress with} {4|full support}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le} {2|aziende} {3|sono tenute} {4|a tracciare} {5|i microchip} {6|per prevenire} {7|il contrabbando}.",
+          "native": "{1|It} {3|requires} {2|companies} {4|to track} {5|chips} {6|to stop} {7|smuggling}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Limita} {2|inoltre} {3|le esportazioni di} {4|attrezzature} per la produzione {5|di semiconduttori} {6|verso la Cina}.",
+          "native": "{2|It also} {1|limits} {3|exports of} {5|chipmaking} {4|equipment} {6|to China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli} Stati {2|Uniti} {3|e} la {4|Cina} {5|hanno concordato} {6|di prorogare} {7|il loro accordo commerciale}, {8|ma} {9|questa legge} {10|è} {11|distinta} {12|da quell'accordo}.",
+          "native": "{1|The} {2|US} {3|and} {4|China} {5|agreed} {6|to extend} {7|their trade deal}, {8|but} {9|the bill} {10|is} {11|separate} {12|from that}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Cina} {2|ha affermato} che {3|la legge} {4|danneggia} {5|il commercio} {6|e} {7|potrebbe causare} {8|problemi}.",
+          "native": "{1|China} {2|said} {3|the law} {4|harms} {5|trade} {6|and} {7|could cause} {8|problems}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|Cina} {3|ha avvertito} {4|che} {5|prenderà} {6|forti provvedimenti} {7|contro le nuove regole}.",
+          "native": "{2|China} {3|warned} {4|that} {1|it} {5|will take} {6|strong actions} {7|against the new rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legge}, secondo {2|quanto} {3|affermato}, {4|potrebbe danneggiare} {5|il commercio globale} {6|e} {7|il progresso} dell'intelligenza {8|artificiale}.",
+          "native": "{2|It} {3|said} {1|the law} {4|could hurt} {5|global trade} {6|and} {8|AI} {7|progress}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|ha dichiarato} {3|di} {4|aspettarsi} che {5|la Cina} {6|mantenga} {7|la calma}.",
+          "native": "{1|Trump} {2|said} {3|he} {4|expects} {5|China} {6|to stay} {7|calm}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|inoltre} {3|affermato} che {4|la legge} {5|potrebbe danneggiare} {6|l'industria} {7|dei semiconduttori} {8|e} {9|l'economia} {10|degli Stati Uniti}.",
+          "native": "{1|He} {2|also} {3|said} {4|the law} {5|may hurt} the {10|US} {7|chip} {6|industry} {8|and} {9|economy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcuni esperti} {2|sostengono} che {3|la legge} {4|potrebbe ridurre} {5|le vendite} {6|delle aziende statunitensi}.",
+          "native": "{1|Some experts} {2|say} {3|the law} {4|could reduce} {5|sales} {6|for US companies}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La proposta} {2|di legge} {3|è stata presentata} {4|in seguito} a {5|notizie} secondo {6|cui} {7|aziende cinesi} {8|avrebbero avuto} {9|accesso a} {10|chip} di {11|intelligenza artificiale} {12|statunitensi}.",
+          "native": "{1|The} {2|bill} {3|comes} {4|after} {5|reports} {6|that} {7|Chinese companies} {8|got} {9|access to} {12|US} {11|AI} {10|chips}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcuni} {2|sostengono} che {3|questo} {4|abbia portato a} {5|un maggiore sostegno} {6|per la legge}.",
+          "native": "{1|Some} {2|say} {3|this} {4|led to} {5|stronger support} {6|for the law}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Cina} {2|ha negato} {3|le accuse} {4|secondo cui} {5|i suoi funzionari} {6|avrebbero} {7|legami} {8|con aziende statunitensi}.",
+          "native": "{1|China} {2|denied} {3|accusations} {4|that} {5|its officials} {6|had} {7|ties} {8|to US companies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legge} ha {2|ripercussioni} {3|anche} su {4|alleati} {5|degli Stati Uniti}, {6|come i Paesi Bassi e il Giappone}.",
+          "native": "{1|The law} {3|also} {2|affects} {5|US} {4|allies} {6|like the Netherlands and Japan}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T00:45:00+00:00",
+  "id": "2026-12-25-it-b1-trump-to-sign-bill-limiting-china-s-access-to-us-ai-chips",
+  "date": "2026-12-25",
+  "published": "2026-12-25T13:19:37+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Trump to sign bill limiting China's access to US AI chips",
+    "url": "https://www.wuft.org/2026-12-25/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips",
+    "publisher": "wuft.org, thestatesmanonline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "wuft.org",
+        "url": "https://www.wuft.org/2026-12-25/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips",
+        "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+      },
+      {
+        "outlet": "thestatesmanonline.com",
+        "url": "https://thestatesmanonline.com/trump-to-sign-bill-tightening-us-restrictions-on-chinese-ai-chip-access/",
+        "title": "Trump to sign bill tightening US restrictions on Chinese AI chip access – The New Statesman:: Ghana Oldest Mainstream Newspaper since 1949"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://1190kex.iheart.com/content/2026-12-24-trump-to-sign-sweeping-export-controls-bill-despite-concerns/",
+        "title": "Trump To Sign Sweeping Export Controls Bill Despite Concerns"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/business/trump-says-he-will/DPFMUB6DKI75JIWX7IMN7V2EOQ/",
+        "title": "Trump says he will sign bill limiting China's access to advanced chips"
+      },
+      {
+        "outlet": "santamariatimes.com",
+        "url": "https://santamariatimes.com/ap/business/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/article_a9c6e6a4-6121-40ad-9b3b-5589531991ea.html",
+        "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/pf/story/0001/20261224/315ba62255081296ea4ecfecb404d7b1",
+        "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips"
+      },
+      {
+        "outlet": "yahoo.com",
+        "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/trump-china-ai-chip-controls-congress-a88619",
+        "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips"
+      },
+      {
+        "outlet": "internazionale.it",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-warns-of-countermeasures",
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation"
+      },
+      {
+        "outlet": "wdio.com",
+        "url": "https://www.wdio.com/ap-top-news/ap-top-news-business/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+        "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips"
+      }
+    ],
+    "outlets": 49
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
