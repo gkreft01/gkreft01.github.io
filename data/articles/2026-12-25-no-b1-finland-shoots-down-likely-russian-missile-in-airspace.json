@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Finland} {2|skjøt ned} det som {3|trolig} var {4|en} {5|russisk} {4|missil} {6|i luftrommet}.",
+    "native": "{1|Finland} {2|Shoots} Down {3|Likely} {5|Russian} {4|Missile} {6|in Airspace}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Finland} {2|opplyste} {3|fredag} at {4|de} {5|hadde skutt ned} {6|et objekt} {7|som de} {8|mener} {9|var} {10|en russisk kryssermissil} {11|som bar} {12|på sprengstoff}, og som befant seg {13|i finsk luftrom}.",
+          "native": "{1|Finland} {2|said} {3|Friday} {4|it} {5|shot down} {6|an object} {7|it} {8|believes} {9|was} {10|a Russian cruise missile} {11|carrying} {12|explosives} {13|in its airspace}.",
+          "notes": []
+        },
+        {
+          "target": "{1|President Alexander Stubb} {2|uttalte} at {3|missilet} {4|med stor sannsynlighet} var {5|en Kh-101}, {6|en type} missil som {7|er brukt} {8|i angrep mot Ukraina}.",
+          "native": "{1|President Alexander Stubb} {2|called} {3|the missile} '{4|highly likely}' {5|a Kh-101}, {6|a type} {7|used} {8|in attacks on Ukraine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|sa at} {3|det} {4|ikke} {5|var} {4|noen} {6|klare} {7|tegn} som tydet på at {8|handlingen} {9|var} {10|et bevisst angrep} {11|mot Finland}.",
+          "native": "{1|He} {2|said} {3|there} {5|was} {4|no} {6|clear} {7|sign} {8|the action} {9|was} {10|a deliberate attack} {11|on Finland}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Missilet} {2|ble skutt ned} {3|i nærheten} av {4|et} {5|område} der det {6|ble lagret} {7|ammunisjon}, noe som {8|har vakt} {9|bekymring} {10|for sikkerheten}.",
+          "native": "{1|The missile} {2|was shot down} {3|near} {4|an} {7|ammunition} {6|storage} {5|area}, {8|raising} {9|concerns} {10|about safety}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det finske luftforsvaret} {2|oppga} at {3|risikoen} {4|for sivile} {5|var} {6|lav}.",
+          "native": "{1|Finland's air force} {2|said} {3|the risk} {4|to civilians} {5|was} {6|low}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hendelsen} {2|fant sted} {3|tidligere} {4|denne} {5|uken}, {6|og} {7|myndighetene} {8|undersøker} {9|fortsatt} {10|hva som} {11|skjedde}.",
+          "native": "{1|The incident} {2|happened} {3|earlier} {4|this} {5|week}, {6|and} {7|officials} are {9|still} {8|looking into} {10|what} {11|happened}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Europeiske ledere} {2|og} {3|NATO} {4|har kritisert} {5|Russland} {6|for hendelsen}, og {7|omtalt} {8|den} {7|som} {9|en farlig opptrapping}.",
+          "native": "{1|European leaders} {2|and} {3|NATO} {4|have criticized} {5|Russia} {6|for the incident}, {7|calling} {8|it} {9|a dangerous escalation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Finland} {2|ble medlem} {3|av NATO} {4|i 2023}, {5|etter at} {6|Russland} {7|invaderte} {8|Ukraina}.",
+          "native": "{1|Finland} {2|joined} {3|NATO} {4|in 2023} {5|after} {6|Russia} {7|invaded} {8|Ukraine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|NATO-sjefen} {2|sa at} {3|alliansen} {4|støtter} {5|Finland} {6|og} {7|vil styrke} {8|sine forsvar i} {7|øst}.",
+          "native": "{1|NATO's leader} {2|said} {3|the alliance} {4|supports} {5|Finland} {6|and} {7|will strengthen} {8|its eastern defenses}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ukraina} {2|tilbød} {3|også} {4|hjelp} {5|til å forbedre} {6|Finlands luftforsvar}.",
+          "native": "{1|Ukraine} {3|also} {2|offered} {4|help} {5|to improve} {6|Finland's air defenses}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T11:30:00+00:00",
+  "id": "2026-12-25-no-b1-finland-shoots-down-likely-russian-missile-in-airspace",
+  "date": "2026-12-25",
+  "published": "2026-12-25T18:27:05+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Finland Shoots Down Likely Russian Missile in Airspace",
+    "url": "https://www.mirror.co.uk/news/world-news/russia-finland-nato-missile-ukraine-38013102",
+    "publisher": "mirror.co.uk, cnbc.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/world-news/russia-finland-nato-missile-ukraine-38013102",
+        "title": "Finnish fighter jets down 'likely' Russian missile carrying explosives in NATO territory"
+      },
+      {
+        "outlet": "cnbc.com",
+        "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+        "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/world/finnish-president-says-object-shot-down-by-finnish-air-force-was-highly-likely-a-russian/article_392b0af2-65a4-5053-950e-5881067a8c9d.html",
+        "title": "Finnish president says object shot down by Finnish air force was 'highly likely' a Russian cruise missile"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/article_9c3f4bb5-9888-583c-a39f-0de976340bb1.html",
+        "title": "Finnish president says downed object was likely a Russian cruise missile"
+      },
+      {
+        "outlet": "idahopress.com",
+        "url": "http://www.idahopress.com/news/world/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/article_7e60e574-fb92-52f0-913a-6aa4e0ab8135.html",
+        "title": "Finnish president says downed object was likely a Russian cruise missile"
+      },
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+        "title": "Finnish president says downed object was likely a Russian cruise missile"
+      },
+      {
+        "outlet": "niagarafallsreview.ca",
+        "url": "https://www.niagarafallsreview.ca/news/world/europe/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/article_8499e42c-af12-5bcc-9b51-ea742d8e2a7f.html",
+        "title": "Finnish president says downed object was likely a Russian cruise missile"
+      },
+      {
+        "outlet": "dailyliberal.com.au",
+        "url": "https://www.dailyliberal.com.au/story/9414095/finland-says-downed-object-likely-a-russian-missile/",
+        "title": "Finland says downed object likely a Russian missile"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
+        "title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace"
+      },
+      {
+        "outlet": "newser.com",
+        "url": "https://www.newser.com/story/402282/finland-highly-likely-we-shot-down-russian-missile.html",
+        "title": "Finland: 'Highly Likely' We Shot Down Russian Missile"
+      }
+    ],
+    "outlets": 73
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
