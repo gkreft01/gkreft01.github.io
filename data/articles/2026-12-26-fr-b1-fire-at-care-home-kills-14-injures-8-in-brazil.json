@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Un incendie} {2|dans} {3|un établissement pour personnes âgées} {4|au Brésil} {5|a fait} {6|14} {5|morts} et {7|8} {8|blessés}.",
+    "native": "{1|Fire} {2|at} {3|care home} {5|kills} {6|14}, {8|injures} {7|8} {4|in Brazil}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un incendie} {2|dans} {3|un établissement} pour personnes âgées {4|dans} {5|le sud} {6|du Brésil} a fait {7|14} {8|morts} {9|et} {10|8} {11|blessés} {12|le jour de Noël}.",
+          "native": "{1|A fire} {2|at} {3|a care home} {4|in} {5|southern} {6|Brazil} {8|killed} {7|14} {8|people} {9|and} {11|injured} {10|eight others} {12|on Christmas Day}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les pompiers} {2|ont déclaré} que {3|l'incendie} {4|est} {5|désormais} {6|maîtrisé}.",
+          "native": "{1|Firefighters} {2|said} {3|the blaze} {4|is} {5|now} {6|under control}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incident} {2|s'est produit} {3|à Porto Belo}, {4|une ville} située {5|près} de {6|la côte} et {7|comptant environ 32 000 habitants}.",
+          "native": "{1|The incident} {2|happened} {3|in Porto Belo}, {4|a town} {5|near} {6|the coast} {7|with about 32},{7|000 people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les responsables locaux} {2|ont déclaré} {3|qu'ils} {4|observeraient} {5|un deuil} {6|de sept jours après cette tragédie}.",
+          "native": "{1|Local officials} {2|said} {3|they} {4|will} {5|mourn} {6|for seven days after the tragedy}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les pompiers} {2|ont pénétré} {3|dans le bâtiment} {4|avec prudence}, {5|car} {6|certaines zones} {7|restent} {8|dangereuses}.",
+          "native": "{1|Firefighters} {2|entered} {3|the building} {4|carefully} {5|because} {6|some areas} {7|are still} {8|unsafe}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|examinent} {3|toutes les parties} {4|du bâtiment} {5|afin de comprendre} {6|ce qui} {7|s'est passé}.",
+          "native": "{1|They} {2|are checking} {3|all parts} {4|of the building} {5|to understand} {6|what} {7|happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement} {2|de Santa Catarina} {3|s'efforce} {4|de trouver} {5|des réponses} {6|pour les familles} {7|et} {8|mènera} {9|une enquête} pour déterminer {10|la cause} {11|de l'incendie}.",
+          "native": "{1|The government} {2|of Santa Catarina} {3|is working} {4|to find} {5|answers} {6|for the families} {7|and} {8|will} {9|investigate} {10|the cause} {11|of the fire}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le maire de Santa Catarina} {2|a décrété} {3|une période} {4|de deuil en l'honneur des victimes}.",
+          "native": "{1|Santa Catarina’s mayor} {2|declared} {3|a period} {4|of mourning for the victims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} que {3|les équipes} {4|enquêtaient} {5|sur la cause de l'incendie}.",
+          "native": "{1|He} {2|said} {3|teams} {4|are looking} {5|into the cause of the fire}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La cause du décès} {2|n'est pas} {3|encore} {4|connue}, {5|et} {6|des experts} {7|sont mobilisés} {8|pour identifier} {9|les victimes} {10|et} {11|examiner} {12|les corps}.",
+          "native": "{1|The cause} {2|is not} {3|yet} {4|known}, {5|and} {6|experts} {7|are helping} {8|to identify} {9|the dead} {10|and} {11|examine} {12|bodies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le} {2|bureau} {3|du procureur} {4|de la République} {5|surveille} {6|également} {7|attentivement} {8|la situation}.",
+          "native": "{1|The} {4|Public} {3|Prosecutor’s} {2|Office} {5|is} {6|also} {5|watching} {8|the situation} {7|closely}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T03:45:00+00:00",
+  "id": "2026-12-26-fr-b1-fire-at-care-home-kills-14-injures-8-in-brazil",
+  "date": "2026-12-26",
+  "published": "2026-12-26T13:07:53+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Fire at care home kills 14, injures 8 in Brazil",
+    "url": "https://tribune.com.pk/story/2647500/retirement-home-fire-kills-14-injures-8-in-brazil",
+    "publisher": "tribune.com.pk, express.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2647500/retirement-home-fire-kills-14-injures-8-in-brazil",
+        "title": "Retirement home fire kills 14, injures 8 in Brazil"
+      },
+      {
+        "outlet": "express.co.uk",
+        "url": "https://www.express.co.uk/news/world/2277127/brazil-care-home-fire",
+        "title": "Christmas Day horror as fire tears through care home"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/20261226/8aaa52a17d3a461f9c6026638108c21e/c.html",
+        "title": "13 killed in nursing home fire in southern Brazil-Xinhua"
+      },
+      {
+        "outlet": "riotimesonline.com",
+        "url": "https://www.riotimesonline.com/brazil-porto-belo-care-home-fire-kills-13/",
+        "title": "Porto Belo Care Home Fire Kills 13"
+      },
+      {
+        "outlet": "trend.az",
+        "url": "https://www.trend.az/world/4261761.html",
+        "title": "Fire at nursing home in Brazil kills 13"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/america/at-least-13-killed-in-nursing-home-fire-in-brazil-544603",
+        "title": "At least 13 killed in nursing home fire in Brazil"
+      },
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/retirement-home-fire-kills-14-injures-8-in-brazil-3017811",
+        "title": "Arab News | Retirement home fire kills 14, injures 8 in Brazil"
+      },
+      {
+        "outlet": "thedailystar.net",
+        "url": "https://www.thedailystar.net/news/world/news/retirement-home-fire-southern-brazil-kills-13-injures-7-firefighters-4369796",
+        "title": "Retirement home fire in southern Brazil kills 13, injures 7: firefighters"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+        "title": "At least 14 elderly killed in retirement home fire in southern Brazil"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/retirement-home-fire-in-southern-brazil-kills-13-injures-7",
+        "title": "Retirement home fire in southern Brazil kills 13, injures 7"
+      }
+    ],
+    "outlets": 30
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

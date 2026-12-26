@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Die Bears} haben {2|die Packers} mit {3|21}:{3|19} {4|besiegt} {5|und} {6|sich} damit einen Platz in {7|der Playoff-Runde} {6|gesichert}.",
+    "native": "{1|Bears} {4|Beat} {2|Packers} {3|21-19} {5|to} {6|Secure} {7|Playoff Spot}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Chicago Bears} {2|besiegten} {3|am Freitag} {4|die Green Bay Packers mit 21}:{4|19} und {5|sicherten sich} damit {6|zum zweiten Mal} in {7|Folge} {8|einen Platz} in {9|den Playoff-Spielen}.",
+          "native": "{1|The Chicago Bears} {2|beat} {4|the Green Bay Packers 21-19} {3|on Friday}, {5|securing} {6|their second} {7|straight} {9|playoff} {8|spot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|D'Andre Swift} {2|erzielte} {3|im zweiten Spielabschnitt} {4|zwei Touchdowns} und {5|trug} damit zum {6|Sieg} {7|der Bears} {5|bei}, {8|obwohl} {9|Jordan Love} {10|und} {11|die Packers} {12|eine starke Leistung} {13|zeigten}.",
+          "native": "{1|D'Andre Swift} {2|ran for} {4|two touchdowns} {3|in the second half}, {5|helping} {7|the Bears} {6|win} {8|despite} {12|a strong performance} {13|from} {9|Jordan Love} {10|and} {11|the Packers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Sieg} {2|bedeutet}, {2|dass} {3|die Bears} {4|zum ersten Mal seit 20 Jahren} {5|an den Playoffs} {6|teilnehmen werden}.",
+          "native": "{1|The victory} {2|means} {3|the Bears} {6|will play} {5|in the playoffs} {4|for the first time in 20 years}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Caleb Williams}, {2|der Quarterback der Bears}, {3|warf} {4|für 120 Yards} {5|und} {6|erzielte} {7|einen Touchdown}, {6|hatte} {8|aber} {9|seine bisher niedrigste} {10|Passgenauigkeitsrate} in {9|dieser Saison}.",
+          "native": "{1|Caleb Williams}, {2|the Bears}' {2|quarterback}, {3|threw} {4|for 120 yards} {5|and} {7|a touchdown} {8|but} {6|had} {9|a season-low} {10|completion percentage}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bears} {2|erzielten} {3|außerdem} {4|zwei Interceptions} {5|durch Dillon Thieneman und Cam Lewis}, {6|die} in {7|vorherigen Spielen} {8|aufgrund von Verletzungen} {9|ausgefallen} waren.",
+          "native": "{1|The Bears} {3|also} {2|got} {4|two interceptions} {5|from Dillon Thieneman and Cam Lewis}, {6|who} {9|missed} {7|previous games} {8|due to injuries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Jordan} {2|Love}, Quarterback {3|der Packers}, {4|warf} {5|für 270 Yards} {6|und} erzielte {7|zwei Touchdowns}, {8|hatte} {9|aber} {8|Schwierigkeiten}, {10|das Spiel} {11|am Boden} {12|voranzutreiben}.",
+          "native": "{3|The Packers}' {1|Jordan} {2|Love} {4|passed} {5|for 270 yards} {6|and} {7|two touchdowns} {9|but} {8|struggled} {12|to move} {10|the ball} {11|on the ground}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Spiel} {2|war} bis zum {3|Schluss} {4|spannend}, {5|wobei} {6|die Packers} {7|zur Halbzeit} mit {8|10}:{8|7} {9|führten}.",
+          "native": "{1|The game} {2|was} {4|close} {3|throughout}, {5|with} {6|the Packers} {9|leading} {8|10-7} {7|at halftime}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nach einem entscheidenden Elfmeter} {2|erzielten} {3|die Bears} {4|zwei weitere Tore} {5|und gingen} dadurch {6|in Führung}.",
+          "native": "{1|After a key penalty}, {3|the Bears} {2|scored} {4|twice} {5|to take} {6|the lead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Packers} {2|versuchten}, das Spiel {3|zu drehen}, scheiterten {4|aber}, {5|nachdem ein Versuch}, {6|zwei Punkte} {7|zu erzielen}, {8|fehlgeschlagen} war.",
+          "native": "{1|The Packers} {2|tried to} {3|come back} {4|but} {8|failed} {7|to score} {5|after a} {8|missed} {6|2-point} conversion.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bears} {2|beendeten} {3|das Spiel} {4|mit zwei Spielzügen}, bei denen sie sich knieten.",
+          "native": "{1|The Bears} {2|ended} {3|the game} {4|with two kneeldowns}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Auch} {2|die Lions} {3|sicherten sich} {4|dank} {5|der Niederlage von Green Bay} {6|einen Platz in der Playoff-Runde}.",
+          "native": "{2|The Lions} {1|also} {3|got} {6|a playoff berth} {4|with} {5|Green Bay's loss}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T01:00:00+00:00",
+  "id": "2026-12-26-de-b2-bears-beat-packers-21-19-to-secure-playoff-spot",
+  "date": "2026-12-26",
+  "published": "2026-12-26T13:34:10+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Bears Beat Packers 21-19 to Secure Playoff Spot",
+    "url": "https://www.arkansasonline.com/news/2026/dec/26/swift-to-the-resue-bears-clinch-playoff-spot/",
+    "publisher": "arkansasonline.com, kfiz.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "arkansasonline.com",
+        "url": "https://www.arkansasonline.com/news/2026/dec/26/swift-to-the-resue-bears-clinch-playoff-spot/",
+        "title": "Swift to the resue: Bears clinch playoff spot behind RB's 2 TDs | The Arkansas Democrat-Gazette"
+      },
+      {
+        "outlet": "kfiz.com",
+        "url": "https://kfiz.com/swift-scores-2-tds-as-the-bears-beat-the-packers-21-19-to-clinch-playoff-spot/",
+        "title": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "starbeacon.com",
+        "url": "https://www.starbeacon.com/region/swift-scores-2-tds-as-the-bears-beat-the-packers-21-19-to-clinch-playoff/article_436a7d9a-491d-5b18-ac40-ddad02a8c52d.html",
+        "title": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot"
+      },
+      {
+        "outlet": "fox969.com",
+        "url": "https://www.fox969.com/2026/12/25/bears-clinch-playoff-berth-beat-packers-21-19/",
+        "title": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot"
+      },
+      {
+        "outlet": "nbcphiladelphia.com",
+        "url": "https://www.nbcphiladelphia.com/news/local/chicago-bears-beat-the-green-bay-packers-21-19-to-clinch-playoff-spot/4517521/",
+        "title": "Chicago Bears beat the Green Bay Packers to clinch playoff spot"
+      },
+      {
+        "outlet": "nbclosangeles.com",
+        "url": "https://www.nbclosangeles.com/news/local/chicago-bears-beat-the-green-bay-packers-21-19-to-clinch-playoff-spot/3986356/",
+        "title": "Chicago Bears beat the Green Bay Packers to clinch playoff spot"
+      },
+      {
+        "outlet": "nbcsandiego.com",
+        "url": "https://www.nbcsandiego.com/news/local/chicago-bears-beat-the-green-bay-packers-21-19-to-clinch-playoff-spot/4118163/",
+        "title": "Chicago Bears beat the Green Bay Packers to clinch playoff spot"
+      },
+      {
+        "outlet": "nbcbayarea.com",
+        "url": "https://www.nbcbayarea.com/news/local/chicago-bears-beat-the-green-bay-packers-21-19-to-clinch-playoff-spot/4195737/",
+        "title": "Chicago Bears beat the Green Bay Packers to clinch playoff spot"
+      },
+      {
+        "outlet": "suntimes.com",
+        "url": "https://chicago.suntimes.com/bears/2026/12/25/happy-but-not-content-bears-living-the-good-life-after-beating-packers-21-19-clinching-playoff-spot",
+        "title": "Happy, but not content: Bears living the good life after beating Packers 21-19, clinching playoff spot"
+      },
+      {
+        "outlet": "nbcdfw.com",
+        "url": "https://www.nbcdfw.com/news/local/chicago-bears-beat-the-green-bay-packers-21-19-to-clinch-playoff-spot/4121886/",
+        "title": "Chicago Bears beat the Green Bay Packers to clinch playoff spot – NBC 5 Dallas-Fort Worth"
+      }
+    ],
+    "outlets": 15
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,136 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Un attacco} di {2|Boko} {3|Haram} {4|ha causato la morte} di {5|56 soldati ciadiani}, {6|secondo quanto comunicato} {7|dall'esercito}.",
+    "native": "{2|Boko} {3|Haram} {1|attack} {4|kills} {5|56 Chadian soldiers}, {7|army} {6|says}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ispirati} di {2|Boko} {3|Haram} {4|hanno attaccato} {5|un pattuglia militare} {6|nella regione del lago Ciad}, {7|uccidendo} {8|56 soldati ciadiani} {9|e} {10|ferendone} {11|altri 145}, {12|ha dichiarato} {13|l'esercito} {14|in un} {15|comunicato} diffuso {16|venerdì} {17|sera}.",
+          "native": "{2|Boko} {3|Haram} {1|militants} {4|attacked} {5|a military patrol} {6|in the Lake Chad region}, {7|killing} {8|56 Chadian soldiers} {9|and} {10|wounding} {11|145 others}, {13|the army} {12|said} {14|in a} {17|late} {16|Friday} {15|statement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attacco} {2|è} {3|avvenuto} {4|giovedì}, {5|nei pressi del confine con il Niger}.",
+          "native": "{1|The attack} {3|happened} {2|on} {4|Thursday} {5|near the border with Niger}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Un portavoce dell'esercito} {2|ha dichiarato} che {3|oltre 200 combattenti di Boko Haram} {4|sono morti} {5|negli scontri}, {6|tra cui quattro alti ufficiali}.",
+          "native": "{1|An army spokesperson} {2|said} {3|over 200 Boko Haram fighters} {4|died} {5|in the fighting}, {6|including four senior officers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tre soldati} {2|sono} {3|in condizioni gravi}.",
+          "native": "{1|Three soldiers} {2|are} {3|in serious condition}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'esercito} ha {2|inoltre} {3|dichiarato} che {4|79 miliziani} {5|sono rimasti} {6|feriti}.",
+          "native": "{1|The army} {2|also} {3|said} {4|79 militants} {5|were} {6|hurt}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il presidente francese Emmanuel Macron} {2|ha condannato} {3|l'attacco}, {4|affermando} che {5|la Francia} {6|si schiera al} fianco {7|del popolo del Ciad}.",
+          "native": "{1|French President Emmanuel Macron} {2|condemned} {3|the attack}, {4|saying} {5|France} {6|stands with} {7|the Chadian people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il Ciad} {2|e} {3|la Francia} hanno {4|recentemente} {5|ripreso} {6|la cooperazione militare}, {7|dopo averla interrotta nel 2024}.",
+          "native": "{1|Chad} {2|and} {3|France} {4|recently} {5|revived} {6|military cooperation} {7|after ending it in 2024}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attacco} {2|è} {3|uno dei} {4|più sanguinosi} compiuti {5|da Boko Haram nella regione} {6|negli ultimi tempi}.",
+          "native": "{1|The attack} {2|is} {3|one of} the {4|deadliest} {5|by Boko Haram in the region} {6|recently}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T06:00:00+00:00",
+  "id": "2026-12-26-it-b1-boko-haram-attack-kills-56-chadian-soldiers-army-says",
+  "date": "2026-12-26",
+  "published": "2026-12-26T12:56:41+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+    "url": "https://www.ghanamma.com/2026/12/26/boko-haram-attack-kills-dozens-of-chadian-soldiers/",
+    "publisher": "ghanamma.com, kathmandupost.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/26/boko-haram-attack-kills-dozens-of-chadian-soldiers/",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      {
+        "outlet": "kathmandupost.com",
+        "url": "https://kathmandupost.com/world/2026/12/26/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+        "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "news.az",
+        "url": "https://news.az/news/clashes-between-chad-army-boko-haram-militants-leave-over-250-dead",
+        "title": "Clashes between Chad army, Boko Haram militants leave over 250 dead"
+      },
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/africa/20261226/b4370d1f4a684821a6920758eae18050/c.html",
+        "title": "More than 250 killed in clashes between Chad army, Boko Haram-Xinhua"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279525537/more-than-250-killed-in-clashes-between-chad-army-boko-haram",
+        "title": "More than 250 killed in clashes between Chad army, Boko Haram"
+      },
+      {
+        "outlet": "leadership.ng",
+        "url": "https://leadership.ng/6-killed-as-suspected-boko-haram-terrorists-attack-adamawa-communities-burn-houses/",
+        "title": "6 Killed As Suspected Boko Haram Terrorists Attack Adamawa Communities, Burn Houses"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/",
+        "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says"
+      },
+      {
+        "outlet": "northerndailyleader.com.au",
+        "url": "https://www.northerndailyleader.com.au/story/9414148/boko-haram-attack-kills-56-chad-soldiers-injures-145/",
+        "title": "Boko Haram attack kills 56 Chad soldiers, injures 145"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/boko-haram-attack-kills-56-chadian-soldiers-injures-145-army/articleshow/137055712.cms",
+        "title": "Boko Haram attack kills 56 Chadian soldiers, injures 145: Army"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
+      }
+    ],
+    "outlets": 53
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
