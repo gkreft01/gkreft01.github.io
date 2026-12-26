@@ -1,0 +1,156 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Les données} {2|douanières} {3|de la Corée} {4|du Sud} {5|pourraient avoir été piratées}.",
+    "native": "{4|South} {3|Korea's} {2|Customs} {1|Data} {5|May Have Been Hacked}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'agence douanière sud-coréenne} {2|a déclaré} que {3|les données personnelles} {4|d'environ 860} {5|000 personnes} {6|auraient pu être compromises} {7|lors d'une cyberattaque}.",
+          "native": "{1|South Korea's customs agency} {2|says} {3|personal data} {4|of about 860},{5|000 people} {6|might have been seen} {7|in a cyberattack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'agence} {2|a détecté} {3|des activités suspectes} {4|sur son site web} {5|et} {6|a pris} {7|des mesures pour} {8|les} {9|interrompre}.",
+          "native": "{1|The agency} {2|found} {3|strange activity} {4|on its website} {5|and} {6|took} {7|steps to} {9|stop} {8|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les données} {2|comprennent} {3|les noms}, {4|les dates} {5|de naissance} {6|et} {7|les numéros} {8|de passeport}.",
+          "native": "{1|The data} {2|includes} {3|names}, {5|birth} {4|dates}, {6|and} {8|passport} {7|numbers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'agence} {2|est} {3|toujours} {2|en} train {4|de vérifier} {5|la quantité de données} {6|concernées} {7|et} de {8|déterminer} {9|qui} {10|pourrait} {8|être} {11|responsable}.",
+          "native": "{1|The agency} {2|is} {3|still} {4|checking} {5|how much data} {6|was affected} {7|and} {9|who} {10|might} {8|be} {11|responsible}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les autorités} {2|indiquent} {3|qu'elles} {4|examinent} {5|la possibilité} que {6|l'intelligence artificielle} {7|ait été utilisée} {8|lors de l'attaque}.",
+          "native": "{1|Officials} {2|say} {3|they} {4|are looking into} {5|whether} {6|artificial intelligence} {7|was used} {8|in the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|n'ont pas fourni} {3|de preuve} {4|que} {5|l'intelligence artificielle} {6|a été impliquée}.",
+          "native": "{1|They} {2|have not provided} {3|proof} {4|that} {5|AI} {6|was involved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le} {2|service} {3|des douanes} {4|a envoyé} {5|des messages} {6|aux personnes} {7|susceptibles} {8|d'avoir} {9|été} {10|concernées}.",
+          "native": "{1|The} {3|customs} {2|service} {4|has sent} {5|messages} {6|to people} {7|who may} {8|have} {9|been} {10|affected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|collaborent} {3|également} {4|avec d'autres organismes} {5|pour améliorer} {6|la cybersécurité}.",
+          "native": "{1|They} {2|are} {3|also} {2|working} {4|with other agencies} {5|to improve} {6|cybersecurity}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cette} {2|violation de sécurité} {3|s'inscrit} {4|dans} {5|une série} {6|d'attaques} qui {7|ont ciblé} {8|la Corée du Sud}.",
+          "native": "{1|The} {2|breach} {3|is part} {4|of} {5|a series} {6|of attacks} {7|in} {8|South Korea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selon} {2|des experts} en {3|cybersécurité}, {4|l'intelligence artificielle} {5|pourrait permettre} aux {6|pirates informatiques} de {7|causer} {8|davantage} de {9|dommages} plus {10|rapidement}.",
+          "native": "{3|Cyber} {2|experts} {1|say} {4|AI} {5|could help} {6|hackers} {7|do} {8|more} {9|damage} {10|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cependant}, il {2|n'existe} aucune {3|preuve} {4|tangible} que {5|cette attaque} {6|ait utilisé} {7|l'intelligence artificielle}.",
+          "native": "{1|But} {2|there is no} {4|clear} {3|evidence} {5|this attack} {6|used} {7|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le} {2|service} {3|des douanes} {4|n'a pas précisé} {5|si} {6|les données} ont {7|effectivement} {8|été collectées} {9|ou} {10|utilisées}.",
+          "native": "{1|The} {3|customs} {2|service} {4|has not said} {5|if} {6|the data} {8|was} {7|actually} {8|taken} {9|or} {10|used}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De nouvelles informations} {2|devraient être disponibles} au fur et à {3|mesure} que {4|l'enquête} {5|progresse}.",
+          "native": "{1|More details} {2|are expected} {3|as} {4|the investigation} {5|continues}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T14:00:00+00:00",
+  "id": "2026-12-26-fr-b1-south-korea-s-customs-data-may-have-been-hacked",
+  "date": "2026-12-26",
+  "published": "2026-12-26T02:43:33+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "South Korea's Customs Data May Have Been Hacked",
+    "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+    "publisher": "koreatimes.co.kr, digitaltrends.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+        "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site"
+      },
+      {
+        "outlet": "digitaltrends.com",
+        "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+        "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers' customs data"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/technology/5356764-japan-says-data-300000-people-exposed-after-cyberattack",
+        "title": "Japan Says Data of 300,000 People Exposed After Cyberattack"
+      },
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/tech/ute8fgbx",
+        "title": "South Korea says customs hack may have exposed 860,000 people's data · Digg"
+      },
+      {
+        "outlet": "digit.in",
+        "url": "https://www.digit.in/news/general/personal-data-of-8-6-lakh-travellers-potentially-exposed-in-suspected-ai-driven-attack-on-south-korea-customs-check-details.html",
+        "title": "Personal data of 8.6 lakh travellers potentially exposed in suspected AI driven attack on South Korea customs: Check details"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/data-of-860000-people-likely-exposed-in-ai-assisted-hack-of-s-korea-customs-site",
+        "title": "Data of 860,000 people likely exposed in AI-assisted hack of S. Korea customs site"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+        "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea"
+      },
+      {
+        "outlet": "digitaltrends.com",
+        "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+        "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers' customs data"
+      },
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+        "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

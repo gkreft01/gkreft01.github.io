@@ -1,0 +1,116 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Eine neue Springschwanzart} wurde {2|nach} {3|einem Kriegshelden} {4|in Arunachal Pradesh} {5|benannt}.",
+    "native": "{1|New Springtail Species} {5|Named} {2|After} {3|War Hero} {4|in Arunachal Pradesh}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Wissenschaftler} haben {2|in Arunachal Pradesh} {3|einen neuen}, {3|blau gefleckten Springschwanz} {4|entdeckt}.",
+          "native": "{1|Scientists} {4|found} {3|a new blue-spotted springtail} {2|in Arunachal Pradesh}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|gaben} {3|ihr} {2|den Namen} \"{4|Willowsia jaswanti}\", {5|um} {6|Gefreiten Jaswant Singh Rawat} {7|zu ehren}, {8|einen} {9|Helden} {10|des Krieges} {11|von 1962}.",
+          "native": "{1|They} {2|named} {3|it} {4|Willowsia jaswanti} {5|to} {7|honour} {6|Rifleman Jaswant Singh Rawat}, {8|a} {11|1962} {10|war} {9|hero}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Fund} {2|wurde} {3|im Bezirk Tawang} {4|gemacht}.",
+          "native": "{1|The discovery} {2|was} {4|made} {3|in Tawang district}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das winzige Lebewesen} {2|lebt} {3|in verrottenden} {4|Kiefernnadeln} {5|in einer Höhe} {6|von etwa 2}.{6|806 Metern}.",
+          "native": "{1|The tiny creature} {2|lives} {3|in decaying} {4|pine needles} {5|at an altitude} {6|of about 2},{6|806 metres}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Forscher} {2|des Zoologischen Instituts Indiens} {3|haben} {4|das Tier} {5|im Dorf Kitpi} {3|entdeckt}.",
+          "native": "{1|Researchers} {2|from the Zoological Survey of India} {3|found} {4|it} {5|in Kitpi village}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|entnahmen} {3|auch} {4|Proben} {5|im nahegelegenen Dorf Kyidphel}.",
+          "native": "{1|They} {3|also} {2|collected} {4|samples} {5|from nearby Kyidphel village}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Art} {2|weist} {3|einen blassgelben Körper} {4|mit blauen Flecken} {2|auf}.",
+          "native": "{1|The species} {2|has} {3|a pale-yellow body} {4|with blue patches}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Seine einzigartigen Merkmale} {2|helfen} {3|Wissenschaftlern}, {4|ihn} {5|von anderen Springschwänzen} {6|zu} {7|unterscheiden}.",
+          "native": "{1|Its unique features} {2|help} {3|scientists} {6|tell} {4|it} {7|apart} {5|from other springtails}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Fund} {2|trägt} {3|zur Kenntnis der biologischen Vielfalt} {4|im östlichen Himalaya} {2|bei}.",
+          "native": "{1|The discovery} {2|adds} {3|to the known biodiversity} {4|of the Eastern Himalayas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der stellvertretende Ministerpräsident von Arunachal Pradesh} {2|lobte} {3|das Forschungsteam}.",
+          "native": "{1|Arunachal Pradesh's Deputy Chief Minister} {2|praised} {3|the research team}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T12:45:00+00:00",
+  "id": "2026-12-26-de-b1-new-springtail-species-named-after-war-hero-in-arunachal-pra",
+  "date": "2026-12-26",
+  "published": "2026-12-26T02:27:32+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "New Springtail Species Named After War Hero in Arunachal Pradesh",
+    "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/new-springtail-species-discovered-in-arunachal-pradesh-named-after-1962-war-hero",
+    "publisher": "sentinelassam.com, tribuneindia.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "sentinelassam.com",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/new-springtail-species-discovered-in-arunachal-pradesh-named-after-1962-war-hero",
+        "title": "New Springtail Species Discovered in Arunachal Pradesh, Named After 1962 War Hero"
+      },
+      {
+        "outlet": "tribuneindia.com",
+        "url": "https://www.tribuneindia.com/news/india/new-blue-spotted-springtail-species-discovered-in-arunachal-pradesh-named-after-1962-war-hero/",
+        "title": "New blue-spotted springtail species discovered in Arunachal Pradesh, named after 1962 war hero"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tribuneindia.com",
+        "url": "https://www.tribuneindia.com/news/india/new-blue-spotted-springtail-species-discovered-in-arunachal-pradesh-named-after-1962-war-hero/",
+        "title": "New blue-spotted springtail species discovered in Arunachal Pradesh, named after 1962 war hero"
+      },
+      {
+        "outlet": "sentinelassam.com",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/new-springtail-species-discovered-in-arunachal-pradesh-named-after-1962-war-hero",
+        "title": "New Springtail Species Discovered in Arunachal Pradesh, Named After 1962 War Hero"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

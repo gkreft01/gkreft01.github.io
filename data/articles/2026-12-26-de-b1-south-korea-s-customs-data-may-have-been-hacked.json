@@ -1,0 +1,156 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Die Zollbehörden Südkoreas} {2|könnten} Opfer {3|eines Hackerangriffs} {4|geworden} {5|sein}.",
+    "native": "{1|South Korea's Customs Data} {2|May} {5|Have} {4|Been} {3|Hacked}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die südkoreanische Zollbehörde} {2|gibt bekannt}, dass {3|möglicherweise} {4|die persönlichen Daten} {5|von etwa 860}.{6|000 Personen} {7|im} Rahmen {8|eines Cyberangriffs} {9|kompromittiert} {10|wurden}.",
+          "native": "{1|South Korea's customs agency} {2|says} {4|personal data} {5|of about 860},{6|000 people} {3|might} have {10|been} {9|seen} {7|in} {8|a cyberattack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Agentur} hat {2|ungewöhnliche Aktivitäten} {3|auf ihrer Website} {4|festgestellt} {5|und} {6|Maßnahmen} {7|ergriffen}, {8|um} {9|diese} {10|zu unterbinden}.",
+          "native": "{1|The agency} {4|found} {2|strange activity} {3|on its website} {5|and} {7|took} {6|steps} {8|to} {10|stop} {9|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Daten} {2|umfassen} {3|Namen}, {4|Geburtsdaten} {5|und} {6|Passnummern}.",
+          "native": "{1|The data} {2|includes} {3|names}, {4|birth dates}, {5|and} {6|passport numbers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Behörde} {2|prüft} {3|derzeit}, {4|wie viele Daten} {5|betroffen sind} {6|und} {7|wer} {8|möglicherweise} {9|dafür verantwortlich} {10|ist}.",
+          "native": "{1|The agency} {2|is} {3|still} {2|checking} {4|how much data} {5|was affected} {6|and} {7|who} {8|might} {10|be} {9|responsible}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Beamte} {2|geben an}, dass {3|sie} {4|untersuchen}, {5|ob} {6|bei dem Angriff} {7|künstliche Intelligenz} {8|eingesetzt wurde}.",
+          "native": "{1|Officials} {2|say} {3|they} {4|are looking into} {5|whether} {7|artificial intelligence} {8|was used} {6|in the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|haben} {3|keine} {4|Beweise} dafür {5|vorgelegt}, {6|dass} {7|künstliche Intelligenz} {8|beteiligt war}.",
+          "native": "{1|They} {2|have} {3|not} {5|provided} {4|proof} {6|that} {7|AI} {8|was involved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Zoll} {2|hat} {3|Nachrichten} {4|an Personen} {5|gesendet}, {6|die} {7|möglicherweise betroffen sind}.",
+          "native": "{1|The customs service} {2|has} {5|sent} {3|messages} {4|to people} {6|who} {7|may have been affected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|arbeiten} {3|auch} mit {4|anderen Behörden} {2|zusammen}, {5|um} {6|die Cybersicherheit} {7|zu verbessern}.",
+          "native": "{1|They} {2|are} {3|also} {2|working} {4|with other agencies} {5|to} {7|improve} {6|cybersecurity}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Sicherheitsvorfall} {2|ist} {3|Teil} {4|einer Reihe} {5|von Angriffen in Südkorea}.",
+          "native": "{1|The breach} {2|is} {3|part of} {4|a series} {5|of attacks in South Korea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cyberexperten} {2|sagen}, dass {3|künstliche Intelligenz} {4|Hackern} dabei {5|helfen könnte}, {6|schneller} {7|größeren Schaden} {8|anzurichten}.",
+          "native": "{1|Cyber experts} {2|say} {3|AI} {5|could help} {4|hackers} {8|do} {7|more damage} {6|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|gibt} {3|jedoch} {4|keine eindeutigen Beweise} dafür, dass {5|dieser Angriff} {6|mithilfe} von {7|künstlicher Intelligenz} durchgeführt wurde.",
+          "native": "{3|But} {1|there} {2|is} {4|no clear evidence} {5|this attack} {6|used} {7|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Zoll} {2|hat} noch {3|keine} {4|Angaben dazu gemacht}, {5|ob} {6|die Daten} {7|tatsächlich} {8|entwendet} {9|oder} {10|verwendet} {11|wurden}.",
+          "native": "{1|The customs service} {2|has} {3|not} {4|said} {5|if} {6|the data} {11|was} {7|actually} {8|taken} {9|or} {10|used}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Weitere Details} {2|werden erwartet}, {3|sobald} {4|die Ermittlungen} {5|fortgesetzt} werden.",
+          "native": "{1|More details} {2|are expected} {3|as} {4|the investigation} {5|continues}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T14:00:00+00:00",
+  "id": "2026-12-26-de-b1-south-korea-s-customs-data-may-have-been-hacked",
+  "date": "2026-12-26",
+  "published": "2026-12-26T02:48:10+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "South Korea's Customs Data May Have Been Hacked",
+    "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+    "publisher": "koreatimes.co.kr, digitaltrends.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+        "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site"
+      },
+      {
+        "outlet": "digitaltrends.com",
+        "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+        "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers' customs data"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/technology/5356764-japan-says-data-300000-people-exposed-after-cyberattack",
+        "title": "Japan Says Data of 300,000 People Exposed After Cyberattack"
+      },
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/tech/ute8fgbx",
+        "title": "South Korea says customs hack may have exposed 860,000 people's data · Digg"
+      },
+      {
+        "outlet": "digit.in",
+        "url": "https://www.digit.in/news/general/personal-data-of-8-6-lakh-travellers-potentially-exposed-in-suspected-ai-driven-attack-on-south-korea-customs-check-details.html",
+        "title": "Personal data of 8.6 lakh travellers potentially exposed in suspected AI driven attack on South Korea customs: Check details"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/data-of-860000-people-likely-exposed-in-ai-assisted-hack-of-s-korea-customs-site",
+        "title": "Data of 860,000 people likely exposed in AI-assisted hack of S. Korea customs site"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+        "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea"
+      },
+      {
+        "outlet": "digitaltrends.com",
+        "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+        "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers' customs data"
+      },
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+        "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,126 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Il Papa} {2|chiede} {3|la fine} {4|delle} {5|sofferenze} {6|a Gaza}, {6|in Sudan e in Ucraina}.",
+    "native": "{1|Pope} {2|calls} for {3|end} {4|to} {5|suffering} {6|in Gaza}, {6|Sudan and Ukraine}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Nel suo messaggio di Natale}, {2|papa Leone XIV} {3|ha esortato} a {4|porre} {5|fine} {6|ai conflitti globali}, {7|sottolineando} {8|le sofferenze} {9|dei bambini} {10|di Gaza}, {10|del Sudan e dell'Ucraina}.",
+          "native": "{2|Pope Leo XIV} {3|urged} {4|an} {5|end} {6|to global conflicts} {1|in his Christmas message}, {7|highlighting} {8|the suffering} {9|of children} {10|in Gaza}, {10|Sudan and Ukraine}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|sollecitato} {3|un} \"{3|risveglio} {4|della coscienza mondiale}\" {5|per affrontare} {6|il dolore} {7|dei civili coinvolti in guerre e violenze}.",
+          "native": "{1|He} {2|called for} {3|a} '{3|awakening} {4|of the world's conscience}' {5|to address} {6|the pain} {7|of civilians caught in war and violence}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il papa} {2|ha parlato} {3|a migliaia di persone} {4|in Piazza San Pietro}, {5|affermando} che \"{6|l'oscurità} {7|dell'umanità}\" {8|ci} {9|circonda} {10|ancora}.",
+          "native": "{1|The pope} {2|spoke} {3|to thousands} {4|in St Peter's Square}, {5|saying} {6|the} '{6|darkness} {7|of humanity}' {10|still} {9|surrounds} {8|us}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|menzionato} \"{3|l'insufficienza} degli {4|aiuti} {5|umanitari}\" {6|nella Striscia di Gaza} {7|e} {8|la} \"{8|guerra apparentemente senza fine}\" {9|in Sudan}, {10|parlando} {11|anche} {12|dell'impatto} {13|dell'intelligenza artificiale sulla società}.",
+          "native": "{1|He} {2|mentioned} '{3|insufficient} {5|humanitarian} {4|aid}' {6|in Gaza} {7|and} '{8|seemingly endless war}' {9|in Sudan}, while {11|also} {10|speaking} {12|about the impact} {13|of artificial intelligence on society}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Papa Leone} {2|ha} {3|anche} {2|ricordato} {4|a} {5|tutti} {6|l'importanza} {7|della dignità umana} {8|e} {9|la necessità} {10|di anteporre} {11|le persone} {12|al profitto}.",
+          "native": "{1|Pope Leo} {3|also} {2|reminded} {5|people} {4|of} {6|the importance} {7|of human dignity} {8|and} {9|the need} {10|to put} {11|people} {12|before profit}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|affermato} che {3|la nascita} {4|di Gesù} {5|porta} {6|luce} {7|nel} {8|mondo}, {9|esortando} {10|le persone} {11|a guardare} {12|oltre le tenebre} {13|e} {14|a trovare} {15|la speranza nel} {16|periodo natalizio}.",
+          "native": "{1|He} {2|said} {3|the birth} {4|of Jesus} {5|brings} {6|light} {7|to the} {8|world}, {9|urging} {10|people} {11|to look} {12|beyond the darkness} {13|and} {14|find} {15|hope in} {16|Christmas}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T13:15:00+00:00",
+  "id": "2026-12-26-it-b2-pope-calls-for-end-to-suffering-in-gaza-sudan-and-ukraine",
+  "date": "2026-12-26",
+  "published": "2026-12-26T01:48:27+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Pope calls for end to suffering in Gaza, Sudan and Ukraine",
+    "url": "https://www.ghanamma.com/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message-23/",
+    "publisher": "ghanamma.com, channelnewsasia.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message-23/",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+        "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hppr.org",
+        "url": "https://www.hppr.org/npr-news/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/article_59779d97-0baf-5abe-8f06-ceab52ac5a88.html",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message-2/",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "the-messenger.com",
+        "url": "https://www.the-messenger.com/news/world/article_dfe7fe75-6e78-508e-9765-a8e6f8af6baa.html",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "koco.com",
+        "url": "https://www.koco.com/article/pope-leo-xiv-christmas-message-december-25-2026/74793858",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/world/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/article_eaadb20f-d8da-5c56-9120-18824bc0f321.html",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      },
+      {
+        "outlet": "lancasteronline.com",
+        "url": "https://lancasteronline.com/news/world/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/article_a9d5bcca-abfd-5f55-bd6d-02b90d3856e0.html",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

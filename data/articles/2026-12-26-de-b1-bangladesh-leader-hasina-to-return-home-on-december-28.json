@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Die bangladeschische Premierministerin Hasina} {2|wird} {3|am 28}. {3|Dezember} in {4|ihr Heimatland} {5|zurückkehren}.",
+    "native": "{1|Bangladesh Leader Hasina} {2|to} {5|Return} {4|Home} {3|on December 28}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die ehemalige Premierministerin von Bangladesch}, {1|Sheikh Hasina}, {2|wird} voraussichtlich {3|am 28}. {3|Dezember} {4|über eine Landgrenze} {5|in ihr Land} {6|zurückkehren}, {7|wie ihre Partei} {8|mitteilte}.",
+          "native": "{1|Bangladesh's former leader Sheikh Hasina} {2|will} {6|come back} {5|to her country} {3|on December 28} {4|through a land border}, {7|her party} {8|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|plant}, {3|aus Indien} {4|zu reisen}, {5|aber} {6|es} {7|ist} {8|unklar}, {9|wie} {10|sie} {11|ohne} {12|die erforderlichen Reisedokumente} über die Grenze {13|gelangen wird}.",
+          "native": "{1|She} {2|plans} {4|to travel} {3|from India}, {5|but} {6|it} {7|is} {8|not clear} {9|how} {10|she} {13|will cross} {11|without} {12|proper travel papers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Anhänger} {2|werden aufgefordert}, {3|sich} {4|in Jashore} {3|zu versammeln}, {5|um} {6|sie} willkommen {7|zu heißen}.",
+          "native": "{1|Supporters} {2|are being asked} {3|to gather} {4|in Jashore} {5|to} {7|welcome} {6|her}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Hasina}, {2|79} Jahre alt, {3|verließ} {4|Bangladesch}, {5|nachdem} sie {6|im August 2024} {7|während einer Studentenprotestbewegung} {8|von} {9|ihrem Amt} {10|abgesetzt worden} war.",
+          "native": "{1|Hasina}, {2|79}, {3|left} {4|Bangladesh} {5|after} {10|being removed} {8|from} {9|power} {6|in August 2024} {7|during a student protest}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bangladesch} {2|hat} {3|Indien} {4|gebeten}, {5|die Frau an ihr} {6|zurückzugeben}, {7|aber} {8|Indien} {9|hat} {10|bisher noch} {11|nicht} {12|zugestimmt}.",
+          "native": "{1|Bangladesh} {2|has} {4|asked} {3|India} {6|to send} {5|her} {6|back}, {7|but} {8|India} {9|has} {11|not} {12|agreed} {10|yet}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hasina} {2|hatte} {3|ursprünglich} {4|geplant}, {5|früher} {6|zurückzukehren}, {7|änderte} {8|ihre Meinung} {9|aber}.",
+          "native": "{1|Hasina} {2|had} {4|planned} {3|to} {6|return} {5|earlier} {9|but} {7|changed} {8|her mind}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Spannungen} {2|in Bangladesch} {3|sind} {4|hoch}, {5|da} {6|sich} {7|die Gewalt} {6|ausbreitet}.",
+          "native": "{1|Tensions} {3|are} {4|high} {2|in Bangladesh} {5|as} {7|violence} {6|has spread}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Konfrontationen} {2|zwischen Anhängern von Hasina und Sicherheitskräften} {3|haben} {4|mindestens 26 Todesfälle} {5|verursacht}.",
+          "native": "{1|Clashes} {2|between Hasina's supporters and security forces} {3|have} {5|caused} {4|at least 26 deaths}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Regierung} {2|sagt}, {3|sie} {4|versuche}, {5|Unruhe} {6|zu stiften}.",
+          "native": "{1|The government} {2|says} {3|she} {4|is trying to} {6|cause} {5|trouble}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Team von Hasina} {2|gibt an}, dass {3|sie} {4|trotz rechtlicher Probleme} {5|in ihr Heimatland} {6|zurückkehrt}.",
+          "native": "{1|Hasina's team} {2|says} {3|she} {6|is returning} {5|to her homeland} {4|despite legal problems}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T13:45:00+00:00",
+  "id": "2026-12-26-de-b1-bangladesh-leader-hasina-to-return-home-on-december-28",
+  "date": "2026-12-26",
+  "published": "2026-12-26T01:26:51+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Bangladesh Leader Hasina to Return Home on December 28",
+    "url": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
+    "publisher": "nbcnews.com, dailyexcelsior.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
+        "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says"
+      },
+      {
+        "outlet": "dailyexcelsior.com",
+        "url": "https://www.dailyexcelsior.com/hasina-announces-december-28-return-to-bangladesh-through-benapole-land-port/",
+        "title": "Hasina announces December 28 return to Bangladesh through Benapole land port"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/sheikh-hasina-to-return-to-bangladesh-on-december-28-awami-league-101798203717137.html",
+        "title": "Sheikh Hasina to return to Bangladesh on December 28 morning, says Awami League"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/world/sheikh-hasina-to-return-to-bangladesh-via-benapole-land-port-on-dec-28-after-2-years-in-exile-awami-league",
+        "title": "Sheikh Hasina To Return To Bangladesh Via Benapole Land Port On Dec 28 After 2 Years In Exile: Awami League"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+        "title": "Hasina announces December 28 return to Bangladesh"
+      },
+      {
+        "outlet": "businesstoday.in",
+        "url": "https://www.businesstoday.in/world/story/sheikh-hasina-to-return-to-bangladesh-on-december-28-via-land-route-says-awami-league-575698-2026-12-25",
+        "title": "Sheikh Hasina to return to Bangladesh on December 28 via land route, says Awami League"
+      },
+      {
+        "outlet": "tribuneindia.com",
+        "url": "https://www.tribuneindia.com/news/india/sheikh-hasina-pushes-bangladesh-return-date-to-december-28-via-benapole/",
+        "title": "Sheikh Hasina pushes Bangladesh return date to December 28 via Benapole"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/news/world/2026/12/25/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
+        "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks"
+      },
+      {
+        "outlet": "orissapost.com",
+        "url": "https://www.orissapost.com/sheikh-hasina-will-return-to-bangladesh-via-benapole-dec-28-awami-league/",
+        "title": "Sheikh Hasina will return to Bangladesh via Benapole Dec 28: Awami League"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/25/ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence/",
+        "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,156 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Tollvesenets} {2|data} {3|i Sør-Korea} {4|kan ha blitt hacket}.",
+    "native": "{3|South Korea's} {1|Customs} {2|Data} {4|May Have Been Hacked}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Sør-Koreas tollvesen} {2|opplyser at} {3|personopplysninger} {4|om omtrent 860} {5|000 personer} {6|kan ha blitt kompromittert} {7|i et cyberangrep}.",
+          "native": "{1|South Korea's customs agency} {2|says} {3|personal data} {4|of about 860},{5|000 people} {6|might have been seen} {7|in a cyberattack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Byrået} {2|oppdaget} {3|uvanlig aktivitet} {4|på sin nettside} {5|og} {6|iverksatte} {7|tiltak} {8|for å stoppe} {9|den}.",
+          "native": "{1|The agency} {2|found} {3|strange activity} {4|on its website} {5|and} {6|took} {7|steps} {8|to stop} {9|it}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dataen} {2|inneholder} {3|navn}, {4|fødselsdatoer} {5|og} {6|passnummer}.",
+          "native": "{1|The data} {2|includes} {3|names}, {4|birth dates}, {5|and} {6|passport numbers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Byrået} {2|undersøker} {3|fortsatt} {4|hvor mye data} som {5|er berørt} {6|og} {7|hvem som} {8|eventuelt er} {9|ansvarlig}.",
+          "native": "{1|The agency} {2|is} {3|still} {2|checking} {4|how much data} {5|was affected} {6|and} {7|who} {8|might be} {9|responsible}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Myndighetene} {2|sier at} {3|de} {4|undersøker} {5|om} {6|kunstig intelligens} {7|ble brukt} {8|i angrepet}.",
+          "native": "{1|Officials} {2|say} {3|they} {4|are looking into} {5|whether} {6|artificial intelligence} {7|was used} {8|in the attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|har ikke fremlagt} {3|bevis} for {4|at kunstig intelligens} {5|var involvert}.",
+          "native": "{1|They} {2|have not provided} {3|proof} {4|that AI} {5|was involved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tollvesenet} {2|har sendt} {3|meldinger} {4|til} {5|personer} {6|som} {7|kan ha blitt berørt}.",
+          "native": "{1|The customs service} {2|has sent} {3|messages} {4|to} {5|people} {6|who} {7|may have been affected}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|samarbeider} {3|også} {4|med andre organisasjoner} {5|for å forbedre} {6|datasikkerheten}.",
+          "native": "{1|They} {2|are} {3|also} {2|working} {4|with other agencies} {5|to improve} {6|cybersecurity}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Bruddet} {2|er} {3|en del} {4|av} {5|en rekke} {6|angrep} som har funnet sted {7|i Sør-Korea}.",
+          "native": "{1|The breach} {2|is} {3|part} {4|of} {5|a series of} {6|attacks} {7|in South Korea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cybereksperter} {2|sier} at kunstig intelligens ({3|AI}) {4|kan hjelpe} {5|hackere} med å {6|forårsake} {7|mer skade} {8|raskere}.",
+          "native": "{1|Cyber experts} {2|say} {3|AI} {4|could help} {5|hackers} {6|do} {7|more damage} {8|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Men} {2|det} {3|finnes} {4|ingen klare bevis} for at {5|dette angrepet} ble utført ved {6|hjelp} {7|av kunstig intelligens}.",
+          "native": "{1|But} {2|there} {3|is} {4|no clear evidence} {5|this attack} {6|used} {7|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tollvesenet} {2|har ikke uttalt} seg {3|om hvorvidt} {4|dataene} {5|faktisk} {6|ble hentet ut} {7|eller} {8|brukt}.",
+          "native": "{1|The customs service} {2|has not said} {3|if} {4|the data} {6|was} {5|actually} {6|taken} {7|or} {8|used}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Flere detaljer} {2|forventes} å bli kjent {3|etter hvert som} {4|etterforskningen} {5|fortsetter}.",
+          "native": "{1|More details} {2|are expected} {3|as} {4|the investigation} {5|continues}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-25T14:00:00+00:00",
+  "id": "2026-12-26-no-b1-south-korea-s-customs-data-may-have-been-hacked",
+  "date": "2026-12-26",
+  "published": "2026-12-26T03:02:43+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "South Korea's Customs Data May Have Been Hacked",
+    "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+    "publisher": "koreatimes.co.kr, digitaltrends.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+        "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site"
+      },
+      {
+        "outlet": "digitaltrends.com",
+        "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+        "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers' customs data"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/technology/5356764-japan-says-data-300000-people-exposed-after-cyberattack",
+        "title": "Japan Says Data of 300,000 People Exposed After Cyberattack"
+      },
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/tech/ute8fgbx",
+        "title": "South Korea says customs hack may have exposed 860,000 people's data · Digg"
+      },
+      {
+        "outlet": "digit.in",
+        "url": "https://www.digit.in/news/general/personal-data-of-8-6-lakh-travellers-potentially-exposed-in-suspected-ai-driven-attack-on-south-korea-customs-check-details.html",
+        "title": "Personal data of 8.6 lakh travellers potentially exposed in suspected AI driven attack on South Korea customs: Check details"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/data-of-860000-people-likely-exposed-in-ai-assisted-hack-of-s-korea-customs-site",
+        "title": "Data of 860,000 people likely exposed in AI-assisted hack of S. Korea customs site"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+        "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea"
+      },
+      {
+        "outlet": "digitaltrends.com",
+        "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+        "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers' customs data"
+      },
+      {
+        "outlet": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+        "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
