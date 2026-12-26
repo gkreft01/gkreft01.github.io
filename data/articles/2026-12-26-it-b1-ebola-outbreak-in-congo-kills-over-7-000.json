@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Un'epidemia} {2|di Ebola} {3|nella} {4|Repubblica Democratica del Congo} ha causato {5|la morte} {6|di oltre 7}.{7|000 persone}.",
+    "native": "{2|Ebola} {1|outbreak} {3|in} {4|Congo} {5|kills} {6|over 7},{7|000}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Secondo} {2|le autorità}, {3|più di 7}.{3|000 persone} {4|sono morte} {5|a causa dell'Ebola} {6|nella Repubblica Democratica del Congo}.",
+          "native": "{2|Officials} {1|say} {3|more than 7},{3|000 people} {4|have died} {5|from Ebola} {6|in the Democratic Republic of Congo}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'epidemia}, {2|iniziata} {3|a maggio}, {4|è} il {5|diciassettesimo} caso registrato {6|nel paese} {7|ed} {4|è} {8|finora} il {9|più grave}.",
+          "native": "{1|The outbreak}, which {2|began} {3|in May}, {4|is} {6|the country’s} {5|17th} {7|and} {9|deadliest} {8|so far}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È} {2|causata} {3|dal} {4|ceppo di Bundibugyo}, {5|per il quale} {6|non} {7|esiste} {8|una cura} {9|approvata}.",
+          "native": "{2|It} {1|is} {2|caused} {3|by} {4|the Bundibugyo strain}, {5|which} {7|has} {6|no} {9|approved} {8|cure}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I dati governativi} {2|indicano} {3|7}.{3|021 decessi} {4|e} {5|quasi} {6|14}.{7|000 casi} {8|di infezione} {9|confermati} {10|in otto province}.",
+          "native": "{1|Government data} {2|shows} {3|7},{3|021 deaths} {4|and} {5|nearly} {6|14},{7|000} {9|confirmed} {8|infections} {10|across eight provinces}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli esperti} {2|del settore sanitario} {3|affermano} che {4|il} {5|tasso} {6|di mortalità} {7|ha} {8|superato} {9|il 50}%, {10|con alcune aree} che {11|segnalano} un tasso di {12|decessi} {13|superiore} al {14|60}%.",
+          "native": "{2|Health} {1|experts} {3|say} {4|the} {6|death} {5|rate} {7|has} {8|gone above} {9|50}%, {10|with some areas} {11|reporting} {13|over} {14|60}% {12|deaths}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Secondo} i {2|dati} più {3|recenti}, {4|molti decessi} {5|avvengono} {6|al di fuori} {7|delle strutture sanitarie}.",
+          "native": "{4|Many deaths} {5|happen} {6|outside} {7|treatment centers}, {1|according to} {3|recent} {2|data}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La violenza} {2|nell'est} della Repubblica Democratica {3|del Congo} {4|ha reso} {5|difficile} {6|contenere} {7|il focolaio epidemico}.",
+          "native": "{1|Violence} {2|in eastern} {3|Congo} {4|has made} it {5|hard} {6|to control} {7|the outbreak}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli operatori sanitari} {2|hanno subito} {3|attacchi}, {4|e} {5|in quattro province} {6|non} {7|si registrano} {8|nuovi casi} {9|da oltre un mese}.",
+          "native": "{1|Health workers} {2|have faced} {3|attacks}, {4|and} {5|four provinces} {7|have} {6|not} {7|reported} {8|new cases} {9|for over a month}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il leader dell'OMS} {2|ha visitato} {3|la zona} {4|e} {5|ha chiesto} {6|un cessate il fuoco} {7|per agevolare} il lavoro {8|degli operatori sanitari}.",
+          "native": "{1|The WHO leader} {2|visited} {3|the area} {4|and} {5|called for} {6|a ceasefire} {7|to help} {8|health workers}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Questa epidemia} {2|è} {3|la seconda più letale} {4|nella storia}.",
+          "native": "{1|The outbreak} {2|is} {3|the second-deadliest} {4|in history}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T10:15:00+00:00",
+  "id": "2026-12-26-it-b1-ebola-outbreak-in-congo-kills-over-7-000",
+  "date": "2026-12-26",
+  "published": "2026-12-26T18:15:31+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Ebola outbreak in Congo kills over 7,000",
+    "url": "https://www.thenews.com.pk/latest/1429203-ebola-outbreak-death-toll-tops-7000officials-say",
+    "publisher": "thenews.com.pk, abc11.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1429203-ebola-outbreak-death-toll-tops-7000officials-say",
+        "title": "Ebola outbreak death toll tops 7,000, officials say"
+      },
+      {
+        "outlet": "abc11.com",
+        "url": "https://abc11.com/post/ebola-outbreak-congo-kills-7000-amid-violence/20197325/",
+        "title": "Ebola outbreak in Congo kills over 7,000 amid violence"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1345205/ebola-outbreak-death-toll-congos-surpasses-7/",
+        "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279525830/congo-ebola-death-toll-surpasses-7000",
+        "title": "Congo Ebola death toll surpasses 7,000"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/world/africa/3mbag44tgs",
+        "title": "Congo says Ebola outbreak death toll tops 7,000"
+      },
+      {
+        "outlet": "yourlocalguardian.co.uk",
+        "url": "https://www.yourlocalguardian.co.uk/news/national/26847663.death-toll-dr-congos-ebola-outbreak-surpasses-7-000/",
+        "title": "Death toll in DR Congo's Ebola outbreak surpasses 7,000"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/d5c75-death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/",
+        "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people:: WRAL.com"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261226/d5c75fa14b524ec7af9db9d58806757c",
+        "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+      },
+      {
+        "outlet": "rutlandherald.com",
+        "url": "https://www.rutlandherald.com/news/world/death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/article_6288f723-d796-5933-9cbc-5a3b5f4ea6fe.html",
+        "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+      },
+      {
+        "outlet": "illawarramercury.com.au",
+        "url": "https://www.illawarramercury.com.au/story/9414156/congo-says-ebola-outbreak-death-toll-tops-7000/",
+        "title": "Congo says Ebola outbreak death toll tops 7000"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
