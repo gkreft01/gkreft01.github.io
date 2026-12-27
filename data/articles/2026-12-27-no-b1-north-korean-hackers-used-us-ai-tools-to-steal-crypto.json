@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Nordkoreanske hackere} {2|brukte} {3|amerikanske kunstig intelligens-verktøy} {4|for å stjele} {5|kryptovaluta}.",
+    "native": "{1|North Korean Hackers} {2|Used} {3|US AI Tools} {4|to Steal} {5|Crypto}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ifølge en rapport} har {2|nordkoreanske hackere} {3|brukt} {4|amerikanske kunstig intelligens-verktøy} {5|for å stjele} {6|over} {7|400} {8|millioner dollar} {9|i kryptovaluta}.",
+          "native": "{2|North Korean hackers} {3|used} {4|US artificial intelligence tools} {5|to steal} {6|over} ${7|400} {8|million} {9|in cryptocurrency}, {1|according to a report}.",
+          "notes": []
+        },
+        {
+          "target": "{1|The Wall Street Journal} {2|skriver at} {3|hackerne} {4|brukte} {5|verktøy} {6|som ChatGPT}, {6|Gemini og Grok} {7|i flere faser av angrepet}.",
+          "native": "{1|The Wall Street Journal} {2|says} {3|the hackers} {4|used} {5|tools} {6|like ChatGPT}, {6|Gemini}, {6|and Grok} {7|at many stages of their attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|målrettet seg mot} {3|over 1400 personer} {4|og} {5|stjal} {6|sensitiv informasjon} {7|og} {8|penger}.",
+          "native": "{1|They} {2|targeted} {3|more than 1},{3|400 people} {4|and} {5|stole} {6|sensitive information} {7|and} {8|money}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|FBI} {2|kalte} {3|operasjonen} \"{4|FaceStealer}\".",
+          "native": "{1|The FBI} {2|called} {3|the operation} '{4|FaceStealer}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|sa at} {3|hackerne} {4|lurt} {5|ofrene} {6|til} å delta i {7|videosamtaler} {8|ved} å {9|utgi} seg {10|for} å {11|være} {12|dem selv}.",
+          "native": "{1|It} {2|said} {3|the hackers} {4|tricked} {5|victims} {6|into} {7|video calls} {8|by} {9|pretending} {10|to} {11|be} {12|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|brukte} {3|falske videoer} {4|for å stjele} {5|mer penger} {6|og} {7|informasjon}.",
+          "native": "{1|They} {2|used} {3|fake videos} {4|to steal} {5|more money} {6|and} {7|information}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen} {2|av ofrene} {3|ble filmet} {4|under samtaler}, {5|og} {6|bildene av dem} {7|ble brukt} {8|til å lure} {9|andre}.",
+          "native": "{1|Some} {2|victims} {3|were recorded} {4|during calls}, {5|and} {6|their faces} {7|were used} {8|to trick} {9|others}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Hackerne} {2|stjal} {3|bedriftsdokumenter}, {4|passord} {5|og} {6|personlige data} {7|fra ofrene}.",
+          "native": "{1|The hackers} {2|stole} {3|corporate documents}, {4|passwords}, {5|and} {6|personal data} {7|from victims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|rettet seg mot} {3|ansatte i Binance}, {4|inkludert to ledere}.",
+          "native": "{1|They} {2|targeted} {3|Binance employees}, {4|including two executives}.",
+          "notes": []
+        },
+        {
+          "target": "{1|FBI} {2|oppgir} at {3|FaceStealer} {4|er} {5|en del} {6|av} {7|Nord-Koreas forsøk} {8|på å skaffe} {9|penger} {10|til sitt militære formål}.",
+          "native": "{1|The FBI} {2|says} {3|FaceStealer} {4|is} {5|part} {6|of} {7|North Korea's efforts} {8|to get} {9|money} {10|for its military}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen amerikanske AI-selskaper} {2|sluttet} å {3|bistå} {4|hackerne} {5|etter at} de {6|ble kjent} {7|med angrepene}.",
+          "native": "{1|Some US AI companies} {2|stopped} {3|helping} {4|the hackers} {5|after} {6|learning} {7|about the attacks}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T19:00:00+00:00",
+  "id": "2026-12-27-no-b1-north-korean-hackers-used-us-ai-tools-to-steal-crypto",
+  "date": "2026-12-27",
+  "published": "2026-12-27T02:42:55+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "North Korean Hackers Used US AI Tools to Steal Crypto",
+    "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
+    "publisher": "tribune.com.pk, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
+        "title": "North Korean hackers use US AI tools to steal over $400m in crypto: report"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/north-korean-hackers-ai-tools-binance-breach-3811301",
+        "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "thefrontierpost.com",
+        "url": "https://thefrontierpost.com/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/",
+        "title": "North Korean hackers use US AI tools to steal over $400M in crypto: Report"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981",
+        "title": "North Korean hackers use US AI tools to steal over $400M in crypto: Report"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/north-korean-hackers-ai-tools-binance-breach-3811301",
+        "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

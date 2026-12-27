@@ -1,0 +1,165 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Quatre personnes} {2|ont été tuées} lors {3|d'une attaque} au couteau {4|dans} {5|un immeuble d'appartements} {6|en Floride}, et {7|deux enfants} {8|ont été hospitalisés}.",
+    "native": "{1|Four} {2|killed} {4|in} {6|Florida} {5|apartment} {3|stabbing}, {7|two children} {8|hospitalized}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Selon} {2|la police}, {3|un homme} {4|a poignardé} {5|quatre personnes}, {6|dont trois enfants}, {7|dans un} {8|appartement} {9|en Floride}, {10|avant} {11|de} {12|tenter de} {13|se} {14|suicider}.",
+          "native": "{3|A man} {4|stabbed} {5|four people}, {6|including three children}, {7|in a} {9|Florida} {8|apartment} {11|and} {10|then} {12|tried to} {14|kill} {13|himself}, {2|police} {1|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'incident} {2|s'est produit} {3|samedi matin}.",
+          "native": "{1|The incident} {2|happened} {3|on Saturday morning}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Deux autres enfants} ont {2|été} {3|gravement} {4|blessés}.",
+          "native": "{1|Two other children} {2|were} {3|seriously} {4|hurt}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le suspect}, {2|Jonathan Haight}, âgé {3|de 38 ans}, {4|a appelé} {5|le 911} {6|et} {7|a déclaré} {8|avoir} {9|tué} {10|sa famille}.",
+          "native": "{1|The suspect}, {2|Jonathan Haight}, {3|38}, {4|called} {5|911} {6|and} {7|said} {8|he} {9|killed} {10|his family}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Lorsque} {2|la police} est {3|arrivée}, c'est {4|un enfant} qui {5|a ouvert} {6|la porte}.",
+          "native": "{1|When} {2|police} {3|arrived}, {4|a child} {5|answered} {6|the door}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Haight} {2|était} {3|en soins intensifs} {4|et} {2|se trouvait} {4|dans} {5|un état critique} {6|après} {7|s'être infligée} des {8|blessures} par arme blanche.",
+          "native": "{1|Haight} {2|was} {3|in intensive care} {4|in} {5|critical condition} {6|after} {7|self-inflicting} {8|stab wounds}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La police} {2|continue} {3|d'enquêter} pour {4|déterminer} {5|ce qui} {6|s'est passé}.",
+          "native": "{1|Police} {3|are} {2|still} {4|finding out} {5|what} {6|happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont précisé} que {3|parmi les victimes} {4|se trouvaient} {5|une femme} {6|et} {7|deux jeunes filles} {8|âgées} de {9|10} {10|et} {11|9 ans}, {12|ainsi qu'un} {13|garçon} {14|de} {15|7} {14|ans}. {16|Son frère jumeau} {17|et} {18|un autre garçon} {19|de} {20|13} {19|ans} {21|ont été blessés}.",
+          "native": "{1|They} {2|said} {3|the deaths} {4|included} {5|a woman} {6|and} {7|two girls} {8|aged} {9|10} {10|and} {11|9}, {12|plus a} {13|boy} {14|aged} {15|7}. {16|His twin brother} {17|and} {18|another boy} {19|aged} {20|13} {21|were hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les deux enfants blessés} {2|se trouvent} {3|dans un} {4|état critique mais stable} {5|à l'hôpital}.",
+          "native": "{1|The two injured children} {2|are} {3|in} {4|critical but stable condition} {5|at a hospital}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les autorités} {2|examinent} {3|la possibilité} de {4|problèmes} {5|de santé} {6|mentale}.",
+          "native": "{1|Authorities} {2|are looking into} {3|possible} {6|mental} {5|health} {4|issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un juge} {2|a ordonné} {3|à Haight} {4|de remettre} {5|ses armes}.",
+          "native": "{1|A judge} {2|ordered} {3|Haight} {4|to give up} {5|his guns}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La police} {2|a déclaré} {3|qu'elle} {4|ne pouvait pas} {5|expliquer} {6|les raisons} {7|de} {8|cette attaque}.",
+          "native": "{1|Police} {2|said} {3|they} {4|cannot} {5|say} {6|why} {8|the attack} {7|happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|continuent} de {3|recueillir} {4|des informations}.",
+          "native": "{1|They} {2|are still} {3|gathering} {4|information}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T17:45:00+00:00",
+  "id": "2026-12-27-fr-b1-four-killed-in-florida-apartment-stabbing-two-children-hospi",
+  "date": "2026-12-27",
+  "published": "2026-12-27T01:40:45+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Four killed in Florida apartment stabbing, two children hospitalized",
+    "url": "https://www.nbcmiami.com/news/local/four-killed-including-three-children-in-stabbing-in-florida-apartment/3904484/",
+    "publisher": "nbcmiami.com, fox4news.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcmiami.com",
+        "url": "https://www.nbcmiami.com/news/local/four-killed-including-three-children-in-stabbing-in-florida-apartment/3904484/",
+        "title": "Four killed, including three children, in stabbing in Florida apartment"
+      },
+      {
+        "outlet": "fox4news.com",
+        "url": "https://www.fox4news.com/news/florida-apartment-stabbings-four-dead-three-hospitalized",
+        "title": "3 children, 1 woman dead, 3 others hospitalized following stabbings at Florida apartment complex"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1347067/stabbing-four-dead-florida-man-told-911/",
+        "title": "Four dead after Florida man told 911 he 'killed his family' in stabbing over Christmas weekend, police say"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/america/three-children-and-woman-killed-two-children-injured-in-florida-stabbing-544684",
+        "title": "Three children and woman killed, two children injured in Florida stabbing"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/four-dead-florida-man-told-154246000.html",
+        "title": "Four dead after Florida man told 911 he 'killed his family' in stabbing over Christmas weekend, police say"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/4-dead-including-3-children-in-st-petersburg-florida-apartment-stabbing-suspect-hospitalised-101798305277289.html",
+        "title": "4 dead, including 3 children, in St Petersburg, Florida apartment stabbing; suspect hospitalised"
+      },
+      {
+        "outlet": "fox26houston.com",
+        "url": "https://www.fox26houston.com/news/florida-apartment-stabbings-four-dead-three-hospitalized",
+        "title": "3 children, 1 woman dead, 3 others hospitalized following stabbings at Florida apartment complex"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+        "title": "Four dead after Florida man told 911 he 'killed his family' in stabbing over Christmas weekend, police say"
+      },
+      {
+        "outlet": "1039wvbo.com",
+        "url": "https://www.1039wvbo.com/2026/12/26/multiple-dead-including-children-in-florida-domestic-incident/",
+        "title": "Multiple dead, including children, in Florida 'domestic incident'"
+      },
+      {
+        "outlet": "wsbt.com",
+        "url": "https://wsbt.com/news/nation-world/3-children-woman-killed-in-florida-stabbing-3-others-hospitalized-murder-killed-deaths-homicide-investigation-deadly-attack-st-petersburg-police-department-true-crime",
+        "title": "4 dead, including 3 children, in Florida stabbing; 3 others hospitalized: police"
+      }
+    ],
+    "outlets": 32
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

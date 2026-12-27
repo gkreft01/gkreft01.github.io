@@ -1,0 +1,165 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Fire personer} {2|ble drept} i en {3|knivstikking} i {4|en leilighet} {5|i Florida}, og {6|to barn} {7|er innlagt på sykehus}.",
+    "native": "{1|Four} {2|killed} in {5|Florida} {4|apartment} {3|stabbing}, {6|two children} {7|hospitalized}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En mann} {2|knivstakk} {3|fire personer}, {4|deriblant tre barn}, {5|i en} {6|leilighet} {7|i Florida}, {8|og} {9|forsøkte} {10|deretter} {11|å} ta sitt {12|eget} {13|liv}, {14|opplyste} {15|politiet}.",
+          "native": "{1|A man} {2|stabbed} {3|four people}, {4|including three children}, {5|in a} {7|Florida} {6|apartment} {8|and} {10|then} {9|tried} {11|to} {13|kill} {12|himself}, {15|police} {14|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hendelsen} {2|skjedde} {3|lørdag morgen}.",
+          "native": "{1|The incident} {2|happened} {3|on Saturday morning}.",
+          "notes": []
+        },
+        {
+          "target": "{1|To andre barn} {2|ble} {3|alvorlig} {4|skadet}.",
+          "native": "{1|Two other children} {2|were} {3|seriously} {4|hurt}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Den mistenkte}, {2|Jonathan Haight}, {3|38 år}, {4|ringte} {5|911} {6|og} {7|sa} at {8|han} {9|hadde drept} {10|familien sin}.",
+          "native": "{1|The suspect}, {2|Jonathan Haight}, {3|38}, {4|called} {5|911} {6|and} {7|said} {8|he} {9|killed} {10|his family}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Da} {2|politiet} {3|kom}, {4|var det et} {5|barn} som {6|åpnet} {7|døren}.",
+          "native": "{1|When} {2|police} {3|arrived}, {4|a} {5|child} {6|answered} {7|the door}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Haight} {2|var} {3|på intensivavdeling} og {2|var} {4|i kritisk tilstand} {5|etter} å {6|ha påført seg selv} {7|knivstikk}.",
+          "native": "{1|Haight} {2|was} {3|in intensive care} {4|in critical condition} {5|after} {6|self-inflicting} {7|stab wounds}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Politiet} {2|forsøker} {3|fortsatt} å {4|finne ut} {5|hva} som {6|skjedde}.",
+          "native": "{1|Police} {2|are} {3|still} {4|finding} out {5|what} {6|happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|opplyste} at {3|dødsfallene} {4|inkluderte} {5|en kvinne} {6|og} {7|to jenter}, henholdsvis {8|10} {9|og} {10|9} {11|år gamle}, {12|samt} {13|en gutt} {14|på} {15|7} {14|år}. {16|Gutten} hadde {17|en tvillingbror}, {18|og} {19|en annen gutt} {20|på} {21|13} {20|år} {22|ble skadet}.",
+          "native": "{1|They} {2|said} {3|the deaths} {4|included} {5|a woman} {6|and} {7|two girls} {11|aged} {8|10} {9|and} {10|9}, {12|plus} {13|a boy} {14|aged} {15|7}. {16|His} {17|twin brother} {18|and} {19|another boy} {20|aged} {21|13} {22|were hurt}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De to} {2|skadde} {3|barna} {4|er} {5|i kritisk}, {5|men stabil tilstand} {6|på et sykehus}.",
+          "native": "{1|The two} {2|injured} {3|children} {4|are} {5|in critical but stable condition} {6|at a hospital}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Myndighetene} {2|undersøker} om det {3|kan} være snakk om {4|psykiske} {5|problemer}.",
+          "native": "{1|Authorities} {2|are looking} into {3|possible} {4|mental health} {5|issues}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En dommer} {2|beordret} {3|Haight} {4|til å overlevere} {5|sine våpen}.",
+          "native": "{1|A judge} {2|ordered} {3|Haight} {4|to give up} {5|his guns}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politiet} {2|opplyste} at {3|de} {4|ikke kan si} {5|hvorfor} {6|angrepet} {7|fant sted}.",
+          "native": "{1|Police} {2|said} {3|they} {4|cannot say} {5|why} {6|the attack} {7|happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De} {2|samler} {3|fortsatt} {2|inn} {4|informasjon}.",
+          "native": "{1|They} are {3|still} {2|gathering} {4|information}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T17:45:00+00:00",
+  "id": "2026-12-27-no-b1-four-killed-in-florida-apartment-stabbing-two-children-hospi",
+  "date": "2026-12-27",
+  "published": "2026-12-27T01:59:30+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Four killed in Florida apartment stabbing, two children hospitalized",
+    "url": "https://www.nbcmiami.com/news/local/four-killed-including-three-children-in-stabbing-in-florida-apartment/3904484/",
+    "publisher": "nbcmiami.com, fox4news.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "nbcmiami.com",
+        "url": "https://www.nbcmiami.com/news/local/four-killed-including-three-children-in-stabbing-in-florida-apartment/3904484/",
+        "title": "Four killed, including three children, in stabbing in Florida apartment"
+      },
+      {
+        "outlet": "fox4news.com",
+        "url": "https://www.fox4news.com/news/florida-apartment-stabbings-four-dead-three-hospitalized",
+        "title": "3 children, 1 woman dead, 3 others hospitalized following stabbings at Florida apartment complex"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1347067/stabbing-four-dead-florida-man-told-911/",
+        "title": "Four dead after Florida man told 911 he 'killed his family' in stabbing over Christmas weekend, police say"
+      },
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/america/three-children-and-woman-killed-two-children-injured-in-florida-stabbing-544684",
+        "title": "Three children and woman killed, two children injured in Florida stabbing"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/four-dead-florida-man-told-154246000.html",
+        "title": "Four dead after Florida man told 911 he 'killed his family' in stabbing over Christmas weekend, police say"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/4-dead-including-3-children-in-st-petersburg-florida-apartment-stabbing-suspect-hospitalised-101798305277289.html",
+        "title": "4 dead, including 3 children, in St Petersburg, Florida apartment stabbing; suspect hospitalised"
+      },
+      {
+        "outlet": "fox26houston.com",
+        "url": "https://www.fox26houston.com/news/florida-apartment-stabbings-four-dead-three-hospitalized",
+        "title": "3 children, 1 woman dead, 3 others hospitalized following stabbings at Florida apartment complex"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+        "title": "Four dead after Florida man told 911 he 'killed his family' in stabbing over Christmas weekend, police say"
+      },
+      {
+        "outlet": "1039wvbo.com",
+        "url": "https://www.1039wvbo.com/2026/12/26/multiple-dead-including-children-in-florida-domestic-incident/",
+        "title": "Multiple dead, including children, in Florida 'domestic incident'"
+      },
+      {
+        "outlet": "wsbt.com",
+        "url": "https://wsbt.com/news/nation-world/3-children-woman-killed-in-florida-stabbing-3-others-hospitalized-murder-killed-deaths-homicide-investigation-deadly-attack-st-petersburg-police-department-true-crime",
+        "title": "4 dead, including 3 children, in Florida stabbing; 3 others hospitalized: police"
+      }
+    ],
+    "outlets": 32
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Des pirates informatiques} {2|nord-coréens} {3|ont utilisé} {4|des outils} {5|d'intelligence} artificielle {6|américains} {7|pour voler} des {8|cryptomonnaies}.",
+    "native": "{2|North Korean} {1|Hackers} {3|Used} {6|US} {5|AI} {4|Tools} {7|to Steal} {8|Crypto}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Selon un rapport}, {2|des pirates informatiques} {3|nord-coréens} {4|ont utilisé} des {5|outils d'intelligence artificielle américains} {6|pour voler} {7|plus de} {8|400} {9|millions de dollars} {10|en cryptomonnaies}.",
+          "native": "{3|North Korean} {2|hackers} {4|used} {5|US artificial intelligence tools} {6|to steal} {7|over} ${8|400} {9|million} {10|in cryptocurrency}, {1|according to a report}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selon} {2|le Wall Street Journal}, {3|les pirates informatiques} {4|ont utilisé} des {5|outils} {6|tels} que {7|ChatGPT}, {8|Gemini} {9|et} {10|Grok} {11|à plusieurs étapes de leur attaque}.",
+          "native": "{2|The Wall Street Journal} {1|says} {3|the hackers} {4|used} {5|tools} {6|like} {7|ChatGPT}, {8|Gemini}, {9|and} {10|Grok} {11|at many stages of their attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont ciblé} {3|plus de 1 400 personnes} {4|et} {5|ont volé} {6|des informations confidentielles} {7|ainsi} que de {8|l'argent}.",
+          "native": "{1|They} {2|targeted} {3|more than 1},{3|400 people} {4|and} {5|stole} {6|sensitive information} {7|and} {8|money}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le FBI} {2|a baptisé} {3|cette opération} \"{4|FaceStealer}\".",
+          "native": "{1|The FBI} {2|called} {3|the operation} '{4|FaceStealer}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a été indiqué} que {3|les pirates informatiques} {4|ont incité} {5|les victimes} {6|à participer à} {7|des appels vidéo en} {8|se faisant passer pour} {9|elles}.",
+          "native": "{1|It} {2|said} {3|the hackers} {4|tricked} {5|victims} {6|into} {7|video calls by} {8|pretending to be} {9|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont utilisé} {3|de fausses vidéos} {4|pour voler} {5|davantage} {6|d'argent} {7|et} {8|d'informations}.",
+          "native": "{1|They} {2|used} {3|fake videos} {4|to steal} {5|more} {6|money} {7|and} {8|information}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certaines victimes} {2|ont été enregistrées} {3|lors d'appels}, {4|et} {5|leurs visages} {6|ont été utilisés} {7|pour tromper} {8|d'autres} personnes.",
+          "native": "{1|Some victims} {2|were recorded} {3|during calls}, {4|and} {5|their faces} {6|were used} {7|to trick} {8|others}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les pirates} {2|informatiques} {3|ont volé} {4|des documents confidentiels}, {5|des mots de passe} {6|et} {7|des données personnelles} {8|à leurs victimes}.",
+          "native": "{1|The hackers} {3|stole} {2|corporate} {4|documents}, {5|passwords}, {6|and} {7|personal data} {8|from victims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont ciblé} {3|des employés} {4|de Binance}, {5|dont deux dirigeants}.",
+          "native": "{1|They} {2|targeted} {4|Binance} {3|employees}, {5|including two executives}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le FBI} {2|affirme} que {3|FaceStealer} {4|fait} {5|partie des} {6|efforts} {7|de la Corée} {8|du Nord} {9|pour obtenir} {10|des fonds} destinés {11|à son armée}.",
+          "native": "{1|The FBI} {2|says} {3|FaceStealer} {4|is} {5|part of} {8|North} {7|Korea's} {6|efforts} {9|to get} {10|money} {11|for its military}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certaines} {2|entreprises} {3|américaines} {2|spécialisées} {4|dans l'intelligence artificielle} {5|ont cessé} de {6|collaborer} {7|avec les pirates informatiques} {8|après} {9|avoir pris connaissance} {10|des attaques}.",
+          "native": "{1|Some} {3|US} {4|AI} {2|companies} {5|stopped} {6|helping} {7|the hackers} {8|after} {9|learning about} {10|the attacks}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-26T19:00:00+00:00",
+  "id": "2026-12-27-fr-b1-north-korean-hackers-used-us-ai-tools-to-steal-crypto",
+  "date": "2026-12-27",
+  "published": "2026-12-27T02:25:50+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "North Korean Hackers Used US AI Tools to Steal Crypto",
+    "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
+    "publisher": "tribune.com.pk, ibtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
+        "title": "North Korean hackers use US AI tools to steal over $400m in crypto: report"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/north-korean-hackers-ai-tools-binance-breach-3811301",
+        "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "thefrontierpost.com",
+        "url": "https://thefrontierpost.com/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/",
+        "title": "North Korean hackers use US AI tools to steal over $400M in crypto: Report"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981",
+        "title": "North Korean hackers use US AI tools to steal over $400M in crypto: Report"
+      },
+      {
+        "outlet": "ibtimes.com",
+        "url": "https://www.ibtimes.com/north-korean-hackers-ai-tools-binance-breach-3811301",
+        "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
