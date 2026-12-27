@@ -1,0 +1,166 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Serbien} {2|wählt in} {3|einer Präsidentschaftswahl}, {4|nachdem} eine {5|tödliche} {6|Explosion} in {7|einer Fabrik} stattgefunden hat.",
+    "native": "{1|Serbia} {2|votes in} {3|presidential election} {4|after} {5|deadly} {7|factory} {6|blast}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Serbien} {2|hält} {3|am Sonntag} {4|eine Präsidentschaftswahl} {2|ab}, {5|bei der} {6|die Wähler} {7|zwischen drei Kandidaten} {8|wählen} können.",
+          "native": "{1|Serbia} {2|is holding} {4|a presidential election} {3|on Sunday}, {5|with} {6|voters} {8|choosing} {7|between three candidates}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Abstimmung} {2|findet statt}, {3|nachdem} {4|eine verheerende Explosion} {5|in einer Sprengstofffabrik} {6|20} {7|Menschenleben} gefordert {8|und} {9|über} {10|1}.{11|700} {12|Verletzte} verursacht hat.",
+          "native": "{1|The vote} {2|comes} {3|after} {4|a deadly explosion} {5|at an explosives factory} {7|killed} {6|20} {7|people} {8|and} {12|injured} {9|over} {10|1},{11|700}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Fabrik}, {2|in der} {3|Sprengstoffe} für {4|militärische} {5|und} {6|zivile} Zwecke {7|hergestellt} wurden, {8|wurde} {9|durch die Explosion} {10|zerstört}.",
+          "native": "{1|The factory}, {2|which} {7|made} {4|military} {5|and} {6|civilian} {3|explosives}, {8|was} {10|destroyed} {9|in the blast}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Behörden} {2|haben} {3|die Ursache} {4|noch} {5|nicht} {6|gefunden}, {7|aber} {8|einige westliche Medienberichte} {9|deuten darauf hin}, dass {10|möglicherweise} {11|russische Militärnachrichtendienste} {12|dafür verantwortlich} {13|sein} {10|könnten}.",
+          "native": "{1|Authorities} {2|have} {5|not} {4|yet} {6|found} {3|the cause}, {7|but} {8|some Western media reports} {9|suggest} {11|Russian military intelligence} {10|may} {13|be} {12|responsible}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Moskau} {2|hat} {3|diese Behauptungen} {4|zurückgewiesen}.",
+          "native": "{1|Moscow} {2|has} {4|denied} {3|these claims}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Wahl} {2|wird} {3|als} {4|wichtig für} {5|die serbische Studentenbewegung} {6|angesehen}, {7|die} {8|im Oktober} {9|einen bedeutenden Erfolg} {10|errungen} hat.",
+          "native": "{1|The election} {2|is} {6|seen} {3|as} {4|important for} {5|Serbia's student movement}, {7|which} {10|won} {9|a major victory} {8|in October}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bewegung} {2|will} {3|ihren Einsatz} {4|für Demokratie} {5|und} {6|Rechtsstaatlichkeit} {7|fortsetzen}.",
+          "native": "{1|The movement} {2|wants to} {7|continue} {3|its push} {4|for democracy} {5|and} {6|the rule of law}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einer} {2|der Kandidaten}, {3|Radomir Saicic}, {4|ist} {5|Wissenschaftler} {6|und} {7|ehemaliger} {8|Präsident} {9|der Zentralbank}.",
+          "native": "{1|One} {2|of the candidates}, {3|Radomir Saicic}, {4|is} {5|a scientist} {6|and} {7|former} {9|central bank} {8|governor}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|unterstützt} {3|die Studierenden} {4|und} {5|wünscht sich}, dass {6|Serbien} {7|der Europäischen Union} {8|beitritt}.",
+          "native": "{1|He} {2|supports} {3|the students} {4|and} {5|wants} {6|Serbia} {8|to join} {7|the European Union}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|lehnt} {3|auch} {4|Sanktionen} {5|gegen Russland} {6|aufgrund des Krieges in der Ukraine} {2|ab}.",
+          "native": "{1|He} {3|also} {2|opposes} {4|sanctions} {5|on Russia} {6|over its war in Ukraine}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der derzeitige Präsident}, {2|Aleksandar Vučić}, {3|kandidiert nicht} erneut.",
+          "native": "{1|The current president}, {2|Aleksandar Vucic}, {3|is not running}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Seine Partei} {2|boykottiert} {3|die Wahl}, {4|nachdem} {5|mehrere} {6|ihrer Mitglieder} {7|festgenommen wurden}.",
+          "native": "{1|His party} {2|is boycotting} {3|the election} {4|after} {5|several of} {6|its members} {7|were detained}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Wahl} {2|könnte eine Veränderung} in {3|der Führung Serbiens} bringen, {4|da} {5|die Studentenbewegung} {6|das Ziel verfolgt}, {7|die Kontrolle} {8|über die Regierung des Landes} {9|zu übernehmen}.",
+          "native": "{1|The election} {2|could change} {3|Serbia's leadership}, {4|as} {5|the student movement} {6|aims} {9|to take} {7|control} {8|of the country's government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Ergebnisse} {2|werden zeigen}, {3|ob} {4|die Bewegung} {5|ihren Einfluss in} {6|der serbischen Politik} {7|aufrechterhalten kann}.",
+          "native": "{1|The results} {2|will show} {3|whether} {4|the movement} {7|can continue} {5|its influence in} {6|Serbian politics}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T05:30:00+00:00",
+  "id": "2026-12-27-de-b1-serbia-votes-in-presidential-election-after-deadly-factory-b",
+  "date": "2026-12-27",
+  "published": "2026-12-27T12:47:40+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbia votes in presidential election after deadly factory blast",
+    "url": "https://www.ghanamma.com/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts-8/",
+    "publisher": "ghanamma.com, euronews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts-8/",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+        "title": "Serbians head to the polls as voting gets underway in presidential election"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "rte.ie",
+        "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/",
+        "title": "Serbia votes for president in shadow of deadly blast"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/serbia-votes-for-president-in-shadow-of-deadly-factory-blast",
+        "title": "Serbia votes for president in shadow of deadly factory blast"
+      },
+      {
+        "outlet": "timesofmalta.com",
+        "url": "https://timesofmalta.com/article/serbia-votes-president-shadow-deadly-factory-blast.1139092",
+        "title": "Serbia votes for president in shadow of deadly factory blast"
+      },
+      {
+        "outlet": "news.az",
+        "url": "https://news.az/news/whats-next-for-serbia-after-the-presidential-election",
+        "title": "What's next for Serbia after the presidential election?"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article_32d4e1cd-aa25-57d0-b5f2-9e10d8d0468e.html",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/national/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article_00c24f7b-23d6-55c9-a4b0-f4af0e83190b.html",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "stcatharinesstandard.ca",
+        "url": "https://www.stcatharinesstandard.ca/news/world/europe/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article_d0bcdd0d-65dd-56fa-bc2c-7414479a91fe.html",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      }
+    ],
+    "outlets": 69
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,146 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Die US-Militärs} haben {2|Flugzeuge} {3|in der Nähe} von {4|Kuba} {5|verlegt}, {6|da} {7|die Spannungen} {8|zunehmen}.",
+    "native": "{1|US military} {5|moves} {2|planes} {3|near} {4|Cuba} {6|as} {7|tensions} {8|rise}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Laut Flugdaten} {2|hat} {3|das US-Militär} {4|mindestens 22 Tankflugzeuge} {5|nach Florida} {6|verlegt}, in {7|der Nähe} {8|von Kuba}.",
+          "native": "{3|The US military} {2|has} {6|moved} {4|at least 22 tanker planes} {5|to Florida}, {7|close} {8|to Cuba}, {1|according to flight data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Drei} {2|Flugzeuge}, die für {3|Such}- {3|und Rettungsaktionen} eingesetzt werden, {4|flogen} {5|ebenfalls} {6|zu den Florida Keys}.",
+          "native": "{1|Three} {3|search-and-rescue} {2|planes} {5|also} {4|flew} {6|to the Florida Keys}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein großes} {2|Schiff} {3|der US-Marine} {4|wurde} {5|in der Nähe} {6|der Südostküste Kubas} {7|gesichtet}.",
+          "native": "{1|A large} {3|US Navy} {2|ship} {4|was} {7|seen} {5|near} {6|Cuba's southeast coast}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das US-Militär} {2|hat nicht mitgeteilt}, {3|warum} {4|die Flugzeuge} {5|umstationiert wurden}.",
+          "native": "{1|The US military} {2|did not say} {3|why} {4|the planes} {5|were moved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein Sprecher} {2|gab an}, dass {3|er} {4|weder} den {5|Standort} {6|noch} {7|den Zweck} {8|militärischer Einheiten} {9|bestätigen} {4|könne}.",
+          "native": "{1|A spokesperson} {2|said} {3|they} {4|cannot} {9|confirm} {5|the location} {6|or} {7|purpose} {8|of military assets}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Flugzeuge} {2|landeten} {3|auf Militärstützpunkten in Tampa und Jacksonville}.",
+          "native": "{1|The planes} {2|landed} {3|at bases in Tampa and Jacksonville}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige} waren {2|aus so weit entfernten Gegenden} {3|wie} dem {4|Bundesstaat Washington} {5|angereist}.",
+          "native": "{1|Some} {5|flew} {2|from as far} {3|as} {4|Washington state}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der US-Präsident Trump} {2|sagte}, {3|er} {4|werde} {5|bald} {6|entscheiden}, {7|ob} {8|militärische Maßnahmen} {9|gegen Kuba} {10|erforderlich sind}.",
+          "native": "{1|US President Trump} {2|said} {3|he} {4|would} {6|decide} {5|soon} {7|if} {8|military action} {9|against Cuba} {10|is needed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der kubanische Staatschef} {2|sagte}, {3|er} {4|wolle keinen} {5|Krieg}, {6|warnte} {7|aber}, dass {8|es} {9|für jeden Angreifer} {10|sehr schwierig} {11|werden würde}.",
+          "native": "{1|Cuba's leader} {2|said} {3|he} {4|does not want} {5|a war} {7|but} {6|warned} {8|it} {11|would be} {10|very hard} {9|for any attacker}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die USA} {2|haben} {3|auch} {4|den Transport} von {5|Treibstoff} {4|nach} {6|Kuba} {7|über} {8|einen} {9|Hafen} in {10|der Dominikanischen Republik} {11|unterbunden}, {7|indem} sie diesen Hafen {12|beschlagnahmt} {2|haben}.",
+          "native": "{1|The US} {2|has} {3|also} {11|stopped} {5|fuel} {4|from reaching} {6|Cuba} {7|through} {8|a} {10|Dominican} {9|port} {12|seizure}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T03:30:00+00:00",
+  "id": "2026-12-27-de-b1-us-military-moves-planes-near-cuba-as-tensions-rise",
+  "date": "2026-12-27",
+  "published": "2026-12-27T13:31:17+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "US military moves planes near Cuba as tensions rise",
+    "url": "http://www.caribbeanherald.com/news/279527231/at-least-22-analysis-tracks-wave-of-us-military-aircraft-near-cuba",
+    "publisher": "caribbeanherald.com, hindustantimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "caribbeanherald.com",
+        "url": "http://www.caribbeanherald.com/news/279527231/at-least-22-analysis-tracks-wave-of-us-military-aircraft-near-cuba",
+        "title": "'At least 22': Analysis tracks wave of US military aircraft near Cuba"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/florida-official-calls-cuba-a-national-security-threat-as-trump-weighs-military-action-101798358851610.html",
+        "title": "Florida official calls Cuba a 'national security threat' as Trump weighs military action"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/tensions-with-cuba-remain-high-as-trump-weighs-possible-military-action/",
+        "title": "Tensions With Cuba Remain High As Trump Weighs Possible Military Action"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/defence/capturing-cuba-wave-of-us-military-aircraft-positioned-in-florida/articleshow/137073603.cms",
+        "title": "Capturing Cuba? Wave of US military aircraft positioned in Florida"
+      },
+      {
+        "outlet": "jamaicaobserver.com",
+        "url": "https://www.jamaicaobserver.com/2026/12/26/wave-us-military-aircraft-positioning-near-cuba/",
+        "title": "Wave of US military aircraft positioning near Cuba"
+      },
+      {
+        "outlet": "citizen.co.za",
+        "url": "https://www.citizen.co.za/news/news-world/wave-of-us-military-aircraft-positioning-near-cuba/",
+        "title": "Wave of US military aircraft positioning near Cuba"
+      },
+      {
+        "outlet": "islamicinvitationturkey.com",
+        "url": "https://www.islamicinvitationturkey.com/us-deploys-dozens-of-refueling-aircraft-to-florida-near/",
+        "title": "US Deploys Dozens of Refueling Aircraft to Florida Near Cuba"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/us-tanker-count-near-cuba-rises-to-22-as-trump-weighs-possible-military-action-101798344490839.html",
+        "title": "US tanker count near Cuba rises to 22 as Trump weighs possible military action"
+      },
+      {
+        "outlet": "slguardian.org",
+        "url": "https://slguardian.org/us-warship-off-cuba-raises-fears-of-military-action-as-trump-weighs-options/",
+        "title": "US warship off Cuba raises fears of military action as Trump weighs options"
+      },
+      {
+        "outlet": "yahoo.com",
+        "url": "https://www.yahoo.com/news/us/articles/wave-us-military-aircraft-positioning-225404330.html",
+        "title": "Wave of US military aircraft positioning near Cuba: AFP analysis"
+      }
+    ],
+    "outlets": 11
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

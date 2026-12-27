@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Israel} {2|drepte} {3|Hezbollahs} {4|sjef} for staben i et {5|angrep i Beirut}.",
+    "native": "{1|Israel} {2|Kills} {3|Hezbollah} {4|Chief of Staff} {5|in Beirut Strike}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Israel} {2|opplyste} at {3|de} {4|hadde drept} {5|Hezbollahs sjef} {6|for staben}, {7|Bilal Abu Issa}, {8|i et luftangrep nær Beirut}.",
+          "native": "{1|Israel} {2|said} {3|it} {4|killed} {5|Hezbollah's chief} {6|of staff}, {7|Bilal Abu Issa}, {8|in an airstrike near Beirut}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepet} {2|skjedde} {3|lørdag}.",
+          "native": "{1|The attack} {2|happened} {3|on Saturday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det israelske militæret} {2|opplyste} at {3|angrepet} {4|var} {5|for å fjerne} {6|en umiddelbar trussel}.",
+          "native": "{1|The Israeli military} {2|said} {3|the strike} {4|was} {5|to remove} {6|an immediate threat}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Hezbollah} {2|bekreftet at} {3|Abu} {4|Issa} {5|var død}.",
+          "native": "{1|Hezbollah} {2|confirmed} {3|Abu} {4|Issa's} {5|death}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepet} {2|rammet} {3|en leilighet} {4|i Doha al-Hoss}, {5|sør} {6|for Beirut}.",
+          "native": "{1|The strike} {2|hit} {3|an apartment} {4|in Doha al-Hoss}, {5|south} {6|of Beirut}.",
+          "notes": []
+        },
+        {
+          "target": "Det {1|ble} {2|ikke} {3|umiddelbart} {4|delt} {2|noen} {5|offisielle} {6|opplysninger} {7|om} eventuelle {8|skader}.",
+          "native": "{2|No} {5|official} {6|information} {7|about} {8|injuries} {1|was} {4|shared} {3|right away}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det israelske militæret} {2|opplyste} at {3|operasjonen} {4|var planlagt} {5|i samarbeid med USA}.",
+          "native": "{1|The Israeli military} {2|said} {3|the operation} {4|was planned} {5|with the United States}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Abu Issa} {2|ble utnevnt til} {3|sjef for} {4|staben i Hezbollah} {5|i november 2025}, {6|etter at} {7|hans forgjenger} {8|ble drept}.",
+          "native": "{1|Abu Issa} {2|became} {4|Hezbollah's} {3|chief of} {4|staff} {5|in November 2025} {6|after} {7|his predecessor} {8|was killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|var} {3|ansvarlig for} å {4|gjenoppbygge} {5|gruppens militære styrke}.",
+          "native": "{1|He} {2|was} {3|in charge of} {4|rebuilding} {5|the group's military strength}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Israel} {2|sa} at {3|han} {4|tidligere} {5|i år} {6|orkestrerte} {7|angrep} {8|mot dem}.",
+          "native": "{1|Israel} {2|said} {3|he} {6|directed} {7|attacks} {8|against them} {4|earlier} {5|this year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepet} {2|var} {3|det} {4|nærmeste} {5|Beirut} har {6|vært} {7|siden} {8|fredsavtalen} {9|ble inngått} {10|i juni}.",
+          "native": "{1|The strike} {2|was} {3|the} {4|closest} {6|to} {5|Beirut} {7|since} {8|a peace deal} {9|was reached} {10|in June}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T00:45:00+00:00",
+  "id": "2026-12-27-no-b1-israel-kills-hezbollah-chief-of-staff-in-beirut-strike",
+  "date": "2026-12-27",
+  "published": "2026-12-27T13:23:12+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Israel Kills Hezbollah Chief of Staff in Beirut Strike",
+    "url": "https://english.news.cn/20261227/e410a222762f41bab98f218438a0b299/c.html",
+    "publisher": "english.news.cn, azernews.az",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "english.news.cn",
+        "url": "https://english.news.cn/20261227/e410a222762f41bab98f218438a0b299/c.html",
+        "title": "Israel confirms killing of Hezbollah military chief in strike near Beirut-Xinhua"
+      },
+      {
+        "outlet": "azernews.az",
+        "url": "https://www.azernews.az/region/269976.html",
+        "title": "Hezbollah confirms killing of chief of staff in Israeli strike on Beirut"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2026/12/26/Israeli_military_says_it_struck_Hezbollah_chief_of_staff_nea/",
+        "title": "Israeli military says it struck Hezbollah chief of staff near Beirut"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "http://www.jpost.com/israel-news/defense-news/article-919420",
+        "title": "IDF strikes Hezbollah chief of staff near Beirut, fate unclear"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+        "title": "Israel targets Hezbollah chief of staff in Lebanon as Tel Aviv protesters clash with police"
+      },
+      {
+        "outlet": "rnz.co.nz",
+        "url": "https://www.rnz.co.nz/news/world/3371279/israeli-military-says-it-struck-hezbollah-s-chief-of-staff",
+        "title": "Israeli military says it struck Hezbollah's chief of staff"
+      },
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324668-israel-says-struck-hezbollah-chief-of-staff-south-of-beirut",
+        "title": "Israel says struck Hezbollah 'chief of staff' south of Beirut"
+      },
+      {
+        "outlet": "politicalwire.com",
+        "url": "https://politicalwire.com/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff/",
+        "title": "Israel Says It Targeted Hezbollah's Chief of Staff"
+      },
+      {
+        "outlet": "israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/news/439610",
+        "title": "From Radwan deputy to Hezbollah chief of staff: Who is Bilal Abu Issa?"
+      },
+      {
+        "outlet": "yalibnan.com",
+        "url": "https://yalibnan.com/2026/12/27/israel-strikes-hezbollahs-top-military-wing-commander-chief-of-staff-bilal-abu-issa/",
+        "title": "Israel strikes Hezbollah's top military wing commander chief of staff Bilal Abu Issa"
+      }
+    ],
+    "outlets": 49
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
