@@ -1,0 +1,141 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google DeepMind} {2|ha implementato} {3|misure di sicurezza} {2|aggiuntive} {4|nei} {5|modelli} {6|Gemini} {7|per mitigare} {8|i rischi} legati {9|alla crittografia}.",
+    "native": "{1|Google DeepMind} {2|Adds} {3|Safeguards} {4|to} {6|Gemini} {5|Models} {7|Over} {9|Encryption} {8|Risks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google DeepMind} {2|ha implementato} {3|nuove} {4|misure} {5|di sicurezza} {6|nei suoi modelli Gemini}, {6|Carbon e Neon}, {7|per impedire} {8|agli utenti} {9|di compromettere} {10|i sistemi} {11|di crittografia}.",
+          "native": "{1|Google DeepMind} {2|has added} {3|new} {5|security} {4|measures} {6|to its Gemini models}, {6|Carbon and Neon}, {7|to stop} {8|users} {9|from breaking} {11|encryption} {10|systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'azienda} {2|ha dichiarato} che {3|questa decisione} è stata presa {4|in seguito} {5|a crescenti preoccupazioni} {6|riguardo al rischio} che {7|i modelli} {8|di intelligenza artificiale} {9|possano compromettere} {10|la sicurezza digitale}.",
+          "native": "{1|The company} {2|said} {3|this} {4|follows} {5|growing worries} {6|about} {8|AI} {7|models} {9|threatening} {10|digital security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le modifiche} {2|sono state annunciate} {3|il 27 dicembre} {4|tramite un} {5|post} {6|sul blog}.",
+          "native": "{1|The changes} {2|were announced} {3|on December 27} {4|in a} {6|blog} {5|post}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il} {2|laboratorio} {3|di intelligenza artificiale} {4|sta} {5|inoltre} {6|aggiornando} {7|la sua politica} {8|per specificare} {9|chiaramente} che {10|gli utenti} {11|non possono utilizzare} {12|i modelli} {13|per indebolire} {14|i software} {15|di crittografia}.",
+          "native": "{1|The} {3|AI} {2|lab} {4|is} {5|also} {6|updating} {7|its policy} {8|to} {9|clearly} {8|say} {10|users} {11|cannot use} {12|the models} {13|to weaken} {15|encryption} {14|software}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tuttavia}, {2|l'azienda} {3|non ha menzionato} {4|alcuna sanzione} {5|per chi non rispetta le regole}.",
+          "native": "{1|However}, {2|the company} {3|did not mention} {4|any penalties} {5|for breaking the rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli esperti} {2|di sicurezza informatica} {3|possono} {4|ancora} {5|utilizzare} {6|Gemini} {7|per facilitare} {8|la transizione} {9|verso} {10|metodi} {11|di crittografia} più {12|robusti}, {13|come} {14|la crittografia post-quantistica}.",
+          "native": "{2|Cybersecurity} {1|experts} {3|can} {4|still} {5|use} {6|Gemini} {7|to help} {8|switch} {9|to} {12|stronger} {11|encryption} {10|methods}, {13|like} {14|post-quantum cryptography}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La decisione} è stata presa {2|in} {3|seguito} a {4|un avvertimento} {5|dell'Agenzia} per la {6|Sicurezza} {7|Nazionale} {8|degli Stati Uniti} {9|riguardo ai rischi per} {10|i sistemi} {11|di sicurezza}.",
+          "native": "{1|The move} {2|comes} {3|after} the {8|US} {7|National} {6|Security} {5|Agency} {4|warned} {9|about risks to} {11|secure} {10|systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|e} {3|altre aziende tecnologiche} {4|hanno sollecitato} {5|un'adozione più rapida} {6|della crittografia post-quantistica}.",
+          "native": "{1|Google} {2|and} {3|other tech companies} {4|urged} {5|faster use} {6|of post-quantum encryption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|DeepMind} {2|ha dichiarato} che {3|le nuove regole} {4|non impediranno} {5|le attività di sicurezza legittime}, {6|ma} {7|mirano} {8|a prevenire} {9|utilizzi dannosi}.",
+          "native": "{1|DeepMind} {2|said} {3|the new rules} {4|will not stop} {5|legitimate security work}, {6|but} they {7|aim} {8|to stop} {9|harmful use}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'azienda} {2|non ha specificato} {3|come} {4|verificherà} {5|il rispetto} {6|delle} {7|regole} {8|o} quali saranno {9|le conseguenze} per {10|gli utenti} {11|che} {12|le} {13|ignorano}.",
+          "native": "{1|The company} {2|did not say} {3|how} it {4|will check for} {7|rule} {5|breaks} {8|or} {9|punish} {10|users} {11|who} {13|ignore} {6|the} new {12|rules}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T06:15:00+00:00",
+  "id": "2026-12-28-it-b2-google-deepmind-adds-safeguards-to-gemini-models-over-encryp",
+  "date": "2026-12-28",
+  "published": "2026-12-28T13:41:34+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks",
+    "url": "https://trak.in/stories/google-deepmind-adds-safeguards-gemini-models-encryption-risks/",
+    "publisher": "trak.in, adgully.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "trak.in",
+        "url": "https://trak.in/stories/google-deepmind-adds-safeguards-gemini-models-encryption-risks/",
+        "title": "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks"
+      },
+      {
+        "outlet": "adgully.com",
+        "url": "https://www.adgully.com/post/25472/google-deepmind-adds-security-safeguards-to-gemini-models-over-encryption-risks",
+        "title": "Google DeepMind adds security safeguards to Gemini models over encryption risks"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html",
+        "title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1854340.html",
+        "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/google-deepmind-rolls-out-new-gemini-safeguards-to-prevent-ai-powered-cyber-threats",
+        "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats"
+      },
+      {
+        "outlet": "ianslive.in",
+        "url": "https://ianslive.in/google-deepmind-rolls-out-new-gemini-safeguards-to-prevent-ai-powered-cyber-threats--20261228102004",
+        "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats"
+      },
+      {
+        "outlet": "adgully.com",
+        "url": "https://www.adgully.com/post/25472/google-deepmind-adds-security-safeguards-to-gemini-models-over-encryption-risks",
+        "title": "Google DeepMind adds security safeguards to Gemini models over encryption risks"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/google-deepmind-rolls-out-new-gemini-safeguards-to-prevent-ai-misuse-in-breaking-encryption",
+        "title": "Google DeepMind Rolls Out New Gemini Safeguards To Prevent AI Misuse In Breaking Encryption"
+      },
+      {
+        "outlet": "trak.in",
+        "url": "https://trak.in/stories/google-deepmind-adds-safeguards-gemini-models-encryption-risks/",
+        "title": "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

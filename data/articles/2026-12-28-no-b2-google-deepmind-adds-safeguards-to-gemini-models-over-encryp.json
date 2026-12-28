@@ -1,0 +1,141 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google DeepMind} {2|legger til} {3|sikkerhetsmekanismer} {4|i Gemini-modellene} for å {5|redusere} {6|risikoen} knyttet {7|til kryptering}.",
+    "native": "{1|Google DeepMind} {2|Adds} {3|Safeguards} {4|to Gemini Models} {5|Over} {7|Encryption} {6|Risks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google DeepMind} {2|har implementert} {3|nye sikkerhetstiltak} {4|i sine Gemini-modeller}, {4|Carbon og Neon}, {5|for å hindre} {6|brukere i} å {7|omgå} {8|krypteringssystemer}.",
+          "native": "{1|Google DeepMind} {2|has added} {3|new security measures} {4|to its Gemini models}, {4|Carbon and Neon}, {5|to stop} {6|users from} {7|breaking} {8|encryption systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|opplyste} at {3|dette} kommer {4|som følge} av {5|økende bekymringer} {6|rundt} hvordan kunstig {7|intelligens} ({7|KI})-{8|modeller} kan utgjøre en {9|trussel} {10|mot digital sikkerhet}.",
+          "native": "{1|The company} {2|said} {3|this} {4|follows} {5|growing worries} {6|about} {7|AI} {8|models} {9|threatening} {10|digital security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Endringene} {2|ble kunngjort} {3|27}. {3|desember} {4|i et blogginnlegg}.",
+          "native": "{1|The changes} {2|were announced} {3|on December 27} {4|in a blog post}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|AI-laboratoriet} {2|oppdaterer} {3|også} {4|sin retningslinje} {5|for å} {6|tydelig} {7|fastslå} at {8|brukere} {9|ikke kan bruke} {10|modellene} {11|til å svekke} {12|krypteringsprogramvare}.",
+          "native": "{1|The AI lab} is {3|also} {2|updating} {4|its policy} {5|to} {6|clearly} {7|say} {8|users} {9|cannot use} {10|the models} {11|to weaken} {12|encryption software}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Imidlertid} {2|nevnte ikke} {3|selskapet} {4|noen straffer} {5|for brudd} {6|på reglene}.",
+          "native": "{1|However}, {3|the company} {2|did not mention} {4|any penalties} {5|for breaking} {6|the rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sikkerhetseksperter} {2|kan} {3|fortsatt} {4|bruke} {5|Gemini} {6|for å hjelpe til} med {7|overgangen} {8|til sterkere krypteringsmetoder}, {9|som for eksempel} {10|post-kvantekryptografi}.",
+          "native": "{1|Cybersecurity experts} {2|can} {3|still} {4|use} {5|Gemini} {6|to help} {7|switch} {8|to stronger encryption methods}, {9|like} {10|post-quantum cryptography}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dette tiltaket} {2|kommer} {3|etter at} {4|det amerikanske nasjonale sikkerhetsbyrået} {5|advarte} {6|om risikoer} {7|for sikre} {8|systemer}.",
+          "native": "{1|The move} {2|comes} {3|after} {4|the US National Security Agency} {5|warned} {6|about risks} {7|to secure} {8|systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|og} {3|andre teknologiselskaper} {4|oppfordrer til} en {5|raskere implementering} {6|av} {7|krypteringsteknologi} som er motstandsdyktig {8|mot kvantedatamaskiner}.",
+          "native": "{1|Google} {2|and} {3|other tech companies} {4|urged} {5|faster use} {6|of} {8|post-quantum} {7|encryption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|DeepMind} {2|sa at} {3|de nye reglene} {4|ikke vil hindre} {5|legitimt sikkerhetsarbeid}, {6|men} at {7|de} {8|har som mål} {9|å forhindre} {10|skadelig bruk}.",
+          "native": "{1|DeepMind} {2|said} {3|the new rules} {4|will not stop} {5|legitimate security work}, {6|but} {7|they} {8|aim} {9|to stop} {10|harmful use}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|opplyste ikke} {3|hvordan} {4|de} {5|vil kontrollere} {6|om reglene overholdes}, {7|eller} hvordan de {8|vil straffe} {9|brukere} {10|som} {11|ignorerer} {12|de nye reglene}.",
+          "native": "{1|The company} {2|did not say} {3|how} {4|it} {5|will check} {6|for rule breaks} {7|or} {8|punish} {9|users} {10|who} {11|ignore} {12|the new rules}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T06:15:00+00:00",
+  "id": "2026-12-28-no-b2-google-deepmind-adds-safeguards-to-gemini-models-over-encryp",
+  "date": "2026-12-28",
+  "published": "2026-12-28T13:50:35+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks",
+    "url": "https://trak.in/stories/google-deepmind-adds-safeguards-gemini-models-encryption-risks/",
+    "publisher": "trak.in, adgully.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "trak.in",
+        "url": "https://trak.in/stories/google-deepmind-adds-safeguards-gemini-models-encryption-risks/",
+        "title": "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks"
+      },
+      {
+        "outlet": "adgully.com",
+        "url": "https://www.adgully.com/post/25472/google-deepmind-adds-security-safeguards-to-gemini-models-over-encryption-risks",
+        "title": "Google DeepMind adds security safeguards to Gemini models over encryption risks"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html",
+        "title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1854340.html",
+        "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/google-deepmind-rolls-out-new-gemini-safeguards-to-prevent-ai-powered-cyber-threats",
+        "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats"
+      },
+      {
+        "outlet": "ianslive.in",
+        "url": "https://ianslive.in/google-deepmind-rolls-out-new-gemini-safeguards-to-prevent-ai-powered-cyber-threats--20261228102004",
+        "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats"
+      },
+      {
+        "outlet": "adgully.com",
+        "url": "https://www.adgully.com/post/25472/google-deepmind-adds-security-safeguards-to-gemini-models-over-encryption-risks",
+        "title": "Google DeepMind adds security safeguards to Gemini models over encryption risks"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/tech/google-deepmind-rolls-out-new-gemini-safeguards-to-prevent-ai-misuse-in-breaking-encryption",
+        "title": "Google DeepMind Rolls Out New Gemini Safeguards To Prevent AI Misuse In Breaking Encryption"
+      },
+      {
+        "outlet": "trak.in",
+        "url": "https://trak.in/stories/google-deepmind-adds-safeguards-gemini-models-encryption-risks/",
+        "title": "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks"
+      }
+    ],
+    "outlets": 7
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

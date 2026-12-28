@@ -1,0 +1,155 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Singapur} {2|impone} {3|fuertes} {2|multas} {4|por} {5|transferencias} {6|ilegales} de datos {7|a servidores}.",
+    "native": "{1|Singapore} {2|Charges} {3|Megaspeed} {4|Over} {6|Illegal} {7|Server} {5|Transfers}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Los fiscales} {2|de Singapur} {3|acusaron} a la empresa {4|Megaspeed International} {5|de delitos financieros} {6|el 28 de diciembre de 2026}.",
+          "native": "{2|Singapore} {1|prosecutors} {3|have charged} {4|Megaspeed International} {5|with financial crimes} {6|on December 28}, {6|2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|se enfrenta} a {3|dos cargos} {4|relacionados} {5|con la supuesta transferencia ilegal} {6|de servidores} que {7|contienen} {8|chips} {9|de Nvidia}.",
+          "native": "{1|The company} {2|faces} {3|two charges} {4|related} {5|to the alleged illegal transfer} {6|of servers} {7|containing} {9|Nvidia} {8|chips}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El caso} {2|ha sido pospuesto} {3|hasta} el {4|22 de} {5|febrero} {6|para} que {7|Megaspeed} {8|revise} {9|los cargos}.",
+          "native": "{1|The case} {2|has been delayed} {3|until} {5|February} {4|22} {6|for} {7|Megaspeed} {8|to review} {9|the charges}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los servidores}, {2|cuyo valor} se estima {3|en aproximadamente 161},{4|84} {5|millones de dólares}, {6|fueron transferidos} {7|a través} de {8|una red} que {9|involucraba} a las empresas {10|Aperia International} {11|y} {12|Superphi Pte}.",
+          "native": "{1|The servers}, {2|valued} {3|at about} ${3|161}.{4|84} {5|million}, {6|were transferred} {7|through} {8|a network} {9|involving} {10|Aperia International} {11|and} {12|Superphi Pte}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ltd}. {2|Los fiscales} {3|afirman} que {4|los servidores} {5|son} {6|producto} {7|de actividades ilícitas}, {8|lo que} {9|ha llevado} {10|a los cargos presentados} {11|en virtud de} {12|la ley de confiscación de Singapur}.",
+          "native": "{1|Ltd}. {2|Prosecutors} {3|say} {4|the servers} {5|are} {6|benefits} {7|from criminal conduct}, {8|which} {9|led} {10|to the charges} {11|under} {12|Singapore’s confiscation law}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Megaspeed} {2|no ha sido condenada} {3|y} {4|el caso} {5|aún} {6|está} {7|bajo investigación}.",
+          "native": "{1|Megaspeed} {2|has not been convicted} {3|and} {4|the case} {6|is} {5|still} {7|under investigation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Las acusaciones} {2|se refieren al} {3|fraude} {4|y a} {5|la forma} en que {6|se adquirieron} {7|y} {8|trasladaron} {9|los servidores}, {10|y no} {11|a} {12|la violación} de {13|las normas} de {14|exportación} de {15|Estados} {16|Unidos}.",
+          "native": "{1|The charges} {2|are about} {3|fraud} {4|and} {5|how} {9|the servers} {6|were bought} {7|and} {8|moved}, {10|not} {11|about} {12|breaking} {15|U}.{16|S}. {14|export} {13|rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El caso} {2|forma} {3|parte} {4|de una investigación más amplia} {5|sobre} {6|el flujo} {7|de chips de Nvidia} {8|hacia China}.",
+          "native": "{1|The case} {2|is} {3|part} {4|of a wider probe} {5|into} {6|the movement} {7|of Nvidia chips} {8|to China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La policía de Singapur} {2|declaró que} {3|la investigación} {4|es} {5|compleja} {6|e} {7|involucra a} {8|varios países}.",
+          "native": "{1|Singapore police} {2|said} {3|the investigation} {4|is} {5|complex} {6|and} {7|involves} {8|multiple countries}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En la investigación}, {2|se han imputado} a {3|siete empresas} {4|y} {5|a cinco personas}.",
+          "native": "{3|Seven companies} {4|and} {5|five people} {2|have been charged} {1|in the investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los servidores} {2|fueron adquiridos} {3|a empresas como Dell y Asus}, {4|y} {5|la policía} {6|está} {7|investigando} {8|posibles declaraciones falsas} {9|realizadas} {10|durante las compras}.",
+          "native": "{1|The servers} {2|were bought} {3|from companies like Dell and Asus}, {4|and} {5|police} {6|are} {7|looking into} {8|false declarations} {9|made} {10|during the purchases}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T03:15:00+00:00",
+  "id": "2026-12-28-es-b2-singapore-charges-megaspeed-over-illegal-server-transfers",
+  "date": "2026-12-28",
+  "published": "2026-12-28T13:00:07+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Singapore Charges Megaspeed Over Illegal Server Transfers",
+    "url": "https://www.hurriyetdailynews.com/singapore-charges-megaspeed-with-financial-crimes-231095",
+    "publisher": "hurriyetdailynews.com, el-balad.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "hurriyetdailynews.com",
+        "url": "https://www.hurriyetdailynews.com/singapore-charges-megaspeed-with-financial-crimes-231095",
+        "title": "Singapore charges Megaspeed with financial crimes"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://el-balad.com/17080367",
+        "title": "Megaspeed charged in Singapore over $162M Nvidia servers"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+        "title": "Former Nvidia customer Megaspeed International charged over alleged criminal proceeds"
+      },
+      {
+        "outlet": "bbc.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1355645/singapore-becomes-first-country-charge-megaspeed-nvidia/",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+      },
+      {
+        "outlet": "cnbc.com",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "title": "Singapore charges Megaspeed over $161.84 million in alleged criminal proceeds"
+      },
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/singapore-charges-megaspeed-with-financial-crimes",
+        "title": "Singapore charges Megaspeed with financial crimes"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
+        "title": "Singapore charges Megaspeed, firm linked to Nvidia chip-smuggling scandal"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/Singapore-to-Examine-Megaspeed-as-U-S-Investigates-Chip-Sales-1790043",
+        "title": "Singapore to Examine Megaspeed as U.S. Investigates Chip Sales"
+      },
+      {
+        "outlet": "thedailystar.net",
+        "url": "https://www.thedailystar.net/business/global-economy/news/singapore-charges-megaspeed-financial-crimes-4371586",
+        "title": "Singapore charges Megaspeed with financial crimes"
+      }
+    ],
+    "outlets": 78
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

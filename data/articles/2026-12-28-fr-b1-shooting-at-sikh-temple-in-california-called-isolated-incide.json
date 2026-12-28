@@ -1,0 +1,161 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Fusillade} {2|dans un temple sikh en Californie} : {3|l'incident} {4|est qualifié} {5|d'isolement}.",
+    "native": "{1|Shooting} {2|at Sikh Temple in California} {4|Called} {5|Isolated} {3|Incident}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Selon} {2|les autorités}, {3|une fusillade} {4|dans un} {5|lieu} {6|de culte} {7|sikh} {8|en Californie} {9|a fait} {10|six} {11|blessés}.",
+          "native": "{3|A shooting} {4|at a} {7|Sikh} {5|place} {6|of worship} {8|in California} {9|left} {10|six} {11|people hurt}, {2|officials} {1|say}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'attaque} {2|a eu lieu} {3|dimanche} {4|dans un temple situé à French Camp}.",
+          "native": "{1|The attack} {2|happened} {3|on Sunday} {4|at a temple in French Camp}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les autorités} {2|ont qualifié} {3|cet} {4|incident d'événement} « {5|isolé} » {6|et} « {7|ciblé} ».",
+          "native": "{1|Authorities} {2|called} {3|it} an '{5|isolated}' {6|and} '{7|targeted}' {4|event}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une personne} {2|a été arrêtée}, {3|mais} {4|son identité} {5|n'a pas été divulguée}.",
+          "native": "{1|A person} {2|has been arrested}, {3|but} {4|their name} {5|was not shared}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le} {2|bureau} du {3|shérif} du {4|comté} de {5|San} {6|Joaquin} {7|a déclaré} que {8|la raison} {9|de la fusillade} {10|n'est pas} encore {11|claire}.",
+          "native": "{1|The} {5|San} {6|Joaquin} {4|County} {3|Sheriff’s} {2|Office} {7|said} {8|the reason} {9|for the shooting} {10|is not} {11|clear}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|continuent} {3|d'enquêter} {4|sur ce qui s'est passé}.",
+          "native": "{1|They} {2|are still} {3|looking} {4|into what happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} ont {2|d'abord} {3|déclaré} que {4|sept personnes} {5|avaient été transportées} {6|à l'hôpital}, {7|mais} ont {8|ensuite} {9|corrigé} {10|ce chiffre} {11|en six}.",
+          "native": "{1|They} {2|first} {3|said} {4|seven people} {5|were taken} {6|to the hospital}, {7|but} {8|later} {9|changed} {10|that} {11|to six}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le bureau du shérif} {2|a déclaré} {3|qu'il n'y avait aucun} {4|danger} {5|pour le public}.",
+          "native": "{1|The sheriff’s office} {2|said} {3|there is no} {4|danger} {5|to the public}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Des policiers} {2|de différentes unités} {3|participent} {4|à l'enquête}.",
+          "native": "{1|Police} {2|from several groups} {3|are helping} {4|with the investigation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le futur gouverneur} {2|de Californie}, {3|Xavier} {4|Becerra}, {5|et} {6|la députée Doris Matsui} ont {7|tous deux} {8|exprimé} {9|leurs} {10|condoléances} {11|aux victimes}.",
+          "native": "{2|California} {1|Governor-elect} {3|Xavier} {4|Becerra} {5|and} {6|Congresswoman Doris Matsui} {7|both} {8|said} {9|they} {10|are sorry} {11|for the victims}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Matsui} {2|a déclaré} que {3|les temples} {4|devraient être} des {5|lieux sûrs}.",
+          "native": "{1|Matsui} {2|said} {3|temples} {4|should be} {5|safe places}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le bureau du shérif} {2|continue} {3|de vérifier} {4|si} {5|d'autres personnes} {6|ont été impliquées}.",
+          "native": "{1|The sheriff’s office} {3|is} {2|still} {3|checking} {4|if} {5|more people} {6|were involved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les faits} {2|se sont déroulés} {3|près d'un} {4|temple}, {5|sur la route de Manthey}, {6|peu après 17 heures}.",
+          "native": "{1|The shooting} {2|happened} {3|near a} {4|temple} {5|on Manthey Road} {6|shortly after 5 p}.m.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T04:00:00+00:00",
+  "id": "2026-12-28-fr-b1-shooting-at-sikh-temple-in-california-called-isolated-incide",
+  "date": "2026-12-28",
+  "published": "2026-12-28T13:09:42+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Shooting at Sikh Temple in California Called Isolated Incident",
+    "url": "https://ktsmradio.iheart.com/content/2026-12-28-authorities-sikh-temple-mass-shooting-an-isolated-incident/",
+    "publisher": "iheart.com, kesq.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://ktsmradio.iheart.com/content/2026-12-28-authorities-sikh-temple-mass-shooting-an-isolated-incident/",
+        "title": "Authorities: Sikh Temple Mass Shooting An \"Isolated Incident\""
+      },
+      {
+        "outlet": "kesq.com",
+        "url": "https://kesq.com/news/national-world/cnn-national/2026/12/27/six-people-injured-in-targeted-shooting-at-california-sikh-temple-authorities-say/",
+        "title": "Six people injured in targeted shooting at California Sikh temple, authorities say"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1355580/sikh-temple-shooting-injures-3-in-san-joaquin-county-california-suspect-arrested/",
+        "title": "Sikh Temple Shooting Injures 3 in San Joaquin County, California, Suspect Arrested"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/",
+        "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say"
+      },
+      {
+        "outlet": "dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16396953/Shooting-Sikh-Temple-California-suspect-custody.html",
+        "title": "Shooting at Sikh Temple in California leaves multiple people injured"
+      },
+      {
+        "outlet": "nypost.com",
+        "url": "https://nypost.com/2026/12/27/us-news/mass-shooting-at-california-sikh-temple-leaves-multiple-hospitalized-suspect-arrested/",
+        "title": "Mass shooting at California Sikh temple leaves multiple hospitalized, suspect arrested"
+      },
+      {
+        "outlet": "israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/flashes/701709",
+        "title": "Seven injured in shooting at Sikh temple in California, one suspect arrested"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/california-gurdwara-shooting-leaves-3-injured-one-suspect-in-custody-search-underway-for-another-101798427610209.html",
+        "title": "California gurdwara shooting leaves 7 injured; one suspect in custody, search underway for another"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "http://www.idahostatejournal.com/news/national/6-people-hospitalized-after-shooting-at-northern-california-sikh-temple-police-say/article_73fbf8a3-62e2-57f4-99d8-50f4af8edb62.html",
+        "title": "6 people hospitalized after shooting at northern California Sikh temple, police say"
+      },
+      {
+        "outlet": "foxnews.com",
+        "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+        "title": "6 injured in California Sikh temple shooting, 1 suspect arrested"
+      }
+    ],
+    "outlets": 65
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
