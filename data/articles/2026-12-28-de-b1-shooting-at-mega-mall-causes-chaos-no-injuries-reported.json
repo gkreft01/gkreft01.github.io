@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Schüsse} {2|im Mega Mall verursachen Chaos}, {3|keine Verletzten} {4|gemeldet}.",
+    "native": "{1|Shooting} {2|at Mega Mall Causes Chaos}, {3|No Injuries} {4|Reported}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Eine Schießerei im} {2|Einkaufszentrum} \"{2|American Dream}\" {3|in East Rutherford} {4|sorgte} {5|am Samstagabend} {6|bei} {7|den Besuchern} für {8|Panik}.",
+          "native": "{1|A shooting at} {2|the American Dream mall} {3|in East Rutherford} {4|caused} {8|panic} {6|among} {7|shoppers} {5|on Saturday night}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Polizei} {2|gab bekannt}, dass {3|der Vorfall} {4|gegen} {5|19}:{6|35} {7|Uhr} {8|stattgefunden} habe {9|und} {10|zu einem großen Polizeieinsatz} {11|geführt} habe.",
+          "native": "{1|Police} {2|said} {3|the incident} {8|happened} {4|around} {5|7}:{6|35} {7|p}.{7|m}. {9|and} {11|led} {10|to a large police response}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Niemand} {2|wurde verletzt}, {3|und} {4|das Einkaufszentrum} {5|wurde} {6|bis} zum {7|frühen Sonntagmorgen} {8|geräumt}.",
+          "native": "{1|No one} {2|was hurt}, {3|and} {4|the mall} {5|was} {8|cleared} {6|by} {7|early Sunday morning}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Laut Polizei} {2|befanden sich} {3|drei Männer} in {4|der Nähe eines Sportgeschäfts}, {5|als} {6|einer von ihnen} {7|eine Schusswaffe} {8|abfeuerte}.",
+          "native": "{3|Three men} {2|were} {4|near a sports store} {5|when} {6|one} {8|fired} {7|a gun}, {1|according to police}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Männer} {2|flohen}, {3|und} es {4|wurden} {5|keine} {6|Verhaftungen} vorgenommen.",
+          "native": "{1|The men} {2|ran away}, {3|and} {5|no one} {4|was} {6|arrested}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Kunden} {2|wurden aufgefordert}, {3|sich} in {4|Sicherheit} {3|zu bringen}, {5|und} {6|das Einkaufszentrum} {7|wurde} {8|nach dem Verdächtigen} {9|durchsucht}.",
+          "native": "{1|Shoppers} {2|were told} {3|to take} {4|cover}, {5|and} {6|the mall} {7|was} {9|searched} {8|for the suspect}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Mitarbeiter} {2|erhielten} {3|Benachrichtigungen} {4|per E-Mail und SMS}.",
+          "native": "{1|Employees} {2|got} {3|alerts} {4|through emails and texts}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Beamte} {2|verschiedener Behörden} {3|arbeiteten zusammen}, {4|um} {5|die Sicherheit} {6|des Einkaufszentrums} {5|zu gewährleisten}.",
+          "native": "{1|Law enforcement from} {2|multiple agencies} {3|worked} together {4|to} {5|secure} {6|the mall}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Video} {2|zeigte} {3|Menschen}, die {4|wegliefen}, {5|und} {6|Polizisten}, die {7|das Gebiet} {8|durchsuchten}.",
+          "native": "{1|Video} {2|showed} {3|people} {4|running} {5|and} {6|police} {8|searching} {7|the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Einkaufszentrum}, {2|das} {3|zu} {4|den} {5|größten} {6|in den} {7|USA} {8|gehört}, {9|wurde wieder geöffnet}, {10|nachdem} {11|der Verdächtige} {12|dort} {13|nicht} {14|mehr} {15|angetroffen wurde}.",
+          "native": "{1|The mall}, {2|which} {8|is} {4|one} {3|of} {4|the} {5|largest} {6|in the} {7|U}.{7|S}., {9|reopened} {10|after} {11|the suspect} {15|was} {13|no} {14|longer} {15|found} {12|there}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|gaben an}, dass {3|der Vorfall} {4|ein Einzelfall sei} {5|und} {6|mit} {7|nichts} {8|anderem} {9|in Verbindung} stehe.",
+          "native": "{1|Officials} {2|said} {3|the incident} {4|was isolated} {5|and} {7|not} {9|related} {6|to} {7|anything} {8|else}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T15:45:00+00:00",
+  "id": "2026-12-28-de-b1-shooting-at-mega-mall-causes-chaos-no-injuries-reported",
+  "date": "2026-12-28",
+  "published": "2026-12-28T01:52:50+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Shooting at Mega Mall Causes Chaos, No Injuries Reported",
+    "url": "https://www.kurv.com/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+    "publisher": "kurv.com, nbcconnecticut.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "kurv.com",
+        "url": "https://www.kurv.com/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+        "title": "One Of Nation's Largest Malls Gets A Scare When Gunfire Sends Visitors Scurrying For Cover"
+      },
+      {
+        "outlet": "nbcconnecticut.com",
+        "url": "https://www.nbcconnecticut.com/news/national-international/large-police-presence-at-american-dream-mall-in-new-jersey/3808976/",
+        "title": "Gunfire inside American Dream, one of nation's largest malls"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_4eadb194-a35f-59f7-86b0-7402e07bfdc5.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_d5e6c65a-5011-5831-8c97-22c82d844e57.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/national/2026/12/27/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_68788bde-b9f0-53bc-b0f3-1603f48f8062.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/1ea8b-one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/US/wireStory/nations-largest-malls-gets-scare-gunfire-sends-visitors-139195317",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "standard-journal.com",
+        "url": "https://www.standard-journal.com/ap/national/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_a8d0bf49-5f8f-5d3a-ba0f-d1c1ae1dbc8d.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "eagletribune.com",
+        "url": "https://www.eagletribune.com/region/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_e5966f85-8385-5b64-bdab-e856d666ee15.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      }
+    ],
+    "outlets": 35
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

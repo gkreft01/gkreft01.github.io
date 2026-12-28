@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Skuddveksling} {2|ved Mega Mall skaper kaos}, {3|ingen personskader} {4|er rapportert}.",
+    "native": "{1|Shooting} {2|at Mega Mall Causes Chaos}, {3|No Injuries} {4|Reported}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En skyteepisode} {2|ved} {3|kjøpesenteret} \"{3|American Dream}\" {4|i East Rutherford} {5|forårsaket} {6|panikk} {7|blant kundene lørdag kveld}.",
+          "native": "{1|A shooting} {2|at} {3|the American Dream mall} {4|in East Rutherford} {5|caused} {6|panic} {7|among shoppers on Saturday night}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Politiet} {2|opplyste} at {3|hendelsen} {4|fant sted} {5|rundt} {6|klokken} {7|19}:{8|35} {9|og} {10|førte} {11|til en omfattende politiaksjon}.",
+          "native": "{1|Police} {2|said} {3|the incident} {4|happened} {5|around} {7|7}:{8|35} {6|p}.m. {9|and} {10|led} {11|to a large police response}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ingen} {2|ble skadet}, {3|og} {4|kjøpesenteret} {5|ble evakuert} {6|i løpet av} {7|tidlig søndag morgen}.",
+          "native": "{1|No one} {2|was hurt}, {3|and} {4|the mall} {5|was cleared} {6|by} {7|early Sunday morning}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ifølge politiet} {2|var} {3|tre menn} i {4|nærheten} {5|av en sportsbutikk} {6|da} {7|en} av dem {8|avfyrte} {9|et våpen}.",
+          "native": "{3|Three men} {2|were} {4|near} {5|a sports store} {6|when} {7|one} {8|fired} {9|a gun}, {1|according to police}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mennene} {2|løp} fra stedet, {3|og} {4|ingen} {5|ble arrestert}.",
+          "native": "{1|The men} {2|ran away}, {3|and} {4|no one} {5|was arrested}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kundene} {2|ble bedt} {3|om å søke} {4|ly}, {5|og} {6|kjøpesenteret} {7|ble gjennomsøkt} for å {8|finne den mistenkte}.",
+          "native": "{1|Shoppers} {2|were told} {3|to take} {4|cover}, {5|and} {6|the mall} {7|was searched} {8|for the suspect}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ansatte} {2|mottok} {3|varsler} {4|via e-post og tekstmeldinger}.",
+          "native": "{1|Employees} {2|got} {3|alerts} {4|through emails and texts}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Politiet} {2|fra flere forskjellige etater} {3|samarbeidet} {4|for å sikre} {5|kjøpesenteret}.",
+          "native": "{1|Law enforcement} {2|from multiple agencies} {3|worked together} {4|to secure} {5|the mall}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Videoopptak} {2|viste} {3|folk} som {4|løp}, {5|og} {6|politi} som {7|lette} {8|i området}.",
+          "native": "{1|Video} {2|showed} {3|people} {4|running} {5|and} {6|police} {7|searching} {8|the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kjøpesenteret}, {2|som} {3|er} {4|et} {5|av} {6|de største} {7|i} {8|USA}, {9|ble gjenåpnet} {10|etter at} {11|den mistenkte} {12|ikke} {13|lenger} {14|befant} seg {15|der}.",
+          "native": "{1|The mall}, {2|which} {3|is} {4|one} {5|of} {6|the largest} {7|in the} {8|U}.{8|S}., {9|reopened} {10|after} {11|the suspect} {14|was} {12|no} {13|longer} {14|found} {15|there}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tjenestemenn} {2|opplyste} at {3|hendelsen} {4|var} en {5|isolert hendelse} {6|og} {7|ikke relatert} {8|til noe annet}.",
+          "native": "{1|Officials} {2|said} {3|the incident} {4|was} {5|isolated} {6|and} {7|not related} {8|to anything else}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T15:45:00+00:00",
+  "id": "2026-12-28-no-b1-shooting-at-mega-mall-causes-chaos-no-injuries-reported",
+  "date": "2026-12-28",
+  "published": "2026-12-28T02:06:12+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Shooting at Mega Mall Causes Chaos, No Injuries Reported",
+    "url": "https://www.kurv.com/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+    "publisher": "kurv.com, nbcconnecticut.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "kurv.com",
+        "url": "https://www.kurv.com/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+        "title": "One Of Nation's Largest Malls Gets A Scare When Gunfire Sends Visitors Scurrying For Cover"
+      },
+      {
+        "outlet": "nbcconnecticut.com",
+        "url": "https://www.nbcconnecticut.com/news/national-international/large-police-presence-at-american-dream-mall-in-new-jersey/3808976/",
+        "title": "Gunfire inside American Dream, one of nation's largest malls"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_4eadb194-a35f-59f7-86b0-7402e07bfdc5.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_d5e6c65a-5011-5831-8c97-22c82d844e57.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/national/2026/12/27/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "reflector.com",
+        "url": "http://www.reflector.com/news/national/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_68788bde-b9f0-53bc-b0f3-1603f48f8062.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "wral.com",
+        "url": "https://www.wral.com/news/ap/1ea8b-one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/US/wireStory/nations-largest-malls-gets-scare-gunfire-sends-visitors-139195317",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "standard-journal.com",
+        "url": "https://www.standard-journal.com/ap/national/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_a8d0bf49-5f8f-5d3a-ba0f-d1c1ae1dbc8d.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      },
+      {
+        "outlet": "eagletribune.com",
+        "url": "https://www.eagletribune.com/region/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/article_e5966f85-8385-5b64-bdab-e856d666ee15.html",
+        "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover"
+      }
+    ],
+    "outlets": 35
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

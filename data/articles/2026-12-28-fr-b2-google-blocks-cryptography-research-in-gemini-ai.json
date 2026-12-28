@@ -1,0 +1,155 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google} {2|bloque} {3|les recherches} {4|en cryptographie} {5|dans} {6|son IA Gemini}.",
+    "native": "{1|Google} {2|Blocks} {4|Cryptography} {3|Research} {5|in} {6|Gemini AI}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|a empêché} {3|Gemini} {4|de répondre aux requêtes concernant la cryptographie}, {5|rejoignant} ainsi {6|Anthropic} {7|et} {8|OpenAI}.",
+          "native": "{1|Google} {2|has stopped} {3|Gemini} {4|from responding to requests about cryptography}, {5|joining} {6|Anthropic} {7|and} {8|OpenAI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cette initiative} {2|vise} {3|à empêcher} {4|l'intelligence artificielle} {5|de contribuer} à {6|affaiblir} {7|le cryptage} {8|utilisé} {9|pour sécuriser} {10|les communications} {11|en ligne} {12|et} {13|les transactions bancaires}.",
+          "native": "{1|The move} {2|aims} {3|to stop} {4|AI} {5|from helping} {6|weaken} {7|encryption} {8|used} {9|for secure} {11|online} {10|communication} {12|and} {13|banking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|a déclaré} {3|qu'elle} {4|avait collaboré} {5|avec le} {6|gouvernement} {7|américain} {8|et} {9|des experts} en {10|cybersécurité} {11|pour mettre} en œuvre {12|ce changement}.",
+          "native": "{1|Google} {2|said} {3|it} {4|worked} {5|with the} {7|US} {6|government} {8|and} {10|cybersecurity} {9|experts} {11|to make} {12|the change}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Cette décision} {2|fait suite à} {3|un avertissement} {4|de la NSA} {5|concernant} le risque {6|que l'intelligence artificielle} {7|révèle} {8|des faiblesses} {9|dans} {10|les méthodes de cryptage actuelles}.",
+          "native": "{1|The decision} {2|follows} {3|a warning} {4|from the NSA} {5|about} {6|AI} {7|finding} {8|weaknesses} {9|in} {10|current encryption methods}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La NSA} {2|a déclaré} que {3|les systèmes} {4|devraient être modernisés} {5|afin de se protéger} {6|contre les menaces futures}.",
+          "native": "{1|The NSA} {2|said} {3|systems} {4|should be upgraded} {5|to protect} {6|against future threats}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|a déclaré} que {3|les nouvelles règles} {4|ne concerneraient} {5|qu'un} {6|nombre} {7|limité} {8|de requêtes spécifiques}.",
+          "native": "{1|Google} {2|said} {3|the new rules} {4|will} {5|only} {4|affect} {5|a} {7|small} {6|number} {8|of specific requests}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cela} {2|promettait} {3|de ne} {4|pas affecter} {5|le travail} {6|des chercheurs} {7|dans le domaine} {8|de la cybersécurité}.",
+          "native": "{1|It} {2|promised} {3|to keep} {6|researchers}’ {5|work} {7|on} {8|cybersecurity} {4|unaffected}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Certains experts} {2|estiment} que {3|ces modifications} {4|pourraient limiter} {5|les recherches importantes} {6|visant à rendre Internet plus sûr}.",
+          "native": "{1|Some experts} {2|say} {3|the changes} {4|could limit} {5|important research} {6|into making the internet safer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Henry Corrigan-Gibbs}, {1|un} {2|chercheur} spécialisé {3|en cryptographie}, {4|a déclaré} que {5|cette décision} {6|intervient} {7|à un moment} {8|où} les {9|nouveaux} {10|outils} {11|de sécurité} {12|sont} le {13|plus} {14|nécessaires}.",
+          "native": "{1|Henry Corrigan-Gibbs}, {1|a} {3|cryptography} {2|researcher}, {4|said} {5|the move} {6|happens} {7|at a time} {8|when} {9|new} {11|security} {10|tools} {12|are} {13|most} {14|needed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Certains} {2|estiment que} {3|les risques} liés à la capacité {4|de l'IA} à {5|déchiffrer} les systèmes {6|de cryptage} {7|ne} {8|sont} {7|pas} {9|encore} {10|avérés}.",
+          "native": "{1|Others} {2|argue} {3|the risks} {4|of AI} {5|breaking} {6|encryption} {8|are} {7|not} {9|yet} {10|proven}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Google} {2|reconnaît} que {3|les nouvelles règles} {4|pourraient entraîner} {5|des problèmes}, {6|mais} {7|affirme} {8|qu'elle} {9|s'efforce de} trouver {10|un équilibre} entre {11|la sécurité} {12|et} {13|la recherche}.",
+          "native": "{1|Google} {2|admits} {3|the new rules} {4|might cause} {5|problems} {6|but} {7|says} {8|it’s} {9|trying to} {10|balance} {11|safety} {12|and} {13|research}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'avertissement de la NSA} {2|a suscité} {3|un débat} {4|sur} la question de {5|savoir si} {6|l'intelligence} artificielle {7|est} {8|déjà} {7|capable} de {9|déchiffrer} les systèmes {10|de cryptage}.",
+          "native": "{1|The NSA’s warning} {2|led to} {3|a debate} {4|about} {5|whether} {6|AI} {7|is} {8|already} {9|breaking} {10|encryption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|OpenAI} {2|et} {3|Anthropic} {4|ont affirmé} {5|avoir} {6|découvert} {7|des faiblesses}, {8|mais} {9|aucune} {10|preuve} {9|n'a été} {11|présentée}.",
+          "native": "{1|OpenAI} {2|and} {3|Anthropic} {4|claimed} {5|they} {6|found} {7|weaknesses}, {8|but} {9|no} {10|proof} {9|was} {11|shown}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les nouvelles règles de Google} {2|s'inscrivent} {3|dans} {4|une tendance croissante} {5|visant à contrôler} {6|la manière dont} {7|l'intelligence artificielle} {8|est utilisée} {9|dans} le domaine {10|de la cybersécurité}.",
+          "native": "{1|Google’s new rules} {2|are part} {3|of} {4|a growing trend} {5|to control} {6|how} {7|AI} {8|is used} {9|in} {10|cybersecurity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les chercheurs} {2|affirment} que {3|ces changements} {4|pourraient ralentir} {5|les travaux importants} {6|visant à améliorer la sécurité en ligne}.",
+          "native": "{1|Researchers} {2|say} {3|the changes} {4|could slow} {5|important work} {6|on improving online security}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T20:15:00+00:00",
+  "id": "2026-12-28-fr-b2-google-blocks-cryptography-research-in-gemini-ai",
+  "date": "2026-12-28",
+  "published": "2026-12-28T02:12:37+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Google Blocks Cryptography Research in Gemini AI",
+    "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+    "publisher": "businessinsider.com, gizmodo.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "businessinsider.com",
+        "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+        "title": "Google Restricts Cryptography Prompts in Gemini"
+      },
+      {
+        "outlet": "gizmodo.com",
+        "url": "https://gizmodo.com/google-says-its-adding-safeguards-to-gemini-aimed-at-preventing-a-cryptography-apocalypse-2000856815",
+        "title": "Google Says It's Adding Cryptography Safeguards to Gemini"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/tech/k4rfpz4f",
+        "title": "Google wants Gemini to help secure cryptography, not crack it · Digg"
+      },
+      {
+        "outlet": "techcrunch.com",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography"
+      },
+      {
+        "outlet": "gizmodo.com",
+        "url": "https://gizmodo.com/google-says-its-adding-safeguards-to-gemini-aimed-at-preventing-a-cryptography-apocalypse-2000856815",
+        "title": "Google Says It's Adding Cryptography Safeguards to Gemini"
+      },
+      {
+        "outlet": "businessinsider.com",
+        "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+        "title": "Google Restricts Cryptography Prompts in Gemini"
+      }
+    ],
+    "outlets": 4
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

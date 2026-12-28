@@ -1,0 +1,181 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Serbische Studenten} {2|erklären} {3|Saicic} zum {4|Wahlsieger}.",
+    "native": "{1|Serbian Students} {2|Declare} {3|Saicic} {4|President Winner}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Serbische Studenten} {2|berichten}, dass {3|Radomir Saicic} {4|die Präsidentschaftswahlen} {5|gewonnen hat}.",
+          "native": "{1|Serbian students} {2|say} {3|Radomir Saicic} {5|has won} {4|the presidential election}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} haben {2|das Ergebnis} {3|am Sonntag} {4|nach} {5|der Abstimmung} {6|bekannt gegeben}.",
+          "native": "{1|They} {6|announced} {2|the result} {4|after} {5|voting} {3|on Sunday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Professor} {2|Saicic}, {2|der} im {3|Fachbereich Chemie} lehrt, {4|erhielt} {5|86},{6|6} % {7|der Stimmen}.",
+          "native": "{2|Saicic}, {2|a} {3|chemistry} {1|professor}, {4|got} {5|86}.{6|6}% {7|of the votes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der amtierende Innenminister}, {2|Ivica Dacic}, {3|erhielt} {4|9 Prozent} der Stimmen.",
+          "native": "{1|The outgoing interior minister}, {2|Ivica Dacic}, {3|got} {4|9}%.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die offiziellen Ergebnisse} {2|stehen} {3|noch} {4|nicht} {2|fest}.",
+          "native": "{1|Official results} {2|are} {4|not} {3|yet} out.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eine unabhängige Gruppe} {2|gab} {3|ebenfalls} {2|bekannt}, dass {4|Saicic} {5|mit ähnlichen Ergebnissen} {6|gewonnen} hat.",
+          "native": "{1|An independent group} {3|also} {2|said} {4|Saicic} {6|won} {5|with similar numbers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Studenten} {2|feierten} {3|in Belgrad}, {4|sangen} {5|und} {6|riefen} \"{7|Sieg}!\".",
+          "native": "{1|Students} {2|celebrated} {3|in Belgrade}, {4|singing} {5|and} {6|shouting} '{7|victory}'.",
+          "notes": []
+        },
+        {
+          "target": "{1|Saicic} {2|sagte}, {3|die Menschen} {4|wünschen sich} {5|ein besseres Serbien}.",
+          "native": "{1|Saicic} {2|said} {3|people} {4|want} {5|a better Serbia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Präsidentin} der {2|Europäischen} {3|Kommission}, {4|Ursula} {5|von der} {6|Leyen}, {7|lobte} {8|das Ergebnis}.",
+          "native": "{2|European} {3|Commission} {1|leader} {4|Ursula} {5|von der} {6|Leyen} {7|praised} {8|the result}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|sagte}, {3|das serbische Volk} habe {4|der Studentenliste} {5|ein starkes Mandat} {6|gegeben}.",
+          "native": "{1|She} {2|said} {3|the Serbian people} {6|gave} {4|the Student List} {5|a strong mandate}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Wahl} {2|ist} {3|wichtig}, {4|weil} {5|die Studierenden} {6|nun} {7|die Kontrolle} über {8|das Land} übernommen haben, {9|nachdem} sie den {10|ehemaligen Führer Aleksandar Vučić} {11|gestürzt} haben.",
+          "native": "{1|The election} {2|is} {3|important} {4|because} {5|students} {6|now} {7|control} {8|the country} {9|after} {11|toppling} {10|former leader Aleksandar Vucic}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Präsident} {2|in Serbien} {3|hat} zwar {4|gewisse Befugnisse}, {5|aber} {6|der Ministerpräsident} {7|leitet} {8|die Regierung}.",
+          "native": "{1|The president} {2|in Serbia} {3|has} {4|some power}, {5|but} {6|the prime minister} {7|runs} {8|the government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Saicic} {2|kandidierte} {3|für die Studentenliste}, {4|die} bei {5|den jüngsten Parlamentswahlen} einen Sieg {6|errungen} hat.",
+          "native": "{1|Saicic} {2|ran} {3|for the Student List}, {4|which} {6|won} {5|the recent parliamentary vote}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die wichtigste Oppositionspartei} {2|hat} {3|nicht} {4|teilgenommen}.",
+          "native": "{1|The main opposition party} {2|did} {3|not} {4|take part}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eine} {2|Explosion} in {3|einer Fabrik} {4|im Dezember} forderte {5|20} {6|Todesopfer} {7|und} {8|verletzte} {9|zahlreiche Menschen}.",
+          "native": "{1|A} {3|factory} {2|explosion} {4|in December} {6|killed} {5|20} {6|people} {7|and} {8|hurt} {9|many}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Russland} {2|bestritt} {3|jegliche Beteiligung}.",
+          "native": "{1|Russia} {2|denied} {3|involvement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Saicic} {2|möchte}, dass {3|Serbien} {4|mit anderen Ländern} {5|zusammenarbeitet} {6|und} {7|die Regeln} {8|der Europäischen Union} {9|einhält}.",
+          "native": "{1|Saicic} {2|wants} {3|Serbia} {5|to work} {4|with other countries} {6|and} {9|follow} {8|EU} {7|rules}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T13:30:00+00:00",
+  "id": "2026-12-28-de-b1-serbian-students-declare-saicic-president-winner",
+  "date": "2026-12-28",
+  "published": "2026-12-28T01:26:15+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Serbian Students Declare Saicic President Winner",
+    "url": "https://www.gazetteandherald.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
+    "publisher": "gazetteandherald.co.uk, gdnonline.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "gazetteandherald.co.uk",
+        "url": "https://www.gazetteandherald.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
+        "title": "Student movement declares Radomir Saicic winner of Serbian presidential election"
+      },
+      {
+        "outlet": "gdnonline.com",
+        "url": "https://www.gdnonline.com:443/Details/1417041/Serbia%E2%80%99s-Saicic-set-to-win-presidential-vote",
+        "title": "World News: Serbia's Saicic set to win presidential vote"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_264cc0c3-489e-533a-aea1-d48389eef68d.html",
+        "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts-11/",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "ktbb.com",
+        "url": "https://ktbb.com/post/?p=1571049",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "nbcnews.com",
+        "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572",
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      },
+      {
+        "outlet": "idahostatejournal.com",
+        "url": "https://www.idahostatejournal.com/news/national/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_4cac150b-7066-5593-bc79-6696cfac4714.html",
+        "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure"
+      },
+      {
+        "outlet": "weny.com",
+        "url": "https://www.weny.com/wires/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_7ac14a5b-9fe9-52cd-9923-dab5f14de70b.html",
+        "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure"
+      },
+      {
+        "outlet": "lancasteronline.com",
+        "url": "https://lancasteronline.com/news/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_cb24b40b-f98f-5bb8-b8d0-77c7950e7c44.html",
+        "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/national/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_00c24f7b-23d6-55c9-a4b0-f4af0e83190b.html",
+        "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure"
+      }
+    ],
+    "outlets": 61
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
