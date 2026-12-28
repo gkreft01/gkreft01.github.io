@@ -1,0 +1,121 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|La joueuse} de hockey {1|sur glace} {2|et} {3|la gymnaste} {4|ont annoncé} {5|leurs fiançailles}.",
+    "native": "{1|Pirates Player} {2|and} {3|Gymnast} {4|Announce} {5|Engagement}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Paul Skenes}, {2|lanceur} {3|pour} {4|les Pirates} {5|de Pittsburgh}, {6|et} {7|Livvy Dunne}, {8|ancienne} {9|gymnaste} {10|de l'université LSU}, {11|ont annoncé} {12|leurs fiançailles} {13|sur les réseaux sociaux}.",
+          "native": "{1|Paul Skenes}, {3|a} {5|Pittsburgh} {4|Pirates} {2|pitcher}, {6|and} {7|Livvy Dunne}, a {8|former} {10|LSU} {9|gymnast}, {11|announced} {12|their engagement} {13|on social media}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont annoncé} {3|la nouvelle} {4|dans un post Instagram commun}, {5|précisant} {6|qu'ils} {7|s'étaient fiancés} {8|le 21 décembre}.",
+          "native": "{1|They} {2|shared} {3|the news} {4|in a joint Instagram post}, {5|saying} {6|they} {7|got engaged} {8|on December 21}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le couple} s'est {2|rencontré} {3|alors} qu'ils {4|étudiaient à l'université} {5|LSU}, {6|où} ils ont tous {7|deux} {8|remporté} {9|des titres nationaux} {10|dans leurs} disciplines {11|sportives} respectives.",
+          "native": "{1|The couple} {2|met} {3|while} {4|studying at} {5|LSU}, {6|where} {7|both} {8|won} {9|national titles} {10|in their} {11|sports}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Skenes} {2|a fait sa demande} en mariage {3|à Dunne} {4|sur un toit à New York}, {5|au milieu} {6|de décorations de Noël}.",
+          "native": "{1|Skenes} {2|proposed} {3|to Dunne} {4|on a rooftop in New York}, {5|surrounded} {6|by Christmas decorations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Leur annonce} {2|a été accueillie} par {3|de nombreux félicitations} {4|de la part} de {5|personnalités} {6|du monde sportif}, {7|comme Suni Lee et Bobby Witt Jr}. {8|Dunne} {9|est devenue} {10|très populaire} {11|sur} {12|les réseaux sociaux} {13|depuis} {14|son passage} {15|à l'université de LSU}, {16|et} {17|elle} {18|soutient} {19|Skenes} {20|lors} {21|des matchs des Pirates}.",
+          "native": "{1|Their announcement} {2|received} {3|many congratulations} {4|from} {6|sports} {5|stars} {7|like Suni Lee and Bobby Witt Jr}. {8|Dunne} {9|has become} {10|well-known} {11|on} {12|social media} {13|since} {14|her time} {15|at LSU}, {16|and} {17|she} {18|supports} {19|Skenes} {20|at} {21|Pirates games}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Skenes} {2|a été sélectionné} {3|comme étoile} {4|pour les Pirates} {5|et} {6|a remporté} {7|le prix} {8|de la} {9|meilleure recrue} de la {10|Ligue} {11|Nationale} {12|en 2024}.",
+          "native": "{1|Skenes} {2|has been} an {3|All-Star} {4|for the Pirates} {5|and} {6|won} the {11|National} {10|League} {9|Rookie} {8|of the} {9|Year} {7|award} {12|in 2024}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} a {2|également} {3|remporté} {4|le prix Cy Young} {5|en 2025}.",
+          "native": "{1|He} {2|also} {3|won} {4|the Cy Young Award} {5|in 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dunne} {2|a publié} {3|des photos} {4|de leur fiançailles} {5|et} {6|a écrit} {7|un message} {8|sur leur avenir} {9|commun}.",
+          "native": "{1|Dunne} {2|shared} {3|photos} {4|of their engagement} {5|and} {6|wrote} {7|a message} {8|about their future} {9|together}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Skenes} {2|semblait} {3|très heureux} {4|pendant la célébration}.",
+          "native": "{1|Skenes} {2|looked} {3|very happy} {4|during the celebration}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-27T20:45:00+00:00",
+  "id": "2026-12-28-fr-b2-pirates-player-and-gymnast-announce-engagement",
+  "date": "2026-12-28",
+  "published": "2026-12-28T18:36:50+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Pirates Player and Gymnast Announce Engagement",
+    "url": "https://www.tsn.ca/mlb/article/pirates-ace-skenes-announces-engagement-to-livvy-dunne-n1-50892569/",
+    "publisher": "tsn.ca, si.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/mlb/article/pirates-ace-skenes-announces-engagement-to-livvy-dunne-n1-50892569/",
+        "title": "Pittsburgh Pirates ace Paul Skenes announces engagement to Livvy Dunne"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/mlb/paul-skenes-perfect-reaction-engaged-livvy-dunne",
+        "title": "Paul Skenes Had a Perfect Reaction to Getting Engaged to Livvy Dunne"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "yardbarker.com",
+        "url": "https://www.yardbarker.com/mlb/articles/paul_skenes_and_livvy_dunne_announce_major_news/s1_127_44765915",
+        "title": "Paul Skenes and Livvy Dunne announce major news"
+      },
+      {
+        "outlet": "fansided.com",
+        "url": "https://fansided.com/mlb/the-funniest-mlb-trade-hints-from-paul-skenes-engagement-to-livvy-dunne-01mawc5c5v5k",
+        "title": "The funniest MLB trade 'hints' from Paul Skenes engagement to Livvy Dunne"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/mlb/paul-skenes-perfect-reaction-engaged-livvy-dunne",
+        "title": "Paul Skenes Had a Perfect Reaction to Getting Engaged to Livvy Dunne"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/mlb/article/pirates-ace-skenes-announces-engagement-to-livvy-dunne-n1-50892569/",
+        "title": "Pittsburgh Pirates ace Paul Skenes announces engagement to Livvy Dunne"
+      }
+    ],
+    "outlets": 4
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

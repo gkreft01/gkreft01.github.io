@@ -1,0 +1,151 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Die Premierministerin} von {2|Bangladesch} {3|verweigert} {4|Hasina} {5|den Zutritt} {6|nach einem Grenzkonflikt}.",
+    "native": "{2|Bangladesh} {1|PM} {3|denies} {4|Hasina} {5|entry} {6|after border clash}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Die {1|ehemalige} {2|Premierministerin} von {3|Bangladesch}, {4|Sheikh} {5|Hasina}, {6|sagte}, {7|sie} {8|sei} {9|am Montag} daran {10|gehindert} {8|worden}, in {11|ihr Land} {12|einzureisen}, {13|als} {14|sie} {15|versuchte}, {16|die Grenze} {17|von Indien aus} {18|zu überqueren}.",
+          "native": "{3|Bangladesh’s} {1|former} {2|prime minister} {4|Sheikh} {5|Hasina} {6|said} {7|she} {8|was} {10|stopped from} {12|entering} {11|her country} {9|on Monday} {13|as} {14|she} {15|tried to} {18|cross} {16|the border} {17|from India}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|behauptete}, {3|die Behörden} {4|hätten} {5|ihr} {6|die Rückkehr} {7|verweigert}, {8|obwohl} ihr {9|die Todesstrafe} {10|drohte}.",
+          "native": "{1|She} {2|claimed} {3|the authorities} {4|did} {7|not allow} {5|her} {6|to return}, {8|despite} {10|facing} {9|a death sentence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hasina}, {2|79 Jahre} alt, {3|hatte} {4|geplant}, {5|2024} {6|nach Indien} {7|zu fliehen} und {8|anschließend} {9|über den Landgrenzübergang Benapole} nach Hause {10|zurückzukehren}.",
+          "native": "{1|Hasina}, {2|79}, {3|had} {4|planned to} {10|go} {9|through the Benapole Land Port} {8|after} {7|fleeing} {6|to India} {5|in 2024}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Sicherheitskräfte} {2|verhinderten} {3|ihren Versuch}, die Grenze {4|zu überqueren}, {5|wobei} {6|es} {7|auf beiden Seiten der Grenze} zu {8|Zusammenstößen} {6|kam}.",
+          "native": "{1|Security forces} {2|blocked} {3|her attempt} {4|to cross}, {5|with} {8|clashes} {6|reported} {7|on both sides of the border}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mehr als 1}.{1|500 Sicherheitsbeamte}, {2|darunter auch Frauen}, {3|wurden} {4|in den Grenzbereich} {5|entsandt}.",
+          "native": "{1|More than 1},{1|500 security officers}, {2|including women}, {3|were} {5|sent} {4|to the border area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mindestens sieben Menschen} sind {2|bei Auseinandersetzungen} {3|in der Nähe} von {4|Gopalganj}, {5|der Heimatstadt von} {6|Hasina}, {7|gestorben}, {8|und} {9|über} {10|60 Personen} {11|wurden verletzt}, {12|so} {13|ein} {14|Mitarbeiter} {15|eines Krankenhauses}.",
+          "native": "{1|At least seven people} {7|died} {8|and} {9|over} {10|60} {11|were hurt} {2|in fights} {3|near} {6|Hasina’s} {5|hometown of} {4|Gopalganj}, {13|a} {15|hospital} {14|worker} {12|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Regierung} von {2|Bangladesch} {3|hat} {4|Indien} {5|gebeten}, die betreffende Person an Bangladesch {6|zurückzuschicken}, {7|damit} {8|sie} dort {9|verhaftet} werden kann.",
+          "native": "{2|Bangladesh’s} {1|government} {3|has} {5|asked} {4|India} {6|to send} {8|her} {6|back} {7|for} {9|arrest}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Hasinas} {2|Anhänger} {3|versammelten sich} {4|in der Nähe} {5|der Grenze}, {6|einige} von ihnen waren {7|aus dem Ausland} angereist, {8|um} {9|sie} willkommen {10|zu heißen}.",
+          "native": "{1|Hasina’s} {2|supporters} {3|gathered} {4|near} {5|the border}, {6|some} {7|from abroad}, {8|to} {10|welcome} {9|her}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sie} {2|wurde} dabei {3|beobachtet}, wie {1|sie} {4|sich} {5|in Richtung Bangladesch} {4|bewegte}, {6|wurde} {7|aber} {8|von indischen Sicherheitskräften} {9|zurückgebracht}.",
+          "native": "{1|She} {2|was} {3|seen} {4|walking} {5|towards Bangladesh} {7|but} {6|was} {9|escorted back} {8|by Indian security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Regierung} {2|erklärt}, dass {3|sie} {4|sofort} {5|verhaftet wird}, {6|sollte} {7|sie} das Land {8|betreten}, {9|und} dass {10|ihre Todesstrafe} {11|vollstreckt wird}.",
+          "native": "{1|The government} {2|says} {3|she} {5|will be arrested} {4|immediately} {6|if} {7|she} {8|enters} {9|and} {10|her death sentence} {11|will be carried out}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bahngesellschaft} von {2|Bangladesch} {3|hat} {4|27 Zugverbindungen} {5|aufgrund von Sicherheitsbedenken} {6|eingestellt}.",
+          "native": "{2|Bangladesh} {1|Railway} {3|has} {6|stopped} {4|27 train services} {5|because of safety worries}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T06:30:00+00:00",
+  "id": "2026-12-28-de-b2-bangladesh-pm-denies-hasina-entry-after-border-clash",
+  "date": "2026-12-28",
+  "published": "2026-12-28T18:18:05+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Bangladesh PM denies Hasina entry after border clash",
+    "url": "https://thefrontierpost.com/ousted-prime-minister-hasina-says-denied-entry-into-bangladesh/",
+    "publisher": "thefrontierpost.com, irishtimes.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thefrontierpost.com",
+        "url": "https://thefrontierpost.com/ousted-prime-minister-hasina-says-denied-entry-into-bangladesh/",
+        "title": "Ousted prime minister Hasina says denied entry into Bangladesh"
+      },
+      {
+        "outlet": "irishtimes.com",
+        "url": "https://www.irishtimes.com/world/asia-pacific/2026/12/28/former-bangladesh-prime-minister-sheikh-hasina-barred-from-returning-home-from-india/",
+        "title": "Former Bangladesh prime minister Sheikh Hasina 'barred' from returning home from India"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "clickorlando.com",
+        "url": "https://www.clickorlando.com/news/world/2026/12/28/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/",
+        "title": "Bangladesh's ousted PM Hasina vows return despite death sentence"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1356479/bangladeshs-ousted-pm-hasina-plans-risky-return/",
+        "title": "Bangladesh's ousted PM Hasina plans risky return despite death sentence"
+      },
+      {
+        "outlet": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+        "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh"
+      },
+      {
+        "outlet": "2news.com",
+        "url": "https://www.2news.com/news/national/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/article_1fe42c89-33e6-58fc-8a9b-a801ff33f326.html",
+        "title": "Bangladesh's ousted Prime Minister Sheikh Hasina vows return despite death sentence"
+      },
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence,195874",
+        "title": "Bangladesh's ousted PM Hasina vows return despite death sentence"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/world/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/article_5bd819bf-7b34-5777-b56d-348ff0bd9c4a.html",
+        "title": "Bangladesh's ousted Prime Minister Sheikh Hasina vows return despite death sentence"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/article_eea1a618-1096-56bb-9cb6-88be0ebc5bc2.html",
+        "title": "Bangladesh's ousted Prime Minister Sheikh Hasina vows return despite death sentence"
+      },
+      {
+        "outlet": "wboc.com",
+        "url": "https://www.wboc.com/news/international/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/article_95a54c13-02e9-507c-9399-e9105446ba15.html",
+        "title": "Bangladesh's ousted PM Hasina vows return despite death sentence"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
