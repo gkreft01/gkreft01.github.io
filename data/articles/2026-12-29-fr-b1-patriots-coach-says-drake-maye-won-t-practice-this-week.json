@@ -1,0 +1,130 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|L'entraîneur des Patriots} {2|annonce que} {3|Drake} {4|Maye} {5|ne participera pas aux entraînements} {6|cette} {7|semaine}.",
+    "native": "{1|Patriots Coach} {2|Says} {3|Drake} {4|Maye} {5|Won't Practice} {6|This} {7|Week}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|L'entraîneur Mike Vrabel} {2|a déclaré} que {3|Drake Maye} {4|ne participera pas} {5|aux entraînements} {6|cette} {7|semaine}.",
+          "native": "{1|Coach Mike Vrabel} {2|said} {3|Drake Maye} {4|will not return} {5|to practice} {6|this} {7|week}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|souffre} {3|d'une} {4|blessure} au {5|péroné}, contractée {6|lors d'un match précédent}.",
+          "native": "{1|He} {2|has} {3|a} {5|fibula} {4|injury} {6|from a previous game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|a déclaré} {3|aux journalistes} {4|que} {5|les informations} {6|selon lesquelles} {7|Maye} {8|pourrait} participer à un {9|entraînement} {10|n'étaient pas} {11|exactes}.",
+          "native": "{1|Vrabel} {2|told} {3|reporters} {4|that} {5|the reports} {6|saying} {7|Maye} {8|might} {9|practice} {10|are not} {11|true}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Vrabel} {2|a déclaré} que {3|les journalistes} {4|devraient} {5|le} {6|contacter} {7|pour obtenir} {8|des informations} {9|sur} {10|les joueurs} qui {11|reprennent} {12|l'entraînement}.",
+          "native": "{1|Vrabel} {2|said} {3|reporters} {4|should} {6|call} {5|him} {7|for} {8|updates} {9|on} {10|players} {11|returning to} {12|practice}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a mentionné} {3|que} {4|certains médias} {5|avaient rapporté} {3|que} {6|Maye} {7|allait} {8|probablement} {9|s'entraîner} {10|avant un match important}.",
+          "native": "{1|He} {2|mentioned} {3|that} {4|some media outlets} {5|reported} {6|Maye} {7|would} {8|likely} {9|practice} {10|before a big game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|a déclaré} {3|qu'il} {4|ne communique pas} {5|avec ces journalistes}.",
+          "native": "{1|Vrabel} {2|said} {3|he} {4|does not talk} {5|to these reporters}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "Le {1|remplaçant} {2|du quarterback}, {3|Tommy DeVito}, {4|a été celui} qui {5|a mené} {6|l'équipe}.",
+          "native": "{1|Backup} {2|quarterback} {3|Tommy DeVito} has {4|been} {5|leading} {6|the team}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les Patriots} ont subi {2|une lourde} {3|défaite} {4|face aux Jets}, {5|ce qui illustre} {6|les difficultés} {7|rencontrées} {8|tout au long de} {9|cette saison}.",
+          "native": "{1|The Patriots} {3|lost} {2|badly} {4|to the Jets}, {5|showing} {6|how difficult} {9|the season} {8|has} {7|been}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|a déclaré} que {3|l'équipe} {4|doit} {5|progresser} {6|pour rester} {7|compétitive}.",
+          "native": "{1|Vrabel} {2|said} {3|the team} {4|needs} {5|to improve} {6|to stay} {7|competitive}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les Patriots} {2|ont} {3|désormais} un bilan {4|de 8 victoires} et {5|7 défaites}, {6|et} sont toujours {7|en} {8|lice} {9|pour les playoffs}.",
+          "native": "{1|The Patriots} {2|are} {3|now} {4|8}–{5|7} {6|and} {7|in} {9|the playoff} {8|race}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|affronteront} {3|les Broncos} {4|et} {5|les Dolphins} {6|pour terminer} {7|la saison}.",
+          "native": "{1|They} {2|will play against} {3|the Broncos} {4|and} {5|Dolphins} {6|to finish} {7|the season}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|espère} que {3|l'équipe} {4|pourra} {5|à nouveau} se qualifier {6|pour} {7|les phases finales}.",
+          "native": "{1|Vrabel} {2|hopes} {3|the team} {4|can} {6|make} {7|the playoffs} {5|again}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T19:45:00+00:00",
+  "id": "2026-12-29-fr-b1-patriots-coach-says-drake-maye-won-t-practice-this-week",
+  "date": "2026-12-29",
+  "published": "2026-12-29T18:32:22+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Patriots Coach Says Drake Maye Won't Practice This Week",
+    "url": "https://www.si.com/nfl/mike-vrabel-refutes-latest-reporting-on-patriots-qb-drake-maye",
+    "publisher": "si.com, awfulannouncing.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/mike-vrabel-refutes-latest-reporting-on-patriots-qb-drake-maye",
+        "title": "Mike Vrabel Refutes Latest Reporting on QB Drake Maye: '[He] Won't Be Practicing This Week.'"
+      },
+      {
+        "outlet": "awfulannouncing.com",
+        "url": "https://awfulannouncing.com/nfl/mike-vrabel-ian-rapoport-drake-maye-report.html",
+        "title": "Mike Vrabel denies Ian Rapoport's Drake Maye report"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "awfulannouncing.com",
+        "url": "https://awfulannouncing.com/nfl/mike-vrabel-ian-rapoport-drake-maye-report.html",
+        "title": "Mike Vrabel denies Ian Rapoport's Drake Maye report"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/mike-vrabel-refutes-latest-reporting-on-patriots-qb-drake-maye",
+        "title": "Mike Vrabel Refutes Latest Reporting on QB Drake Maye: '[He] Won't Be Practicing This Week.'"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

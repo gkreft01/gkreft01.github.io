@@ -1,0 +1,130 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|El entrenador} {2|de los Patriots} {3|afirma que} {4|Drake} {5|Maye} {6|no participará en los entrenamientos} {7|esta} {8|semana}.",
+    "native": "{2|Patriots} {1|Coach} {3|Says} {4|Drake} {5|Maye} {6|Won't Practice} {7|This} {8|Week}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|El entrenador Mike Vrabel} {2|declaró que} {3|Drake Maye} {4|no regresará a} {5|los entrenamientos} {6|esta} {7|semana}.",
+          "native": "{1|Coach Mike Vrabel} {2|said} {3|Drake Maye} {4|will not return to} {5|practice} {6|this} {7|week}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sufrió una} {2|lesión} {3|en la tibia} {4|durante un partido anterior}.",
+          "native": "{1|He has a} {3|fibula} {2|injury} {4|from a previous game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} le {2|dijo} {3|a los reporteros} {4|que} {5|los informes} que {6|indican} que {7|Maye} {8|podría entrenar} {9|no son} {10|ciertos}.",
+          "native": "{1|Vrabel} {2|told} {3|reporters} {4|that} {5|the reports} {6|saying} {7|Maye} {8|might practice} {9|are not} {10|true}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Vrabel} {2|dijo} que {3|los periodistas} {4|deberían} {5|contactarlo} directamente {6|para} obtener {7|información actualizada} {8|sobre} {9|los jugadores} que {10|regresan a} {11|los entrenamientos}.",
+          "native": "{1|Vrabel} {2|said} {3|reporters} {4|should} {5|call him} {6|for} {7|updates} {8|on} {9|players} {10|returning to} {11|practice}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mencionó} {2|que} {3|algunos} {4|medios} {5|de comunicación} {6|informaron} {2|que} {7|es} {8|probable} que {9|Maye} {10|participe en los entrenamientos} {11|antes de un partido importante}.",
+          "native": "{1|He mentioned} {2|that} {3|some} {4|media} {5|outlets} {6|reported} {9|Maye} {7|would} {8|likely} {10|practice} {11|before a big game}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|dijo} {3|que} {4|no habla} {5|con esos reporteros}.",
+          "native": "{1|Vrabel} {2|said} {3|he} {4|does not talk} {5|to these reporters}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El quarterback suplente}, {2|Tommy DeVito}, {3|ha estado liderando} {4|al equipo}.",
+          "native": "{1|Backup quarterback} {2|Tommy DeVito} {3|has been leading} {4|the team}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Patriots} sufrieron una {2|derrota} {3|contundente} {4|ante los Jets}, lo que {5|evidenció} {6|lo difícil} que {7|ha sido} {8|esta temporada}.",
+          "native": "{1|The Patriots} {2|lost} {3|badly} {4|to the Jets}, {5|showing} {6|how difficult} {8|the season} {7|has been}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|afirmó que} {3|el equipo} {4|necesita} {5|mejorar} {6|para seguir siendo} {7|competitivo}.",
+          "native": "{1|Vrabel} {2|said} {3|the team} {4|needs to} {5|improve} {6|to stay} {7|competitive}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los Patriots} {2|ahora} {3|tienen} un récord de {4|8 victorias} y {5|7 derrotas}, {6|y} están {7|en} {8|la lucha} por clasificar {9|a los playoffs}.",
+          "native": "{1|The Patriots} {3|are} {2|now} {4|8}–{5|7} {6|and} {7|in} the {9|playoff} {8|race}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Jugarán} {2|contra los Broncos y los Dolphins} {3|para finalizar} {4|la temporada}.",
+          "native": "They {1|will play} {2|against the Broncos and Dolphins} {3|to finish} {4|the season}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vrabel} {2|espera} que {3|el equipo} {4|pueda} {5|clasificarse} {6|nuevamente} {5|para} {7|los playoffs}.",
+          "native": "{1|Vrabel} {2|hopes} {3|the team} {4|can} {5|make} {7|the playoffs} {6|again}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T19:45:00+00:00",
+  "id": "2026-12-29-es-b1-patriots-coach-says-drake-maye-won-t-practice-this-week",
+  "date": "2026-12-29",
+  "published": "2026-12-29T18:45:10+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Patriots Coach Says Drake Maye Won't Practice This Week",
+    "url": "https://www.si.com/nfl/mike-vrabel-refutes-latest-reporting-on-patriots-qb-drake-maye",
+    "publisher": "si.com, awfulannouncing.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/mike-vrabel-refutes-latest-reporting-on-patriots-qb-drake-maye",
+        "title": "Mike Vrabel Refutes Latest Reporting on QB Drake Maye: '[He] Won't Be Practicing This Week.'"
+      },
+      {
+        "outlet": "awfulannouncing.com",
+        "url": "https://awfulannouncing.com/nfl/mike-vrabel-ian-rapoport-drake-maye-report.html",
+        "title": "Mike Vrabel denies Ian Rapoport's Drake Maye report"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "awfulannouncing.com",
+        "url": "https://awfulannouncing.com/nfl/mike-vrabel-ian-rapoport-drake-maye-report.html",
+        "title": "Mike Vrabel denies Ian Rapoport's Drake Maye report"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/mike-vrabel-refutes-latest-reporting-on-patriots-qb-drake-maye",
+        "title": "Mike Vrabel Refutes Latest Reporting on QB Drake Maye: '[He] Won't Be Practicing This Week.'"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

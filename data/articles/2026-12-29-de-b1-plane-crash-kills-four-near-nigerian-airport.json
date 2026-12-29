@@ -1,0 +1,136 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ein Flugzeugabsturz} {2|nahe} {3|eines Flughafens in Nigeria} hat {4|vier} {5|Todesopfer} gefordert.",
+    "native": "{1|Plane crash} {5|kills} {4|four} {2|near} {3|Nigerian airport}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein Flugzeug} ist {2|in der Nähe} {3|eines Flughafens} {4|im Südosten Nigerias} {5|abgestürzt}, wobei {6|vier Menschen} {7|getötet} {8|und} {9|eine Person} {10|verletzt wurde}.",
+          "native": "{1|A plane} {5|crashed} {2|near} {3|an airport} {4|in southeastern Nigeria}, {7|killing} {6|four people} {8|and} {10|injuring} {9|one}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|der Luftfahrtbehörde} {3|bestätigten}, dass {4|der Unfall} {5|sich} {6|in der Nacht zum Montag} {5|ereignet} hat.",
+          "native": "{2|Aviation} {1|officials} {3|confirmed} {4|the accident} {5|happened} {6|on Monday night}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Das Flugzeug}, {2|eine Embraer} {3|145}, die {4|von} {5|der Fluggesellschaft XE Jet} {6|betrieben} wurde, {7|war} {8|auf dem Weg} {9|von Abuja} {10|nach Owerri}.",
+          "native": "{1|The plane}, {2|an Embraer} {3|145} {6|operated} {4|by} {5|XE Jet}, {7|was} {8|flying} {9|from Abuja} {10|to Owerri}.",
+          "notes": []
+        },
+        {
+          "target": "Unter {1|den Todesopfern} {2|befanden sich} {3|ein ukrainischer Kapitän}, {4|ein Flugingenieur} {5|und} {6|zwei Flugbegleiter}.",
+          "native": "{1|The dead} {2|included} {3|a Ukrainian captain}, {4|a flight engineer}, {5|and} {6|two cabin crew members}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Co-Pilot} {2|war} {3|der einzige Überlebende} {4|und} {5|wurde} {6|ins Krankenhaus} {7|gebracht}.",
+          "native": "{1|The co-pilot} {2|was} {3|the only survivor} {4|and} {5|was} {7|taken} {6|to hospital}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Luftfahrtminister Festus Keyamo} {2|sagte}, {2|dass} {3|die Ermittler} {4|das Flugschreibegerät des Flugzeugs} {5|geborgen hätten} {6|und} mit {7|den Ermittlungen} {8|begonnen hätten}.",
+          "native": "{1|Aviation minister Festus Keyamo} {2|said} {3|investigators} {5|had recovered} {4|the plane’s black box} {6|and} {8|were starting} {7|an investigation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Ursache} {2|des Absturzes} {3|ist} {4|noch} {5|unbekannt}.",
+          "native": "{1|The cause} {2|of the crash} {3|is} {5|not} {4|yet} {5|known}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dies} {2|ist} {3|der erste tödliche Flugzeugabsturz} {4|eines zivilen Flugzeugs} {5|in Nigeria} {6|seit über zehn Jahren}.",
+          "native": "{1|This} {2|is} {3|the first fatal crash} involving {4|a civilian plane} {5|in Nigeria} {6|in over ten years}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T07:00:00+00:00",
+  "id": "2026-12-29-de-b1-plane-crash-kills-four-near-nigerian-airport",
+  "date": "2026-12-29",
+  "published": "2026-12-29T18:17:54+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Plane crash kills four near Nigerian airport",
+    "url": "https://www.sthelensstar.co.uk/news/national/26852059.ukrainian-pilot-among-four-dead-plane-crash-near-nigerian-airport/",
+    "publisher": "sthelensstar.co.uk, nigeriasun.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "sthelensstar.co.uk",
+        "url": "https://www.sthelensstar.co.uk/news/national/26852059.ukrainian-pilot-among-four-dead-plane-crash-near-nigerian-airport/",
+        "title": "Ukrainian pilot among four dead in plane crash near Nigerian airport"
+      },
+      {
+        "outlet": "nigeriasun.com",
+        "url": "http://www.nigeriasun.com/news/279531584/plane-crash-kills-four-in-nigeria",
+        "title": "Plane crash kills four in Nigeria"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "dailytrust.com",
+        "url": "https://dailytrust.com/just-in-one-dead-three-missing-as-aircraft-crashes-near-owerri-airport/",
+        "title": "One dead, three missing as aircraft crashes near Owerri airport"
+      },
+      {
+        "outlet": "punchng.com",
+        "url": "https://punchng.com/owerri-plane-crash-ukrainian-pilot-three-female-crew-members-killed-keyamo/",
+        "title": "Owerri plane crash: Ukrainian pilot, three crew killed"
+      },
+      {
+        "outlet": "thesun.ng",
+        "url": "https://thesun.ng/how-okocha-soneye-escaped-imo-plane-crash/",
+        "title": "How Okocha, Soneye escaped Imo plane crash"
+      },
+      {
+        "outlet": "dailypost.ng",
+        "url": "https://dailypost.ng/2026/12/29/imo-plane-crash-keyamo-reveals-identities-of-passengers-on-board-sole-survivor/",
+        "title": "Imo plane crash: Ukrainian pilot, first officer, two cabin crew, flight engineer on board"
+      },
+      {
+        "outlet": "nigeriasun.com",
+        "url": "http://www.nigeriasun.com/news/279531128/four-killed-one-injured-in-nigeria-plane-crash",
+        "title": "Four killed, one injured in Nigeria plane crash"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/29/four-killed-one-survives-as-xejet-aircraft-crashes-near-owerri-airport-faan/",
+        "title": "Four killed, one survives as XEJet Aircraft crashes near Owerri Airport"
+      },
+      {
+        "outlet": "allafrica.com",
+        "url": "https://allafrica.com/stories/202612290137.html",
+        "title": "Nigeria: Four Dead, One Injured As Aircraft Crashes in Imo"
+      },
+      {
+        "outlet": "blueprint.ng",
+        "url": "https://blueprint.ng/fg-reveals-identity-of-crew-in-owerri-plane-crash/",
+        "title": "FG reveals identity of crew in Owerri plane crash"
+      }
+    ],
+    "outlets": 85
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
