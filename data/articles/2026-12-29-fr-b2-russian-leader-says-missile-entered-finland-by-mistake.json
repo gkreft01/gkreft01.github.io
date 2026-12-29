@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Le dirigeant russe} {2|affirme} {3|qu'une missile} {4|est entrée} {5|en Finlande} {6|par erreur}.",
+    "native": "{1|Russian Leader} {2|Says} {3|Missile} {4|Entered} {5|Finland} {6|by Mistake}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|semaine} {1|dernière}, {3|un} {4|missile} de {5|croisière} {6|russe} {7|a pénétré} {8|l'espace} aérien {9|finlandais}, {10|et} {11|le président Poutine} {12|a déclaré} {13|qu'il} {14|s'agissait} {15|d'une erreur}.",
+          "native": "{3|A} {6|Russian} {5|cruise} {4|missile} {7|entered} {9|Finnish} {8|airspace} {1|last} {2|week}, {10|and} {11|President Putin} {12|said} {13|it} {14|was} {15|a mistake}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a qualifié} {3|cet} {4|incident} de \"{5|fait involontaire}\" {6|causé} {7|par un problème technique}.",
+          "native": "{1|He} {2|called} {3|it} an '{5|unintentional}' {4|incident} {6|caused} {7|by a technical problem}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Vladimir Poutine} {2|a parlé} {3|par téléphone} {4|au président finlandais Alexander Stubb} {5|et} lui {6|a présenté ses excuses pour} ce {7|qui} {8|s'est passé}.",
+          "native": "{1|Putin} {2|spoke} {4|to Finnish President Alexander Stubb} {3|by phone} {5|and} {6|apologized for} {7|what} {8|happened}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'armée} de {2|l'air} {3|finlandaise} a intercepté et {4|abattu} {5|le missile} {6|au-dessus d'une zone forestière}.",
+          "native": "{3|Finland's} {2|air} {1|force} {4|shot down} {5|the missile} {6|over a forest area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le président finlandais} {2|a déclaré} que {3|cet incident} {4|était} {5|dangereux} {6|et} {7|que} {8|la Russie} en {9|est} {10|entièrement responsable}.",
+          "native": "{1|The Finnish president} {2|said} {3|the event} {4|was} {5|dangerous} {6|and} {7|that} {8|Russia} {9|is} {10|fully responsible}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} que {3|la Finlande} {4|décidera} {5|des} {6|prochaines} {5|étapes}, {7|en collaboration} {8|avec ses} {9|alliés} de {10|l'OTAN} {11|et} {12|de l'Union européenne}.",
+          "native": "{1|He} {2|said} {3|Finland} {4|will decide} {5|what to do} {6|next}, {7|working} {8|with its} {10|NATO} {11|and} {12|EU} {9|allies}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Poutine} {2|a déclaré} que {3|la Russie} {4|enquêtait} {5|sur l'incident} {6|et} qu'elle {7|ferait tout son possible} {8|pour empêcher} que de {9|tels événements} {10|ne} {11|se reproduisent}.",
+          "native": "{1|Putin} {2|said} {3|Russia} {4|is looking} {5|into the incident} {6|and} {7|will try} {8|to stop} {9|such things} {10|from} {11|happening again}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Des responsables finlandais} {2|ont déclaré} que {3|la Russie} {4|avait tenté} {5|d'intercepter} {6|la missile}, {7|mais} {8|n'avait pas réagi} {9|assez rapidement}.",
+          "native": "{1|Finnish officials} {2|said} {3|Russia} {4|tried} {5|to shoot down} {6|the missile} {7|but} {8|couldn't act} {9|fast enough}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cet événement} {2|marque} {3|la première fois} {4|depuis} {5|la Seconde Guerre mondiale} que {6|la Finlande} {7|ouvre le feu} {8|sur une cible hostile} {9|sur son propre territoire}.",
+          "native": "{1|The event} {2|is} {3|the first time} {6|Finland} {7|has fired} {8|on a hostile target} {9|in its own territory} {4|since} {5|World War II}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T16:15:00+00:00",
+  "id": "2026-12-29-fr-b2-russian-leader-says-missile-entered-finland-by-mistake",
+  "date": "2026-12-29",
+  "published": "2026-12-29T01:19:12+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Russian Leader Says Missile Entered Finland by Mistake",
+    "url": "https://www.manilatimes.net/2026/12/29/world/putin-admits-responsibility-for-missile-entering-finland/2498373",
+    "publisher": "manilatimes.net, krcgtv.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/12/29/world/putin-admits-responsibility-for-missile-entering-finland/2498373",
+        "title": "Putin admits 'responsibility' for missile entering Finland"
+      },
+      {
+        "outlet": "krcgtv.com",
+        "url": "https://krcgtv.com/news/nation-world/putin-admits-russian-missile-crossed-into-finland-says-it-was-an-unintentional",
+        "title": "Putin admits Russian missile crossed into Finland, says it was an 'unintentional'"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "lbc.co.uk",
+        "url": "https://www.lbc.co.uk/article/vladimir-putin-russia-finland-5Hjdpyj_2/",
+        "title": "Vladimir Putin admits that Russian missile entered Finnish airspace due to 'technical fault'"
+      },
+      {
+        "outlet": "themoscowtimes.com",
+        "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
+        "title": "Putin Blames 'Technical Malfunction' for Missile Entering Finland in Call With Finnish President"
+      },
+      {
+        "outlet": "wgauradio.com",
+        "url": "https://www.wgauradio.com/news/world/putin-confirms/ZME7LXB5J4227HHUMQAVAJZANY/",
+        "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident"
+      },
+      {
+        "outlet": "leadertelegram.com",
+        "url": "http://www.leadertelegram.com/news/nation-world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-unintentional/article_b329fb1c-bf2f-545d-bb91-2233e7d3407b.html",
+        "title": "Putin confirms Russian missile crossed into Finland last week in what he called an 'unintentional' incident"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
+        "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident"
+      },
+      {
+        "outlet": "witneygazette.co.uk",
+        "url": "https://www.witneygazette.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+        "title": "Putin says missile crossed into Finland last week in 'unintentional' incident"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article_540b03f5-172b-5cae-9871-db5a0f5cf498.html",
+        "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident"
+      },
+      {
+        "outlet": "timesofmalta.com",
+        "url": "https://timesofmalta.com/article/putin-blames-technical-malfunction-missile-entering-finland.1139164",
+        "title": "Putin blames 'technical malfunction' for missile entering Finland"
+      }
+    ],
+    "outlets": 76
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

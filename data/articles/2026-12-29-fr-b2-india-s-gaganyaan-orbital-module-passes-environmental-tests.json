@@ -1,0 +1,126 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Le module} {2|orbital de la mission} {3|Gaganyaan}, projet spatial {4|indien}, {5|a réussi} {6|les tests environnementaux}.",
+    "native": "{4|India's} {3|Gaganyaan} {2|Orbital} {1|Module} {5|Passes} {6|Environmental Tests}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le programme spatial Gaganyaan de l'Inde} {2|a achevé} {3|les tests environnementaux} {4|du} {5|module} {6|orbital} {7|qui} {8|sera utilisé} {9|lors} de {10|la} {11|mission} {12|G1}, {11|une mission} {13|sans équipage}.",
+          "native": "{1|India’s Gaganyaan space programme} {2|has finished} {3|environmental tests} {4|for the} {6|orbital} {5|module} {7|that} {8|will fly} {9|on} {10|the} {13|uncrewed} {12|G1} {11|mission}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les tests} {2|ont été effectués} {3|à Bengaluru} {4|et} {5|se sont terminés} {6|le 27 décembre}.",
+          "native": "{1|The tests} {2|were done} {3|in Bengaluru} {4|and} {5|ended} {6|on 27 December}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ISRO} {2|affirme que} {3|ces tests} {4|sont} {5|importants pour} {6|préparer} {7|le module} {8|à} {9|son} {10|vol}.",
+          "native": "{1|ISRO} {2|says} {3|these tests} {4|are} {5|important for} {7|the module} {9|to be} {6|ready} {8|for} {10|flight}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le module} {2|a été soumis} {3|à} {4|des tests} de {5|vibration} {6|et} {7|de variation de température} {8|afin de} {9|vérifier qu'il} {10|peut résister} {11|aux conditions} rencontrées {12|lors} du {13|lancement} {14|et} {15|dans} {16|l'espace}.",
+          "native": "{1|The module} {2|was} {4|checked} {3|for} {5|vibration} {6|and} {7|temperature changes} {8|to} {9|make sure it} {10|can handle} {11|the conditions} {12|during} {13|launch} {14|and} {15|in} {16|space}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|était équipé} de {3|plus de 450 capteurs} {4|pour surveiller} {5|ses performances}.",
+          "native": "{1|It} {2|had} {3|more than 450 sensors} {4|to monitor} {5|its performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'ISRO} {2|a déclaré} que {3|les résultats} {4|correspondaient} {5|aux} {6|attentes}.",
+          "native": "{1|ISRO} {2|says} {3|the results} {4|matched} {5|what} {6|was expected}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|D'autres tests} {2|ont consisté} à {3|vérifier} {4|le bon fonctionnement} des {5|panneaux solaires} {6|et} {7|de l'antenne}, {8|ainsi} {9|qu'à} {10|s'assurer} que {11|les capteurs} {12|et} {13|les propulseurs} {14|fonctionnent} {4|correctement}.",
+          "native": "{1|Other tests} {2|included} {3|checking} {5|the solar panels} {6|and} {7|antenna}, {8|as} {9|well as} {10|making sure} {11|the sensors} {12|and} {13|thrusters} {14|work} {4|correctly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Des tests supplémentaires} {2|concernant} {3|les interférences électromagnétiques} {4|et} {5|les niveaux sonores} {6|seront effectués} {7|avant que} {8|le module} {9|ne soit envoyé} {10|au site de lancement principal}.",
+          "native": "{1|More tests} {2|on} {3|electromagnetic interference} {4|and} {5|sound levels} {6|will happen} {7|before} {8|the module} {9|is sent} {10|to the main launch site}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les vérifications finales} {2|seront effectuées} {3|avant que} {4|le module} {5|ne soit fixé} {6|à la fusée}.",
+          "native": "{1|The final checks} {2|will happen} {3|before} {4|the module} {5|is attached} {6|to the rocket}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T15:15:00+00:00",
+  "id": "2026-12-29-fr-b2-india-s-gaganyaan-orbital-module-passes-environmental-tests",
+  "date": "2026-12-29",
+  "published": "2026-12-29T02:03:13+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "India's Gaganyaan Orbital Module Passes Environmental Tests",
+    "url": "https://www.flightglobal.com/space/2026/12/orbital-module-for-first-gaganyaan-uncrewed-mission-completes-environmental-tests/",
+    "publisher": "flightglobal.com, thehindu.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "flightglobal.com",
+        "url": "https://www.flightglobal.com/space/2026/12/orbital-module-for-first-gaganyaan-uncrewed-mission-completes-environmental-tests/",
+        "title": "Orbital module for first Gaganyaan uncrewed mission completes environmental tests"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
+        "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
+        "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/science/isro-conducts-environmental-tests-on-gaganyaan-g1-orbital-module-2018135",
+        "title": "ISRO Conducts Environmental Tests on Gaganyaan G1 Orbital Module"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://timesofindia.indiatimes.com/science/gaganyaan-g1-orbital-module-clears-key-environmental-tests-set-for-sriharikota-in-january/articleshow/137116084.cms",
+        "title": "Gaganyaan G1 Mission: Gaganyaan G1 orbital module clears key environmental tests, set for Sriharikota in January"
+      },
+      {
+        "outlet": "asianage.com",
+        "url": "https://www.asianage.com/science/isro-conducts-environmental-tests-on-gaganyaan-g1-orbital-module-2018136",
+        "title": "ISRO Conducts Environmental Tests on Gaganyaan G1 Orbital Module"
+      },
+      {
+        "outlet": "flightglobal.com",
+        "url": "https://www.flightglobal.com/space/2026/12/orbital-module-for-first-gaganyaan-uncrewed-mission-completes-environmental-tests/",
+        "title": "Orbital module for first Gaganyaan uncrewed mission completes environmental tests"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

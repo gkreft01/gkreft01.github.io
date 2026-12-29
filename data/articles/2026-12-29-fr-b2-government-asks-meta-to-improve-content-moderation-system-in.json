@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Le gouvernement indien} {2|demande} à {3|Meta} {4|d'améliorer} {5|son système de modération de contenu} {6|dans le pays}.",
+    "native": "{1|Government} {2|asks} {3|Meta} {4|to improve} {5|content moderation system} {6|in India}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le gouvernement indien} {2|a demandé à} {3|Meta} {4|de corriger} {5|son système de modération de contenu automatisé}, {6|suite à} {7|une augmentation significative du} nombre de {8|contenus supprimés} {9|sur Facebook et Instagram}.",
+          "native": "{1|The Indian government} {2|has asked} {3|Meta} {4|to fix} {5|its automated content moderation system} {6|after} {7|a sharp rise in} {8|content removals} {9|on Facebook and Instagram}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les responsables} {2|ont déclaré} que {3|Meta} {4|avait supprimé} {5|un grand nombre} {6|de publications} {7|sans motifs légaux clairs}.",
+          "native": "{1|Officials} {2|said} {3|Meta} {4|removed} {5|a large number} {6|of posts} {7|without clear legal reasons}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le ministère} {2|des Technologies de l'Information} {3|et} de la Communication ({4|MeitY}) {5|envisage} {6|des modifications} {7|afin de garantir que} {8|les contenus} {9|soient examinés} de manière {10|appropriée} {11|avant d'être supprimés}.",
+          "native": "{1|The Ministry} {2|of Electronics} {3|and} {2|Information Technology} ({4|MeitY}) {5|is looking for} {6|changes} {7|to ensure} {8|content} {9|is reviewed} {10|properly} {11|before being taken down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Lors d'une réunion}, {2|des représentants} du ministère indien des technologies de l'information ({3|MeitY}) {4|ont interrogé} {5|Meta} {6|concernant} {7|le nombre élevé} {8|de publications} {9|supprimées} {10|et} {11|ont demandé} {12|des précisions}.",
+          "native": "{1|During a meeting}, {3|MeitY} {2|officials} {4|questioned} {5|Meta} {6|about} {7|the high number} {8|of posts} {9|removed} {10|and} {11|asked} {12|for details}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le ministère} {2|a déclaré} que {3|certains contenus} {4|avaient été supprimés}, {5|même} {6|s'ils} {7|ne violaient pas} {8|les lois indiennes}.",
+          "native": "{1|The ministry} {2|said} {3|some content} {4|was taken down} {5|even} {6|though it} {7|did not break} {8|Indian laws}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|souhaitent} {3|renforcer} {4|les contrôles} effectués par {5|des personnes} {6|dans} {7|les cas} {8|où} {9|la raison} {10|du retrait} {11|n'est pas claire}.",
+          "native": "{1|They} {2|want} {3|more} {5|human} {4|checks} {6|in} {7|cases} {8|where} {9|the reason} {10|for removal} {11|is unclear}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Meta} {2|a déclaré} {3|qu'elle} {4|avait respecté} {5|les règles légales} {6|et} {7|les demandes} {8|des autorités gouvernementales}, {9|mais} {10|le gouvernement} {11|conteste} cette affirmation.",
+          "native": "{1|Meta} {2|said} {3|it} {4|followed} {5|legal rules} {6|and} {8|government} {7|requests}, {9|but} {10|the government} {11|disagrees}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le rapport} de {2|transparence} {3|de Meta} {4|indique que} {5|l'entreprise} {6|a bloqué} {7|environ 5},{8|44 millions de publications} {9|en Inde} {10|entre janvier et juin 2026}.",
+          "native": "{3|Meta’s} {2|transparency} {1|report} {4|shows} {5|it} {6|blocked} {7|about 54}.{8|4 lakh posts} {9|in India} {10|between January and June 2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|C'est} {2|bien supérieur} {3|à la} {4|période} des {5|six mois} {6|précédents}.",
+          "native": "{1|This is} {2|much higher} {3|than the} {6|previous} {5|six-month} {4|period}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'Inde} {2|se classe} au {3|deuxième} rang {4|mondial} {5|en matière} {6|de restrictions de contenu}, {7|après l'Indonésie}.",
+          "native": "{1|India} {2|ranked} {3|second} {4|globally} {5|for} {6|content restrictions}, {7|after Indonesia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement} {2|souhaite} que {3|Meta} {4|accorde davantage d'importance} {5|à l'examen manuel} des contenus {6|lorsque} {7|les raisons juridiques} {8|justifiant leur suppression} {9|ne sont pas} {10|clairement établies}.",
+          "native": "{1|The government} {2|wants} {3|Meta} {4|to focus more} {5|on human review} {6|when} {7|the legal reasons} {8|for removal} {9|are not} {10|clear}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T17:45:00+00:00",
+  "id": "2026-12-29-fr-b2-government-asks-meta-to-improve-content-moderation-system-in",
+  "date": "2026-12-29",
+  "published": "2026-12-29T02:23:08+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Government asks Meta to improve content moderation system in India",
+    "url": "https://www.indiablooms.com/news/centre-pushes-meta-to-overhaul-content-moderation-after-massive-india-takedowns/details",
+    "publisher": "indiablooms.com, ibtimes.co.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "indiablooms.com",
+        "url": "https://www.indiablooms.com/news/centre-pushes-meta-to-overhaul-content-moderation-after-massive-india-takedowns/details",
+        "title": "Centre pushes Meta to overhaul content moderation after massive India takedowns"
+      },
+      {
+        "outlet": "ibtimes.co.in",
+        "url": "https://www.ibtimes.co.in/centre-asks-meta-fix-automated-content-moderation-system-over-mass-content-takedowns-facebook-909572",
+        "title": "Centre asks Meta to fix automated content moderation system over mass content takedowns on Facebook, Instagram"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1854638.html",
+        "title": "Centre asks Meta to fix automated content moderation system over mass content takedowns"
+      },
+      {
+        "outlet": "ibtimes.co.in",
+        "url": "https://www.ibtimes.co.in/centre-asks-meta-fix-automated-content-moderation-system-over-mass-content-takedowns-facebook-909572",
+        "title": "Centre asks Meta to fix automated content moderation system over mass content takedowns on Facebook, Instagram"
+      },
+      {
+        "outlet": "indiablooms.com",
+        "url": "https://www.indiablooms.com/news/centre-pushes-meta-to-overhaul-content-moderation-after-massive-india-takedowns/details",
+        "title": "Centre pushes Meta to overhaul content moderation after massive India takedowns"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

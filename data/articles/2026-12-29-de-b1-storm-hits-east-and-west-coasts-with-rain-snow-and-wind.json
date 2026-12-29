@@ -1,0 +1,161 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Ein Sturm} {2|trifft} {3|die Ost}- {3|und Westküsten} {4|mit Regen}, {4|Schnee und Wind}.",
+    "native": "{1|Storm} {2|hits} {3|East and West coasts} {4|with rain}, {4|snow and wind}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ein starker Sturm} {2|brachte} {3|am Montag} {4|heftigen Regen}, {5|Schnee} {6|und} {7|starke Winde} {8|an die Ost}- {8|und Westküsten} {9|der} {10|USA}.",
+          "native": "{1|A strong storm} {2|brought} {4|heavy rain}, {5|snow} {6|and} {7|strong winds} {8|to the East and West coasts} {9|of the} {10|U}.{10|S}. {3|on Monday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Reisende} {2|gerieten} {3|in Virginia und anderen Regionen} {4|in lange Staus}.",
+          "native": "{1|Travelers} {2|were stuck} {4|in long traffic jams} {3|in Virginia and other areas}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Fotos} {2|zeigten} {3|Autos} {4|und} {5|Lastwagen}, die {6|auf Autobahnen} zum {7|Stillstand} gekommen waren.",
+          "native": "{1|Photos} {2|showed} {3|cars} {4|and} {5|trucks} {7|stopped} {6|on highways}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Behörden} {2|gaben an}, dass es zu {3|zahlreichen} {4|Unfällen} {5|gekommen} sei {6|und} {3|viele} {7|Fahrzeuge} {8|eine Panne erlitten hätten}.",
+          "native": "{1|Authorities} {2|said} {3|many} {4|accidents} {5|happened} {6|and} {7|vehicles} {8|were broken down}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|In Kalifornien und} {2|im Nordosten} {3|verursachten} {4|starke} {5|Regenfälle} {6|und} {7|Schneefälle} {5|Überschwemmungen} {8|und} {9|Stromausfälle}.",
+          "native": "{1|In California and} {2|the Northeast}, {4|heavy} {5|rain} {6|and} {7|snow} {3|caused} {5|flooding} {8|and} {9|power outages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Experten} {2|haben erklärt}, dass das {3|starke} {4|El-Niño-Phänomen} {5|dieses} {6|Jahres} {7|dazu führt}, dass {8|Stürme} {9|heftiger} werden.",
+          "native": "{1|Experts} {2|said} {5|this} {6|year’s} {3|strong} {4|El Niño} {7|is making} {8|storms} {9|more intense}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Der Sturm} wird {2|voraussichtlich} {3|am Nachmittag} {4|weitere Regenfälle} {5|und} {6|Schneefälle} {7|im Nordosten} {8|bringen}.",
+          "native": "{1|The storm} {2|is expected} {8|to bring} {4|more rain} {5|and} {6|snow} {7|to the Northeast} {3|in the afternoon}.",
+          "notes": []
+        },
+        {
+          "target": "In {1|einigen Gebieten} {2|könnte} es zu {3|stärkeren Überschwemmungen} {4|kommen}, {5|da} {6|der Boden} {7|bereits} {8|durch vorherige Regenfälle} {9|gesättigt} {10|ist}.",
+          "native": "{1|Some areas} {2|may} {4|get} {3|more flooding} {5|because} {6|ground} {10|is} {7|already} {9|wet} {8|from earlier rain}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Flugverkehr} {2|war} von {3|zahlreichen Verspätungen} {4|und} {5|Annullierungen} {2|betroffen}.",
+          "native": "{1|Air travel} {2|had} {3|many delays} {4|and} {5|cancellations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Nahezu 600}.{1|000 Haushalte} {2|und} {3|Unternehmen} waren von {4|Stromausfällen betroffen}.",
+          "native": "{1|Nearly 600},{1|000 homes} {2|and} {3|businesses} {4|lost power}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ein Meteorologe} {2|sagte}, {2|dass} {3|der Sturm} an {4|Intensität zunimmt} {5|und} {6|eine große Menge} {7|an Feuchtigkeit} {8|enthält}.",
+          "native": "{1|A meteorologist} {2|said} {3|the storm} {4|is getting stronger} {5|and} {8|has} {6|a lot} {7|of moisture}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In Virginia} gab es {2|einige Orte}, die {3|über 45 Zentimeter} {4|Schnee} {5|erhalten haben}.",
+          "native": "{1|In Virginia}, {2|some places} {5|got} {3|over 18 inches} {4|of snow}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beamte} {2|warnten} {3|die Bevölkerung} {4|davor}, {4|zu} {5|reisen}, {6|und} {7|gaben an}, dass {8|die Schneemengen} {9|höher} {10|seien} {11|als} {12|erwartet}.",
+          "native": "{1|Officials} {2|warned} {3|people} {4|to avoid} {5|travel} {6|and} {7|said} {8|snowfall} {10|was} {9|higher} {11|than} {12|expected}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-28T14:15:00+00:00",
+  "id": "2026-12-29-de-b1-storm-hits-east-and-west-coasts-with-rain-snow-and-wind",
+  "date": "2026-12-29",
+  "published": "2026-12-29T01:44:14+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Storm hits East and West coasts with rain, snow and wind",
+    "url": "https://www.krgv.com/news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts",
+    "publisher": "krgv.com, westhawaiitoday.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "krgv.com",
+        "url": "https://www.krgv.com/news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts",
+        "title": "Powerful US storms bring heavy rain and snow to the East and West coasts"
+      },
+      {
+        "outlet": "westhawaiitoday.com",
+        "url": "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/powerful-storm-set-to-batter-the-northeast-with-rain-snow-and-high-winds/",
+        "title": "Powerful storm set to batter the Northeast with rain, snow and high winds"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "nbcwashington.com",
+        "url": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-template-clone-do-not-overwrite-37/4200423/",
+        "title": "NBC4 Forecast: Heavy rain, snow, gusty winds in DMV"
+      },
+      {
+        "outlet": "newsday.com",
+        "url": "https://www.newsday.com/news/nation/severe-weather-rain-snow-n79183",
+        "title": "Powerful storms bringing heavy rain, snow to the East and West US coasts"
+      },
+      {
+        "outlet": "news4jax.com",
+        "url": "https://www.news4jax.com/news/national/2026/12/28/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/",
+        "title": "Powerful storms bringing heavy rain, snow to the East and West US coasts"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/national/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/article_87554c91-b548-5cc6-b022-a1fafa8f325b.html",
+        "title": "Powerful storms bringing heavy rain, snow to the East and West US coasts"
+      },
+      {
+        "outlet": "wsbradio.com",
+        "url": "https://www.wsbradio.com/news/national/powerful-storms/M7D5PS2WVE5VJAVNPVTY6LK53E/",
+        "title": "East and West US coasts facing heavy rain, snow from powerful storms"
+      },
+      {
+        "outlet": "dailygazette.com",
+        "url": "https://www.dailygazette.com/leader_herald/ap/national/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/article_beb8177f-4eb0-51f1-ac47-4cc7cc66cf25.html",
+        "title": "Powerful storms bringing heavy rain, snow to the East and West US coasts"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/article_2da222e3-abd5-5ecf-b7f3-f3053d25fa5d.html",
+        "title": "Powerful storms bringing heavy rain, snow to the East and West US coasts"
+      },
+      {
+        "outlet": "rockymounttelegram.com",
+        "url": "http://www.rockymounttelegram.com/news/state/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/article_1f82a418-ba9a-5d83-907a-4a0d2caeed5a.html",
+        "title": "Powerful storms bringing heavy rain, snow to the East and West US coasts"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
