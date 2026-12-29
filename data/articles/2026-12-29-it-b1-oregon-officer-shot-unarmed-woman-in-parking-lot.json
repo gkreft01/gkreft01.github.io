@@ -1,0 +1,151 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Un agente} di polizia {2|dell'Oregon} {3|ha sparato} a {4|una donna} {5|disarmata} {6|in} {7|un parcheggio}.",
+    "native": "{2|Oregon} {1|Officer} {3|Shot} {5|Unarmed} {4|Woman} {6|in} {7|Parking Lot}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un agente di polizia dell'Oregon} {2|ha sparato} {3|e} {4|ucciso una} {5|donna} {6|disarmata} {7|nel} {8|parcheggio} {9|di un supermercato}.",
+          "native": "{1|An Oregon police officer} {2|shot} {3|and} {4|killed an} {6|unarmed} {5|woman} {7|in} {9|a grocery store} {8|parking lot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La donna}, di nome {2|Katherine Marie Timmerman}, {2|26 anni}, {3|stava viaggiando} {4|per raggiungere} {5|la sua famiglia} {6|in occasione del Natale} {7|quando} {8|è avvenuto} {9|l'incidente}.",
+          "native": "{1|The woman}, {2|26-year-old Katherine Marie Timmerman}, {3|was traveling} {4|to be} {5|with family} {6|for Christmas} {7|when} {9|the incident} {8|happened}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La polizia} {2|ha dichiarato} che {3|la donna} {4|non aveva} {5|con sé} {6|né armi}, {7|né} {8|oggetti che potessero essere considerati tali}.",
+          "native": "{1|Police} {2|said} {3|she} {4|did not have} {6|any weapons} {5|on her} {7|or} in {8|her belongings}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'agente Dustin Beers}, {2|della polizia di Burns}, {3|è stato coinvolto} {4|nello scambio} di colpi di arma da fuoco.",
+          "native": "{1|Officer Dustin Beers} {2|of the Burns Police Department} {3|was involved} {4|in the shooting}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|comunicato} alla {3|centrale operativa} di {4|essere stato fermato} da qualcuno {5|nel parcheggio}.",
+          "native": "{1|He} {2|told} {3|dispatch} he {4|was being flagged down} {5|in the parking lot}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Timmerman} {2|si avvicinò} {3|all'auto}, le {4|chiese} {5|se} {6|avesse} {7|una pistola}, le {8|fece mettere} {9|le sue cose} {10|a terra} {11|e} {12|iniziò} a {13|frugare} {14|nella sua borsa}.",
+          "native": "{1|Timmerman} {2|approached} {3|his car}, {4|asked} {5|if} {6|he had} {7|a gun}, {8|put} {9|her things} {10|on the ground}, {11|and} {12|started} {13|looking through} {14|her bag}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beers} {2|le} {3|rivolse} {4|due} {5|avvertimenti} {6|verbali} {7|prima di spararle tre colpi}.",
+          "native": "{1|Beers} {3|gave} {2|her} {4|two} {6|verbal} {5|warnings} {7|before shooting her three times}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Altri agenti} {2|sono arrivati} {3|successivamente}, {4|ma} {5|non} {6|sono riusciti} a {7|salvare} {8|Timmerman}.",
+          "native": "{1|Additional officers} {2|arrived} {3|later} {4|but} {6|could} {5|not} {7|save} {8|Timmerman}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Beers} {2|è stato} {3|sospeso} dal {4|suo incarico} a titolo precauzionale, {5|in attesa} che {6|si svolgessero} {7|le indagini}.",
+          "native": "{1|Beers} {2|was} {3|placed on} {4|administrative leave} {5|while} {7|an investigation} {6|takes place}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le riprese} effettuate dalla {2|telecamera} {3|indossata} {4|dall'agente} {5|e} {6|i filmati} delle telecamere {7|di sorveglianza presenti} {8|nelle vicinanze} {9|sono stati forniti} {10|ai} {11|pubblici ministeri}.",
+          "native": "{4|His} {3|body} {2|camera} {1|footage} {5|and} {8|nearby} {7|surveillance} {6|video} {9|were given} {10|to} {11|prosecutors}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La famiglia} {2|non ha ricevuto} {3|alcuna nuova informazione} al {4|di là} di {5|quanto} {6|comunicato} {7|dalle forze dell'ordine}.",
+          "native": "{1|The family} {2|has not received} {3|any new information} {4|beyond} {5|what} {7|police} {6|have shared}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T03:00:00+00:00",
+  "id": "2026-12-29-it-b1-oregon-officer-shot-unarmed-woman-in-parking-lot",
+  "date": "2026-12-29",
+  "published": "2026-12-29T13:18:37+00:00",
+  "level": "B1",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Oregon Officer Shot Unarmed Woman in Parking Lot",
+    "url": "https://komonews.com/news/nation-world/oregon-officer-fired-three-times-at-unarmed-26-year-old-utah-woman-during-fatal-shooting",
+    "publisher": "komonews.com, nbcdfw.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "komonews.com",
+        "url": "https://komonews.com/news/nation-world/oregon-officer-fired-three-times-at-unarmed-26-year-old-utah-woman-during-fatal-shooting",
+        "title": "Oregon officer fired three times at unarmed 26-year-old Utah woman during fatal shooting"
+      },
+      {
+        "outlet": "nbcdfw.com",
+        "url": "https://www.nbcdfw.com/news/national-international/woman-shot-by-oregon-police-officer-parking-lot-was-unarmed/4122553/",
+        "title": "Woman shot by Oregon police in parking lot was unarmed – NBC 5 Dallas-Fort Worth"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "ksl.com",
+        "url": "https://www.ksl.com:443/article/51655145/woman-shot-killed-by-police-in-oregon-was-unarmed-officials-say",
+        "title": "Woman shot, killed by police in Oregon was unarmed, officials say"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757",
+        "title": "Woman fatally shot by Oregon officer did not have a weapon on her: Police"
+      },
+      {
+        "outlet": "cachevalleydaily.com",
+        "url": "https://www.cachevalleydaily.com/news/family-seeks-answers-after-oregon-police-officer-fatally-shoots-a-young-woman/article_c590d75b-a492-5373-96d8-d302490f9192.html",
+        "title": "Family seeks answers after Oregon police officer fatally shoots a young woman"
+      },
+      {
+        "outlet": "wdtimes.com",
+        "url": "http://www.wdtimes.com/news/national/woman-shot-by-oregon-police-officer-in-a-parking-lot-was-unarmed-investigators-say/article_8ed08569-c61f-575a-8dc8-854e7c60f878.html",
+        "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say"
+      },
+      {
+        "outlet": "richmondregister.com",
+        "url": "https://www.richmondregister.com/ap/national/woman-shot-by-oregon-police-officer-in-a-parking-lot-was-unarmed-investigators-say/article_c7ed1c2c-81e1-5434-a8b8-d9f8bdb11710.html",
+        "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say"
+      },
+      {
+        "outlet": "couriernews.com",
+        "url": "https://www.couriernews.com/news/national/woman-shot-by-oregon-police-officer-in-a-parking-lot-was-unarmed-investigators-say/article_99ba9800-8f72-5096-b0bd-8dd39d21f28b.html",
+        "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say"
+      },
+      {
+        "outlet": "hngnews.com",
+        "url": "http://www.hngnews.com/nation_world/woman-shot-by-oregon-police-officer-in-a-parking-lot-was-unarmed-investigators-say/article_e9d0ee1d-0393-58e8-acaa-9bcdca99a4f5.html",
+        "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say"
+      },
+      {
+        "outlet": "standard-journal.com",
+        "url": "https://www.standard-journal.com/ap/national/woman-shot-by-oregon-police-officer-in-a-parking-lot-was-unarmed-investigators-say/article_37fe080b-e045-50a8-9903-230bc95c9f61.html",
+        "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say"
+      }
+    ],
+    "outlets": 31
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

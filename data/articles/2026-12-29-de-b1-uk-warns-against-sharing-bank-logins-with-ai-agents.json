@@ -1,0 +1,135 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Das Vereinigte Königreich} {2|warnt} {3|davor}, {4|Bankzugangsdaten} {5|mit KI-Programmen} {6|zu teilen}.",
+    "native": "{1|UK} {2|Warns} {3|Against} {6|Sharing} {4|Bank Logins} {5|With AI Agents}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Die britische Finanzaufsichtsbehörde} {2|hat} {3|Verbraucher} {4|gewarnt}, {5|ihre Bankpasswörter} {6|oder} {7|Anmeldedaten} {8|nicht} {9|mit KI-Systemen} {10|zu teilen}.",
+          "native": "{1|The UK’s financial watchdog} {2|has} {4|warned} {3|people} {8|not} {10|to share} {5|their bank passwords} {6|or} {7|login details} {9|with AI agents}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dies} {2|dient} dazu, {3|Betrug} {4|zu verhindern} {5|und} {6|das persönliche Vermögen} {7|zu schützen}.",
+          "native": "{1|This} {2|is} {4|to stop} {3|fraud} {5|and} {7|protect} {6|personal money}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die FCA} ({1|Financial Conduct Authority}) {2|warnt}, dass {3|der} {4|Zugriff} von {5|Künstlicher Intelligenz} ({5|KI}) {6|auf Bankkonten} {7|zu ungewollten Transaktionen oder Datenverlusten} {8|führen kann}.",
+          "native": "{1|The FCA} {2|says} {3|giving} {5|AI} {4|access} {6|to bank accounts} {8|can lead} {7|to unwanted transactions or data leaks}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Forschungen} {2|zeigen}, {2|dass} {3|viele Menschen} {4|KI-Tools} {5|für finanzielle Aufgaben} {6|einsetzen}.",
+          "native": "{1|Research} {2|shows} {3|many people} {6|use} {4|AI tools} {5|for financial tasks}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eine} {2|von acht erwachsenen Personen} {3|gab an}, dass {4|sie} {5|einer} künstlichen {6|Intelligenz} {7|erlauben würden}, {8|100 Pfund} {9|zu investieren}, {10|ohne} {11|jede} einzelne {12|Transaktion} {13|zu überprüfen}.",
+          "native": "{1|One} {2|in eight adults} {3|said} {4|they} {7|would let} {5|an} {6|AI} {9|invest} £{8|100} {10|without} {13|checking} {11|each} {12|trade}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die FCA} (Financial Conduct Authority) {2|warnt} davor, dass {3|dies} {4|riskant} {5|sein kann}, {6|da} {7|künstliche Intelligenz} {8|möglicherweise} {9|mehr} {10|bewirken} könnte, {11|als} ursprünglich {12|beabsichtigt} war.",
+          "native": "{1|The FCA} {2|says} {3|this} {5|can be} {4|risky} {6|because} {7|AI} {8|might} {10|do} {9|more} {11|than} {12|intended}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die FCA} (Financial Conduct Authority) {2|rät} {3|den Nutzern}, {4|zu überprüfen}, {4|auf} {5|welche Daten} {6|eine KI} {7|Zugriff hat}, {8|und} {9|klare Grenzen} {10|festzulegen}.",
+          "native": "{1|The FCA} {2|advises} {3|users} {4|to check} {5|what} {6|an AI} {7|can access} {8|and} {10|set} {9|clear limits}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Banken} {2|wie HSBC} {3|haben} {4|ihren Kunden} {5|den Einsatz} {6|von} {7|künstlicher Intelligenz} ({7|KI}) {8|für Online-Banking-Dienste} {9|untersagt}.",
+          "native": "{1|Banks} {2|like HSBC} {3|have} {9|stopped} {4|customers} {6|from} {5|using} {7|AI} {8|for online banking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die FCA} {2|möchte} {3|auch}, dass {4|Technologieunternehmen} {5|Regeln} {6|einhalten}, {7|wenn} {8|ihre KI-Systeme} {9|Finanzdienstleistungen} {10|anbieten}.",
+          "native": "{1|The FCA} {3|also} {2|wants} {4|tech companies} {6|to follow} {5|rules} {7|if} {8|their AI} {10|offers} {9|financial services}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Verbrauchern} {2|wird empfohlen}, {3|wann immer möglich}, {4|regulierte Open-Banking-Dienste} {5|anstelle} {6|von Passwörtern} {7|zu nutzen}.",
+          "native": "{1|Consumers} {2|are told} {7|to use} {4|regulated open banking} {5|instead} {6|of passwords} {3|where possible}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dadurch} {2|können} {3|zugelassene} {4|Dienste} {5|nur} auf {6|bestimmte} {7|Kontodaten} {8|zugreifen}.",
+          "native": "{1|This} {2|lets} {3|approved} {4|services} {8|access} {5|only} {6|certain} {7|account data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es ist} {2|wichtig}, {3|die Richtlinien der Bank} {4|zu prüfen}, {5|bevor} man {6|ein Tool} {7|mit Finanzkonten} {8|verknüpft}.",
+          "native": "{1|It’s} {2|important} {4|to review} {3|bank rules} {5|before} {8|linking} {6|any tool} {7|to financial accounts}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T07:15:00+00:00",
+  "id": "2026-12-29-de-b1-uk-warns-against-sharing-bank-logins-with-ai-agents",
+  "date": "2026-12-29",
+  "published": "2026-12-29T13:37:00+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "UK Warns Against Sharing Bank Logins With AI Agents",
+    "url": "https://www.thenews.com.pk/latest/1429487-uk-fca-warns-consumers-against-sharing-bank-logins-with-ai-agents-over-fraud-risks",
+    "publisher": "thenews.com.pk, aljazeera.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1429487-uk-fca-warns-consumers-against-sharing-bank-logins-with-ai-agents-over-fraud-risks",
+        "title": "UK FCA warns consumers against sharing bank logins with AI agents over fraud risks"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+        "title": "UK watchdog warns consumers against sharing bank logins with AI agents"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/uk-watchdog-warns-consumers-against-sharing-bank-passwords-with-ai-agents-what-are-risks-11798517229113.html",
+        "title": "UK watchdog warns consumers against sharing bank passwords with AI agents: What are risks?"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+        "title": "UK watchdog warns consumers against sharing bank logins with AI agents"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1429487-uk-fca-warns-consumers-against-sharing-bank-logins-with-ai-agents-over-fraud-risks",
+        "title": "UK FCA warns consumers against sharing bank logins with AI agents over fraud risks"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

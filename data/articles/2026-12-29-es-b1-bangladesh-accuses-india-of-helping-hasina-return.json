@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Bangladés} {2|acusa} {3|a la India} {4|de ayudar a Hasina} a {5|regresar}.",
+    "native": "{1|Bangladesh} {2|accuses} {3|India} {4|of helping Hasina} {5|return}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Bangladés} {2|ha acusado} {3|a la India} {4|de posiblemente} {5|estar ayudando} a {6|la ex primera ministra Sheikh Hasina} a {7|regresar} {8|al país}.",
+          "native": "{1|Bangladesh} {2|has accused} {3|India} {4|of possibly} {5|helping ousted} {6|Prime Minister Sheikh Hasina} {7|return} {8|to the country}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El} {2|ministerio de} {3|relaciones exteriores} {4|expresó} que {5|el incidente} {6|generó} \"{7|seria preocupación}\" {8|y} {9|solicitó} que se tomen {10|medidas rápidas} {11|con respecto a} {12|su extradición}.",
+          "native": "{1|The} {3|foreign} {2|ministry} {4|said} {5|the incident} {6|raised} '{7|grave concern}' {8|and} {9|called for} {10|swift action} {11|on} {12|her extradition}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bangladés} {2|expresó} {3|su preocupación por} {4|las circunstancias} que {5|rodearon} {6|la aparición} {7|de Hasina} en {8|la} {9|frontera}, {10|especialmente} {11|si} {12|las autoridades indias} {13|le} {14|ayudaron} a {15|cruzarla}.",
+          "native": "{1|Bangladesh} {2|said} {4|the circumstances} {5|around} {7|Hasina’s} {9|border} {6|appearance} {3|were worrying}, {10|especially} {11|if} {12|Indian authorities} {14|helped} {13|her} {15|cross} {8|the} {15|border}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Bangladesh} {2|declaró que} {3|ningún país} {4|debería permitir que} {5|su territorio} {6|se utilice} {7|para actividades} {8|que} {9|amenacen} {10|la seguridad} {11|de otro}.",
+          "native": "{1|Bangladesh} {2|said} {3|no country} {4|should let} {5|its territory} {6|be used} {7|for activities} {8|that} {9|threaten} {11|another’s} {10|security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se} {2|instó} {3|a la India} {4|a que dejara} de llevar a cabo {5|cualquier acción} {6|que} {7|pudiera dañar} {8|las relaciones bilaterales}.",
+          "native": "{1|It} {2|urged} {3|India} {4|to stop} {5|any actions} {6|that} {7|could harm} {8|bilateral relations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno} {2|convocó al} {3|Alto} {4|Comisionado} {5|de la India} {6|para solicitarle} {7|explicaciones} {8|sobre el incidente}.",
+          "native": "{1|The government} {2|summoned the} {5|Indian} {3|High} {4|Commissioner} {6|to ask for} {7|an explanation} {8|over the incident}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bangladés} {2|declaró} {3|que} {4|aceptaría} {5|el regreso de Hasina} {6|únicamente} {7|a través} de {8|la extradición legal}.",
+          "native": "{1|Bangladesh} {2|said} {3|it} {4|would accept} {5|Hasina’s return} {6|only} {7|through} {8|legal extradition}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El lunes}, {2|Hasina} {3|intentó} {4|ingresar} {5|a Bangladesh} {6|desde la India}, {7|pero} finalmente {8|regresó}.",
+          "native": "{2|Hasina} {3|tried to} {4|enter} {5|Bangladesh} {6|from India} {1|on Monday} {7|but} {8|turned back}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Posteriormente}, {2|fue vista} {3|en Delhi}.",
+          "native": "She {2|was} {1|later} {2|seen} {3|in Delhi}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Bangladés} {2|declaró que el} {3|intento} de {4|retorno} de la mujer {5|se produjo} {6|después de} los episodios {7|de violencia} {8|que} se registraron {9|en el país}.",
+          "native": "{1|Bangladesh} {2|said her} {4|return} {3|attempt} {5|came} {6|after} {7|violence} {8|in} {9|the country}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El gobierno} {2|afirmó que} {3|la violencia} {4|estaba} {5|relacionada con} {6|los seguidores} del {7|partido} {8|de la que ella} {4|era} miembro, {7|partido} que {9|había sido prohibido}.",
+          "native": "{1|The government} {2|said} {3|the violence} {4|was} {5|linked to} {8|her} {9|banned} {7|party’s} {6|supporters}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hasina} {2|fue condenada} {3|a muerte} {4|en ausencia} {5|por crímenes de lesa humanidad} {6|durante el} {7|levantamiento} {8|de 2024}.",
+          "native": "{1|Hasina} {2|was sentenced} {3|to death} {4|in absentia} {5|for crimes against humanity} {6|during the} {8|2024} {7|uprising}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T00:45:00+00:00",
+  "id": "2026-12-29-es-b1-bangladesh-accuses-india-of-helping-hasina-return",
+  "date": "2026-12-29",
+  "published": "2026-12-29T13:00:22+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Bangladesh accuses India of helping Hasina return",
+    "url": "https://www.dailymirror.lk/international/Bangladesh-seeks-swift-action-on-Hasinas-extradition/107-358247",
+    "publisher": "dailymirror.lk, thefrontierpost.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailymirror.lk",
+        "url": "https://www.dailymirror.lk/international/Bangladesh-seeks-swift-action-on-Hasinas-extradition/107-358247",
+        "title": "Bangladesh seeks swift action on Hasina's extradition"
+      },
+      {
+        "outlet": "thefrontierpost.com",
+        "url": "https://thefrontierpost.com/bangladesh-concerned-india-helped-hasinas-staged-return-bid/",
+        "title": "Bangladesh summons Indian envoy, raises 'concern' over Delhi's role in Hasina's return bid"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "myanmarnews.net",
+        "url": "http://www.myanmarnews.net/news/279530441/bnp-jamaat-e-islami-ncp-hold-rallies-in-dhaka-celebrate-sheikh-hasina-failed-return-to-bangladesh",
+        "title": "BNP, Jamaat-e-Islami, NCP hold rallies in Dhaka, celebrate Sheikh Hasina's failed return to Bangladesh"
+      },
+      {
+        "outlet": "bbc.com",
+        "url": "https://www.bbc.com/news/articles/c68jj8vmkvpko",
+        "title": "Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh"
+      },
+      {
+        "outlet": "bignewsnetwork.com",
+        "url": "http://www.bignewsnetwork.com/news/279530834/violence-erupts-in-dhaka-after-hasina-failed-return-bid-ncp-activists-vandalise-awami-league-jatiya-party-offices",
+        "title": "Violence erupts in Dhaka after Hasina's failed return bid; NCP activists vandalise Awami League, Jatiya Party offices"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/violence-erupts-in-dhaka-after-sheikh-hasinas-failed-return-bid-ncp-activists-vandalise-awami-league-jatiya-party-offices/articleshow/137125173.cms",
+        "title": "Violence erupts in Dhaka after Hasina's failed return bid; NCP activists vandalise Awami League, Jatiya Party offices"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/World/20261229/4537837.html",
+        "title": "Violence erupts in Dhaka after Hasina's failed return bid; NCP activists vandalise Awami League, Jatiya Party offices"
+      },
+      {
+        "outlet": "timesofoman.com",
+        "url": "https://timesofoman.com/article/180958-violence-erupts-in-dhaka-after-hasinas-failed-return-bid",
+        "title": "Violence erupts in Dhaka after Hasina's failed return bid; NCP activists vandalise Awami League, Jatiya Party offices"
+      },
+      {
+        "outlet": "nepalnational.com",
+        "url": "http://www.nepalnational.com/news/279530990/cowardice-of-highest-order-defence-expert-criticises-bangladesh-govt-over-sheikh-hasina-return",
+        "title": "\"Cowardice of highest order\", Defence Expert criticises Bangladesh govt over Sheikh Hasina's return"
+      },
+      {
+        "outlet": "outlookindia.com",
+        "url": "https://www.outlookindia.com/international/bangladesh-rules-out-hasinas-return-outside-extradition-treaty",
+        "title": "Bangladesh Rules Out Hasina's Return Outside Extradition Treaty"
+      }
+    ],
+    "outlets": 55
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
