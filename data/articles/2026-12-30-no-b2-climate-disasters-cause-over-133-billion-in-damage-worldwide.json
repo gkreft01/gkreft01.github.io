@@ -1,0 +1,121 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Klimahendelser} {2|forårsaket} {3|skader} {4|for} {5|over} {6|133} {7|milliarder} dollar {8|over hele verden} {9|i 2026}.",
+    "native": "{1|Climate Disasters} {2|Cause} {5|Over} ${6|133} {7|Billion} {4|in} {3|Damage} {8|Worldwide} {9|in 2026}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|En rapport} {2|viser at} {3|klimarelaterte katastrofer} {4|forårsaket} {5|skader for} {6|over} {7|133} {8|milliarder} dollar {9|over hele verden} {10|i 2026}.",
+          "native": "{1|A report} {2|says} {3|climate disasters} {4|caused} {6|over} ${7|133} {8|billion} {5|in damage} {9|worldwide} {10|in 2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kostnadene} {2|inkluderer} {3|skader} {4|forårsaket av flom}, {4|stormer}, {4|skogbranner og tørke}.",
+          "native": "{1|The cost} {2|includes} {3|damage} {4|from floods}, {4|storms}, {4|wildfires}, {4|and droughts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Europa} {2|ble} {3|hardest} {4|rammet}, {5|og mange områder opplevde store tap}.",
+          "native": "{1|Europe} {2|was} {4|hit} {3|hardest}, {5|with many areas suffering serious losses}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I Vest-Europa} {2|forårsaket} {3|16 stormer} {4|i januar og februar} {5|omfattende} {6|oversvømmelser} {7|i Frankrike}, {8|samt} {9|skader} {10|i Spania og Portugal}.",
+          "native": "{1|In Western Europe}, {3|16 storms} {4|in January and February} {2|caused} {5|weeks of} {6|flooding} {7|in France} {8|and} {9|damage} {10|in Spain and Portugal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De totale kostnadene} {2|knyttet til stormene og flommene} {3|oversteg} {4|25} {5|milliarder} {4|euro}.",
+          "native": "{1|The total cost} {2|of the storms and floods} {3|was more than} €{4|25} {5|billion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Skogbranner} {2|spredte} seg {3|også} {4|over Europa}, {5|spesielt i Frankrike}, {5|hvor det berørte området} {6|var} {7|syv} {8|ganger} {9|større} enn {10|vanlig}.",
+          "native": "{1|Wildfires} {3|also} {2|spread} {4|across Europe}, {5|especially in France}, {5|where the area affected} {6|was} {7|seven} {8|times} the {10|usual} {9|level}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Rapporten} {2|sier at} {3|økende temperaturer} {4|forverret situasjonen med} {5|kraftig regn} {6|og} {7|ekstrem varme}.",
+          "native": "{1|The report} {2|says} {3|rising temperatures} {4|made} {5|heavy rain} {6|and} {7|extreme heat} {4|worse}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Christian Aid} {2|sa at} {3|kostnadene} {4|knyttet til klimakrisen} {5|øker} {6|som følge av manglende handling}.",
+          "native": "{1|Christian Aid} {2|said} {3|the cost} {4|of the climate crisis} {5|is growing} {6|because of inaction}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Rapporten} {2|nevner} {3|også} {4|andre katastrofer}, {5|som} {6|tyfoner} {7|i Asia} {8|og} {9|et isbrekollaps} {10|i Nepal} {11|som} {12|kostet} {13|over 4500 mennesker} {12|livet}.",
+          "native": "{1|The report} {3|also} {2|mentions} {4|other disasters}, {5|like} {6|typhoons} {7|in Asia} {8|and} {9|a glacier collapse} {10|in Nepal} {11|that} {12|killed} {13|over 4},{13|500 people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Skadestatistikkene} {2|inkluderer} {3|kun direkte kostnader}, {4|og ikke} de {5|langsiktige økonomiske konsekvensene}.",
+          "native": "{1|The damage figures} {2|include} {3|only direct costs}, {4|not} {5|long-term economic effects}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T11:30:00+00:00",
+  "id": "2026-12-30-no-b2-climate-disasters-cause-over-133-billion-in-damage-worldwide",
+  "date": "2026-12-30",
+  "published": "2026-12-30T02:23:55+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Climate Disasters Cause Over $133 Billion in Damage Worldwide in 2026",
+    "url": "https://en.shafaqna.com/503394/climate-disasters-2026-economic-damage/",
+    "publisher": "shafaqna.com, aa.com.tr",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "shafaqna.com",
+        "url": "https://en.shafaqna.com/503394/climate-disasters-2026-economic-damage/",
+        "title": "Report: Climate disasters cause over $133 billion in damage worldwide in 2026"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/world/climate-disasters-cause-over-133b-in-damage-worldwide-in-2026-report/4174224",
+        "title": "Climate disasters cause over $133B in damage worldwide in 2026: Report"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2647974/climate-disasters-cause-over-133b-in-damage-worldwide-in-2026-report",
+        "title": "Climate disasters cause over $133b in damage worldwide in 2026: report"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/world/climate-disasters-cause-over-133b-in-damage-worldwide-in-2026-report/4174224",
+        "title": "Climate disasters cause over $133B in damage worldwide in 2026: Report"
+      },
+      {
+        "outlet": "shafaqna.com",
+        "url": "https://en.shafaqna.com/503394/climate-disasters-2026-economic-damage/",
+        "title": "Report: Climate disasters cause over $133 billion in damage worldwide in 2026"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

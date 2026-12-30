@@ -1,0 +1,161 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|La reunión} {2|del Consejo} {3|de Seguridad} {4|de la ONU} {5|sobre} {6|los ataques} {7|de Estados Unidos} {8|contra Cuba} {9|concluyó} {10|sin} llegar {11|a una decisión}.",
+    "native": "{4|UN} {3|Security} {2|Council} {1|Meeting} {5|on} {7|US} {6|Strikes} {8|Against Cuba} {9|Ends} {10|Without} {11|Decision}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|reunión} del {3|Consejo de} {4|Seguridad} {5|de la ONU} {6|sobre los ataques estadounidenses contra Cuba} {7|ha concluido} {8|sin llegar a una decisión}.",
+          "native": "{1|The} {5|UN} {4|Security} {3|Council} {2|meeting} {6|on US strikes against Cuba} {7|has ended} {8|without a decision}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La reunión}, {2|convocada} {3|por Cuba} {4|y} {5|respaldada} {6|por Rusia} {7|y} {8|China}, {9|abordó} {10|si} {11|las acciones} {12|de Estados Unidos} constituían {13|una violación} {14|del derecho internacional}.",
+          "native": "{1|The meeting}, {2|called} {3|by Cuba} {4|and} {5|supported} {6|by Russia} {7|and} {8|China}, {9|discussed} {10|whether} {12|the US} {11|actions} {13|broke} {14|international law}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Varios países}, {2|entre ellos Francia y Brasil}, {3|declararon} que {4|las huelgas} {5|eran} {6|ilegales}.",
+          "native": "{1|Several countries}, {2|including France and Brazil}, {3|said} {4|the strikes} {5|were} {6|illegal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El embajador estadounidense}, {2|Mike Waltz}, {3|defendió} {4|los ataques}, {5|afirmando} que {6|Cuba} {7|representa} {8|una amenaza} {9|para los Estados Unidos}.",
+          "native": "{1|The US ambassador}, {2|Mike Waltz}, {3|defended} {4|the strikes}, {5|saying} {6|Cuba} {7|poses} {8|a threat} {9|to the US}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "El {1|Secretario General} {2|de la ONU}, {3|António} {4|Guterres}, {5|calificó} {6|los ataques} {7|como una violación} {8|del derecho internacional} {9|e} {10|instó} {11|a ambas partes} {12|a mantener} {13|la calma}.",
+          "native": "{2|UN} {1|Secretary-General} {3|António} {4|Guterres} {5|called} {6|the strikes} {7|a violation} {8|of international law} {9|and} {10|urged} {11|both sides} {12|to stay} {13|calm}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|el Consejo de Seguridad} {3|debe proteger} {4|la paz mundial}.",
+          "native": "{1|He said} {2|the Security Council} {3|must protect} {4|global peace}.",
+          "notes": []
+        },
+        {
+          "target": "{1|China} {2|y} {3|Rusia} {4|criticaron} {5|enérgicamente} {6|a Estados Unidos}, {7|mientras que} {8|algunos países de América Latina}, {9|como Colombia}, {10|expresaron su apoyo} {11|a las acciones militares}.",
+          "native": "{1|China} {2|and} {3|Russia} {5|strongly} {4|criticized} {6|the US}, {7|while} {8|some Latin American countries}, {9|like Colombia}, {10|supported} {11|the strikes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El embajador de Cuba} {2|negó} que {3|el país} {4|estuviera construyendo} {5|armas} {6|para atacar} {7|a Estados Unidos}.",
+          "native": "{1|Cuba’s ambassador} {2|denied} {3|the country} {4|was building} {5|weapons} {6|to attack} {7|the US}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En} {2|La Habana}, {3|la gente} {4|está} {5|preocupada} {6|por la situación}.",
+          "native": "{1|In} {2|Havana}, {3|people} {4|are} {5|worried} {6|about the situation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunas personas} {2|se} {3|asustaron por} {4|las fuertes explosiones} que se escucharon {5|cerca de sus hogares}.",
+          "native": "{1|Some} {2|were} {3|scared by} {4|loud explosions} {5|near their homes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los residentes} {2|afirman} que {3|la vida} {4|es} {5|normal}, {6|pero} {7|no} {8|están} {9|seguros de} {10|lo que} {11|ocurrirá} {12|a continuación}.",
+          "native": "{1|Residents} {2|say} {3|life} {4|is} {5|normal}, {6|but} {7|they} {8|are} {9|unsure} {10|what} {11|will happen} {12|next}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En Miami}, {2|los cubano-americanos} {3|celebraron} {4|las protestas}, {5|esperando} que {6|estas} {7|marquen} {8|el fin} {9|del gobierno cubano}.",
+          "native": "{1|In Miami}, {2|Cuban-Americans} {3|celebrated} {4|the strikes}, {5|hoping} {6|it} {7|marks} {8|the end} {9|of the Cuban government}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La reunión} {2|no dio lugar} {3|a ninguna} {4|acción} {5|oficial} {6|ni} a {3|ningún} {7|acuerdo} {8|entre los países involucrados}.",
+          "native": "{1|The meeting} {2|did not result} {3|in any} {5|official} {4|action} {6|or} {7|agreement} {8|between the countries involved}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T13:15:00+00:00",
+  "id": "2026-12-30-es-b1-un-security-council-meeting-on-us-strikes-against-cuba-ends-",
+  "date": "2026-12-30",
+  "published": "2026-12-30T01:33:24+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "UN Security Council Meeting on US Strikes Against Cuba Ends Without Decision",
+    "url": "https://en.apa.az/america/un-security-council-meeting-on-us-strikes-against-cuba-concludes-updated-545274",
+    "publisher": "en.apa.az, wfae.org",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "en.apa.az",
+        "url": "https://en.apa.az/america/un-security-council-meeting-on-us-strikes-against-cuba-concludes-updated-545274",
+        "title": "UN Security Council meeting on US strikes against Cuba concludes"
+      },
+      {
+        "outlet": "wfae.org",
+        "url": "https://www.wfae.org/world/2026-12-29/u-s-defends-cuba-strikes-during-u-n-security-council-emergency-meeting",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "iheart.com",
+        "url": "https://wiod.iheart.com/content/2026-12-29-un-security-council-to-discuss-cuban-strikes/",
+        "title": "UN Security Council To Discuss Cuban Strikes"
+      },
+      {
+        "outlet": "albeu.com",
+        "url": "https://albeu.com/english/trump-does-not-rule-out-further-operations-against-cuba-as-security-council-convenes-for-emergency-meeting/1158742/",
+        "title": "Trump does not rule out further operations against Cuba as Security Council convenes for emergency meeting"
+      },
+      {
+        "outlet": "kpcw.org",
+        "url": "https://www.kpcw.org/npr-news/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+        "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+      },
+      {
+        "outlet": "naharnet.com",
+        "url": "https://www.naharnet.com/stories/en/324714-un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday",
+        "title": "UN Security Council to hold emergency meeting on Cuba on Tuesday"
+      },
+      {
+        "outlet": "shockya.com",
+        "url": "https://www.shockya.com/news/2026/12/29/update-now-on-filmon-un-security-council-meets-today-on-us-strike-on-cuba/",
+        "title": "Update – Now on FilmOn: UN Security Council Meets Today on US Strike on Cuba"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack-5/",
+        "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+      },
+      {
+        "outlet": "wnyc.org",
+        "url": "https://wnyc.org/npr/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+        "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+      },
+      {
+        "outlet": "theindianawaaz.com",
+        "url": "https://theindianawaaz.com/unsc-to-hold-emergency-meeting-on-us-military-strikes-on-cuba/",
+        "title": "UNSC to hold emergency meeting on US military strikes on Cuba"
+      }
+    ],
+    "outlets": 138
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

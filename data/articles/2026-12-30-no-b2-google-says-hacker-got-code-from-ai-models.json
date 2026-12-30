@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google} {2|opplyser} at {3|en hacker} {4|fikk tilgang} til {5|kode} {6|fra kunstig intelligens-modeller}.",
+    "native": "{1|Google} {2|Says} {3|Hacker} {4|Got} {5|Code} {6|From AI Models}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|opplyste} at {3|en hacker} {4|har fått} {5|kopier} {6|av kode} {7|fra} {8|to} {9|av Googles AI-modeller}, {10|Gemini 4 Hydrogen} {11|og} {12|Gemini 4 Carbon}.",
+          "native": "{1|Google} {2|said} {3|a hacker} {4|got} {5|copies} {6|of code} {7|from} {8|two} {9|of its AI models}, {10|Gemini 4 Hydrogen} {11|and} {12|Gemini 4 Carbon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepet} {2|fant sted} i {3|et} {4|testmiljø} for {5|skyløsninger} {6|den 24}. {6|og 25}. {6|desember}.",
+          "native": "{1|The attack} {2|happened} in {3|a} {5|cloud} {4|testing environment} {6|on December 24 and 25}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Hackereren} {2|brukte} {3|legitimasjonen} til {4|en ansatt} {5|for å} få {6|tilgang} {7|til systemet}.",
+          "native": "{1|The hacker} {2|used} {4|an employee's} {3|credentials} {5|to} {6|enter} {7|the system}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Googles sikkerhetsteam} {2|stoppet} {3|hackerens tilgang}.",
+          "native": "{1|Google's security teams} {2|stopped} {3|the hacker's access}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|opplyste} at {3|det} {4|ikke} {5|finnes} {6|bevis} for {7|at kundedata} {8|eller} {9|opplæringsmateriell} {10|ble stjålet}.",
+          "native": "{1|The company} {2|said} {3|there} {5|is} {4|no} {6|proof} {7|that customer data} {8|or} {9|training material} {10|was taken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|sa} {3|også} {2|at} {4|hackeren} {5|ikke} {6|kom i kontakt} {7|med andre modeller}, {8|inkludert} {9|de som} {10|ennå} {11|ikke} {12|er lansert}.",
+          "native": "{1|It} {3|also} {2|said} {4|the hacker} {5|did not} {6|reach} {7|other models}, {8|including} {9|those} {11|not} {10|yet} {12|released}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|oppga ikke} {3|hvor mye kode} som {4|ble stjålet}, {5|eller} {6|hva} {7|sikkerhetshullet} {8|bestod} {7|i}.",
+          "native": "{1|Google} {2|did not say} {3|how much code} {4|was taken} {5|or} {6|what} {7|the security flaw} {8|was}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Selskapet} {2|opplyste} at {3|tjenestene deres} {4|fungerer} {5|normalt}, {6|og} at de {7|samarbeider} {8|med politiet} {9|for å finne} {10|personen som} {11|er ansvarlig}.",
+          "native": "{1|The company} {2|said} {3|its services} {4|are working} {5|normally} {6|and} {7|is working} {8|with police} {9|to find} {10|the person} {11|responsible}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|nevnte} {3|også} at de {4|hadde sett} {5|andre forsøk} {6|på å stjele} {7|kode} for {8|AI-modeller} {9|fra forskjellige selskaper}.",
+          "native": "{1|It} {3|also} {2|mentioned} {4|seeing} {5|other attempts} {6|to steal} {8|AI model} {7|code} {9|from different companies}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T17:45:00+00:00",
+  "id": "2026-12-30-no-b2-google-says-hacker-got-code-from-ai-models",
+  "date": "2026-12-30",
+  "published": "2026-12-30T02:42:27+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Google Says Hacker Got Code From AI Models",
+    "url": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+    "publisher": "dailypioneer.com, circleid.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+        "title": "Google Confirms Hacker Breach of Gemini AI Models Code in Cloud Testing Environment"
+      },
+      {
+        "outlet": "circleid.com",
+        "url": "https://circleid.com/posts/google-discloses-theft-of-gemini-4-model-code-from-cloud-testing-environment",
+        "title": "Google Discloses Theft of Gemini 4 Model Code From Cloud Testing Environment"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "circleid.com",
+        "url": "https://circleid.com/posts/google-discloses-theft-of-gemini-4-model-code-from-cloud-testing-environment",
+        "title": "Google Discloses Theft of Gemini 4 Model Code From Cloud Testing Environment"
+      },
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+        "title": "Google Confirms Hacker Breach of Gemini AI Models Code in Cloud Testing Environment"
+      },
+      {
+        "outlet": "local3news.com",
+        "url": "https://www.local3news.com/regional-national/google-confirms-hack-of-ai-testing-environment/article_04a9bd78-364a-4234-8f05-f3d69b82c0e9.html",
+        "title": "Google confirms hack of AI testing environment"
+      },
+      {
+        "outlet": "kyma.com",
+        "url": "https://kyma.com/news/top-stories/2026/12/29/google-confirms-hack-of-ai-testing-environment/",
+        "title": "Google confirms hack of AI testing environment"
+      },
+      {
+        "outlet": "scmagazineuk.com",
+        "url": "https://insight.scmagazineuk.com/google-reports-theft-of-gemini-ai-model-code-following-cloud-breach",
+        "title": "Google reports theft of Gemini AI model code following cloud breach"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

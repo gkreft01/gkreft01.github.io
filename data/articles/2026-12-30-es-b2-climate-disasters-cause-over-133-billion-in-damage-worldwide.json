@@ -1,0 +1,121 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Los desastres climáticos} {2|causaron} {3|daños} por {4|más de} {5|133} {6|mil millones} de dólares en {7|todo el mundo} {8|en 2026}.",
+    "native": "{1|Climate Disasters} {2|Cause} {4|Over} ${5|133} {6|Billion} in {3|Damage} {7|Worldwide} {8|in 2026}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un informe} {2|indica que} {3|los desastres} relacionados {4|con el clima} {5|causaron} {6|daños por} {7|más de} {8|133} {9|mil millones} de dólares en {10|todo el mundo} {11|en el} año {12|2026}.",
+          "native": "{1|A report} {2|says} {4|climate} {3|disasters} {5|caused} {7|over} ${8|133} {9|billion} {6|in damage} {10|worldwide} {11|in} {12|2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El costo} {2|incluye} los {3|daños} {4|causados por} {5|inundaciones}, {6|tormentas}, {7|incendios forestales} {8|y} {9|sequías}.",
+          "native": "{1|The cost} {2|includes} {3|damage} {4|from} {5|floods}, {6|storms}, {7|wildfires}, {8|and} {9|droughts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Europa} {2|fue} la región {3|más afectada}, {4|y muchas áreas sufrieron pérdidas significativas}.",
+          "native": "{1|Europe} {2|was} {3|hit hardest}, {4|with many areas suffering serious losses}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|En Europa occidental}, {2|16 tormentas} {3|en enero y febrero} {4|provocaron} {5|semanas} {6|de inundaciones} {7|en Francia} {8|y} {9|daños} {10|en España y Portugal}.",
+          "native": "{1|In Western Europe}, {2|16 storms} {3|in January and February} {4|caused} {5|weeks} {6|of flooding} {7|in France} {8|and} {9|damage} {10|in Spain and Portugal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El costo total} {2|de las tormentas e inundaciones} {3|superó} los {4|25} {5|mil millones} de euros.",
+          "native": "{1|The total cost} {2|of the storms and floods} {3|was more than} €{4|25} {5|billion}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los incendios forestales} {2|también} {3|se extendieron} {4|por Europa}, {5|especialmente en Francia}, {5|donde la superficie afectada} {6|fue} {7|siete} {8|veces mayor que el} {9|promedio} {10|habitual}.",
+          "native": "{1|Wildfires} {2|also} {3|spread} {4|across Europe}, {5|especially in France}, {5|where the area affected} {6|was} {7|seven} {8|times the} {10|usual} {9|level}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El informe} {2|indica que} {3|el aumento} {4|de las temperaturas} {5|ha intensificado} {6|las lluvias torrenciales} {7|y} las olas {8|de calor extremas}.",
+          "native": "{1|The report} {2|says} {3|rising} {4|temperatures} {5|made} {6|heavy rain} {7|and} {8|extreme heat} {5|worse}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Christian Aid} {2|afirmó} que {3|el costo} {4|de la crisis climática} {5|está aumentando} {6|debido a} la {7|falta de acción}.",
+          "native": "{1|Christian Aid} {2|said} {3|the cost} {4|of the climate crisis} {5|is growing} {6|because of} {7|inaction}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El informe} {2|también} {3|menciona} {4|otros desastres}, {5|como} los {6|tifones} {7|en Asia} {8|y} {9|el colapso} {10|de un glaciar} {11|en Nepal} {12|que} causó {13|la muerte} de {14|más de 4}.{14|500 personas}.",
+          "native": "{1|The report} {2|also} {3|mentions} {4|other disasters}, {5|like} {6|typhoons} {7|in Asia} {8|and} a {10|glacier} {9|collapse} {11|in Nepal} {12|that} {13|killed} {14|over 4},{14|500 people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las} {2|cifras} {3|de los daños} {4|incluyen} {5|únicamente los costos directos}, {6|y no} {7|los efectos económicos a largo plazo}.",
+          "native": "{1|The} {3|damage} {2|figures} {4|include} {5|only direct costs}, {6|not} {7|long-term economic effects}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T11:30:00+00:00",
+  "id": "2026-12-30-es-b2-climate-disasters-cause-over-133-billion-in-damage-worldwide",
+  "date": "2026-12-30",
+  "published": "2026-12-30T02:19:33+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Climate Disasters Cause Over $133 Billion in Damage Worldwide in 2026",
+    "url": "https://en.shafaqna.com/503394/climate-disasters-2026-economic-damage/",
+    "publisher": "shafaqna.com, aa.com.tr",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "shafaqna.com",
+        "url": "https://en.shafaqna.com/503394/climate-disasters-2026-economic-damage/",
+        "title": "Report: Climate disasters cause over $133 billion in damage worldwide in 2026"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/world/climate-disasters-cause-over-133b-in-damage-worldwide-in-2026-report/4174224",
+        "title": "Climate disasters cause over $133B in damage worldwide in 2026: Report"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2647974/climate-disasters-cause-over-133b-in-damage-worldwide-in-2026-report",
+        "title": "Climate disasters cause over $133b in damage worldwide in 2026: report"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/world/climate-disasters-cause-over-133b-in-damage-worldwide-in-2026-report/4174224",
+        "title": "Climate disasters cause over $133B in damage worldwide in 2026: Report"
+      },
+      {
+        "outlet": "shafaqna.com",
+        "url": "https://en.shafaqna.com/503394/climate-disasters-2026-economic-damage/",
+        "title": "Report: Climate disasters cause over $133 billion in damage worldwide in 2026"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

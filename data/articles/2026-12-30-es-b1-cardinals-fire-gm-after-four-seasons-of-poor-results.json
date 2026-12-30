@@ -1,0 +1,160 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Los Cardinals} {2|despiden} {3|al gerente general} {4|tras cuatro temporadas de malos resultados}.",
+    "native": "{1|Cardinals} {2|Fire} {3|GM} {4|After Four Seasons of Poor Results}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Los Arizona Cardinals} {2|han destituido} a {3|su gerente general}, {3|Monti Ossenfort}, {4|después de cuatro temporadas de bajo rendimiento}.",
+          "native": "{1|The Arizona Cardinals} {2|have fired} {3|general manager Monti Ossenfort} {4|after four seasons of poor performance}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|obtuvo} un récord de {3|19 victorias y 47 derrotas} {4|bajo su dirección}.",
+          "native": "{1|The team} {2|went} {3|19-47} {4|under his leadership}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El propietario}, {1|Michael Bidwill}, {2|declaró que} {3|la decisión} {4|se tomó} {5|porque} {6|el equipo} {7|no cumplió} {8|con las expectativas}.",
+          "native": "{1|Owner Michael Bidwill} {2|said} {3|the decision} {4|was made} {5|because} {6|the team} {7|did not meet} {8|expectations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Agradeció} {2|a Ossenfort} {3|por su trabajo} {4|y} {5|anunció que} {6|se ha iniciado} {7|la búsqueda} {8|de un nuevo gerente general}.",
+          "native": "He {1|thanked} {2|Ossenfort} {3|for his work} {4|and} {5|said} {7|the search} {8|for a new GM} {6|is now starting}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ossenfort} {2|fue objeto} {3|de críticas} {4|debido a varios errores graves}.",
+          "native": "{1|Ossenfort} {2|faced} {3|criticism} {4|for several big mistakes}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Intercambió} {2|una} {3|selección} de {4|alta} {5|prioridad} {6|por} una de {7|menor} {8|rango}, {9|lo que} {10|resultó} {11|en decisiones poco acertadas}.",
+          "native": "He {1|traded away} {2|a} {4|top} {5|draft} {3|pick} {6|for} {8|a} {7|lower} {8|one}, {9|which} {10|led} {11|to poor choices}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Cardinals} {2|seleccionaron} {3|jugadores} {4|que} {5|no rindieron} {6|bien}.",
+          "native": "{1|The Cardinals} {2|picked} {3|players} {4|who} {5|did not perform} {6|well}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un ejemplo} {2|fue el intercambio} de {3|la} {4|tercera} {5|selección} {6|del draft} {7|por la} {8|sexta} {9|selección} {10|y} {11|una futura} {12|selección} {13|de primera ronda}.",
+          "native": "{1|One example} {2|was trading} {3|the} {6|No}. {4|3} {5|pick} {7|for the} {9|No}. {8|6} {10|and} {11|a future} {13|first-round} {12|pick}.",
+          "notes": []
+        },
+        {
+          "target": "Finalmente, {1|se quedaron} {2|con jugadores} {3|como} {4|Paris Johnson Jr}., {5|quien} {6|ha sido} {7|competente}, {8|pero} {9|no} {10|excepcional}.",
+          "native": "They {1|ended up} {2|with players} {3|like} {4|Paris Johnson Jr}., {5|who} {6|has been} {7|solid} {8|but} {9|not} {10|great}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Ossenfort} {2|también} {3|tuvo dificultades} {4|para encontrar} {5|un quarterback de alto nivel}.",
+          "native": "{1|Ossenfort} {2|also} {3|struggled} {4|to find} {5|a strong quarterback}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|probó} {3|a varios jugadores}, {4|incluyendo} a {5|Kyler Murray}, {6|quien} {7|tenía} {8|una lesión}.",
+          "native": "{1|The team} {2|tried} {3|several players}, {4|including} {5|Kyler Murray}, {6|who} {7|had} {8|an injury}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Seleccionaron} {2|a dos quarterbacks}, {3|pero} {4|ninguno} {5|ha tenido} {6|éxito}.",
+          "native": "They {1|drafted} {2|two quarterbacks} {3|but} {4|neither} {5|has been} {6|successful}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Cardinals} {2|también} {3|contrataron} a {4|dos entrenadores principales}, {5|ambos} {6|de los cuales} {7|enfrentaron} {8|desafíos} debido {9|a} {10|equipos} {9|con} {11|jugadores lesionados}.",
+          "native": "{1|The Cardinals} {2|also} {3|hired} {4|two head coaches}, {5|both} {6|of whom} {7|faced} {8|challenges} {9|with} {11|injured} {10|teams}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El equipo} {2|ha concedido} {3|muchos puntos} {4|en los partidos}, lo que {5|demuestra} {6|que} {7|necesita} {8|mejorar} {9|tanto su defensa} {10|como} {11|su ataque}.",
+          "native": "{1|The team} {2|has allowed} {3|many points} {4|in games}, {5|showing} {6|they} {7|need} {8|to improve} {9|their defense} {10|and} {11|offense}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La búsqueda} {2|de un nuevo gerente general} {3|comenzará} {4|pronto}.",
+          "native": "{1|The search} {2|for a new general manager} {3|will start} {4|soon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los Cardinals} {2|quieren} {3|formar} {4|un equipo} {5|que} {6|pueda ganar} {7|y} {5|que} {8|haga} sentir {9|orgullosos} {10|a sus aficionados}.",
+          "native": "{1|The Cardinals} {2|want to} {3|build} {4|a team} {5|that} {6|can win} {7|and} {8|make} {10|fans} {9|proud}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El período de Ossenfort} {2|con el equipo} {3|ha llegado} {4|a su fin}, {5|y} {6|ahora} {7|el objetivo principal} {8|es} {9|encontrar} {10|al líder adecuado} {11|que} {12|asuma} {13|el cargo}.",
+          "native": "{1|Ossenfort’s time} {2|with the team} {3|has} {4|ended}, {5|and} {7|the focus} {8|is} {6|now} {8|on} {9|finding} {10|the right leader} {11|to} {12|take} {13|over}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T19:30:00+00:00",
+  "id": "2026-12-30-es-b1-cardinals-fire-gm-after-four-seasons-of-poor-results",
+  "date": "2026-12-30",
+  "published": "2026-12-30T03:09:01+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Cardinals Fire GM After Four Seasons of Poor Results",
+    "url": "https://www.si.com/nfl/the-three-worst-moves-that-led-cardinals-to-fire-monti-ossenfort",
+    "publisher": "si.com, tsn.ca",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/the-three-worst-moves-that-led-cardinals-to-fire-monti-ossenfort",
+        "title": "The Three Worst Moves That Led the Cardinals to Fire GM Monti Ossenfort"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/cardinals-fire-gm-ossenfort-after-going-19-47-in-his-four-seasons-n1-50911343/",
+        "title": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-fire-gm-monti-ossenfort",
+        "title": "Cardinals Fire GM Monti Ossenfort"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/cardinals-fire-gm-ossenfort-after-going-19-47-in-his-four-seasons-n1-50911343/",
+        "title": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons"
+      },
+      {
+        "outlet": "yardbarker.com",
+        "url": "https://www.yardbarker.com/nfl/articles/cardinals_fire_gm_monti_ossenfort_amid_postseason_drought/s1_13132_44774439",
+        "title": "Cardinals fire GM Monti Ossenfort amid postseason drought"
+      }
+    ],
+    "outlets": 3
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

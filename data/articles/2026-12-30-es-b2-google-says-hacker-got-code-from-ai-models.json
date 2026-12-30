@@ -1,0 +1,126 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Google} {2|afirma} que {3|un hacker} {4|obtuvo} {5|código de} {6|sus modelos} {7|de inteligencia artificial}.",
+    "native": "{1|Google} {2|Says} {3|Hacker} {4|Got} {5|Code From} {7|AI} {6|Models}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|anunció} que {3|un hacker} {4|obtuvo} {5|copias} {6|del código} {7|de dos} {8|de sus} {9|modelos} {10|de inteligencia artificial}: {11|Gemini 4 Hydrogen} {12|y} {13|Gemini 4 Carbon}.",
+          "native": "{1|Google} {2|said} {3|a hacker} {4|got} {5|copies} {6|of code} {7|from two} {8|of its} {10|AI} {9|models}, {11|Gemini 4 Hydrogen} {12|and} {13|Gemini 4 Carbon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El ataque} {2|tuvo lugar} {3|en un} {4|entorno} {5|de pruebas} {6|en la nube} {7|los días} {8|24} {9|y} {10|25} {11|de diciembre}.",
+          "native": "{1|The attack} {2|happened} {3|in a} {6|cloud} {5|testing} {4|environment} {7|on} {11|December} {8|24} {9|and} {10|25}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El hacker} {2|utilizó} {3|las credenciales} de {4|un empleado} {5|para acceder} {6|al sistema}.",
+          "native": "{1|The hacker} {2|used} {4|an employee's} {3|credentials} {5|to enter} {6|the system}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los equipos de seguridad de Google} {2|impidieron} que {3|el hacker} {4|accediera} al sistema.",
+          "native": "{1|Google's security teams} {2|stopped} {3|the hacker's} {4|access}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|afirmó que} {3|no} {4|existen} {5|pruebas} de {6|que} {7|se hayan sustraído} {8|datos de clientes} {9|ni} {10|material de capacitación}.",
+          "native": "{1|The company} {2|said} {4|there is} {3|no} {5|proof} {6|that} {8|customer data} {9|or} {10|training material} {7|was taken}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|se} {3|indicó} que {4|el hacker} {5|no logró acceder a} {6|otros modelos}, {7|incluyendo} {8|aquellos que} {9|aún} {10|no} habían sido {11|lanzados} al mercado.",
+          "native": "{2|It} {1|also} {3|said} {4|the hacker} {5|did not reach} {6|other models}, {7|including} {8|those} {10|not} {9|yet} {11|released}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Google} {2|no reveló} {3|la cantidad de código} {4|que fue comprometido} {5|ni} {6|cuál} {7|era} {8|la vulnerabilidad de seguridad}.",
+          "native": "{1|Google} {2|did not say} {3|how much code} {4|was taken} {5|or} {6|what} {8|the security flaw} {7|was}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La empresa} {2|afirmó que} {3|sus servicios} {4|están} {5|funcionando normalmente} {6|y que} {7|está colaborando} {8|con la policía} {9|para identificar} {10|a la persona} {11|responsable}.",
+          "native": "{1|The company} {2|said} {3|its services} {4|are} {5|working normally} {6|and} {7|is working} {8|with police} {9|to find} {10|the person} {11|responsible}.",
+          "notes": []
+        },
+        {
+          "target": "{1|También} {2|se} {3|mencionó} que {4|se habían detectado} {5|otros intentos} {6|de robar} {7|código} {8|de modelos} de {9|inteligencia artificial} {10|de diferentes empresas}.",
+          "native": "{2|It} {1|also} {3|mentioned} {4|seeing} {5|other attempts} {6|to steal} {9|AI} {8|model} {7|code} {10|from different companies}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-29T17:45:00+00:00",
+  "id": "2026-12-30-es-b2-google-says-hacker-got-code-from-ai-models",
+  "date": "2026-12-30",
+  "published": "2026-12-30T02:38:41+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Google Says Hacker Got Code From AI Models",
+    "url": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+    "publisher": "dailypioneer.com, circleid.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+        "title": "Google Confirms Hacker Breach of Gemini AI Models Code in Cloud Testing Environment"
+      },
+      {
+        "outlet": "circleid.com",
+        "url": "https://circleid.com/posts/google-discloses-theft-of-gemini-4-model-code-from-cloud-testing-environment",
+        "title": "Google Discloses Theft of Gemini 4 Model Code From Cloud Testing Environment"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "circleid.com",
+        "url": "https://circleid.com/posts/google-discloses-theft-of-gemini-4-model-code-from-cloud-testing-environment",
+        "title": "Google Discloses Theft of Gemini 4 Model Code From Cloud Testing Environment"
+      },
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+        "title": "Google Confirms Hacker Breach of Gemini AI Models Code in Cloud Testing Environment"
+      },
+      {
+        "outlet": "local3news.com",
+        "url": "https://www.local3news.com/regional-national/google-confirms-hack-of-ai-testing-environment/article_04a9bd78-364a-4234-8f05-f3d69b82c0e9.html",
+        "title": "Google confirms hack of AI testing environment"
+      },
+      {
+        "outlet": "kyma.com",
+        "url": "https://kyma.com/news/top-stories/2026/12/29/google-confirms-hack-of-ai-testing-environment/",
+        "title": "Google confirms hack of AI testing environment"
+      },
+      {
+        "outlet": "scmagazineuk.com",
+        "url": "https://insight.scmagazineuk.com/google-reports-theft-of-gemini-ai-model-code-following-cloud-breach",
+        "title": "Google reports theft of Gemini AI model code following cloud breach"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
