@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Tyrkia} {2|opplyser} at {3|S-400-systemene} {4|har forlatt} {5|landet}.",
+    "native": "{1|Turkey} {2|Says} {3|S-400 Systems} {4|Have Left} {5|Country}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Det tyrkiske forsvarsministeriet} {2|opplyste} at {3|Russlands S-400-luftvernsystemer} {4|har forlatt} {5|landet}.",
+          "native": "{1|Turkey's Defence Ministry} {2|said} {3|its Russian S-400 air defence systems} {4|have left} {5|the country}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Departementet} {2|sendte} {3|et brev} {4|til} {5|den amerikanske forsvarsministeren} {6|angående overføringen}.",
+          "native": "{1|The ministry} {2|sent} {3|a letter} {4|to} {5|the US Defence Secretary} {6|about the transfer}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Denne endringen} {2|kan bidra til} at {3|Tyrkia} får muligheten til å {4|delta i} {5|det} {6|amerikanske} {7|programmet} {8|for F-35-kampfly}.",
+          "native": "{1|The move} {2|may help} {3|Turkey} {4|join} {5|the} {6|US} {8|F-35 fighter jet} {7|programme}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|USA} {2|fjernet} {3|Tyrkia} {4|fra F-35-programmet} {5|i 2019} {6|på grunn} {7|av} {8|bekymringer} {9|knyttet til russiske radarsystemer}.",
+          "native": "{1|The US} {2|removed} {3|Turkey} {4|from the F-35 programme} {5|in 2019} {6|because} {7|of} {8|concerns} {9|about Russian radar systems}.",
+          "notes": []
+        },
+        {
+          "target": "{1|USA} {2|innførte} {3|også} {4|sanksjoner} {5|mot Tyrkias forsvarsindustri} {6|i 2020}.",
+          "native": "{1|The US} {3|also} {2|imposed} {4|sanctions} {5|on Turkey's defence industry} {6|in 2020}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Disse tiltakene} {2|er basert} {3|på} {4|amerikansk lovgivning} {5|som} {6|forbyr} {7|Tyrkia} {8|å kjøpe F-35-fly} {9|så lenge} {10|landet} {11|har} {12|russiske missiler}.",
+          "native": "{1|These actions} {2|were based} {3|on} {4|US law} {5|that} {6|bans} {7|Turkey} {8|from buying F-35 jets} {9|while} {10|it} {11|has} {12|Russian missiles}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Tyrkia} {2|kjøpte} {3|S-400-systemene} {4|fra Russland} {5|i 2017}.",
+          "native": "{1|Turkey} {2|bought} {3|the S-400 systems} {4|from Russia} {5|in 2017}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Leveransene} {2|startet} {3|i 2019}, noe som {4|førte} til {5|spenninger} {6|med USA og NATOs allierte}.",
+          "native": "{1|Deliveries} {2|started} {3|in 2019}, {4|causing} {5|tensions} {6|with the US and NATO allies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Departementet} {2|oppga ikke} {3|hvor} {4|systemene} {5|ble av}.",
+          "native": "{1|The ministry} {2|did not say} {3|where} {4|the systems} {5|went}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tjenestemenn} {2|foreslo} {3|Indonesia} {4|som en mulig destinasjon}, {5|men} {6|Jakarta} {7|avviste} {8|ryktene} om at de hadde {9|planer} {10|om å kjøpe} {11|dem}.",
+          "native": "{1|Officials} {2|suggested} {3|Indonesia} {4|as a possible destination}, {5|but} {6|Jakarta} {7|denied} {8|any} {9|plans} {10|to buy} {11|them}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-30T08:45:00+00:00",
+  "id": "2026-12-30-no-b1-turkey-says-s-400-systems-have-left-country",
+  "date": "2026-12-30",
+  "published": "2026-12-30T12:57:51+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Turkey Says S-400 Systems Have Left Country",
+    "url": "http://www.bgnes.com/politics/ankara-s-400-air-defence-systems-have-left-turkey",
+    "publisher": "bgnes.com, aawsat.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "bgnes.com",
+        "url": "http://www.bgnes.com/politics/ankara-s-400-air-defence-systems-have-left-turkey",
+        "title": "Ankara: S-400 air defence systems have left Turkey"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/world/5358375-t%C3%BCrkiye-says-its-russian-s-400-defense-systems-have-left-country",
+        "title": "Türkiye Says Its Russian S-400 Defense Systems Have Left Country"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "jns.org",
+        "url": "https://www.jns.org/news/u-s-news/turkey-to-transfer-russian-s-400-missiles-to-indonesia-paving-way-for-f-35-deal",
+        "title": "Turkey to transfer Russian S-400 missiles to Indonesia, paving way for F-35 deal"
+      },
+      {
+        "outlet": "wdbo.com",
+        "url": "https://www.wdbo.com/news/business/turkey-says-its/UZQB3KMX4A5UPDGXYW4K2W5LEM/",
+        "title": "Turkey removes Russian S-400 missiles, eyes US F-35 jets"
+      },
+      {
+        "outlet": "winnipegfreepress.com",
+        "url": "https://www.winnipegfreepress.com/business/2026/12/30/turkey-says-its-russian-s-400s-have-left-the-country-clearing-a-key-hurdle-for-f-35-jets",
+        "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
+      },
+      {
+        "outlet": "netscape.com",
+        "url": "https://isp.netscape.com:443/pf/story/0001/20261230/b685fdc39d6bb59ed51bd9c34d0d2cd6",
+        "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
+      },
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/russian-s-400-systems-no-longer-in-turkey-defence-ministry-101798621562429.html",
+        "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
+      },
+      {
+        "outlet": "goskagit.com",
+        "url": "http://www.goskagit.com/news/ap_business/turkey-says-its-russian-s-400s-have-left-the-country-clearing-a-key-hurdle-for/article_7349c6ac-6781-5462-b5af-dc9d409d6dd2.html",
+        "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
+      },
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/news/defence/turkey-says-its-russian-s-400s-have-left-the-country-clearing-a-key-hurdle-for-f-35-jets/articleshow/137164188.cms",
+        "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
+      },
+      {
+        "outlet": "ottumwacourier.com",
+        "url": "https://www.ottumwacourier.com/news/national_news/turkey-says-its-russian-s-400s-have-left-the-country-clearing-a-key-hurdle-for/article_a407a17f-85c8-5021-b460-8557384e33f0.html",
+        "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
+      }
+    ],
+    "outlets": 38
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

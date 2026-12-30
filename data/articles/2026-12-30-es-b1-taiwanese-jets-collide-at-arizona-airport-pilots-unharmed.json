@@ -1,0 +1,160 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Aviones} de combate {2|taiwaneses} {3|colisionan en} {4|un aeropuerto} {5|de Arizona}; {6|los pilotos} resultan {7|ilesos}.",
+    "native": "{2|Taiwanese} {1|Jets} {3|Collide at} {5|Arizona} {4|Airport}, {6|Pilots} {7|Unharmed}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Según informaron las autoridades}, {2|dos aviones de combate taiwaneses} {3|colisionaron en} el {4|Aeropuerto Internacional de Tucson}, en el estado {5|de Arizona}.",
+          "native": "{2|Taiwanese military jets} {3|collided at} {4|Tucson International Airport} {5|in Arizona}, {1|according to officials}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ambas aeronaves} {2|se prendieron} {3|fuego}, {4|pero} {5|los pilotos} {6|no resultaron heridos}.",
+          "native": "{1|Both aircraft} {2|caught} {3|fire}, {4|but} {5|pilots} {6|were not injured}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los equipos de emergencia} {2|ayudaron} a {3|controlar} {4|la situación} {5|y} {6|mantuvieron} {7|el aeropuerto} {8|abierto}.",
+          "native": "{1|Emergency crews} {2|helped} {3|control} {4|the situation} {5|and} {6|kept} {7|the airport} {8|open}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La} {2|Administración} {3|Federal} {4|de Aviación} {5|de Estados Unidos} {6|informó que} {7|los aviones} {8|colisionaron} {9|mientras} {10|se encontraban} {11|en tierra}.",
+          "native": "{1|The} {5|US} {3|Federal} {4|Aviation} {2|Administration} {6|said} {7|the jets} {8|hit each other} {9|while} {10|moving} {11|on the ground}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Una} {2|unidad} de {3|entrenamiento} {4|de pilotos}, {5|con sede} {6|en una base militar cercana}, {7|estuvo involucrada}.",
+          "native": "{1|A} {4|pilot} {3|training} {2|unit} {5|based} {6|at a nearby military base} {7|was involved}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las autoridades} {2|aún} {3|no han explicado} {4|la causa} {5|del accidente}.",
+          "native": "{1|Officials} {3|have not} {2|yet} {3|explained} {4|the cause} {5|of the crash}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los bomberos} {2|extinguieron} {3|el incendio} {4|rápidamente}.",
+          "native": "{1|Firefighters} {2|put out} {3|the fire} {4|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Southwest Airlines} {2|advirtió} {3|sobre} {4|posibles} {5|retrasos} {6|en los vuelos}.",
+          "native": "{1|Southwest Airlines} {2|warned} {3|of} {4|possible} {6|flight} {5|delays}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Administración} Federal de Aviación ({1|FAA}) {2|tiene} {3|previsto} {4|publicar} {5|un informe preliminar} {6|una vez} finalizada {7|su investigación}.",
+          "native": "{1|The FAA} {3|plans} {2|to} {4|release} {5|a preliminary report} {6|after} {7|its investigation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El incidente} {2|ocurrió} {3|el 29} {4|de diciembre} {5|de 2026}.",
+          "native": "{1|The incident} {2|happened} {3|on 29} {4|December} {5|2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La Guardia Nacional de Arizona} {2|confirmó que} {3|los aviones} {4|pertenecían} {5|a su Ala 162}.",
+          "native": "{1|The Arizona National Guard} {2|confirmed} {3|the planes} {4|belonged} {5|to its 162nd Wing}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Aún} {2|no} {3|se han proporcionado} {4|detalles} {5|finales} {6|sobre} {7|los daños} {8|o} {9|el impacto en} los programas {10|de entrenamiento}.",
+          "native": "{2|No} {5|final} {4|details} {6|about} {7|the damage} {8|or} {9|impact on} {10|training} {3|have been shared} {1|yet}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-30T00:45:00+00:00",
+  "id": "2026-12-30-es-b1-taiwanese-jets-collide-at-arizona-airport-pilots-unharmed",
+  "date": "2026-12-30",
+  "published": "2026-12-30T13:15:13+00:00",
+  "level": "B1",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Taiwanese Jets Collide at Arizona Airport, Pilots Unharmed",
+    "url": "https://www.ghanamma.com/2026/12/30/taiwans-military-jets-collide-at-arizona-airport-3/",
+    "publisher": "ghanamma.com, pajhwok.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/30/taiwans-military-jets-collide-at-arizona-airport-3/",
+        "title": "Taiwan's military jets collide at Arizona airport"
+      },
+      {
+        "outlet": "pajhwok.com",
+        "url": "https://pajhwok.com/2026/12/30/2-us-f-16-fighter-jets-collide-at-arizona-airport/",
+        "title": "2 US F-16 fighter jets collide at Arizona airport"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "dailyliberal.com.au",
+        "url": "https://www.dailyliberal.com.au/story/9415179/two-us-military-jets-catch-fire-after-tucson-collision/",
+        "title": "Two US military jets catch fire after Tucson collision"
+      },
+      {
+        "outlet": "twincities.com",
+        "url": "https://www.twincities.com/2026/12/29/military-jet-collision-fire/",
+        "title": "Two military jets catch fire after colliding on the ground in Arizona"
+      },
+      {
+        "outlet": "lex18.com",
+        "url": "https://www.lex18.com/arizona-national-guard-responds-to-incident-involving-two-f-16-jets-near-tucson",
+        "title": "Arizona National Guard responds to incident involving two F-16 jets near Tucson"
+      },
+      {
+        "outlet": "sitkasentinel.com",
+        "url": "http://www.sitkasentinel.com/stories/two-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport,196226",
+        "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport"
+      },
+      {
+        "outlet": "clickondetroit.com",
+        "url": "https://www.clickondetroit.com/news/national/2026/12/29/two-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport/",
+        "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport"
+      },
+      {
+        "outlet": "kvoa.com",
+        "url": "https://www.kvoa.com/news/article_f0280c12-b6b7-447d-8ec7-6fc102e6bfb8.html",
+        "title": "Both pilots safe after two F-16s collide, catch fire at Tucson International Airport"
+      },
+      {
+        "outlet": "breitbart.com",
+        "url": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/",
+        "title": "Two F-16 Fighter Jets Collide on Tarmac at Air National Guard Base"
+      },
+      {
+        "outlet": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1429588-two-arizona-air-national-guard-f-16-jets-collide-on-tucson-runway-pilots-escape-safely",
+        "title": "Two Arizona Air National Guard F-16 jets collide on Tucson runway, pilots escape safely"
+      }
+    ],
+    "outlets": 47
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,151 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Directivos} de empresas {2|de inteligencia artificial} comparecerán {3|ante} el {4|Congreso} {5|de los Estados Unidos} {6|para testificar} {7|sobre} {8|la regulación} del sector.",
+    "native": "{2|AI} {1|Executives} {6|to Testify} {3|Before} {5|US} {4|Congress} {7|on} {8|Regulation}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Cinco} {2|líderes} de {3|importantes} {4|empresas} {5|de inteligencia artificial}, {6|entre ellos Elon Musk y Mark Zuckerberg}, {7|comparecerán} {8|ante} {9|el Congreso} {10|de los Estados Unidos} {11|el 9 de febrero}. {12|La audiencia} {13|forma} {14|parte} {15|del} {16|plan} {15|de} {17|los demócratas} {18|para establecer} {19|nuevas normas para} {20|la inteligencia artificial}.",
+          "native": "{1|Five} {3|top} {5|AI} {4|company} {2|leaders}, {6|including Elon Musk and Mark Zuckerberg}, {7|will appear} {8|before} {10|US} {9|Congress} {11|on February 9}. {12|The hearing} {13|is} {14|part} {15|of} {17|Democrats}’ {16|plan} {18|to create} {19|new rules for} {20|AI}.",
+          "notes": []
+        },
+        {
+          "target": "El {1|Comité} de {2|Energía} {3|y} {4|Comercio} {5|de la Cámara} de Representantes {6|será} el {7|encargado de organizar} {8|el evento}, {9|y} {10|Frank Pallone}, {11|el nuevo presidente del comité}, {12|ha confirmado} {13|los planes}.",
+          "native": "The {5|House} {2|Energy} {3|and} {4|Commerce} {1|Committee} {6|will} {7|host} {8|the event}, {9|with} {10|Frank Pallone}, {11|the new committee chair}, {12|confirming} {13|the plan}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Congreso} {2|tiene} {3|como objetivo} {4|establecer} {5|directrices claras para} {6|la inteligencia artificial}, {7|tras} las {8|demandas de} {9|los votantes} de {10|una regulación más estricta}.",
+          "native": "{1|Congress} {3|aims} {2|to} {4|set} {5|clear guidelines for} {6|AI}, {7|after} {9|voters} {8|demanded} {10|stronger regulation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La audiencia} {2|contará con} la participación de {3|directivos} {4|de grandes empresas} {5|como Meta}, {5|Alphabet y OpenAI}.",
+          "native": "{1|The hearing} {2|will include} {3|executives} {4|from major companies} {5|like Meta}, {5|Alphabet}, {5|and OpenAI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Pallone} {2|afirmó que} {3|el Congreso} {4|quiere} {5|establecer} {6|normas} {7|sólidas} y {8|aplicables} {9|para} {10|la inteligencia artificial}.",
+          "native": "{1|Pallone} {2|said} {3|Congress} {4|wants to} {5|create} {7|strong}, {8|enforceable} {6|rules} {9|for} {10|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Añadió} {2|que} {3|las empresas} {4|deberían participar en} {5|la elaboración} {6|de estas normas}.",
+          "native": "He {1|added} {2|that} {3|the companies} {4|should help} {5|shape} {6|these rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El evento} {2|es} {3|una} {4|de las primeras acciones} {5|del} {6|nuevo} {7|Congreso}, {8|que} {9|obtuvo} {10|el control} {11|en noviembre con} {12|la promesa de} una {13|regulación} {14|más estricta} {15|de la inteligencia artificial}.",
+          "native": "{1|The event} {2|is} {3|one} {4|of the first actions} {5|by the} {6|new} {7|Congress}, {8|which} {9|won} {10|control} {11|in November by} {12|promising} {14|tighter} {15|AI} {13|regulation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Los demócratas} {2|están} {3|preocupados} {4|por} {5|el impacto} de {6|la inteligencia artificial} {7|en el empleo}, {8|la privacidad} {9|y} {10|la seguridad nacional}.",
+          "native": "{1|Democrats} {2|are} {3|concerned} {4|about} {6|AI’s} {5|impact} {7|on jobs}, {8|privacy}, {9|and} {10|national security}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Algunos legisladores} {2|advierten} que {3|la inteligencia artificial} {4|podría perjudicar} a {5|millones} {6|de trabajadores} {7|y} representar {8|una amenaza para} {9|la sociedad}.",
+          "native": "{1|Some lawmakers} {2|warn} {3|AI} {4|could harm} {5|millions} {6|of workers} {7|and} {8|threaten} {9|society}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mientras tanto}, {2|líderes} en el campo {3|de la inteligencia artificial}, {4|como Sam Altman}, {5|han instado a} {6|la intervención} {7|del gobierno federal} {8|para evitar} {9|desarrollos peligrosos}.",
+          "native": "{1|Meanwhile}, {3|AI} {2|leaders} {4|like Sam Altman} {5|have called for} {7|federal} {6|oversight} {8|to prevent} {9|dangerous developments}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La audiencia} {2|revelará} {3|cómo} {4|la industria} {5|y} {6|el Congreso} {7|planean} {8|equilibrar} {9|la innovación} {10|con la seguridad}.",
+          "native": "{1|The hearing} {2|will show} {3|how} {4|the industry} {5|and} {6|Congress} {7|plan to} {8|balance} {9|innovation} {10|with safety}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-30T04:00:00+00:00",
+  "id": "2026-12-30-es-b2-ai-executives-to-testify-before-us-congress-on-regulation",
+  "date": "2026-12-30",
+  "published": "2026-12-30T13:39:34+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "AI Executives to Testify Before US Congress on Regulation",
+    "url": "https://english.aawsat.com/technology/5358402-musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation",
+    "publisher": "aawsat.com, news24.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/technology/5358402-musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation",
+        "title": "Musk, Altman Among AI Bosses to Face US Congress as Democrats Seek Regulation"
+      },
+      {
+        "outlet": "news24.com",
+        "url": "https://www.news24.com/business/tech/musk-zuckerberg-altman-to-face-ai-hearing-in-us-congress-20261230/",
+        "title": "Musk, Zuckerberg, Altman to face AI hearing in US Congress"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newstalkzb.co.nz",
+        "url": "https://www.newstalkzb.co.nz/news/world/musk-zuckerberg-altman-to-face-us-congress-ai-hearing/",
+        "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing"
+      },
+      {
+        "outlet": "ibtimes.co.uk",
+        "url": "https://www.ibtimes.co.uk/tech-chiefs-testify-us-house-ai-safety-1841777",
+        "title": "Elon Musk, Sam Altman and Mark Zuckerberg to Face Congress as US Lawmakers Seek Kill Switch for Advanced AI"
+      },
+      {
+        "outlet": "thepaper24-7.com",
+        "url": "https://thepaper24-7.com/2026/12/ai-ceos-testify-congress/",
+        "title": "AI CEOs Altman, Musk, Zuckerberg to Testify Before House"
+      },
+      {
+        "outlet": "theconservativetreehouse.com",
+        "url": "https://theconservativetreehouse.com/blog/2026/12/29/incoming-house-energy-and-commerce-committee-chair-frank-pallone-schedules-an-ai-hearing-with-amodei-musk-altman-zukerberg-and-pichai-for-feb-9th/comment-page-1/",
+        "title": "Incoming House Energy and Commerce Committee Chair Frank Pallone Schedules an AI Hearing with Amodei, Musk, Altman, Zukerberg and Pichai for Feb 9th"
+      },
+      {
+        "outlet": "enca.com",
+        "url": "https://www.enca.com/business/musk-zuckerberg-altman-face-us-congress-ai-hearing",
+        "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing"
+      },
+      {
+        "outlet": "dailypioneer.com",
+        "url": "https://dailypioneer.com/technology/musk-altman-zuckerberg-to-face-us-congress-as-ai-regulation-takes-centre-stage",
+        "title": "Tech Titans Musk, Altman, Zuckerberg to Testify Before US Congress on AI Regulation"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/technology/musk-altman-zuckerberg-amodei-to-testify-at-us-house-ai-hearing-2018631",
+        "title": "Musk, Altman, Zuckerberg, Amodei to Testify at US House AI Hearing"
+      },
+      {
+        "outlet": "news24.com",
+        "url": "https://www.news24.com/business/tech/musk-zuckerberg-altman-to-face-ai-hearing-in-us-congress-20261230/",
+        "title": "Musk, Zuckerberg, Altman to face AI hearing in US Congress"
+      }
+    ],
+    "outlets": 10
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
