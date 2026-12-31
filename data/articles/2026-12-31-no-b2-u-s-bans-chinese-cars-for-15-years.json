@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|USA} {2|forbyr} {3|kinesiske biler} {4|i 15 år}.",
+    "native": "{1|U}.{1|S}. {2|Bans} {3|Chinese Cars} {4|for 15 Years}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|President Trump} {2|signerte} {3|en lov} {4|som} {5|vil hindre} {6|kinesiske biler i} å {7|importeres til} {8|USA} {9|i minst 15 år}.",
+          "native": "{1|President Trump} {2|signed} {3|a law} {4|that} {5|will stop} {6|Chinese cars from} {7|entering} {8|the U}.S. {9|for at least 15 years}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Loven} {2|forbyr} {3|også} {4|import}, {5|produksjon} {6|og} {7|salg} {8|av} {9|biler} som {10|er knyttet} {11|til Kina}, {11|Russland}, {11|Iran eller Nord-Korea}.",
+          "native": "{1|The law} {3|also} {2|stops} {4|the import}, {5|making}, {6|and} {7|selling} {8|of} {9|cars} {10|linked} {11|to China}, {11|Russia}, {11|Iran}, {11|or North Korea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den} {2|inkluderer} {3|visse bildeler} {4|og} {5|programvare} som {6|er knyttet} {7|til disse landene}.",
+          "native": "{1|It} {2|includes} {3|some car parts} {4|and} {5|software} {6|linked} {7|to these countries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Loven} {2|kalles} \"{3|Connected} {4|Vehicle} {5|Security} {6|Act}\".",
+          "native": "{1|The law} is called {2|the} {3|Connected} {4|Vehicle} {5|Security} {6|Act}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Loven} {2|ble støttet} {3|av} {4|både demokrater} {5|og} {6|republikanere}.",
+          "native": "{1|The law} {2|was supported} {3|by} {4|both Democrats} {5|and} {6|Republicans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Formålet} {2|er å beskytte} {3|amerikanske bilprodusenter} {4|mot urettferdig konkurranse fra Kina}.",
+          "native": "{1|It aims} {2|to protect} {3|American car companies} {4|from unfair competition from China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Organisasjoner} {2|som} {3|United Auto Workers}, {4|og} {5|store bilprodusenter} {6|som Ford og General Motors}, {7|støttet} {8|lovforslaget}.",
+          "native": "{1|Groups} {2|like} {3|the United Auto Workers} {4|and} {5|major car makers} {6|like Ford and General Motors} {7|backed} {8|the bill}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Loven} {2|utvider} {3|reglene} {4|fra} {5|Biden-administrasjonen}, {6|som} {7|allerede} {8|begrenset} {9|importen av} {10|biler} {4|fra} {11|Kina} {12|og} {13|Russland}, {14|basert} på {15|bekymringer knyttet} {14|til} {16|nasjonal} {17|sikkerhet}.",
+          "native": "{1|The law} {2|expands} {3|rules} {4|from} {5|the Biden administration} {6|that} {7|already} {8|limited} {11|Chinese} {12|and} {13|Russian} {10|car} {9|imports} {14|over} {16|national} {17|security} {15|concerns}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Kina} {2|kritiserte} {3|forbudet}, og {4|hevdet} at {5|det} {6|skader} {7|amerikanske} {8|forbrukere} {9|og} {10|globale forsyningskjeder}.",
+          "native": "{1|China} {2|criticized} {3|the ban}, {4|saying} {5|it} {6|harms} {7|U}.{7|S}. {8|consumers} {9|and} {10|global supply chains}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En kinesisk tjenestemann} {2|sa at} {3|USA} {4|bruker} {5|handel} {6|som et våpen}.",
+          "native": "{1|A Chinese official} {2|said} {3|the U}.{3|S}. {4|is using} {5|trade} {6|as a weapon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Loven} {2|tillater} at {3|kinesiske selskaper} {4|eier} {5|opptil 20} % av {4|aksjene} {6|i bilprodusenter}.",
+          "native": "{1|The law} {2|allows} {5|up to 20}% {3|Chinese} {4|ownership} {6|in car companies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Det amerikanske} {2|handelsdepartementet} {3|kan forlenge} {4|forbudet} {5|utover 15 år}, {6|dersom} det {7|er nødvendig} {8|av hensyn til} {9|nasjonal sikkerhet}.",
+          "native": "{1|The U}.{1|S}. {2|Commerce Department} {3|can extend} {4|the ban} {5|beyond 15 years} {6|if} {7|needed} {8|for} {9|national security}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T06:15:00+00:00",
+  "id": "2026-12-31-no-b2-u-s-bans-chinese-cars-for-15-years",
+  "date": "2026-12-31",
+  "published": "2026-12-31T18:29:55+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Bans Chinese Cars for 15 Years",
+    "url": "https://www.post-gazette.com/business/economy/trump-auto-ban-china-NRZLB6BSK33M535MYWPKWFZCQY/",
+    "publisher": "post-gazette.com, iheart.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "post-gazette.com",
+        "url": "https://www.post-gazette.com/business/economy/trump-auto-ban-china-NRZLB6BSK33M535MYWPKWFZCQY/",
+        "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years"
+      },
+      {
+        "outlet": "iheart.com",
+        "url": "https://kfbk.iheart.com/content/2026-12-31-president-trump-signs-15-year-ban-on-chinese-cars-entering-united-states/",
+        "title": "President Trump Signs 15-Year Ban On Chinese Cars Entering United States"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wabx.net",
+        "url": "https://wabx.net/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+      },
+      {
+        "outlet": "bangkokpost.com",
+        "url": "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
+        "title": "Bangkok Post - Trump extends US ban on Chinese cars through 2042"
+      },
+      {
+        "outlet": "asiaone.com",
+        "url": "https://www.asiaone.com/money/trump-signs-legislation-ban-chinese-cars-through-least-2042",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+      },
+      {
+        "outlet": "northerndailyleader.com.au",
+        "url": "https://www.northerndailyleader.com.au/story/9415851/trump-signs-legislation-to-ban-chinese-cars-until-2042/",
+        "title": "Trump signs legislation to ban Chinese cars until 2042"
+      },
+      {
+        "outlet": "cnbc.com",
+        "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+      },
+      {
+        "outlet": "shanghainews.net",
+        "url": "http://www.shanghainews.net/news/279534850/chinese-premier-li-qiang-signs-new-regulations-to-implement-china-counter-espionage-law",
+        "title": "Chinese Premier Li Qiang signs new regulations to implement China's Counter-Espionage Law"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/Trump-Signs-Law-Restricting-Chinese-Linked-Vehicles-in-US-Until-at-Least-2042-1791016",
+        "title": "Trump Signs Law Restricting Chinese-Linked Vehicles in US Until at Least 2042"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+        "title": "Trump signs law banning Chinese cars until at least 2042"
+      }
+    ],
+    "outlets": 145
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

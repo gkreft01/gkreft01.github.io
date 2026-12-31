@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Gli Stati Uniti} {2|vietano l'importazione} di {3|automobili cinesi} {4|per 15 anni}.",
+    "native": "{1|U}.{1|S}. {2|Bans} {3|Chinese Cars} {4|for 15 Years}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Il presidente Trump} {2|ha firmato} {3|una legge} {4|che} {5|impedirà} {6|alle automobili cinesi} {7|di entrare negli Stati} {8|Uniti} {9|per almeno 15 anni}.",
+          "native": "{1|President Trump} {2|signed} {3|a law} {4|that} {5|will stop} {6|Chinese cars} {7|from entering the U}.{8|S}. {9|for at least 15 years}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legge} {2|vieta} {3|anche} {4|l'importazione}, {4|la} {5|produzione} {6|e} {7|la vendita} {8|di automobili} {9|provenienti} {10|da Cina}, {11|Russia}, {12|Iran} {13|o} {14|Corea} {15|del Nord}.",
+          "native": "{1|The law} {3|also} {2|stops} {4|the import}, {5|making}, {6|and} {7|selling} {8|of cars} {9|linked} {10|to China}, {11|Russia}, {12|Iran}, {13|or} {15|North} {14|Korea}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Include} {2|alcuni componenti automobilistici} {3|e} {4|software} {5|correlati} {6|a questi paesi}.",
+          "native": "{1|It includes} {2|some car parts} {3|and} {4|software} {5|linked} {6|to these countries}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legge} {2|si chiama} \"{3|Connected Vehicle Security Act}\".",
+          "native": "{1|The law} {2|is called} the {3|Connected Vehicle Security Act}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La legge} {2|ha ricevuto} {3|il sostegno} {4|sia dei Democratici} {5|che} {6|dei Repubblicani}.",
+          "native": "{1|The law} {2|was} {3|supported} by {4|both Democrats} {5|and} {6|Republicans}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'obiettivo} {2|è proteggere} {3|le case automobilistiche americane} {4|dalla concorrenza sleale proveniente dalla Cina}.",
+          "native": "{1|It aims} {2|to protect} {3|American car companies} {4|from unfair competition from China}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Organizzazioni} {2|come} {3|l'United Auto Workers}, {4|insieme a} {5|importanti case automobilistiche} {6|come Ford e General Motors}, {7|hanno sostenuto} {8|la proposta di legge}.",
+          "native": "{1|Groups} {2|like} {3|the United Auto Workers} {4|and} {5|major car makers} {6|like Ford and General Motors} {7|backed} {8|the bill}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legge} {2|estende} {3|le normative} già in vigore {4|durante l'amministrazione Biden}, {5|che} {6|limitavano} {7|già} {8|le importazioni} di {9|automobili} provenienti dalla {10|Cina} {11|e} {12|dalla Russia}, {13|a} causa di {14|preoccupazioni} legate alla {15|sicurezza} {16|nazionale}.",
+          "native": "{1|The law} {2|expands} {3|rules} {4|from the Biden administration} {5|that} {7|already} {6|limited} {10|Chinese} {11|and} {12|Russian} {9|car} {8|imports} {13|over} {16|national} {15|security} {14|concerns}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La Cina} {2|ha criticato} {3|il divieto}, {4|affermando} {5|che} {6|danneggia} {7|i consumatori} {8|americani} {9|e} {10|le catene} {11|di approvvigionamento} {12|globali}.",
+          "native": "{1|China} {2|criticized} {3|the ban}, {4|saying} {5|it} {6|harms} {8|U}.{8|S}. {7|consumers} {9|and} {12|global} {11|supply} {10|chains}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un funzionario cinese} {2|ha affermato} che {3|gli Stati} {4|Uniti} {5|stanno utilizzando} {6|il commercio} {7|come un'arma}.",
+          "native": "{1|A Chinese official} {2|said} {3|the U}.{4|S}. {5|is using} {6|trade} {7|as a weapon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La legge} {2|consente} {3|una partecipazione cinese} {4|fino al 20}% {5|nelle aziende automobilistiche}.",
+          "native": "{1|The law} {2|allows} {4|up to 20}% {3|Chinese ownership} {5|in car companies}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|Dipartimento} del {3|Commercio} {4|degli Stati Uniti} {5|può estendere} {6|il divieto} {7|anche oltre i 15 anni}, {8|se} {9|necessario} {10|per motivi} {11|di sicurezza nazionale}.",
+          "native": "{1|The} {4|U}.{4|S}. {3|Commerce} {2|Department} {5|can extend} {6|the ban} {7|beyond 15 years} {8|if} {9|needed} {10|for} {11|national security}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T06:15:00+00:00",
+  "id": "2026-12-31-it-b2-u-s-bans-chinese-cars-for-15-years",
+  "date": "2026-12-31",
+  "published": "2026-12-31T18:20:39+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. Bans Chinese Cars for 15 Years",
+    "url": "https://www.post-gazette.com/business/economy/trump-auto-ban-china-NRZLB6BSK33M535MYWPKWFZCQY/",
+    "publisher": "post-gazette.com, iheart.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "post-gazette.com",
+        "url": "https://www.post-gazette.com/business/economy/trump-auto-ban-china-NRZLB6BSK33M535MYWPKWFZCQY/",
+        "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years"
+      },
+      {
+        "outlet": "iheart.com",
+        "url": "https://kfbk.iheart.com/content/2026-12-31-president-trump-signs-15-year-ban-on-chinese-cars-entering-united-states/",
+        "title": "President Trump Signs 15-Year Ban On Chinese Cars Entering United States"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wabx.net",
+        "url": "https://wabx.net/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+      },
+      {
+        "outlet": "bangkokpost.com",
+        "url": "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
+        "title": "Bangkok Post - Trump extends US ban on Chinese cars through 2042"
+      },
+      {
+        "outlet": "asiaone.com",
+        "url": "https://www.asiaone.com/money/trump-signs-legislation-ban-chinese-cars-through-least-2042",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+      },
+      {
+        "outlet": "northerndailyleader.com.au",
+        "url": "https://www.northerndailyleader.com.au/story/9415851/trump-signs-legislation-to-ban-chinese-cars-until-2042/",
+        "title": "Trump signs legislation to ban Chinese cars until 2042"
+      },
+      {
+        "outlet": "cnbc.com",
+        "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+      },
+      {
+        "outlet": "shanghainews.net",
+        "url": "http://www.shanghainews.net/news/279534850/chinese-premier-li-qiang-signs-new-regulations-to-implement-china-counter-espionage-law",
+        "title": "Chinese Premier Li Qiang signs new regulations to implement China's Counter-Espionage Law"
+      },
+      {
+        "outlet": "econotimes.com",
+        "url": "https://econotimes.com/Trump-Signs-Law-Restricting-Chinese-Linked-Vehicles-in-US-Until-at-Least-2042-1791016",
+        "title": "Trump Signs Law Restricting Chinese-Linked Vehicles in US Until at Least 2042"
+      },
+      {
+        "outlet": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+        "title": "Trump signs law banning Chinese cars until at least 2042"
+      }
+    ],
+    "outlets": 145
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,135 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Guerdat} {2|gewinnt} {3|das Weltcup-Qualifikationsspringen} {4|in Belgien}.",
+    "native": "{1|Guerdat} {2|Wins} {3|World Cup Qualifier} {4|in Belgium}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "Der {1|Schweizer Reiter Steve Guerdat} {2|gewann} {3|das Qualifikationsspringen zum Longines FEI Jumping World Cup} {4|in Mechelen}, {4|Belgien}.",
+          "native": "{1|Swiss rider Steve Guerdat} {2|won} {3|the Longines FEI Jumping World Cup qualifier} {4|in Mechelen}, {4|Belgium}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|gewann das Stechen} {3|mit} {4|seinem Pferd} {5|Iashin Sitte}.",
+          "native": "{1|He} {3|rode} {4|his horse} {5|Iashin Sitte} to {2|victory in the jump-off}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Guerdat} {2|erreichte} die Zielzeit {3|von 37},{4|05 Sekunden} und belegte damit den ersten Platz, {5|vor} {6|Rodrigo Giesteira Almeida aus Portugal} {7|und} {8|Daniel Deusser aus Deutschland}.",
+          "native": "{1|Guerdat} {2|finished} {3|in 37}.{4|05 seconds}, {5|ahead of} {6|Portugal’s Rodrigo Giesteira Almeida} {7|and} {8|Germany’s Daniel Deusser}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Guerdat} {2|sagte}, {3|der Sieg} {4|in Mechelen} {5|sei} {6|etwas Besonderes}, {7|da} {8|er} {9|dort} {10|als Kind} zum {11|ersten Mal} an {12|Wettbewerben teilgenommen} {13|hatte}.",
+          "native": "{1|Guerdat} {2|said} {3|winning} {4|in Mechelen} {5|was} {6|special} {7|because} {9|it} {13|was} {9|where} {8|he} {11|first} {12|competed} {10|as a child}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|erinnerte sich} daran, wie er {3|mit seinem Vater} {4|in einem Familienkurs} {5|einen} {6|Ponyritt} gemacht hatte.",
+          "native": "{1|He} {2|remembered} {6|riding} {5|a} {6|pony} {3|with his father} {4|in a family class}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte}, {3|er} habe {4|nach dem ersten Auftritt} {5|drei Nächte lang} {6|in seinen Reitstiefeln} {7|geschlafen}.",
+          "native": "{1|He} {2|said} {3|he} {7|slept} {6|in his riding boots} {5|for three nights} {4|after that first show}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Guerdat} {2|hatte} {3|einige Zweifel} {4|bezüglich des} {5|Parcours} für {6|den Stechen}, {7|insbesondere bezüglich der letzten Kurve}.",
+          "native": "{1|Guerdat} {2|had} {3|some doubts} {4|about the} {6|jump-off} {5|course}, {7|especially the final turn}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|beobachtete} {3|die anderen Fahrer} {4|und} {5|besprach} {6|die Strecke} {7|mit Deusser}.",
+          "native": "{1|He} {2|watched} {3|other riders} {4|and} {5|discussed} {6|the track} {7|with Deusser}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|entschied sich} {3|im letzten Moment}, {4|eine Kurve nach innen} {5|zu fahren}.",
+          "native": "{1|He} {2|decided to} {5|take} {4|an inside turn} {3|at the last moment}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Sein Pferd}, {2|Iashin Sitte}, {3|nahm} {4|die Kurve} erfolgreich {5|und} {6|half} {7|ihm}, den Sieg {8|zu erringen}.",
+          "native": "{1|His horse} {2|Iashin Sitte} {3|made} {4|the turn} {5|and} {6|helped} {7|him} {8|win}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Guerdat} {2|hat sich} {3|nun} {4|für das Weltcup-Finale} {5|in Göteborg}, {5|Schweden}, {2|qualifiziert}.",
+          "native": "{1|Guerdat} {3|now} {2|qualifies} {4|for the World Cup Final} {5|in Gothen}, {5|Sweden}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Guerdat} {2|sagte}, {3|er} {4|habe} {5|in den vorherigen Qualifikationsrunden} {6|etwas Pech} {4|gehabt}, {7|aber} {8|er} {9|freue} {10|sich}, {11|sich} {12|für das Finale} {11|qualifiziert zu haben}.",
+          "native": "{1|Guerdat} {2|said} {3|he} {4|had} {6|some bad luck} {5|in earlier qualifiers}, {7|but} {8|he} {10|is} {9|happy} {11|to qualify} {12|for the Final}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte}, {3|er} {4|liebe} {5|die Weltcup-Serie} {6|und} {7|freue sich} {8|auf die nächsten Rennen}.",
+          "native": "{1|He} {2|said} {3|he} {4|loves} {5|the World Cup circuit} {6|and} {7|is looking} forward {8|to the next races}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T05:15:00+00:00",
+  "id": "2026-12-31-de-b1-guerdat-wins-world-cup-qualifier-in-belgium",
+  "date": "2026-12-31",
+  "published": "2026-12-31T18:39:57+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Guerdat Wins World Cup Qualifier in Belgium",
+    "url": "https://chronofhorse.com/en/article/Guerdat-Claims-A-Sentimental-World-Cup-Victory-In-Mechelen/",
+    "publisher": "chronofhorse.com, texarkanagazette.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "chronofhorse.com",
+        "url": "https://chronofhorse.com/en/article/Guerdat-Claims-A-Sentimental-World-Cup-Victory-In-Mechelen/",
+        "title": "Guerdat Claims A Sentimental World Cup Victory In Mechelen"
+      },
+      {
+        "outlet": "texarkanagazette.com",
+        "url": "https://www.texarkanagazette.com/news/2026/dec/30/shiffrin-claims-111th-world-cup-victory-in/",
+        "title": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men's super-G in Italy"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "texarkanagazette.com",
+        "url": "https://www.texarkanagazette.com/news/2026/dec/30/shiffrin-claims-111th-world-cup-victory-in/",
+        "title": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men's super-G in Italy"
+      },
+      {
+        "outlet": "chronofhorse.com",
+        "url": "https://chronofhorse.com/en/article/Guerdat-Claims-A-Sentimental-World-Cup-Victory-In-Mechelen/",
+        "title": "Guerdat Claims A Sentimental World Cup Victory In Mechelen"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
