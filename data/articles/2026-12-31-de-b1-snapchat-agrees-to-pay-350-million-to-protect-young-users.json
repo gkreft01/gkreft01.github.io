@@ -1,0 +1,141 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Snapchat} hat {2|zugestimmt}, {3|350} {4|Millionen} {3|Dollar} {5|zu zahlen}, {6|um} {7|junge Nutzer} {8|zu schützen}.",
+    "native": "{1|Snapchat} {2|agrees} {5|to pay} ${3|350} {4|million} {6|to} {8|protect} {7|young users}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Snapchat} {2|hat} {3|sich bereit erklärt}, {4|350} {5|Millionen} {4|Dollar} {6|zu zahlen}, {7|um} {8|Ansprüche} {9|von 39 US-Bundesstaaten} {10|beizulegen}.",
+          "native": "{1|Snapchat} {2|has} {3|agreed to} {6|pay} ${4|350} {5|million} {7|to} {10|settle} {8|claims} {9|from 39 U}.{9|S}. {9|states}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bundesstaaten} {2|erklärten}, dass {3|die App} {4|Suchtfunktionen} {5|enthält}, {6|die} {7|Kindern} {8|schaden können}.",
+          "native": "{1|The states} {2|said} {3|the app} {5|uses} {4|addictive features} {6|that} {8|can harm} {7|children}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Unternehmen} {2|wird} {3|neue Sicherheitsfunktionen} {4|hinzufügen} {5|und} {6|Eltern} {7|mehr Möglichkeiten} {8|geben}, {9|die App} {10|zu kontrollieren}.",
+          "native": "{1|The company} {2|will} {4|add} {3|new safety tools} {5|and} {8|let} {6|parents} {10|control} {9|the app} {7|better}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Vereinbarung} {2|verpflichtet} {3|Snapchat}, {4|Nachrichten} {5|für sieben Tage} {6|zu} {4|speichern}, {7|anstatt} {8|sie} automatisch {9|verschwinden} {10|zu lassen}.",
+          "native": "{1|The agreement} {2|requires} {3|Snapchat} {6|to} {4|keep chats} {5|for seven days} {7|instead of} {10|letting} {8|them} {9|disappear}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Es} {2|fügt} {3|außerdem} {4|Werkzeuge} {2|hinzu}, {5|mit denen} {6|Nacktheit} {7|in Fotos} {8|gefunden} {9|und} {10|ausgeblendet} werden kann.",
+          "native": "{1|It} {3|also} {2|adds} {4|tools} {5|to} {8|find} {9|and} {10|blur} {6|nudity} {7|in photos}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Eltern} {2|und} {3|Jugendliche} {4|erhalten} {5|mehr Kontrolle} {6|über} {7|Funktionen} {8|wie} \"{8|Snapstreaks}\", {8|die eine kontinuierliche Nutzung fördern}.",
+          "native": "{1|Parents} {2|and} {3|teens} {4|will get} {5|more control} {6|over} {7|features} {8|like Snapstreaks}, {8|which encourage constant use}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Der Generalstaatsanwalt} von {2|Illinois}, {3|Kwame} {4|Raoul}, {5|erklärte}, dass {6|Snapchat es} {7|versäumt} habe, {8|schädliche Praktiken} {9|zu unterbinden}, {10|und} {11|der Strafverfolgung} {12|nicht behilflich gewesen} sei.",
+          "native": "{2|Illinois} {1|Attorney General} {3|Kwame} {4|Raoul} {5|said} {6|Snapchat} {7|failed} {9|to stop} {8|harmful practices} {10|and} {12|did not help} {11|law enforcement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte}, {3|das Geld} {4|werde dazu verwendet}, {5|die psychische Gesundheit von Jugendlichen} {6|zu fördern}.",
+          "native": "{1|He} {2|said} {3|the money} {4|will be used} {6|to support} {5|youth mental health}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Höhe} {2|der Entschädigung} {3|könnte} {4|sich} {5|auf 500 Millionen Dollar} {4|erhöhen}, {6|wenn} {7|alle Bundesstaaten} {8|teilnehmen}.",
+          "native": "{1|The} {2|settlement} {3|could} {4|grow} {5|to} ${5|500 million} {6|if} {7|all states} {8|join}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-30T15:45:00+00:00",
+  "id": "2026-12-31-de-b1-snapchat-agrees-to-pay-350-million-to-protect-young-users",
+  "date": "2026-12-31",
+  "published": "2026-12-31T01:44:42+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Snapchat agrees to pay $350 million to protect young users",
+    "url": "https://www.eldoradonews.com/news/2026/dec/30/snap-settles-with-dozens-of-states-as-social/",
+    "publisher": "eldoradonews.com, wvik.org",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "eldoradonews.com",
+        "url": "https://www.eldoradonews.com/news/2026/dec/30/snap-settles-with-dozens-of-states-as-social/",
+        "title": "Snap settles with dozens of states as social media faces growing pushback"
+      },
+      {
+        "outlet": "wvik.org",
+        "url": "https://www.wvik.org/illinois/2026-12-30/illinois-leads-groundbreaking-337-million-settlement-with-snapchat-over-child-safety-concerns",
+        "title": "Illinois leads 'groundbreaking' $337 million settlement with Snapchat over child safety concerns"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/us-news/snap-agrees-to-pay-up-to-500-million-to-us-states-over-snapchat-teen-safety-and-addiction-claims-101798643019244.html",
+        "title": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety and addiction claims"
+      },
+      {
+        "outlet": "latimes.com",
+        "url": "https://www.latimes.com/california/story/2026-12-30/snap-inc-owner-of-snapchat-to-pay-up-to-500-million-to-resolve-states-child-safety-claims",
+        "title": "Snap Inc., owner of SnapChat, to pay up to $500 million to resolve states' child safety claims"
+      },
+      {
+        "outlet": "theglobeandmail.com",
+        "url": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/",
+        "title": "Snap to pay up to US$500-million, overhaul platform in teen safety settlement"
+      },
+      {
+        "outlet": "lufkindailynews.com",
+        "url": "https://lufkindailynews.com/news_reuters/business/snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement/article_43c4ab7a-16ad-504a-9f6d-78f2fcddafae.html",
+        "title": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement"
+      },
+      {
+        "outlet": "lbc.co.uk",
+        "url": "https://www.lbc.co.uk/article/snapchat-parent-company-settlement-us-states-5Hjdq7r_2/",
+        "title": "Snapchat's parent company to pay $500million to US states over claims of harm to teen mental health"
+      },
+      {
+        "outlet": "abcnews.com",
+        "url": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200",
+        "title": "Snap settles with states over child safety claims"
+      },
+      {
+        "outlet": "echopress.com",
+        "url": "https://www.echopress.com/news/national/snapchat-to-pay-up-to-500m-overhaul-platform-in-teen-safety-harm-settlement",
+        "title": "Snapchat to pay up to $500M, overhaul platform in teen safety harm settlement"
+      },
+      {
+        "outlet": "morningstar.com",
+        "url": "https://www.morningstar.com/news/dow-jones/202612302975/dow-jones-top-company-headlines-at-11-am-et-snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-the",
+        "title": "Dow Jones Top Company Headlines at 11 AM ET: Snap to Pay Up to $500 Million to Settle Teen Addiction Suits"
+      }
+    ],
+    "outlets": 170
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

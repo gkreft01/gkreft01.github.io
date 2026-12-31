@@ -1,0 +1,160 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Le banche} {2|rafforzano} {3|la sicurezza informatica} {4|a seguito dell'aumento degli attacchi}.",
+    "native": "{1|Banks} {2|Boost} {3|Cybersecurity} {4|After Rise in Attacks}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le banche} in {2|Asia} {3|e} {4|in Europa} {5|stanno rafforzando} {6|le proprie difese informatiche} {7|a seguito} di {8|un aumento} {9|degli attacchi} verificatosi {10|durante il periodo di fine anno}.",
+          "native": "{1|Banks} in {2|Asia} {3|and} {4|Europe} {5|are improving} {6|their cyber defenses} {7|after} {8|a rise} {9|in attacks} {10|during the year-end period}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli hacker} {2|stanno utilizzando} {3|strumenti} {4|di intelligenza artificiale} {5|avanzati} {6|per individuare} {7|vulnerabilità} {8|nei software}, {9|rendendo} {10|gli attacchi informatici} {11|ancora più pericolosi}.",
+          "native": "{1|Hackers} {2|are using} {5|advanced} {4|AI} {3|tools} {6|to find} {7|weaknesses} {8|in software}, {9|making} {10|cyberattacks} {11|more dangerous}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcune banche} {2|hanno limitato} {3|i servizi online} {4|per proteggere} {5|i clienti}.",
+          "native": "{1|Some banks} {2|have limited} {3|online services} {4|to protect} {5|customers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|In Pakistan}, {2|la banca centrale} {3|ha avvertito} {4|che} {5|gli aggiornamenti} {6|e} {7|le correzioni di sicurezza} {8|potrebbero} {9|temporaneamente} {10|interrompere} {11|alcuni servizi di online banking}.",
+          "native": "{1|In Pakistan}, {2|the central bank} {3|warned} {4|that} {5|updates} {6|and} {7|security fixes} {8|might} {9|briefly} {10|stop} {11|some digital banking services}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Tuttavia}, {2|l'azienda} {3|ha precisato} che {4|i fondi} {5|dei clienti} {6|e} {7|i depositi} {8|sono} {9|ancora} al {10|sicuro}.",
+          "native": "{1|However}, {2|it} {3|said} {5|customer} {4|money} {6|and} {7|deposits} {8|are} {9|still} {10|safe}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In Cina}, {2|le principali banche} {3|stanno verificando} {4|manualmente} {5|i pagamenti} {6|e} {7|monitorando} {8|più attentamente} {9|i sistemi} {10|di terze parti}, a {11|seguito} di {12|perdite} causate {13|da attacchi informatici}.",
+          "native": "{1|In China}, {2|major banks} {3|are checking} {5|payments} {4|manually} {6|and} {7|watching} {10|third-party} {9|systems} {8|more closely} {11|after} {12|losses} {13|from hackers}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il Primo Ministro francese} {2|ha dichiarato} che {3|il paese} {4|sta affrontando} {5|un numero elevato} {6|di attacchi informatici}, {7|che} {8|sono} {9|più gravi} {10|rispetto al passato}.",
+          "native": "{1|France’s Prime Minister} {2|said} {3|the country} {4|is facing} {5|a large number} {6|of cyberattacks} {7|that} {8|are} {9|more serious} {10|than before}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ha} {2|affermato} che {3|la Francia} {4|sta collaborando con} {5|le aziende} {6|per migliorare} {7|le difese informatiche} attraverso {8|l'utilizzo} dell'intelligenza {9|artificiale}.",
+          "native": "{1|He} {2|said} {3|France} {4|is working with} {5|companies} {6|to improve} {7|cyber defenses} {8|using} {9|AI}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In Italia}, {2|gli attacchi informatici} {3|sono aumentati} {4|di più} {5|di} {6|dieci} {7|volte} {8|nel quarto trimestre del 2026}, {9|con banche} {10|e} {11|aziende del settore} {12|energetico} che {13|sono stati} {14|i principali obiettivi}.",
+          "native": "{1|In Italy}, {2|cyberattacks} {3|increased} {4|more} {5|than} {6|ten} {7|times} {8|in the last quarter of 2026}, {9|with banks} {10|and} {12|energy} {11|companies} {13|being} {14|main targets}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Alcune banche} {2|stanno investendo} {3|maggiori risorse} {4|nella sicurezza informatica} {5|e} {6|sono soggette} a {7|controlli più rigorosi} {8|da parte} {9|delle autorità di regolamentazione}.",
+          "native": "{1|Some banks} {2|are spending} {3|more} {4|on cybersecurity} {5|and} {6|facing} {7|stricter checks} {8|from} {9|regulators}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banca centrale indiana} {2|ha chiesto} {3|alle banche} {4|di testare} i {5|propri} {6|sistemi di sicurezza} {7|attraverso} la simulazione di {8|diversi} {9|scenari} {10|di attacco}.",
+          "native": "{1|India’s central bank} {2|asked} {3|banks} {4|to test} {5|their} {6|defenses} {7|with} {8|many} {10|attack} {9|scenarios}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un recente} {2|attacco} subito dalla filiale di {3|Maybank} {4|a Singapore} {5|è stato causato} {6|da vulnerabilità} {7|nella} {8|sicurezza} {7|del} {9|suo sistema di online banking}.",
+          "native": "{1|A recent} {2|attack on} {3|Maybank} {4|Singapore} {5|was caused} {6|by weak} {8|security} {7|in} {9|its online banking system}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-30T16:00:00+00:00",
+  "id": "2026-12-31-it-b2-banks-boost-cybersecurity-after-rise-in-attacks",
+  "date": "2026-12-31",
+  "published": "2026-12-31T02:37:06+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Banks Boost Cybersecurity After Rise in Attacks",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks",
+    "publisher": "freemalaysiatoday.com, bdnews24.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/business/z6ndysbeob",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/banks-tighten-cyber-defences-amid-141219000.html",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      },
+      {
+        "outlet": "lufkindailynews.com",
+        "url": "https://lufkindailynews.com/news_reuters/top_news/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks/article_ed65bed5-3335-5471-b35c-e426d36fffda.html",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      },
+      {
+        "outlet": "dailyadvertiser.com.au",
+        "url": "https://www.dailyadvertiser.com.au/story/9415522/banks-tighten-cyber-defences-amid-wave-of-attacks/",
+        "title": "Banks tighten cyber defences amid wave of attacks"
+      },
+      {
+        "outlet": "perthnow.com.au",
+        "url": "https://www.perthnow.com.au/news/crime/banks-tighten-cyber-defences-amid-wave-of-attacks-c-23354226",
+        "title": "Banks tighten cyber defences amid wave of attacks"
+      },
+      {
+        "outlet": "businessday.co.za",
+        "url": "https://www.businessday.co.za/world/2026-12-30-cyber-defences-tightened-by-banks-amid-wave-of-year-end-attacks/",
+        "title": "Cyber defences tightened by banks amid wave of year-end attacks"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/business/z6ndysbeob",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      },
+      {
+        "outlet": "thedailystar.net",
+        "url": "https://www.thedailystar.net/news/technology/news/banks-tighten-cyber-defences-amid-wave-year-end-attacks-4374071",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      },
+      {
+        "outlet": "bnnbloomberg.ca",
+        "url": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+        "title": "Banks tighten cyber defences amid wave of year-end attacks"
+      }
+    ],
+    "outlets": 9
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

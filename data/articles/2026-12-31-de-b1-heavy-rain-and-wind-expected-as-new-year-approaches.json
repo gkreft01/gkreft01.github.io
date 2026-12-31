@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Starker Regen} {2|und} {3|Wind} {4|erwartet}, {5|wenn} das {6|neue} {7|Jahr} {8|beginnt}.",
+    "native": "{1|Heavy Rain} {2|and} {3|Wind} {4|Expected} {5|as} {6|New} {7|Year} {8|Approaches}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|In den} {2|Vereinigten Arabischen Emiraten} {3|werden} {4|vor} {5|den Neujahrsfeiern} {6|starke Regenfälle} {7|und} {8|heftige Windböen} {9|erwartet}.",
+          "native": "{6|Heavy rain} {7|and} {8|strong winds} {3|are} {9|expected} {1|in the} {2|UAE} {4|ahead of} {5|New Year’s Eve celebrations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Das Nationale} {2|Wetterzentrum} {3|gab bekannt}, dass {4|Regen} {5|und} {6|Windböen} mit Geschwindigkeiten von {7|bis zu 50 km}/{8|h} {9|wahrscheinlich} {10|sind}.",
+          "native": "{1|The National} {2|Centre of Meteorology} {3|said} {4|rain} {5|and} {6|winds} {7|up to 50km}/{8|h} {10|are} {9|likely}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bewohner} {2|werden gebeten}, {3|die aktuellen Wettervorhersagen} {4|zu verfolgen} {5|und} {6|sich} auf {7|Veranstaltungen} im {8|Freien} {9|sowie} auf {10|Reisen} {6|vorzubereiten}.",
+          "native": "{1|Residents} {2|are advised} {4|to check} {3|weather updates} {5|and} {6|prepare} for {8|outdoor} {7|events} {9|and} {10|travel}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Die Wettervorhersage} {2|warnt} {3|vor instabilen Wetterbedingungen an Silvester}.",
+          "native": "{1|The weather forecast} {2|warns} {3|of unstable conditions during New Year’s Eve}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Temperaturen} {2|werden} voraussichtlich {3|sinken}, {4|und} {5|die Straßen} {6|könnten} {7|rutschig} {8|werden}.",
+          "native": "{1|Temperatures} {2|are set} {3|to drop}, {4|and} {5|roads} {6|may} {8|become} {7|slippery}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Bevölkerung} {2|wird aufgefordert}, {3|Gebiete} {4|zu meiden}, in {5|denen} {6|sich} {7|Wasser} {6|ansammeln kann}, {8|und} sich {9|vorsichtig} {10|in regnerischen Gebieten} im {11|Straßenverkehr zu} verhalten.",
+          "native": "{1|People} {2|are told} {4|to avoid} {3|areas} {5|where} {7|water} {6|can collect} {8|and} {11|to drive} {9|carefully} {10|in rainy areas}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|In Großbritannien} hat {2|das Wetteramt des Met Office} {3|vor} {4|Schnee}, {5|Eis} {6|und} {7|starken Windböen} {8|am Neujahrstag} {9|gewarnt}.",
+          "native": "{1|In the UK}, {2|the Met Office} {9|warned} {3|of} {4|snow}, {5|ice}, {6|and} {7|strong winds} {8|on New Year’s Day}.",
+          "notes": []
+        },
+        {
+          "target": "{1|In einigen Gebieten} {2|kann} es {3|Schneefall geben}, {4|insbesondere in hügeligem Gelände}.",
+          "native": "{1|Some areas} {2|may} {3|get snow}, {4|especially on hills}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gärtnern} {2|wird empfohlen}, {3|ihre Pflanzen} {4|zu schützen}, {5|da} {6|Schnee} {7|bestimmte Arten} {8|beschädigen kann}.",
+          "native": "{1|Gardeners} {2|are advised} {4|to protect} {3|plants}, {5|as} {6|snow} {8|can damage} {7|certain types}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Experten} {2|empfehlen}, {3|Pflanzen} {4|zu schützen} {5|und} {6|Hecken} {7|zu beschneiden}, {8|um} {9|Schäden} {10|zu reduzieren}.",
+          "native": "{1|Experts} {2|suggest} {4|wrapping} {3|plants} {5|and} {7|pruning} {6|hedges} {8|to} {10|reduce} {9|damage}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-30T13:15:00+00:00",
+  "id": "2026-12-31-de-b1-heavy-rain-and-wind-expected-as-new-year-approaches",
+  "date": "2026-12-31",
+  "published": "2026-12-31T01:25:15+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Heavy Rain and Wind Expected as New Year Approaches",
+    "url": "https://gulfnews.com/uae/weather/heavy-rain-lashes-khorfakkan-as-uae-braces-for-wet-and-windy-new-years-eve-1.500801009",
+    "publisher": "gulfnews.com, express.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/uae/weather/heavy-rain-lashes-khorfakkan-as-uae-braces-for-wet-and-windy-new-years-eve-1.500801009",
+        "title": "Heavy Rain and Strong Winds Forecast in UAE Ahead of New Year's Eve Celebrations"
+      },
+      {
+        "outlet": "express.co.uk",
+        "url": "https://www.express.co.uk/life-style/garden/2278051/monty-dons-warning-gardeners-new-year-s-snow",
+        "title": "Monty Don's warning for gardeners as Met Office forecasts New Year's Day snow"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "elystandard.co.uk",
+        "url": "https://www.elystandard.co.uk/news/national/26854730.snow-strong-winds-forecast-new-years-day/",
+        "title": "Snow and strong winds forecast for New Year's Day"
+      },
+      {
+        "outlet": "walesonline.co.uk",
+        "url": "https://www.walesonline.co.uk/news/wales-news/met-office-issues-yellow-warning-35117931",
+        "title": "Met Office issues yellow warning for snow"
+      },
+      {
+        "outlet": "oxfordmail.co.uk",
+        "url": "https://www.oxfordmail.co.uk/news/26854521.snow-hit-oxfordshire-met-office-weather-warning-issued/",
+        "title": "Snow to hit Oxfordshire as Met Office weather warning issued"
+      },
+      {
+        "outlet": "inverness-courier.co.uk",
+        "url": "https://www.inverness-courier.co.uk/news/hogmanay-snow-and-ice-warning-issued-for-the-highlands-453793/",
+        "title": "Hogmanay snow and ice yellow weather warning issued for the Highlands by the Met Office"
+      },
+      {
+        "outlet": "newburytoday.co.uk",
+        "url": "https://www.newburytoday.co.uk/national/snow-and-strong-winds-forecast-for-new-year-s-day-176037/",
+        "title": "Snow and strong winds forecast for New Year's Day"
+      },
+      {
+        "outlet": "wiltsglosstandard.co.uk",
+        "url": "https://www.wiltsglosstandard.co.uk/news/26854509.met-office-issues-yellow-snow-warning-across-wiltshire/",
+        "title": "Met Office issues yellow snow warning across Wiltshire"
+      },
+      {
+        "outlet": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1373006/storm-warning-issued-for-bering-sea-offshore-west-of-180-and-east-of-the-international-date-line/",
+        "title": "Storm warning issued for Bering Sea Offshore West of 180 and East of the International Date Line"
+      },
+      {
+        "outlet": "cambridge-news.co.uk",
+        "url": "https://www.cambridge-news.co.uk/news/local-news/snow-could-fall-cambridgeshire-12-35118545",
+        "title": "Snow could fall in Cambridgeshire as 12-hour Met Office weather warning issued"
+      }
+    ],
+    "outlets": 95
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
