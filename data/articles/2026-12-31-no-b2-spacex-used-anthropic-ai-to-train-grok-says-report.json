@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Rapport}: {2|SpaceX} {3|brukte} {4|Anthropics AI} {5|til å trene Grok}.",
+    "native": "{2|SpaceX} {3|Used} {4|Anthropic AI} {5|to Train Grok}, Says {1|Report}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Elon Musk} {2|sa at} {3|SpaceX} {4|brukte} {5|Anthropics kunstige} {6|intelligens} {7|for å trene} {8|Grok}, {9|men} han {10|beskrev} {11|det} som {12|en liten del} {13|av prosessen}.",
+          "native": "{1|Elon Musk} {2|said} {3|SpaceX} {4|used} {5|Anthropic's} {6|AI} {7|to train} {8|Grok}, {9|but} {10|called} {11|it} {12|a small part} {13|of the process}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|skrev} {3|på X at} det {4|å bruke} {5|et} {6|lite} {7|antall} {8|eksempler} {9|fra Anthropics AI}, {10|som heter} {11|Claude}, {12|ikke var} {13|viktig} {14|sammenlignet} {15|med} {16|den enorme} {17|mengden} {18|data} som {19|ble brukt} {20|til å trene} {21|Grok}.",
+          "native": "{1|He} {2|wrote} {3|on X that} {4|using} {5|a} {6|tiny} {7|number of} {8|examples} {9|from Anthropic's AI}, {10|called} {11|Claude}, {12|was not} {13|important} {14|compared} {15|to} {16|the huge} {17|amount of} {18|data} {19|used} {20|to train} {21|Grok}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Musk} {2|sa at} {3|New York Times} {4|hadde publisert} {5|halve sannheter} {6|og} {7|løgner} {8|om situasjonen}.",
+          "native": "{1|Musk} {2|said} {3|the New York Times} {4|reported} {5|half-truths} {6|and} {7|lies} {8|about the situation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Rapporten} {2|sa at} {3|SpaceX-ingeniører} {4|brukte} {5|Claude} {6|til å forbedre} {7|Grok} {8|i over et år}.",
+          "native": "{1|The report} {2|said} {3|SpaceX engineers} {4|used} {5|Claude} {6|to improve} {7|Grok} {8|for over a year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Denne prosessen}, som {2|kalles} {3|destillasjon}, {4|innebærer} {5|at} {6|én kunstig intelligens} {7|lærer} {8|av en annen}.",
+          "native": "{1|This process}, {2|called} {3|distillation}, {4|is} {5|when} {6|one AI} {7|learns} {8|from another}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Anthropic} {2|sa} at {3|dette} {4|var} i {5|strid} {6|med deres retningslinjer}.",
+          "native": "{1|Anthropic} {2|said} {3|this} {4|was} {5|against} {6|their rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|sluttet} {3|å bruke} {4|Claude} {5|i november} {6|etter klager fra Anthropic}.",
+          "native": "{1|SpaceX} {2|stopped} {3|using} {4|Claude} {5|in November} {6|after complaints from Anthropic}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Musk} {2|sa at} {3|han} {4|tok} {5|beslutningen} {6|selv} {7|på grunn} {8|av} {9|et} {10|problem} knyttet til {11|eierskap av} {12|data}, {13|men} {14|han} {15|gjeninnførte} {16|senere} {17|tilgangen} {18|til Claude}.",
+          "native": "{1|Musk} {2|said} {3|he} {4|made} {5|the decision} {6|himself} {7|because} {8|of} {9|a} {12|data} {11|ownership} {10|issue}, {13|but} {14|he} {16|later} {15|restored} {17|access} {18|to Claude}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Musk} {2|hevdet at} {3|problemet} {4|skyldtes} {5|en uenighet} {6|om} {7|eierskapet} {8|til dataene}.",
+          "native": "{1|Musk} {2|claimed} {3|the problem} {4|was} {5|a disagreement} {6|about} {8|data} {7|ownership}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|sa at} {3|bruken} {4|av Anthropics} kunstige {5|intelligens} {6|ikke bør bety} at {7|disse selskapene} {8|eier} {9|dataene} til {10|SpaceX} {11|eller} {12|Tesla}.",
+          "native": "{1|He} {2|said} {3|using} {4|Anthropic's} {5|AI} {6|should not mean} {7|those companies} {8|own} {10|SpaceX's} {11|or} {12|Tesla's} {9|data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ifølge rapporten} {2|kan} {3|imidlertid} {4|ingeniørene} {5|som jobber} {6|med Grok} {7|fortsatt} {2|ikke} {8|bruke} {9|Claude}.",
+          "native": "{3|However}, {4|the engineers} {5|working} {6|on Grok} {7|still} {2|cannot} {8|use} {9|Claude}, {1|according to the report}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|har} {3|også} {4|en kontrakt} {5|med Anthropic} {6|om å leie} {7|datakraft}, {8|som} {9|kan være} {10|verdt} {11|opptil} {12|120},{13|5} {14|milliarder dollar} {15|innen 2029}.",
+          "native": "{1|SpaceX} {3|also} {2|has} {4|a contract} {5|with Anthropic} {6|to rent} {7|computing power}, {8|which} {9|could be} {10|worth} {11|up to} ${12|120}.{13|5} {14|billion} {15|by 2029}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T05:30:00+00:00",
+  "id": "2026-12-31-no-b2-spacex-used-anthropic-ai-to-train-grok-says-report",
+  "date": "2026-12-31",
+  "published": "2026-12-31T13:57:13+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "SpaceX Used Anthropic AI to Train Grok, Says Report",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/musk-downplays-use-of-anthropic039s-ai-to-train-grok",
+    "publisher": "thestar.com.my, livemint.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/musk-downplays-use-of-anthropic039s-ai-to-train-grok",
+        "title": "Musk downplays use of Anthropic's AI to train Grok"
+      },
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/elon-musk-s-spacex-accused-of-using-anthropic-s-claude-ai-to-train-grok-company-reportedly-cuts-off-access-11798691213186.html",
+        "title": "Elon Musk's SpaceX accused of using Anthropic's Claude AI to train Grok; reportedly cuts off employee access"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
+        "title": "Elon Musk downplays use of Anthropic's AI to train Grok"
+      },
+      {
+        "outlet": "businesstoday.in",
+        "url": "https://www.businesstoday.in/technology/news/story/elon-musks-grok-reportedly-trained-on-rival-claude-ai-what-happened-when-anthropic-found-out-576540-2026-12-31",
+        "title": "Elon Musk's Grok reportedly trained on rival Claude AI: What happened when Anthropic found out?"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+        "title": "Elon Musk downplays use of Anthropic's AI to train Grok"
+      },
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/elon-musk-s-spacex-accused-of-using-anthropic-s-claude-ai-to-train-grok-company-reportedly-cuts-off-access-11798691213186.html",
+        "title": "Elon Musk's SpaceX accused of using Anthropic's Claude AI to train Grok; reportedly cuts off employee access"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/technology/elon-musk-downplays-spacexs-use-of-anthropics-ai-to-train-grok-2018851",
+        "title": "Elon Musk Downplays SpaceX's Use of Anthropic's AI To Train Grok"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/musk-downplays-use-of-anthropic039s-ai-to-train-grok",
+        "title": "Musk downplays use of Anthropic's AI to train Grok"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

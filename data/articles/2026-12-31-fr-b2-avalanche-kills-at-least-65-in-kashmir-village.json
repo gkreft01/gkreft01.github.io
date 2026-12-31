@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "Une {1|avalanche} a fait {2|au moins} {3|65} {4|morts} {5|dans} {6|un village} {7|du Cachemire}.",
+    "native": "{1|Avalanche} {4|kills} {2|at least} {3|65} {5|in} {7|Kashmir} {6|village}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Une avalanche} {2|a fait} {3|au moins} {4|65} {5|morts} {6|dans} {7|un village} {8|du Cachemire}, {9|une région} {10|contrôlée par l'Inde}, {11|a déclaré} {12|un ministre indien}.",
+          "native": "{1|An avalanche} {2|has} {5|killed} {3|at least} {4|65} {5|people} {6|in} {7|a village} {9|in} {10|Indian-controlled} {8|Kashmir}, {12|an Indian minister} {11|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La catastrophe} {2|a frappé} {3|le village} {4|de GG Sheikh}, {5|situé dans} {6|la région de Gure}, {7|où} les {8|fortes} {9|chutes de neige} {10|rendent} les {11|opérations de secours} {12|difficiles}.",
+          "native": "{1|The disaster} {2|hit} {3|the village} {4|of GG Sheikh} {5|in} {6|the Gure}, {7|where} {8|heavy} {9|snowfall} {10|has made} {11|rescue efforts} {12|difficult}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le ministre en chef} {2|du Cachemire} {3|a déclaré} que {4|les équipes de secours} {5|travaillent} en collaboration {6|avec les autorités locales} {7|pour apporter une aide} {8|aux personnes} {9|touchées}.",
+          "native": "{1|The chief minister} {2|of Kashmir} {3|said} {4|rescue teams} {5|are working} {6|with local authorities} {7|to help} {8|those} {9|affected}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'avalanche} {2|s'est produite} {3|après} {4|plusieurs jours} {5|de fortes chutes} {6|de neige}, {7|qui} {8|ont} {9|également} {10|causé} {11|d'autres catastrophes} {12|dans la région}.",
+          "native": "{1|The avalanche} {2|happened} {3|after} {4|days} {5|of heavy} {6|snow}, {7|which} {8|has} {9|also} {10|caused} {11|other disasters} {12|in the area}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De nombreuses habitations} {2|ont été endommagées}, {3|et} {4|les infrastructures} {5|de transport} {6|ont été coupées}.",
+          "native": "{1|Many homes} {2|were damaged}, {3|and} {5|transport} {4|links} {6|were cut}.",
+          "notes": []
+        },
+        {
+          "target": "{1|L'armée indienne} {2|et} {3|les équipes de secours} {4|participent} {5|aux opérations de recherche des survivants}.",
+          "native": "{1|The Indian Army} {2|and} {3|rescue forces} {4|are helping} {5|with the search for survivors}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les conditions météorologiques} {2|défavorables} {3|continuent} {4|de rendre} {5|les travaux} de {6|reconstruction} {7|difficiles}.",
+          "native": "{2|Bad} {1|weather} {3|continues} {4|to make} {6|recovery} {5|work} {7|hard}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Les autorités} {2|ont déclaré} que {3|plus de 20 personnes} {4|sont décédées} {5|dans} {6|d'autres} {7|incidents} {8|liés à la neige}.",
+          "native": "{1|Officials} {2|said} {3|more than 20 people} {4|have died} {5|in} {6|other} {8|snow-related} {7|incidents}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Le gouvernement indien} {2|a annoncé} {3|des compensations pour} {4|les familles des} personnes {5|décédées} {6|et} {7|pour les personnes} {8|blessées}.",
+          "native": "{1|The Indian government} {2|has announced} {3|compensation for} {4|families of} {5|the dead} {6|and} {7|those} {8|injured}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les opérations} {2|de secours} {3|se} {4|poursuivent} {5|dans} {6|d'autres régions} {7|de la zone}, {8|qui} {9|ont été touchées} {10|par des avalanches} {11|et} {12|des glissements de terrain}.",
+          "native": "{2|Rescue} {1|operations} {3|are} {4|ongoing} {5|in} {6|other parts} {7|of the region} {8|that} {9|were hit} {10|by avalanches} {11|and} {12|landslides}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T04:15:00+00:00",
+  "id": "2026-12-31-fr-b2-avalanche-kills-at-least-65-in-kashmir-village",
+  "date": "2026-12-31",
+  "published": "2026-12-31T12:51:28+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Avalanche kills at least 65 in Kashmir village",
+    "url": "https://www.lancashiretelegraph.co.uk/news/national/26856924.dozens-killed-avalanche-hits-remote-mountain-village-kashmir/",
+    "publisher": "lancashiretelegraph.co.uk, cbsnews.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "lancashiretelegraph.co.uk",
+        "url": "https://www.lancashiretelegraph.co.uk/news/national/26856924.dozens-killed-avalanche-hits-remote-mountain-village-kashmir/",
+        "title": "Dozens killed as avalanche hits remote mountain village in Kashmir"
+      },
+      {
+        "outlet": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+        "title": "Avalanche in India's Himalayan Kashmir region buries village, killing at least 65 people"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "gdnonline.com",
+        "url": "https://www.gdnonline.com:443/Details/1417307",
+        "title": "World News: Tourists among 25 killed as heaviest snowfall in decades hits Kashmir"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+        "title": "Massive avalanche strikes Gurez area of Bandipora district in Jammu and Kashmir"
+      },
+      {
+        "outlet": "mymixfm.com",
+        "url": "https://mymixfm.com/2026/12/31/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says/",
+        "title": "Dozens feared buried under avalanche in Indian Kashmir, official says"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/nation/28-killed-63-missing-as-massive-avalanche-buries-jk-village-2018861",
+        "title": "28 Killed, 63 Missing as Massive Avalanche Buries J&K Village"
+      },
+      {
+        "outlet": "thenorthlines.com",
+        "url": "https://thenorthlines.com/jk-at-least-11-killed-as-massive-avalanche-hits-gurez-in-bandipora/",
+        "title": "J&K: At Least 11 Killed as Massive Avalanche Hits Gurez in Bandipora"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1855711.html",
+        "title": "Over 60 people feared buried under massive avalanche in J&K's Gurez area"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/world-news/india-avalanche-snow-gurez-kashmir-38025750",
+        "title": "India avalanche: At least 60 people feared dead after remote village buried under heavy snow"
+      },
+      {
+        "outlet": "dailymirror.lk",
+        "url": "https://www.dailymirror.lk/international/Massive-avalanche-strikes-Indian-Kashmir-dozens-feared-buried-under-snow/107-358429",
+        "title": "Massive avalanche strikes Indian Kashmir; dozens feared buried under snow"
+      }
+    ],
+    "outlets": 69
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

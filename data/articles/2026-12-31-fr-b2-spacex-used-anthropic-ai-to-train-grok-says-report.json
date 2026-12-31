@@ -1,0 +1,146 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|Selon} {2|un rapport}, {3|SpaceX} {4|a utilisé} {5|l'intelligence artificielle} {6|d'Anthropic} {7|pour entraîner Grok}.",
+    "native": "{3|SpaceX} {4|Used} {6|Anthropic} {5|AI} {7|to Train Grok}, {1|Says} {2|Report}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Elon Musk} {2|a déclaré} que {3|SpaceX} {4|avait utilisé} {5|l'IA d'Anthropic} {6|pour entraîner} {7|Grok}, {8|mais} {9|qu'il} {10|s'agissait} {11|d'une petite partie} {12|du processus}.",
+          "native": "{1|Elon Musk} {2|said} {3|SpaceX} {4|used} {5|Anthropic's AI} {6|to train} {7|Grok}, {8|but} {10|called} {9|it} {11|a small part} {12|of the process}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a écrit} {3|sur X} {4|que} {5|l'utilisation} {6|d'un} {7|nombre} très {8|limité} {9|d'exemples} {10|provenant de l'IA d'Anthropic}, {11|appelée} {12|Claude}, {13|n'était pas} {14|significative} {15|par rapport} {16|à la quantité massive} {17|de données} {18|utilisées} {19|pour entraîner} {20|Grok}.",
+          "native": "{1|He} {2|wrote} {3|on X} {4|that} {5|using} {6|a} {8|tiny} {7|number} {9|of examples} {10|from Anthropic's AI}, {11|called} {12|Claude}, {13|was not} {14|important} {15|compared} {16|to the huge amount} {17|of data} {18|used} {19|to train} {20|Grok}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Musk} {2|a déclaré} que {3|le New York Times} {4|avait publié} {5|des informations incomplètes} {6|et} {7|des mensonges} {8|concernant la situation}.",
+          "native": "{1|Musk} {2|said} {3|the New York Times} {4|reported} {5|half-truths} {6|and} {7|lies} {8|about the situation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Selon} {2|le rapport}, {3|les ingénieurs} {4|de SpaceX} {5|ont utilisé} {6|Claude} {7|pendant plus d'un an} {8|pour améliorer} {9|Grok}.",
+          "native": "{2|The report} {1|said} {4|SpaceX} {3|engineers} {5|used} {6|Claude} {8|to improve} {9|Grok} {7|for over a year}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ce processus}, {2|appelé} {3|distillation}, {4|consiste} {5|pour} {6|une intelligence artificielle} {7|à apprendre} {8|à partir d'une autre}.",
+          "native": "{1|This process}, {2|called} {3|distillation}, {4|is} {5|when} {6|one AI} {7|learns} {8|from another}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Anthropic} {2|a déclaré} que {3|cela} {4|était} {5|contraire} {6|à leurs règles}.",
+          "native": "{1|Anthropic} {2|said} {3|this} {4|was} {5|against} {6|their rules}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|a cessé} {3|d'utiliser} {4|Claude} {5|en novembre}, {6|suite} à des {7|plaintes} formulées {8|par Anthropic}.",
+          "native": "{1|SpaceX} {2|stopped} {3|using} {4|Claude} {5|in November} {6|after} {7|complaints} {8|from Anthropic}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Musk} {2|a déclaré} {3|qu'il} {4|avait pris} {5|cette décision} {6|de lui-même} {7|en raison} {8|d'un} {9|problème} {10|de propriété} {11|des données}, {12|mais} {13|il} a {14|ensuite} {15|rétabli} {16|l'accès} {17|à Claude}.",
+          "native": "{1|Musk} {2|said} {3|he} {4|made} {5|the decision} {6|himself} {7|because} {8|of a} {11|data} {10|ownership} {9|issue}, {12|but} {13|he} {14|later} {15|restored} {16|access} {17|to Claude}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Musk} {2|a affirmé} que {3|le problème} {4|était lié à} {5|un désaccord} {6|concernant la propriété des données}.",
+          "native": "{1|Musk} {2|claimed} {3|the problem} {4|was} {5|a disagreement} {6|about data ownership}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Il} {2|a déclaré} que {3|l'utilisation} {4|de l'intelligence artificielle} {5|d'Anthropic} {6|ne devrait pas impliquer} que {7|ces entreprises} soient {8|propriétaires} des {9|données de SpaceX ou de Tesla}.",
+          "native": "{1|He} {2|said} {3|using} {5|Anthropic's} {4|AI} {6|should not mean} {7|those companies} {8|own} {9|SpaceX's or Tesla's data}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Cependant}, {2|d'après le rapport}, {3|les ingénieurs} qui {4|travaillent} {5|sur Grok} {6|ne} peuvent {7|toujours} {6|pas} {8|utiliser} {9|Claude}.",
+          "native": "{1|However}, {3|the engineers} {4|working} {5|on Grok} {7|still} {6|cannot} {8|use} {9|Claude}, {2|according to the report}.",
+          "notes": []
+        },
+        {
+          "target": "{1|SpaceX} {2|a} {3|également} {2|conclu} {4|un contrat} {5|avec Anthropic} {6|pour la location} {7|de puissance de calcul}, {8|un contrat qui} {9|pourrait} {10|valoir} {11|jusqu'à} {12|120},{13|5} {14|milliards} de dollars {15|d'ici 2029}.",
+          "native": "{1|SpaceX} {3|also} {2|has} {4|a contract} {5|with Anthropic} {6|to rent} {7|computing power}, {8|which} {9|could} {10|be worth} {11|up to} ${12|120}.{13|5} {14|billion} {15|by 2029}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T05:30:00+00:00",
+  "id": "2026-12-31-fr-b2-spacex-used-anthropic-ai-to-train-grok-says-report",
+  "date": "2026-12-31",
+  "published": "2026-12-31T13:36:56+00:00",
+  "level": "B2",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "SpaceX Used Anthropic AI to Train Grok, Says Report",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/musk-downplays-use-of-anthropic039s-ai-to-train-grok",
+    "publisher": "thestar.com.my, livemint.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/musk-downplays-use-of-anthropic039s-ai-to-train-grok",
+        "title": "Musk downplays use of Anthropic's AI to train Grok"
+      },
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/elon-musk-s-spacex-accused-of-using-anthropic-s-claude-ai-to-train-grok-company-reportedly-cuts-off-access-11798691213186.html",
+        "title": "Elon Musk's SpaceX accused of using Anthropic's Claude AI to train Grok; reportedly cuts off employee access"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "indiatimes.com",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
+        "title": "Elon Musk downplays use of Anthropic's AI to train Grok"
+      },
+      {
+        "outlet": "businesstoday.in",
+        "url": "https://www.businesstoday.in/technology/news/story/elon-musks-grok-reportedly-trained-on-rival-claude-ai-what-happened-when-anthropic-found-out-576540-2026-12-31",
+        "title": "Elon Musk's Grok reportedly trained on rival Claude AI: What happened when Anthropic found out?"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+        "title": "Elon Musk downplays use of Anthropic's AI to train Grok"
+      },
+      {
+        "outlet": "livemint.com",
+        "url": "https://www.livemint.com/ai/elon-musk-s-spacex-accused-of-using-anthropic-s-claude-ai-to-train-grok-company-reportedly-cuts-off-access-11798691213186.html",
+        "title": "Elon Musk's SpaceX accused of using Anthropic's Claude AI to train Grok; reportedly cuts off employee access"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/technology/elon-musk-downplays-spacexs-use-of-anthropics-ai-to-train-grok-2018851",
+        "title": "Elon Musk Downplays SpaceX's Use of Anthropic's AI To Train Grok"
+      },
+      {
+        "outlet": "thestar.com.my",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/musk-downplays-use-of-anthropic039s-ai-to-train-grok",
+        "title": "Musk downplays use of Anthropic's AI to train Grok"
+      }
+    ],
+    "outlets": 6
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
