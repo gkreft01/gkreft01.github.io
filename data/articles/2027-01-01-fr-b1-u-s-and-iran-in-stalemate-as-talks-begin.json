@@ -1,0 +1,145 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Les États-Unis} {2|et} {3|l'Iran} sont {4|dans} une {5|impasse} {6|alors que les négociations} {7|débutent}.",
+    "native": "{1|U}.{1|S}. {2|and} {3|Iran} {4|in} {5|Stalemate} {6|as Talks} {7|Begin}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le président Trump} {2|a déclaré} {3|qu'il n'y} {4|avait} \"{3|rien} {5|d'imminent}\" {6|concernant} {7|de nouvelles attaques} {8|contre l'Iran}, {9|tandis} que {10|l'Iran} {11|a affirmé} {12|être} {13|prêt} {14|à la guerre}.",
+          "native": "{1|President Trump} {2|said} {3|there} {4|was} '{3|nothing} {5|imminent}' {6|about} {7|new attacks} {8|on Iran}, {9|while} {10|Iran} {11|said} {10|it} {12|was} {13|ready} {14|for war}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les deux parties} {2|cherchent} {3|des moyens de mettre fin aux combats}.",
+          "native": "{1|Both sides} {2|are looking} for {3|ways to end the fighting}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le ministre} {2|des Affaires étrangères} {3|iranien} {4|a déclaré} que {5|le pays} {6|était prêt} {7|pour la guerre} {8|et} {9|a averti} {10|que} {11|de nouvelles attaques} {12|pourraient nuire à} {13|l'ensemble du Moyen-Orient}.",
+          "native": "{3|Iran's} {2|foreign} {1|minister} {4|said} {5|the country} {6|was prepared} {7|for war} {8|and} {9|warned} {10|that} {11|new attacks} {12|could harm} {13|the whole Middle East}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|a déclaré} que {3|l'Iran} {4|se comportait de manière} \"{4|inacceptable}\", {5|mais} il {6|n'a pas précisé} {7|quand} {8|une action} {9|pourrait} être {10|entreprise}.",
+          "native": "{1|Trump} {2|said} {3|Iran} {4|was} '{4|misbehaving}' {5|but} {6|did not say} {7|when} {8|any action} {9|might} {10|happen}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'Iran} {2|a déclaré} {3|qu'il} {4|avait l'intention} {5|de dialoguer avec} {6|les pays} {7|de la région} {8|afin} de {9|démontrer} {10|sa} {11|volonté} {12|de paix}.",
+          "native": "{1|Iran} {2|said} {3|it} {4|planned} {5|to talk with} {7|regional} {6|countries} {8|to} {9|show} {10|it} {11|wanted} {12|peace}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Des négociations} {2|devraient} {3|débuter} {4|prochainement}.",
+          "native": "{1|Talks} {2|are expected} {3|to start} {4|soon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les États-Unis} {2|envisagent} {3|encore} {4|la possibilité} {5|de lancer} une {6|nouvelle} {5|frappe}.",
+          "native": "{1|The U}.{1|S}. {2|is} {3|still} {2|considering} {4|whether} {5|to strike} {6|again}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La guerre} {2|a engendré} {3|des problèmes} {4|dans le monde entier}, {5|notamment} une {6|augmentation} des {7|prix} {8|du pétrole} {9|et} {10|des attaques} {11|contre} {12|des navires}.",
+          "native": "{1|The war} {2|has caused} {3|problems} {4|around the world}, {5|including} {6|higher} {8|oil} {7|prices} {9|and} {10|attacks} {11|on} {12|ships}.",
+          "notes": []
+        },
+        {
+          "target": "Aucune des {1|deux parties} {2|n'a manifesté} {3|de} {4|signes} {3|de} {5|concession}.",
+          "native": "{1|Both sides} {2|have not shown} {4|signs} {3|of} {5|giving in}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T06:15:00+00:00",
+  "id": "2027-01-01-fr-b1-u-s-and-iran-in-stalemate-as-talks-begin",
+  "date": "2027-01-01",
+  "published": "2027-01-01T18:14:55+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "U.S. and Iran in Stalemate as Talks Begin",
+    "url": "https://www.mvariety.com/news/national/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article_4c9654e2-ec80-4465-811d-417eacfd595f.html",
+    "publisher": "mvariety.com, ghanamma.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "mvariety.com",
+        "url": "https://www.mvariety.com/news/national/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article_4c9654e2-ec80-4465-811d-417eacfd595f.html",
+        "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2027/01/01/trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-year-ahead-10/",
+        "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newcastleherald.com.au",
+        "url": "https://www.newcastleherald.com.au/story/9415907/nothing-imminent-trump-cagey-on-iran-strikes/",
+        "title": "'Nothing imminent': Trump cagey on Iran strikes"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2027/Jan/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+        "title": "Trump says no attacks imminent but Iran is 'misbehaving'"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/world/americas/trump-says-iran-is-misbehaving-keeps-option-of-fresh-strikes-open-2019070",
+        "title": "Trump Says Iran Is Misbehaving, Keeps Option of Fresh Strikes Open"
+      },
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1855998.html",
+        "title": "Trump says Iran misbehaving, no strike imminent"
+      },
+      {
+        "outlet": "wn.com",
+        "url": "https://article.wn.com/view/2027/01/01/iran_vows_8216prompt_decisive_response_as_trump_weighs_new_a/",
+        "title": "Iran vows 'prompt, decisive response' as Trump weighs new attacks"
+      },
+      {
+        "outlet": "bdnews24.com",
+        "url": "https://bdnews24.com/world/middle-east/fnn4pvijv6",
+        "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks"
+      },
+      {
+        "outlet": "gulfnews.com",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+        "title": "Middle East war: Trump says Iran 'misbehaving' as Tehran turns 'locked and loaded' threat on US; tanker explosion off Oman"
+      },
+      {
+        "outlet": "geo.tv",
+        "url": "https://www.geo.tv/latest/697270-trump-says-no-iran-strikes-are-imminent-as-tehran-warns-it-is-ready-for-renewed-war",
+        "title": "Trump says 'nothing imminent' on Iran strikes as Tehran warns it is ready for renewed war"
+      }
+    ],
+    "outlets": 67
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
