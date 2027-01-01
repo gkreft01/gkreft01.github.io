@@ -1,0 +1,141 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|USA} {2|øker} {3|tollen} {4|på kanadiske kjøretøy og deler} {5|til 35} %.",
+    "native": "{1|US} {2|raises} {3|tariffs} {4|on Canadian vehicles and parts} {5|to 35}%",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Ifølge en} {2|kunngjøring} fra {3|Det hvite} {4|hus} {5|har} {6|USAs president Donald Trump} {7|økt} {8|tollen} {9|på kanadiske kjøretøy og deler} {10|til 35}%.",
+          "native": "{6|US President Donald Trump} {5|has} {7|increased} {8|tariffs} {9|on Canadian vehicles and parts} {10|to 35}%, {1|according to a} {3|White} {4|House} {2|proclamation}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Denne avgjørelsen} {2|er} {3|en del} {4|av} de {5|pågående handelsspenningene} {6|mellom USA og Canada}.",
+          "native": "{1|This move} {2|is} {3|part} {4|of} {5|ongoing trade tensions} {6|between the US and Canada}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|sa at} {3|Canada} {4|har} {5|utnyttet} {6|USA} {7|i mange år}, {8|og} {9|at de nye tollene} {10|er} {11|en måte} {12|å presse frem} {13|bedre handelsavtaler på}.",
+          "native": "{1|Trump} {2|said} {3|Canada} {4|has} been {5|taking advantage} {6|of the US} {7|for many years} {8|and} {9|that the new tariffs} {10|are} {11|a way} {12|to push} {13|for better trade deals}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Den kanadiske statsministeren Mark Carney} {2|omtalte} {3|de økte tollene} som \"{4|ubeberettigede}\" {5|og} {6|sa at} {7|Canada} {8|vil iverksette} {9|tiltak} {10|dersom} {11|tollene} {12|blir innført}.",
+          "native": "{1|Canadian Prime Minister Mark Carney} {2|called} {3|the increased tariffs} '{4|unjustified}' {5|and} {6|said} {7|Canada} {8|will take} {9|actions} {10|if} {11|the tariffs} {12|are applied}.",
+          "notes": []
+        },
+        {
+          "target": "{1|De nye tollsatene} {2|vil bli innført} {3|i henhold til} {4|en amerikansk lov} {5|som} {6|allerede} {7|omfatter} {8|kanadiske biler} {9|og} {10|deler}.",
+          "native": "{1|The new tariffs} {2|will be applied} {3|under} {4|a US law} {5|that} {6|already} {7|covers} {8|Canadian cars} {9|and} {10|parts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En startdato} {2|for tollavgiftene} {3|ble ikke oppgitt} {4|i kunngjøringen}.",
+          "native": "{1|A start date} {2|for the tariffs} {3|was not given} {4|in the proclamation}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Tollene} {2|gjelder} {3|varer} {4|som} {5|er} {6|en del} {7|av} {8|handelsavtalen USMCA}, {9|som} {10|dekker} {11|det meste} av de {12|kanadiske} {13|vareeksportene} {14|til USA}.",
+          "native": "{1|The tariffs} {2|affect} {3|goods} {4|that} {5|are} {6|part} {7|of} {8|the USMCA trade agreement}, {9|which} {10|covers} {11|most} {12|Canadian} {13|exports} {14|to the US}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|sa at} {3|tollavgiftene} {4|er} {5|en måte} {6|å holde} {7|Canada} {8|ved forhandlingsbordet}.",
+          "native": "{1|Trump} {2|said} {3|the tariffs} {4|are} {5|a way} {6|to keep} {7|Canada} {8|at the negotiating table}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Handelskrigene} {2|har påvirket} {3|den kanadiske økonomien}, {4|men} {5|Canada} {6|forsøker} {7|å finne} {8|nye handelspartnere} {9|for å redusere} {10|sin avhengighet} {11|av USA}.",
+          "native": "{1|The trade war} {2|has affected} {3|the Canadian economy}, {4|but} {5|Canada} {6|is trying} {7|to find} {8|new trade partners} {9|to reduce} {10|its reliance} {11|on the US}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T00:45:00+00:00",
+  "id": "2027-01-01-no-b2-us-raises-tariffs-on-canadian-vehicles-and-parts-to-35",
+  "date": "2027-01-01",
+  "published": "2027-01-01T13:01:26+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "US raises tariffs on Canadian vehicles and parts to 35%",
+    "url": "https://www.thejournal.ie/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027/",
+    "publisher": "thejournal.ie, ghanamma.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thejournal.ie",
+        "url": "https://www.thejournal.ie/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027/",
+        "title": "Trump hikes tariffs on Canadian vehicles and parts to 35% in trade war escalation"
+      },
+      {
+        "outlet": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-26/",
+        "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wpde.com",
+        "url": "https://wpde.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+        "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war"
+      },
+      {
+        "outlet": "kccu.org",
+        "url": "https://www.kccu.org/business/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+        "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%"
+      },
+      {
+        "outlet": "standard.net.au",
+        "url": "https://www.standard.net.au/story/9415954/trump-raises-us-tariffs-on-canadian-cars-and-auto-parts/",
+        "title": "Trump raises US tariffs on Canadian cars and auto parts"
+      },
+      {
+        "outlet": "digg.com",
+        "url": "https://digg.com/world-business/zrn0dpjx",
+        "title": "Trump's 35% Canadian auto tariff plan has an extra sting for parts · Digg"
+      },
+      {
+        "outlet": "haitisun.com",
+        "url": "http://www.haitisun.com/news/279536377/us-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-canadian-pm-carney-says-trump-action-undermine-shared-interests",
+        "title": "US raises tariffs on Canadian vehicles and auto parts to 35%; Canadian PM Carney says Trump's action"
+      },
+      {
+        "outlet": "ckom.com",
+        "url": "https://www.ckom.com/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/",
+        "title": "Trump to hit Canada with 35 per cent tariff on vehicles, auto parts"
+      },
+      {
+        "outlet": "wcax.com",
+        "url": "https://www.wcax.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35/",
+        "title": "Trump raises tariffs on Canadian cars and parts to 35%"
+      },
+      {
+        "outlet": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+        "title": "US raises tariffs on Canadian autos from 25 to 35 percent"
+      }
+    ],
+    "outlets": 98
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

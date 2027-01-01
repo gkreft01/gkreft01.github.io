@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Ataques} {2|israelíes} causan {3|la muerte} {4|de 14 personas} {5|en Gaza}, {6|entre ellas} {7|una familia} {8|y} {9|el hijo} {10|del alcalde}.",
+    "native": "{2|Israeli} {1|Strikes} {3|Kill} {4|14} {5|in Gaza}, {6|Including} {7|Family} {8|and} {10|Mayor's} {9|Son}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Los ataques israelíes} causaron {2|la muerte} de {3|al menos 14 personas} {4|en Gaza el} {5|día} de {6|Año} {7|Nuevo}, {8|incluyendo a} {9|siete miembros} {10|de una familia} {11|y} {12|al hijo} {13|de un alcalde}, según {14|informaron} {15|funcionarios de salud}.",
+          "native": "{1|Israeli attacks} {2|killed} {3|at least 14 people} {4|in Gaza on} {7|New} {6|Year’s} {5|Day}, {8|including} {9|seven members} {10|of a family} {11|and} {12|the son} {13|of a mayor}, {15|health officials} {14|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La familia} {2|se encontraba en} {3|la ciudad} {4|de Gaza} {5|cuando} {6|su vivienda} {7|fue alcanzada} {8|por bombardeos} {9|antes} {10|de la medianoche}.",
+          "native": "{1|The family} {2|was in} {4|Gaza} {3|City} {5|when} {6|their home} {7|was hit} {8|by shelling} {9|before} {10|midnight}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dos niños}, {2|incluyendo uno de cuatro años}, {3|se encontraban} {4|entre las víctimas}.",
+          "native": "{1|Two children}, {2|including a four-year-old}, {3|were} {4|among those killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Las fuerzas israelíes} {2|declararon} que {3|sus ataques} {4|se dirigieron contra} {5|militantes de Hamas} {6|y que} {7|aún} {8|estaban verificando} {9|los resultados}.",
+          "native": "{1|Israeli forces} {2|said} {3|their strikes} {4|targeted} {5|Hamas militants} {6|and} {8|were} {7|still} {8|checking} {9|the results}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Testigos} {2|declararon} que {3|drones israelíes} {4|impidieron} que {5|los equipos de rescate} {6|llegaran} {7|al niño atrapado}, {8|quien} {9|posteriormente} {10|fue encontrado} {11|sin vida}.",
+          "native": "{1|Witnesses} {2|said} {3|Israeli drones} {4|stopped} {5|rescuers} {4|from} {6|reaching} {7|the trapped child}, {8|who} {10|was} {9|later} {10|found} {11|dead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Un paramédico} {2|llamado} {3|Walid} {4|al-Khalili} {5|también} {6|falleció}.",
+          "native": "{1|A paramedic} {2|named} {3|Walid} {4|al-Khalili} {6|was} {5|also} {6|killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Otros ataques} causaron {2|la muerte} {3|de tres personas} {4|en Nuseirat} {5|y} {6|de una persona} {7|en Jabalia}.",
+          "native": "{1|Other attacks} {2|killed} {3|three people} {4|in Nuseirat} {5|and} {6|one} {7|in Jabalia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Los ataques} {2|se produjeron} {3|a pesar de un} {4|acuerdo} {5|de alto el fuego} {6|entre Israel y Hamas}, {7|que} {8|entró} en vigor {9|en octubre de 2025}.",
+          "native": "{1|The strikes} {2|happened} {3|despite a} {5|ceasefire} {4|agreement} {6|between Israel and Hamas} {7|that} {8|started} {9|in October 2025}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El ministerio de salud} {2|de Gaza} {3|informó que}, {4|desde} el inicio del {5|cese de los hostiles}, {6|más de} {7|1}.{8|800 palestinos} {9|han muerto}.",
+          "native": "{2|Gaza’s} {1|health ministry} {3|said} {6|over} {7|1},{8|800 Palestinians} {9|have died} {4|since} {5|the ceasefire}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Israel} {2|informó sobre} {3|la muerte} {4|de siete soldados} {5|y} {6|un contratista} {7|durante el mismo período}.",
+          "native": "{1|Israel} {2|reported} {4|seven soldiers} {5|and} {6|a contractor} {3|killed} {7|in the same period}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El ministro de Defensa israelí}, {1|Avigdor Liberman}, {2|declaró que el} {3|grupo} {4|liderado por Estados Unidos} {5|tenía} {6|hasta} el {7|15 de} {8|abril} {9|para lograr que} {10|Hamás} {11|dejara} de {12|usar} {13|armas}.",
+          "native": "{1|Israeli Defence Minister Avigdor Liberman} {2|said the} {4|US-led} {3|group} {5|had} {6|until} {8|April} {7|15} {9|to make} {10|Hamas} {11|stop} {12|using} {13|weapons}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Advirtió} que {2|Israel} {3|tomaría medidas} {4|si} {5|Hamás} {6|no cumplía con} {7|el plan}.",
+          "native": "He {1|warned} {2|Israel} {3|would act} {4|if} {5|Hamas} {6|did not follow} {7|the plan}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T08:00:00+00:00",
+  "id": "2027-01-01-es-b2-israeli-strikes-kill-14-in-gaza-including-family-and-mayor-s",
+  "date": "2027-01-01",
+  "published": "2027-01-01T13:21:55+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli Strikes Kill 14 in Gaza, Including Family and Mayor's Son",
+    "url": "https://www.siasat.com/as-new-year-came-israeli-attacks-killed-7-members-of-gaza-family-3611766/",
+    "publisher": "siasat.com, ksat.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "siasat.com",
+        "url": "https://www.siasat.com/as-new-year-came-israeli-attacks-killed-7-members-of-gaza-family-3611766/",
+        "title": "As new year came, Israeli attacks killed 7 members of Gaza family"
+      },
+      {
+        "outlet": "ksat.com",
+        "url": "https://www.ksat.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+        "title": "Israeli strikes kill 14 Palestinians, and other Mideast news"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/israeli-strikes-in-gaza-kill-10-including-two-children-3018470",
+        "title": "Arab News | Israeli strikes in Gaza kill 10 including two children"
+      },
+      {
+        "outlet": "yeniasya.com",
+        "url": "https://www.yeniasya.com/en/world/nine-palestinians-killed-in-israeli-attack-on-gaza_730684",
+        "title": "Nine Palestinians killed in Israeli attack on Gaza"
+      },
+      {
+        "outlet": "timesofmalta.com",
+        "url": "https://timesofmalta.com/article/israeli-strikes-gaza-kill-10-including-two-children-rescue-services.1139324",
+        "title": "Israeli strikes in Gaza kill 10 including two children: rescue services"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say/",
+        "title": "Israeli strikes kill nine in Gaza, Palestinian health officials say"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/middle-east/death-toll-from-israeli-attacks-in-gaza-rises-to-13-including-2-children-on-new-year-s-day/4177687",
+        "title": "Death toll from Israeli attacks in Gaza rises to 13, including 2 children, on New Year's Day"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2027/Jan/01/israeli-strikes-in-gaza-kill-10-including-two-children-rescue-services",
+        "title": "Israeli strikes in Gaza kill 10 including two children: Rescue services"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-10-including-two-children",
+        "title": "Israeli Strikes in Gaza Kill 10 Including Two Children"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say",
+        "title": "Israeli strikes kill nine in Gaza, Palestinian health officials say"
+      }
+    ],
+    "outlets": 45
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

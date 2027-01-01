@@ -1,0 +1,146 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Trump} {2|ernennt} {3|Lee} {4|Zeldin}, {5|den Leiter} {6|der Umweltschutzbehörde} ({6|EPA}), {7|zum amtierenden UN-Botschafter}.",
+    "native": "{1|Trump} {2|Names} {6|EPA} {5|Chief} {3|Lee} {4|Zeldin} {7|as Acting UN Ambassador}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Präsident Donald Trump} {2|hat} {3|Lee Zeldin} {4|zum} {5|amtierenden} {6|US-Botschafter} {7|bei den Vereinten Nationen} {8|ernannt}.",
+          "native": "{1|President Donald Trump} {2|has} {8|named} {3|Lee Zeldin} {4|as} {5|acting} {6|U}.{6|S}. {6|ambassador} {7|to the United Nations}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Zeldin} {2|wird} {3|diese neue Position} {4|sofort} {5|übernehmen} {6|und gleichzeitig} {7|weiterhin} {8|die Umweltbehörde} {9|leiten}.",
+          "native": "{1|Zeldin} {2|will} {5|start} {3|this new role} {4|immediately}, {6|while} {7|continuing} {9|to lead} {8|the Environmental Protection Agency}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|sagte}, {3|Zeldin} {4|werde} {5|sich dafür einsetzen}, {6|Frieden} {7|und} {8|Stabilität} {9|weltweit} {10|zu fördern}, {11|und} {12|würdigte} {13|die starke Vorgehensweise} {14|der USA in} Bezug {15|auf den Frieden}.",
+          "native": "{1|Trump} {2|said} {3|Zeldin} {4|will} {5|work} {10|to promote} {6|peace} {7|and} {8|stability} {9|worldwide} {11|and} {12|give credit} to {14|the U}.{14|S}. {14|for} {13|its strong approach} {15|to peace}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Zeldin}, {2|ein ehemaliger} {3|Kongressabgeordneter} aus {4|New} {5|York}, {6|wird} {7|Michael Waltz} {8|ersetzen}, {9|der} {10|zum} {11|Pressesprecher des Weißen Hauses} ernannt {12|wurde}.",
+          "native": "{1|Zeldin}, {2|a former} {4|New} {5|York} {3|congressman}, {6|will} {8|replace} {7|Michael Waltz}, {9|who} {12|will} {10|become} {11|the White House press secretary}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Zeldin} {2|ist} {3|Jude} {4|und} {5|hat} {6|Israel} {7|während seiner gesamten Karriere} {8|unterstützt}.",
+          "native": "{1|Zeldin} {2|is} {3|Jewish} {4|and} {5|has} {8|supported} {6|Israel} {7|throughout his career}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|hat} {3|sich} {4|auch} {5|gegen das} {6|Atomabkommen} mit {7|dem Iran} {8|und} {9|die BDS-Bewegung} {3|ausgesprochen}.",
+          "native": "{1|He} {2|has} {4|also} {3|worked} {5|against the} {7|Iran} {6|nuclear deal} {8|and} {9|the BDS movement}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|setzte sich} {3|dafür} {2|ein}, dass {4|die Vereinten Nationen} {5|stärker} {6|gegen Antisemitismus} {7|vorgehen}.",
+          "native": "{1|He} {2|helped push} {3|for} {5|stronger} {7|action} {6|against antisemitism} {4|at the United Nations}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Zeldin} {2|wurde} {3|im Januar 2025} {4|zum ersten jüdischen Leiter} {5|der} {6|EPA} ({6|Environmental Protection Agency}) ernannt.",
+          "native": "{1|Zeldin} {2|became} {4|the first Jewish leader} {5|of the} {6|EPA} {3|in January 2025}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Während seiner Zeit im Kongress} {2|war} {3|er} {4|bekannt} {5|für seine starken Meinungen zur Außenpolitik}.",
+          "native": "{1|During his time in Congress}, {3|he} {2|was} {4|known} {5|for his strong opinions on foreign policy}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trump} {2|gab nicht an}, {3|wie lange} {4|Zeldin} {5|diese Interimsfunktion} {6|übernehmen wird}, {7|oder} {8|ob} {9|er} {10|jemanden} {11|ernennen wird}, {12|der} seinen Nachfolger {13|als UN-Botschafter} {14|übernimmt}.",
+          "native": "{1|Trump} {2|did not say} {3|how long} {4|Zeldin} {6|will stay} {5|in the acting role} {7|or} {8|if} {9|he} {11|will pick} {10|someone} {12|to} {14|take} over {13|the UN ambassador position}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T00:45:00+00:00",
+  "id": "2027-01-01-de-b2-trump-names-epa-chief-lee-zeldin-as-acting-un-ambassador",
+  "date": "2027-01-01",
+  "published": "2027-01-01T13:35:43+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Trump Names EPA Chief Lee Zeldin as Acting UN Ambassador",
+    "url": "https://victorygirlsblog.com/lee-zeldin-will-now-be-un-ambassador-and-continue-as-head-of-epa/",
+    "publisher": "victorygirlsblog.com, jpost.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "victorygirlsblog.com",
+        "url": "https://victorygirlsblog.com/lee-zeldin-will-now-be-un-ambassador-and-continue-as-head-of-epa/",
+        "title": "Lee Zeldin Will Now Be UN Ambassador And Continue As Head Of EPA"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "https://www.jpost.com/american-politics/article-920015",
+        "title": "Donald Trump names Jewish EPA chief Lee Zeldin acting US ambassador to the UN"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/politics/2026/12/31/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz/",
+        "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz"
+      },
+      {
+        "outlet": "wabx.net",
+        "url": "https://wabx.net/2026/12/31/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/",
+        "title": "Trump announces Lee Zeldin as acting US ambassador to the UN"
+      },
+      {
+        "outlet": "aol.com",
+        "url": "https://www.aol.com/articles/trump-says-epas-lee-zeldin-211331000.html",
+        "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz"
+      },
+      {
+        "outlet": "jpost.com",
+        "url": "https://www.jpost.com:443/american-politics/article-920015",
+        "title": "Donald Trump names Jewish EPA chief Lee Zeldin acting US ambassador to the UN"
+      },
+      {
+        "outlet": "middleeaststar.com",
+        "url": "http://www.middleeaststar.com/news/279536270/trump-announces-lee-zeldin-as-acting-us-ambassador-to-un",
+        "title": "Trump announces Lee Zeldin as acting US Ambassador to UN"
+      },
+      {
+        "outlet": "nystateofpolitics.com",
+        "url": "https://nystateofpolitics.com/state-of-politics/new-york/news/2026/12/31/trump--epa-s-lee-zeldin-will-serve-as-acting-u-s--ambassador-to-the-un",
+        "title": "Trump: Zeldin will serve as acting U.S. ambassador to the UN"
+      },
+      {
+        "outlet": "wamc.org",
+        "url": "https://www.wamc.org/news/2026-12-31/trump-epas-lee-zeldin-will-serve-as-acting-ambassador-to-the-un",
+        "title": "Trump: EPA's Lee Zeldin will serve as acting ambassador to the UN"
+      },
+      {
+        "outlet": "wdsu.com",
+        "url": "https://www.wdsu.com/article/trump-epa-lee-zeldin-acting-us-ambassador-un-mike-waltz/74824817",
+        "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN"
+      }
+    ],
+    "outlets": 40
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

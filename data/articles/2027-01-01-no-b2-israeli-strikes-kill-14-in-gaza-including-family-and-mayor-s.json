@@ -1,0 +1,156 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Israelske} {2|angrep} {3|har drept} {4|14 personer} {5|i Gaza}, {6|inkludert} {7|en familie} {8|og} {9|sønnen} {10|til en ordfører}.",
+    "native": "{1|Israeli} {2|Strikes} {3|Kill} {4|14} {5|in Gaza}, {6|Including} {7|Family} {8|and} {10|Mayor's} {9|Son}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Israelske angrep} {2|drepte} {3|minst 14 personer} {4|i Gaza} {5|på nyttårsdagen}, {6|inkludert} {7|syv} {8|familiemedlemmer} {9|og} {10|sønnen} {11|til en ordfører}, {12|opplyste} {13|helsemyndigheter}.",
+          "native": "{1|Israeli attacks} {2|killed} {3|at least 14 people} {4|in Gaza} {5|on New Year’s Day}, {6|including} {7|seven} {8|members of a family} {9|and} {10|the son} {11|of a mayor}, {13|health officials} {12|said}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Familien} {2|befant} seg {3|i Gaza by} {4|da} {5|hjemmet deres} {6|ble truffet} {7|av artilleriild før midnatt}.",
+          "native": "{1|The family} {2|was} {3|in Gaza City} {4|when} {5|their home} {6|was hit} {7|by shelling before midnight}.",
+          "notes": []
+        },
+        {
+          "target": "{1|To barn}, {2|deriblant et fire år gammelt} barn, {3|var} {4|blant de som omkom}.",
+          "native": "{1|Two children}, {2|including a four-year-old}, {3|were} {4|among those killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Israelske styrker} {2|opplyste} at {3|deres angrep} {4|var rettet mot} {5|Hamas-militante}, {6|og} at de {7|fortsatt} {8|var i} gang med å {9|vurdere} {10|resultatene}.",
+          "native": "{1|Israeli forces} {2|said} {3|their strikes} {4|targeted} {5|Hamas militants} {6|and} {8|were} {7|still} {9|checking} {10|the results}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Vitner} {2|fortalte at} {3|israelske droner} {4|hindret} {5|redningsmannskaper i} å {6|nå} {7|det} {8|fanget} {9|barnet}, {10|som} {11|senere} {12|ble funnet} {13|død}.",
+          "native": "{1|Witnesses} {2|said} {3|Israeli drones} {4|stopped} {5|rescuers from} {6|reaching} {7|the} {8|trapped} {9|child}, {10|who} {12|was} {11|later} {12|found} {13|dead}.",
+          "notes": []
+        },
+        {
+          "target": "{1|En paramediker} {2|ved navn} {3|Walid al-Khalili} {4|ble} {5|også} {6|drept}.",
+          "native": "{1|A paramedic} {2|named} {3|Walid al-Khalili} {4|was} {5|also} {6|killed}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Andre angrep} {2|kostet} {3|tre menneskeliv} {4|i Nuseirat og ett} menneskeliv {5|i Jabalia}.",
+          "native": "{1|Other attacks} {2|killed} {3|three people} {4|in Nuseirat and one} {5|in Jabalia}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Angrepene} {2|fant sted} {3|til tross for} {4|en våpenhvileavtale} {5|mellom Israel og Hamas} {6|som} {7|trådte} i kraft {8|i oktober 2025}.",
+          "native": "{1|The strikes} {2|happened} {3|despite} {4|a ceasefire agreement} {5|between Israel and Hamas} {6|that} {7|started} {8|in October 2025}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Helseministeriet} {2|i Gaza} {3|opplyste} at {4|over} {5|1800} {6|palestinere} {7|har omkommet} {8|siden våpenhvilen trådte} i kraft.",
+          "native": "{2|Gaza’s} {1|health ministry} {3|said} {4|over} {5|1},{5|800} {6|Palestinians} {7|have died} {8|since the ceasefire}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Israel} {2|rapporterte} at {3|syv soldater} {4|og} {5|en kontraktør} {6|ble drept} {7|i samme periode}.",
+          "native": "{1|Israel} {2|reported} {3|seven soldiers} {4|and} {5|a contractor} {6|killed} {7|in the same period}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Den israelske forsvarsministeren Avigdor Liberman} {2|sa at} {3|gruppen} {4|ledet av USA} {5|hadde} {6|frem til 15}. {6|april} {7|til å få} {8|Hamas} til {9|å slutte} {10|å bruke} {11|våpen}.",
+          "native": "{1|Israeli Defence Minister Avigdor Liberman} {2|said} the {4|US-led} {3|group} {5|had} {6|until April 15} {7|to make} {8|Hamas} {9|stop} {10|using} {11|weapons}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|advarte} om at {3|Israel} {4|ville handle} {5|hvis} {6|Hamas} {7|ikke fulgte} {8|planen}.",
+          "native": "{1|He} {2|warned} {3|Israel} {4|would act} {5|if} {6|Hamas} {7|did not follow} {8|the plan}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T08:00:00+00:00",
+  "id": "2027-01-01-no-b2-israeli-strikes-kill-14-in-gaza-including-family-and-mayor-s",
+  "date": "2027-01-01",
+  "published": "2027-01-01T13:27:02+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Israeli Strikes Kill 14 in Gaza, Including Family and Mayor's Son",
+    "url": "https://www.siasat.com/as-new-year-came-israeli-attacks-killed-7-members-of-gaza-family-3611766/",
+    "publisher": "siasat.com, ksat.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "siasat.com",
+        "url": "https://www.siasat.com/as-new-year-came-israeli-attacks-killed-7-members-of-gaza-family-3611766/",
+        "title": "As new year came, Israeli attacks killed 7 members of Gaza family"
+      },
+      {
+        "outlet": "ksat.com",
+        "url": "https://www.ksat.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+        "title": "Israeli strikes kill 14 Palestinians, and other Mideast news"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "arabnews.com",
+        "url": "https://www.arabnews.com/world/israeli-strikes-in-gaza-kill-10-including-two-children-3018470",
+        "title": "Arab News | Israeli strikes in Gaza kill 10 including two children"
+      },
+      {
+        "outlet": "yeniasya.com",
+        "url": "https://www.yeniasya.com/en/world/nine-palestinians-killed-in-israeli-attack-on-gaza_730684",
+        "title": "Nine Palestinians killed in Israeli attack on Gaza"
+      },
+      {
+        "outlet": "timesofmalta.com",
+        "url": "https://timesofmalta.com/article/israeli-strikes-gaza-kill-10-including-two-children-rescue-services.1139324",
+        "title": "Israeli strikes in Gaza kill 10 including two children: rescue services"
+      },
+      {
+        "outlet": "ksevradio.com",
+        "url": "https://ksevradio.com/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say/",
+        "title": "Israeli strikes kill nine in Gaza, Palestinian health officials say"
+      },
+      {
+        "outlet": "aa.com.tr",
+        "url": "https://aa.com.tr/en/middle-east/death-toll-from-israeli-attacks-in-gaza-rises-to-13-including-2-children-on-new-year-s-day/4177687",
+        "title": "Death toll from Israeli attacks in Gaza rises to 13, including 2 children, on New Year's Day"
+      },
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/world/2027/Jan/01/israeli-strikes-in-gaza-kill-10-including-two-children-rescue-services",
+        "title": "Israeli strikes in Gaza kill 10 including two children: Rescue services"
+      },
+      {
+        "outlet": "aawsat.com",
+        "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-10-including-two-children",
+        "title": "Israeli Strikes in Gaza Kill 10 Including Two Children"
+      },
+      {
+        "outlet": "al-monitor.com",
+        "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say",
+        "title": "Israeli strikes kill nine in Gaza, Palestinian health officials say"
+      }
+    ],
+    "outlets": 45
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
