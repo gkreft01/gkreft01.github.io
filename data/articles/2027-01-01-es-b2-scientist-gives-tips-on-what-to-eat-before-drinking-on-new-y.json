@@ -1,0 +1,120 @@
+{
+  "topic": "science",
+  "title": {
+    "target": "{1|Un científico} {2|ofrece} {3|consejos} {4|sobre} {5|qué} {6|comer} {7|antes de} {8|consumir alcohol} {9|en la} {10|víspera} de {11|Año} {12|Nuevo}.",
+    "native": "{1|Scientist} {2|gives} {3|tips} {4|on} {5|what} {6|to eat} {7|before} {8|drinking} {9|on} {12|New} {11|Year's} {10|Eve}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Un científico} {2|ha compartido} {3|consejos} {4|sobre} {5|qué} {6|alimentos consumir} {7|antes de} {8|beber en} {9|la víspera} de {10|Año} {11|Nuevo} {12|para ayudar a} {13|reducir} {14|los síntomas} {15|de la resaca}.",
+          "native": "{1|A scientist} {2|has shared} {3|advice} {4|on} {5|what} {6|to eat} {7|before} {8|drinking on} {11|New} {10|Year's} {9|Eve} {12|to help} {13|reduce} {15|hangover} {14|symptoms}.",
+          "notes": []
+        },
+        {
+          "target": "{1|El Dr}. {1|Andrew Scholey}, que {2|forma parte} {3|de un grupo} {4|de científicos} que {5|investigan} los efectos {6|de la resaca}, {7|afirma que} {8|consumir} {9|los alimentos adecuados} {10|puede marcar} {11|una gran diferencia} {12|en cómo} {13|se siente} {14|una persona} {15|al} {16|día} {17|siguiente}.",
+          "native": "{1|Dr Andrew Scholey}, {2|part} {3|of a group} {4|of scientists} {5|studying} {6|hangovers}, {7|says} {8|eating} {9|the right food} {10|can make} {11|a big difference} {12|in how} {14|someone} {13|feels} {15|the} {17|next} {16|day}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Sugiere} {2|consumir} {3|una comida completa}, {4|y no solo un aperitivo}, {5|antes de beber}.",
+          "native": "{1|He suggests} {2|eating} {3|a full meal}, {4|not just a snack}, {5|before drinking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Se recomienda} consumir {2|pasta integral}, {3|ya} {4|que} {5|tarda} {6|más} {7|en digerirse} {8|y} {9|ralentiza} {10|la absorción} {11|del alcohol}.",
+          "native": "{2|Wholewheat pasta} {1|is recommended} {3|because} {4|it} {5|takes} {6|longer} {7|to digest} {8|and} {9|slows} {11|alcohol} {10|absorption}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Combinarla} {2|con proteínas magras}, {2|como pollo o pescado}, {3|puede ayudar} a que {4|se} {5|sienta} {6|más saciado} {7|y} {8|a beber} {9|menos}.",
+          "native": "{1|Pairing it} {2|with lean protein like chicken or fish} {3|can help} {4|you} {5|feel} {6|fuller} {7|and} {8|drink} {9|less}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|El Dr}. {1|Scholey} {2|también} {3|recomienda} {4|añadir} {5|verduras} {6|a la comida}.",
+          "native": "{1|Dr Scholey} {2|also} {3|advises} {4|adding} {5|vegetables} {6|to the meal}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Estos ingredientes} {2|poseen} {3|propiedades antiinflamatorias}, {4|lo que} {5|puede ayudar a} {6|reducir} {7|la reacción del cuerpo} {8|al alcohol}.",
+          "native": "{1|These} {2|have} {3|anti-inflammatory properties}, {4|which} {5|can help} {6|reduce} {7|the body's reaction} {8|to alcohol}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dijo} que {2|beber} {3|agua} {4|entre bebidas alcohólicas} {5|y} {6|optar por opciones} de {7|snacks} más {8|saludables}, {9|como} {10|frutos} secos {11|en lugar} de {12|patatas fritas}, {13|también} {14|puede ser de ayuda}.",
+          "native": "{1|He said} {2|drinking} {3|water} {4|between alcoholic drinks} {5|and} {6|choosing} {8|healthier} {7|snacks} {9|like} {10|nuts} {11|over} {12|crisps} {14|can} {13|also} {14|help}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Por la mañana}, {2|recomienda} {3|optar} por {4|un plato de avena} con {5|bayas} {6|o un} {7|bagel} con {8|salmón} {9|ahumado} {10|en lugar} {11|de un desayuno inglés tradicional y abundante}.",
+          "native": "{1|In the morning}, he {2|recommends} {3|eating} {4|porridge} {5|with berries} {6|or a} {9|smoked} {8|salmon} {7|bagel} {10|instead} {11|of a traditional full English breakfast}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Estas opciones} {2|son} {3|más adecuadas} {4|para recuperarse} {5|de una resaca}.",
+          "native": "{1|These options} {2|are} {3|better} {4|for recovery} {5|from a hangover}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T17:15:00+00:00",
+  "id": "2027-01-01-es-b2-scientist-gives-tips-on-what-to-eat-before-drinking-on-new-y",
+  "date": "2027-01-01",
+  "published": "2027-01-01T02:24:37+00:00",
+  "level": "B2",
+  "target_lang": "es",
+  "native_lang": "en",
+  "source": {
+    "title": "Scientist gives tips on what to eat before drinking on New Year's Eve",
+    "url": "https://www.getsurrey.co.uk/news/health/hangover-scientist-settles-debate-what-35123914",
+    "publisher": "getsurrey.co.uk, mirror.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "getsurrey.co.uk",
+        "url": "https://www.getsurrey.co.uk/news/health/hangover-scientist-settles-debate-what-35123914",
+        "title": "Hangover scientist settles debate on what to eat on New Year's Eve before drinking"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/health/hangover-scientist-settles-debate-what-38027659",
+        "title": "Hangover scientist settles debate on what people should eat before boozing on New Year's Eve"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/health/hangover-scientist-settles-debate-what-38027659",
+        "title": "Hangover scientist settles debate on what people should eat before boozing on New Year's Eve"
+      },
+      {
+        "outlet": "getsurrey.co.uk",
+        "url": "https://www.getsurrey.co.uk/news/health/hangover-scientist-settles-debate-what-35123914",
+        "title": "Hangover scientist settles debate on what to eat on New Year's Eve before drinking"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

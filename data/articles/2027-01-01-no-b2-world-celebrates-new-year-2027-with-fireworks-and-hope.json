@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Verden} {2|feirer} {3|nyttår} {4|2027} {5|med fyrverkeri og håp}.",
+    "native": "{1|World} {2|Celebrates} {3|New Year} {4|2027} {5|with Fireworks and Hope}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Mennesker} {2|over hele verden} {3|markerte} {4|starten} {5|på 2027} {6|med fyrverkeri}, {6|samlinger og budskap om håp}.",
+          "native": "{1|People} {2|around the world} {3|began celebrating} {4|the start} {5|of 2027} {6|with fireworks}, {6|gatherings and messages of hope}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Land} {2|som Australia}, {2|New Zealand og Kiribati} {3|ønsket} {4|det nye året} {3|velkommen} {5|på forskjellige tidspunkter} {6|på grunn av tidszonene}.",
+          "native": "{1|Countries} {2|like Australia}, {2|New Zealand and Kiribati} {3|welcomed} {4|the new year} {5|at different times} {6|because of time zones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kiribati} {2|var} {3|det} {4|første landet} {5|som startet} {6|feiringen} {7|på Christmas Island}, {8|etterfulgt} {9|av} {10|andre land} {11|i Stillehavet}, {12|og} {13|deretter Australia} {14|og} {15|New Zealand}.",
+          "native": "{1|Kiribati} {2|was} {3|the} {4|first} {5|to start} {6|the celebrations} {7|on Christmas Island}, {8|followed} {9|by} {10|others} {11|in the Pacific} {12|and} {13|then Australia} {14|and} {15|New Zealand}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I Sydney}, {2|Australia}, {3|markerte} {4|et stort fyrverkeri} {5|over havnen} {6|starten} {7|på året 2027}.",
+          "native": "{1|In Sydney}, {2|Australia}, {4|a big fireworks display} {5|over the harbour} {3|marked} {6|the start} {7|of 2027}.",
+          "notes": []
+        },
+        {
+          "target": "Det {1|ble brukt} {2|store mengder} {3|fyrverkeri og luftbomber}.",
+          "native": "{2|A lot} of {3|fireworks and aerial shells} {1|were used}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mange mennesker} {2|samlet seg} {3|langs strandpromenaden} {4|for å se} {5|forestillingen}, {6|selv} {7|om} {8|det} {9|regnet} {10|i enkelte områder}.",
+          "native": "{1|Crowds} {2|gathered} {3|along the waterfront} {4|to watch} {5|the show}, {6|even} {7|though} {10|some areas} {8|had} {9|rain}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New Zealand} {2|hadde} {3|også} {4|fyrverkeri} {5|og} {6|feiringer}, {7|med} {8|folk} som {9|samlet seg} {10|rundt Sky Tower i Auckland}.",
+          "native": "{1|New Zealand} {3|also} {2|had} {4|fireworks} {5|and} {6|celebrations}, {7|with} {8|people} {9|gathering} {10|around Auckland's Sky Tower}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Folk} {2|delte} {3|nyttårsønsker} {4|på sosiale medier}, {5|og ønsket} {6|venner} {7|og} {8|familie god} {9|helse} {10|og} alt {11|godt}.",
+          "native": "{1|People} {2|shared} {3|New Year greetings} {4|on social media}, {5|wishing} {6|friends} {7|and} {8|family happiness} {10|and} {11|good} {9|health}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen land} {2|forbød} {3|bruk av private fyrverkeri} {4|på grunn av sikkerhetshensyn}, {5|mens} {6|andre} {7|fortsatt} {8|tillot} {9|det}.",
+          "native": "{1|Some countries} {2|banned} {3|private fireworks} {4|because of safety concerns}, {5|but} {6|others} {7|still} {8|used} {9|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Mange mennesker} {2|håpet at} {3|2027} {4|ville bringe} {5|fred} {6|og} {7|velstand} {8|etter} {9|et år} {10|preget} {11|av} {12|utfordringer} {13|som konflikter}, {13|sykdommer og ekstremvær}.",
+          "native": "{1|Many people} {2|hoped} {3|2027} {4|would bring} {5|peace} {6|and} {7|prosperity} {8|after} {9|a year} {10|marked} {11|by} {12|challenges} {13|like conflicts}, {13|diseases and extreme weather}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T13:15:00+00:00",
+  "id": "2027-01-01-no-b2-world-celebrates-new-year-2027-with-fireworks-and-hope",
+  "date": "2027-01-01",
+  "published": "2027-01-01T01:47:41+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "World Celebrates New Year 2027 with Fireworks and Hope",
+    "url": "http://www.japanherald.com/news/279535956/from-australia-to-new-zealand-new-year-2027-celebrations-kick-off-across-different-time-zones",
+    "publisher": "japanherald.com, tribune.com.pk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "japanherald.com",
+        "url": "http://www.japanherald.com/news/279535956/from-australia-to-new-zealand-new-year-2027-celebrations-kick-off-across-different-time-zones",
+        "title": "From Australia to New Zealand: New Year 2027 celebrations kick off across different time zones"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
+        "title": "World welcomes 2027 with fireworks and hopes for peace"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "stroudnewsandjournal.co.uk",
+        "url": "https://www.stroudnewsandjournal.co.uk/news/national/26857414.spectacular-fireworks-displays-kick-off-2027-celebrations-across-world/",
+        "title": "Spectacular fireworks displays kick off 2027 celebrations across the world"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/world/hello-2027-auckland-welcomes-new-year-with-dazzling-fireworks-at-sky-tower",
+        "title": "Hello 2027! New Zealand's Auckland Welcomes New Year With Dazzling Fireworks At Sky Tower"
+      },
+      {
+        "outlet": "sentinelassam.com",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/hello-2027-new-zealand-welcomes-new-year-with-dazzling-fireworks",
+        "title": "Hello, 2027! New Zealand Welcomes New Year With Dazzling Fireworks"
+      },
+      {
+        "outlet": "samaa.tv",
+        "url": "https://www.samaa.tv/2087363165-new-zealand-australia-welcome-2027-with-fireworks-followed-by-other-countries",
+        "title": "New Zealand, Australia welcome 2027 with fireworks, followed by other countries"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/Entertainment/20261231/4539063.html",
+        "title": "Australia welcomes 2027 with spectacular New Year fireworks in Sydney"
+      },
+      {
+        "outlet": "dunyanews.tv",
+        "url": "https://dunyanews.tv/en/World/991216-new-zealand-welcomes-2027-with-spectacular-fireworks-auckland-skyline",
+        "title": "New Zealand welcomes 2027 with spectacular fireworks, Auckland skyline lights up"
+      },
+      {
+        "outlet": "the-star.co.ke",
+        "url": "https://www.the-star.co.ke/news/world/2026-12-31-sydney-welcomes-2027-with-famous-fireworks-display",
+        "title": "Fireworks illuminate the sky as Sydney welcomes 2027"
+      },
+      {
+        "outlet": "blueprint.ng",
+        "url": "https://blueprint.ng/sydney-welcomes-2027-with-spectacular-fireworks-as-world-bids-farewell-to-2026/",
+        "title": "Sydney welcomes 2027 with spectacular fireworks as world bids farewell to 2026"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

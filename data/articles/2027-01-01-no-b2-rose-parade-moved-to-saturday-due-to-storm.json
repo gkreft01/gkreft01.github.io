@@ -1,0 +1,140 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Rose Parade-arrangementet} {2|er flyttet} {3|til lørdag} {4|på grunn av en storm}.",
+    "native": "{1|Rose Parade} {2|Moved} {3|to Saturday} {4|Due to Storm}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Rosenparaden} {2|i Pasadena}, {2|California}, {3|er blitt flyttet} {4|til lørdag} {5|på grunn} {6|av} {7|kraftig regn} {8|og} {9|sterk vind} som {10|er forventet} {11|nyttårsdag}.",
+          "native": "{1|The Rose Parade} {2|in Pasadena}, {2|California}, {3|has been moved} {4|to Saturday} {5|because} {6|of} {7|heavy rain} {8|and} {9|strong winds} {10|planned for} {11|New Year's Day}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dette} {2|er} {3|første gang} {4|arrangementet} {5|blir utsatt} {6|fra} {7|sin} {8|vanlige} {9|dato}, {9|som} er {10|1}. {11|januar}.",
+          "native": "{1|This} {2|is} {3|the first time} {4|the event} {5|has been delayed} {6|from} {7|its} {8|usual} {11|January} {10|1} {9|date}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Arrangørene} {2|opplyste} at {3|værforholdene} {4|ville gjøre} {5|det} {6|usikkert} {7|å gjennomføre} {8|paraden} {9|1}. {9|januar}. {10|De} {11|samarbeidet} {12|med lokale myndigheter og meteorologer for} {13|å} {14|bestemme} at {15|arrangementet} {16|skulle flyttes} {17|til lørdag}.",
+          "native": "{1|Organizers} {2|said} {3|the weather conditions} {4|would make} {5|it} {6|unsafe} {7|to hold} {8|the parade} {9|on January 1}. {10|They} {11|worked} {12|with local authorities and weather experts to} {14|decide} {13|to} {16|move} {15|the event} {17|to Saturday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Paraden}, {2|som} {3|vises} {4|på TV}, {5|starter} {6|klokken 8 om morgenen}, {7|lokal tid} ({7|Pacific Standard Time}), {8|på lørdag}.",
+          "native": "{1|The parade}, {2|which} {3|is shown} {4|on TV}, {5|will start} {6|at 8 a}.m. {7|PST} {8|on Saturday}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Noen arrangementer} som {2|er knyttet} {3|til paraden}, {4|som for eksempel} {5|løpet på 5 kilometer}, {6|er blitt avlyst}.",
+          "native": "{1|Some events} {2|connected} {3|to the parade}, {4|like} {5|the 5k run}, {6|have been canceled}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ordføreren} {2|sa at} {3|han} {4|er} {5|overbevist} om at {6|paraden} {7|vil} {8|gjennomføres} {9|som} {10|planlagt}.",
+          "native": "{1|The mayor} {2|said} {3|he} {4|is} {5|confident} {6|the parade} {7|will} {8|go ahead} {9|as} {10|planned}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Rose} {2|Bowl-kampen} {3|vil} {4|fortsatt} {5|finne sted} {6|på fredag}, {7|men} {8|besøkende} {9|anbefales} {10|å bruke} {11|offentlig transport}, {12|da} {13|veiene} {14|kan være} {15|glatte}.",
+          "native": "{2|The} {1|Rose} {2|Bowl Game} {3|will} {4|still} {5|happen} {6|on Friday}, {7|but} {8|visitors} {9|are advised} {10|to use} {11|public transport} {12|because} {13|roads} {14|may be} {15|slippery}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Temaet for paraden} {2|er} \"{3|Velkommen},\" {4|og} {5|Dolly} {6|Parton} {7|vil være} {8|æresgjest}.",
+          "native": "{1|The parade's theme} {2|is} '{3|Welcome},' {4|and} {5|Dolly} {6|Parton} {7|will be} {8|the grand marshal}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T13:45:00+00:00",
+  "id": "2027-01-01-no-b2-rose-parade-moved-to-saturday-due-to-storm",
+  "date": "2027-01-01",
+  "published": "2027-01-01T02:06:52+00:00",
+  "level": "B2",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Rose Parade Moved to Saturday Due to Storm",
+    "url": "https://lufkindailynews.com/news_reuters/top_news/rose-parade-in-california-moved-to-saturday-due-to-storm-forecast-postponed-for-first-time/article_970ba758-dc8a-50c9-a2b5-75bacf22e7b5.html",
+    "publisher": "lufkindailynews.com, fox5ny.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "lufkindailynews.com",
+        "url": "https://lufkindailynews.com/news_reuters/top_news/rose-parade-in-california-moved-to-saturday-due-to-storm-forecast-postponed-for-first-time/article_970ba758-dc8a-50c9-a2b5-75bacf22e7b5.html",
+        "title": "Rose Parade in California moved to Saturday due to storm forecast, postponed for first time"
+      },
+      {
+        "outlet": "fox5ny.com",
+        "url": "https://www.fox5ny.com/news/rose-parade-pasadena-2027-plans-released",
+        "title": "Rose Parade rescheduled for Saturday due to severe weather in Southern California"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "twincities.com",
+        "url": "https://www.twincities.com/2026/12/30/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
+        "title": "Powerful storm forces unprecedented postponement of California's Rose Parade"
+      },
+      {
+        "outlet": "mprnews.org",
+        "url": "https://www.mprnews.org/story/2026/12/31/californias-rose-parade-postponed-due-to-powerful-storm",
+        "title": "California's Rose Parade postponed due to powerful storm"
+      },
+      {
+        "outlet": "wpxi.com",
+        "url": "https://www.wpxi.com/news/trending/rose-parade-postponed-until-saturday/N3KA6SYWHVE2DLQYO76V2HI3QU/",
+        "title": "Rose Parade postponed until Saturday"
+      },
+      {
+        "outlet": "rustourismnews.com",
+        "url": "https://www.rustourismnews.com/2026/12/31/pasadena-postpones-rose-parade-for-first-time-due-to-severe-weather/",
+        "title": "Pasadena Postpones Rose Parade for First Time Due to Severe Weather"
+      },
+      {
+        "outlet": "abc12.com",
+        "url": "https://www.abc12.com/news/rose-parade-postponed-in-california-due-to-powerful-storm/article_5880a17d-a330-588e-a0f1-29da52d05744.html",
+        "title": "Rose Parade postponed in California due to powerful storm"
+      },
+      {
+        "outlet": "sandiegouniontribune.com",
+        "url": "https://www.sandiegouniontribune.com/2026/12/31/after-tragedy-organ-donation-is-this-santee-moms-miracle-now-her-sons-legacy-will-be-honored-in-the-rose-parade/",
+        "title": "After tragedy, organ donation is this Santee mom's 'miracle.' Now her son's legacy will be honored in the Rose Parade – San Diego Union-Tribune"
+      },
+      {
+        "outlet": "fox29.com",
+        "url": "https://www.fox29.com/news/rose-parade-2027-pasadena-update",
+        "title": "Rose Parade postponed as powerful storm batters Southern California"
+      },
+      {
+        "outlet": "journalgazette.net",
+        "url": "https://www.journalgazette.net/living/entertainment/powerful-storm-forces-unprecedented-postponement-of-california-s-rose-parade/article_84825b0b-4b3f-5110-bf75-eb6371a737d8.html",
+        "title": "Powerful storm forces unprecedented postponement of California's Rose Parade"
+      }
+    ],
+    "outlets": 86
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

@@ -1,0 +1,146 @@
+{
+  "topic": "world",
+  "title": {
+    "target": "{1|Die Welt} {2|feiert} {3|das Jahr} {4|2027} {5|mit Feuerwerk} {6|und} voller {7|Hoffnung}.",
+    "native": "{1|World} {2|Celebrates} {3|New Year} {4|2027} {5|with Fireworks} {6|and} {7|Hope}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Menschen} {2|auf der ganzen Welt} {3|begannen} {4|das} {5|Jahr 2027} {6|mit Feuerwerken}, {6|Zusammenkünften und Botschaften der Hoffnung} {7|zu feiern}.",
+          "native": "{1|People} {2|around the world} {3|began} {7|celebrating} {4|the} {3|start} {5|of 2027} {6|with fireworks}, {6|gatherings and messages of hope}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Länder} {2|wie Australien}, {2|Neuseeland und Kiribati} {3|begrüßten} {4|das neue Jahr} {5|zu unterschiedlichen Zeiten} {6|aufgrund der} verschiedenen {7|Zeitzonen}.",
+          "native": "{1|Countries} {2|like Australia}, {2|New Zealand and Kiribati} {3|welcomed} {4|the new year} {5|at different times} {6|because of} {7|time zones}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Kiribati} {2|begann} {3|als} {4|erstes mit} {5|den Feierlichkeiten auf} {6|der Weihnachtsinsel}, {7|gefolgt} {8|von anderen Inseln} {9|im Pazifik}, {10|und} {11|anschließend} von {12|Australien} {13|und} {14|Neuseeland}.",
+          "native": "{1|Kiribati} was {3|the} {4|first to} {2|start} {5|the celebrations on} {6|Christmas Island}, {7|followed} {8|by others} {9|in the Pacific} {10|and} {11|then} {12|Australia} {13|and} {14|New Zealand}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|In Sydney}, {2|Australien}, {3|eröffnete} {4|eine große Feuerwerksvorstellung} {5|über dem Hafen} {6|das} {7|Jahr 2027}.",
+          "native": "{1|In Sydney}, {2|Australia}, {4|a big fireworks display} {5|over the harbour} {3|marked} {6|the} {3|start} {7|of 2027}.",
+          "notes": []
+        },
+        {
+          "target": "Es {1|wurden} {2|viele} {3|Feuerwerkskörper und pyrotechnische Effekte} {4|eingesetzt}.",
+          "native": "{2|A lot} of {3|fireworks and aerial shells} {1|were} {4|used}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Menschen} {2|versammelten sich} {3|entlang der Uferpromenade}, {4|um} {5|die Vorstellung} {6|zu verfolgen}, {7|obwohl} es in {8|einigen Bereichen} {9|regnete}.",
+          "native": "{1|Crowds} {2|gathered} {3|along the waterfront} {4|to} {6|watch} {5|the show}, {7|even though} {8|some areas} {9|had rain}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Auch} in {2|Neuseeland} {3|gab es} {4|Feuerwerke} {5|und} {6|Feierlichkeiten}, {7|wobei} {8|sich} {9|viele Menschen} {10|um} {11|den Sky Tower in Auckland} {8|versammelten}.",
+          "native": "{2|New Zealand} {1|also} {3|had} {4|fireworks} {5|and} {6|celebrations}, {7|with} {9|people} {8|gathering} {10|around} {11|Auckland's Sky Tower}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Menschen} {2|tauschten} {3|Neujahrsgrüße} {4|auf sozialen Medien} {2|aus} und {5|wünschten} {6|ihren Freunden} {7|und} {8|Familien Glück} {9|und} {10|Gesundheit}.",
+          "native": "{1|People} {2|shared} {3|New Year greetings} {4|on social media}, {5|wishing} {6|friends} {7|and} {8|family happiness} {9|and} {10|good health}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Einige Länder} {2|haben} den Verkauf von {3|Feuerwerkskörpern} für {4|Privatpersonen} {5|aufgrund von Sicherheitsbedenken} {2|verboten}, {6|während} {7|andere Länder} {8|dies} {9|weiterhin} {10|zulassen}.",
+          "native": "{1|Some countries} {2|banned} {4|private} {3|fireworks} {5|because of safety concerns}, {6|but} {7|others} {9|still} {10|used} {8|them}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Viele Menschen} {2|hofften}, {2|dass} {3|das Jahr 2027} {4|Frieden} {5|und} {6|Wohlstand} {7|bringen würde}, {8|nachdem} {9|ein Jahr} {10|voller} {11|Herausforderungen} {12|wie Konflikten}, {12|Krankheiten und extremen Wetterbedingungen} vergangen war.",
+          "native": "{1|Many people} {2|hoped} {3|2027} {7|would bring} {4|peace} {5|and} {6|prosperity} {8|after} {9|a year} marked {10|by} {11|challenges} {12|like conflicts}, {12|diseases and extreme weather}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T13:15:00+00:00",
+  "id": "2027-01-01-de-b2-world-celebrates-new-year-2027-with-fireworks-and-hope",
+  "date": "2027-01-01",
+  "published": "2027-01-01T01:34:19+00:00",
+  "level": "B2",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "World Celebrates New Year 2027 with Fireworks and Hope",
+    "url": "http://www.japanherald.com/news/279535956/from-australia-to-new-zealand-new-year-2027-celebrations-kick-off-across-different-time-zones",
+    "publisher": "japanherald.com, tribune.com.pk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "japanherald.com",
+        "url": "http://www.japanherald.com/news/279535956/from-australia-to-new-zealand-new-year-2027-celebrations-kick-off-across-different-time-zones",
+        "title": "From Australia to New Zealand: New Year 2027 celebrations kick off across different time zones"
+      },
+      {
+        "outlet": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
+        "title": "World welcomes 2027 with fireworks and hopes for peace"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "stroudnewsandjournal.co.uk",
+        "url": "https://www.stroudnewsandjournal.co.uk/news/national/26857414.spectacular-fireworks-displays-kick-off-2027-celebrations-across-world/",
+        "title": "Spectacular fireworks displays kick off 2027 celebrations across the world"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/world/hello-2027-auckland-welcomes-new-year-with-dazzling-fireworks-at-sky-tower",
+        "title": "Hello 2027! New Zealand's Auckland Welcomes New Year With Dazzling Fireworks At Sky Tower"
+      },
+      {
+        "outlet": "sentinelassam.com",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/hello-2027-new-zealand-welcomes-new-year-with-dazzling-fireworks",
+        "title": "Hello, 2027! New Zealand Welcomes New Year With Dazzling Fireworks"
+      },
+      {
+        "outlet": "samaa.tv",
+        "url": "https://www.samaa.tv/2087363165-new-zealand-australia-welcome-2027-with-fireworks-followed-by-other-countries",
+        "title": "New Zealand, Australia welcome 2027 with fireworks, followed by other countries"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/Entertainment/20261231/4539063.html",
+        "title": "Australia welcomes 2027 with spectacular New Year fireworks in Sydney"
+      },
+      {
+        "outlet": "dunyanews.tv",
+        "url": "https://dunyanews.tv/en/World/991216-new-zealand-welcomes-2027-with-spectacular-fireworks-auckland-skyline",
+        "title": "New Zealand welcomes 2027 with spectacular fireworks, Auckland skyline lights up"
+      },
+      {
+        "outlet": "the-star.co.ke",
+        "url": "https://www.the-star.co.ke/news/world/2026-12-31-sydney-welcomes-2027-with-famous-fireworks-display",
+        "title": "Fireworks illuminate the sky as Sydney welcomes 2027"
+      },
+      {
+        "outlet": "blueprint.ng",
+        "url": "https://blueprint.ng/sydney-welcomes-2027-with-spectacular-fireworks-as-world-bids-farewell-to-2026/",
+        "title": "Sydney welcomes 2027 with spectacular fireworks as world bids farewell to 2026"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

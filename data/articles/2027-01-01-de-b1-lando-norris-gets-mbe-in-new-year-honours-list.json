@@ -1,0 +1,125 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|Lando} {2|Norris} {3|erhält} den Orden {4|Member} of the {2|British} Empire ({4|MBE}) {5|in der Liste der Neujahrsorden}.",
+    "native": "{1|Lando} {2|Norris} {3|gets} {4|MBE} {5|in New Year Honours list}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Lando Norris}, {2|der Formel-1-Weltmeister}, {3|wurde} {4|in die Liste der königlichen Neujahrsorden} {5|aufgenommen}.",
+          "native": "{1|Lando Norris}, {2|the Formula 1 world champion}, {3|has been} {5|named} {4|in the King’s New Year Honours list}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|wurde} {3|für seine Arbeit im} {4|Bereich Motorsport} {5|und} im {6|gemeinnützigen Sektor} mit {7|einem MBE} (Member of the Order of the British Empire) {8|ausgezeichnet}.",
+          "native": "{1|He} has {2|been} {8|awarded} {7|an MBE} {3|for his work in} {4|motorsport} {5|and} {6|charity}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Die Auszeichnung} {2|wurde} {3|am Mittwoch} {4|bekannt gegeben}.",
+          "native": "{1|The honour} {2|was} {4|announced} {3|on Wednesday}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Norris} {2|sagte}, {3|er} {4|sei} {5|stolz} {6|darauf}, {7|zusammen mit anderen inspirierenden Persönlichkeiten} {8|ausgezeichnet zu} {9|werden}.",
+          "native": "{1|Norris} {2|said} {3|he} {4|is} {5|proud} {6|to} {9|be} {8|recognised} {7|alongside other inspiring people}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|bedankte sich} bei {3|seiner Familie} {4|und} bei {5|McLaren} {6|für die Unterstützung seiner Karriere}.",
+          "native": "{1|He} {2|thanked} {3|his family} {4|and} {5|McLaren} {6|for supporting his career}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|sagte} {3|außerdem}, {2|dass} es {4|ihm} {5|sehr viel} {6|bedeute}, {7|für seine wohltätigen Aktivitäten} {8|Anerkennung} {9|zu erhalten}.",
+          "native": "{1|He} {3|also} {2|said} {9|being} {8|acknowledged} {7|for his charity work} {6|means} {5|a lot} {4|to him}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Norris} {2|gewann} {3|2025} {4|seinen ersten Weltmeistertitel}, {5|konnte} {6|ihn} {7|aber} {8|2026} {9|nicht} {10|verteidigen}.",
+          "native": "{1|Norris} {2|won} {4|his first world title} {3|in 2025} {7|but} {5|could} {9|not} {10|defend} {6|it} {8|in 2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Trotzdem} {2|gelang} es {3|ihm}, {4|drei} {5|Rennen zu gewinnen}, {6|und} {3|er} {7|beendete} {8|die Meisterschaft auf} {9|dem vierten Platz}.",
+          "native": "{3|He} {1|still} {2|managed} {4|three} {5|wins} {6|and} {7|finished} {9|fourth} {8|in the championship}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Er} {2|gehört} {3|nun} {4|zu} {5|einer Gruppe} {6|von McLaren-Fahrern}, {7|die} {8|eine königliche Auszeichnung} {9|erhalten haben}.",
+          "native": "{1|He} {2|is} {3|now} {4|part of} {5|a group} {6|of McLaren drivers} {7|who} {9|have received} {8|royal recognition}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Auch} {2|andere Formel-1-Fahrer} {3|wie Lewis Hamilton und Jenson Button} {4|wurden bereits geehrt}.",
+          "native": "{2|Other F1 drivers} {3|like Lewis Hamilton and Jenson Button} {4|have} {1|also} {4|been honoured}.",
+          "notes": []
+        },
+        {
+          "target": "Es {1|ist möglich}, dass {2|Norris} {3|eines} {4|Tages} {5|einen Rittertitel} {6|erhalten} wird und damit zu {7|einer kleinen Gruppe} {8|von Formel-1-Stars} {9|gehören} wird, {10|die} {11|bereits} {12|diese Auszeichnung} {13|bekommen} {11|haben}.",
+          "native": "{2|Norris} {1|may} {3|one} {4|day} {6|be} {5|knighted}, {9|joining} {7|a small group} {8|of F1 stars} {10|who} {11|have} {13|received} {12|this title}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T13:15:00+00:00",
+  "id": "2027-01-01-de-b1-lando-norris-gets-mbe-in-new-year-honours-list",
+  "date": "2027-01-01",
+  "published": "2027-01-01T02:59:42+00:00",
+  "level": "B1",
+  "target_lang": "de",
+  "native_lang": "en",
+  "source": {
+    "title": "Lando Norris gets MBE in New Year Honours list",
+    "url": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+    "publisher": "crash.net, aol.co.uk",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "crash.net",
+        "url": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+        "title": "Lando Norris recognised in King's New Year Honours list"
+      },
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/five-f1-stars-knighthoods-lando-060000000.html",
+        "title": "The five F1 stars with knighthoods with Lando Norris on New Year's Honours"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "aol.co.uk",
+        "url": "https://www.aol.co.uk/articles/five-f1-stars-knighthoods-lando-060000000.html",
+        "title": "The five F1 stars with knighthoods with Lando Norris on New Year's Honours"
+      },
+      {
+        "outlet": "crash.net",
+        "url": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+        "title": "Lando Norris recognised in King's New Year Honours list"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

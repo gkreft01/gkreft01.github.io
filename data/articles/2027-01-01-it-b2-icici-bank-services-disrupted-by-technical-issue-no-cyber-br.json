@@ -1,0 +1,131 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|I servizi della banca ICICI} sono stati temporaneamente {2|interrotti} {3|a causa} {4|di un problema tecnico}. {5|Non} sono state {6|confermate} {7|violazioni} {8|di sicurezza informatica}.",
+    "native": "{1|ICICI Bank Services} {2|Disrupted} {3|by} {4|Technical Issue}, {5|No} {8|Cyber} {7|Breach} {6|Confirmed}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|ICICI Bank} {2|ha dichiarato} che {3|i suoi servizi digitali} {4|hanno} subito {5|un'interruzione} {6|giovedì} {7|a causa} {8|di un problema tecnico}, {9|e non} di {10|un attacco informatico}.",
+          "native": "{1|ICICI Bank} {2|said} {3|its digital services} {4|were} {5|disrupted} {6|on Thursday} {7|due} {8|to a technical problem}, {9|not} {10|a cyber attack}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banca} {2|ha confermato} {3|questa notizia} {4|dopo} che {5|molti clienti} {6|hanno riscontrato} {7|difficoltà} {8|nell'utilizzo dei} servizi di {9|online} {10|banking} {11|e} {12|dell'applicazione mobile}.",
+          "native": "{1|The bank} {2|confirmed} {3|this} {4|after} {5|many customers} {6|had} {7|trouble} {8|using its} {9|online} {10|banking} {11|and} {12|mobile app}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banca} {2|si è scusata} {3|per il disagio causato} {4|e} {5|ha comunicato} che {6|i suoi team} {7|stanno lavorando} {8|per risolvere} {9|il problema} {10|il prima} {11|possibile}.",
+          "native": "{1|The bank} {2|apologized} {3|for the inconvenience} {4|and} {5|said} {6|its teams} {7|are working} {8|to fix} {9|the issue} {10|as soon} {11|as possible}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|I clienti} {2|hanno segnalato} {3|problemi di accesso}, difficoltà {4|nel controllo} {5|dei saldi} {6|e} {7|nell'invio} {8|di denaro} {9|tramite le piattaforme online della banca}.",
+          "native": "{1|Customers} {2|reported} {3|problems with} {4|logging in}, {4|checking} {5|balances}, {6|and} {7|sending} {8|money} {9|through the bank's online platforms}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Alcuni utenti} hanno {2|inoltre} {3|segnalato} che {4|i} {5|pagamenti} effettuati con {6|la carta} {7|di credito} {8|non risultavano visibili} {9|nei loro estratti conto}.",
+          "native": "{1|Some} {2|also} {3|said} {4|their} {7|credit} {6|card} {5|payments} {8|did not show up} {9|in their accounts}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banca} {2|non ha specificato} {3|il numero di persone} {4|colpite} {5|né} {6|quando} {7|i servizi} {8|saranno} {9|completamente} {10|ripristinati}.",
+          "native": "{1|The bank} {2|did not say} {3|how many people} {4|were affected} {5|or} {6|when} {7|the services} {8|will be} {9|fully} {10|restored}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il problema} {2|è stato monitorato} {3|da un sito web} {4|che} {5|tiene} traccia {6|delle interruzioni di servizio}.",
+          "native": "{1|The issue} {2|was tracked} {3|by a website} {4|that} {5|monitors} {6|outages}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La maggior parte} {2|dei reclami} {3|riguardava} {4|l'applicazione mobile}, {5|mentre} quelli {6|relativi a} {7|problemi di accesso} {8|e} al servizio {9|di online banking} erano {10|meno numerosi}.",
+          "native": "{1|Most} {2|complaints} {3|were about} {4|the mobile app}, {5|with} {10|fewer} {6|about} {7|login issues} {8|and} {9|online banking}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La banca} {2|ha dichiarato} che {3|il problema} {4|era} di natura {5|interna} {6|e} {7|non} era {8|collegato} {9|a nessuna} {10|violazione} {11|della sicurezza}.",
+          "native": "{1|The bank} {2|said} {3|the problem} {4|was} {5|internal} {6|and} {7|not} {8|linked} {9|to any} {11|security} {10|breach}.",
+          "notes": []
+        },
+        {
+          "target": "{1|È} stato {2|inoltre} {3|menzionato} {4|che} {5|altre banche} {6|in India} {7|hanno} {8|recentemente} {9|riscontrato} {10|problemi simili}, {11|ma} che {12|questo caso} {13|non era collegato} {14|a crimini informatici}.",
+          "native": "{1|It} {2|also} {3|mentioned} {4|that} {5|other banks} {6|in India} {7|have} {9|had} {10|similar issues} {8|recently}, {11|but} {12|this one} {13|was not connected} {14|to cybercrime}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2026-12-31T14:45:00+00:00",
+  "id": "2027-01-01-it-b2-icici-bank-services-disrupted-by-technical-issue-no-cyber-br",
+  "date": "2027-01-01",
+  "published": "2027-01-01T02:42:22+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "ICICI Bank Services Disrupted by Technical Issue, No Cyber Breach Confirmed",
+    "url": "http://www.indiagazette.com/news/279535810/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach",
+    "publisher": "indiagazette.com, morungexpress.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "indiagazette.com",
+        "url": "http://www.indiagazette.com/news/279535810/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach",
+        "title": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/icici-bank-digital-services-disrupted-due-to-internal-technical-issue-not-cyber-breach-spokesperson",
+        "title": "ICICI Bank digital services disrupted due to internal technical issue, not cyber breach: Spokesperson"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "prokerala.com",
+        "url": "https://www.prokerala.com/news/articles/a1855874.html",
+        "title": "ICICI Bank digital services disrupted due to internal technical issue, not cyber breach: Spokesperson"
+      },
+      {
+        "outlet": "webindia123.com",
+        "url": "https://news.webindia123.com/news/Articles/Business/20261231/4539080.html",
+        "title": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach"
+      },
+      {
+        "outlet": "deccanchronicle.com",
+        "url": "https://www.deccanchronicle.com/business/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach-2018937",
+        "title": "ICICI Bank Confirms Digital Banking Outage Due To Technical Glitch, Rules Out Cyber Breach"
+      },
+      {
+        "outlet": "morungexpress.com",
+        "url": "https://www.morungexpress.com/icici-bank-digital-services-disrupted-due-to-internal-technical-issue-not-cyber-breach-spokesperson",
+        "title": "ICICI Bank digital services disrupted due to internal technical issue, not cyber breach: Spokesperson"
+      },
+      {
+        "outlet": "indiagazette.com",
+        "url": "http://www.indiagazette.com/news/279535810/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach",
+        "title": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach"
+      }
+    ],
+    "outlets": 5
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
