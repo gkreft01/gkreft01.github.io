@@ -1,0 +1,116 @@
+{
+  "topic": "sport",
+  "title": {
+    "target": "{1|New York Giants} {2|har signert} {3|Carson Wentz}, og {4|sender} samtidig {5|McCarthy} {6|til skaderlisten}.",
+    "native": "{1|Giants} {2|Get} {3|Carson Wentz}, {4|Send} {5|McCarthy} {6|to Injury Reserve}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|New York Giants} {2|signerte} {3|quarterback Carson Wentz} {4|etter at} {5|han} {6|ble løsrevet} {7|fra} {8|Minnesota Vikings}.",
+          "native": "{1|The New York Giants} {2|added} {3|quarterback Carson Wentz} {4|after} {5|he} {6|was released} {7|by} {8|the Minnesota Vikings}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New York Giants} {2|har} {3|også} {2|satt} {4|J}.{5|J}. {6|McCarthy} {7|på} {8|skadelisten}.",
+          "native": "{1|The Giants} {3|also} {2|sent} {4|J}.{5|J}. {6|McCarthy} {7|to} {8|injured reserve}.",
+          "notes": []
+        },
+        {
+          "target": "{1|McCarthy} {2|brøt} {3|tommelen} som {4|han} {3|bruker} {5|til å kaste}, {5|under} {6|en kamp} {7|mot laget Lions}.",
+          "native": "{1|McCarthy} {2|broke} {4|his} {3|throwing thumb} {5|in} {6|a game} {7|against the Lions}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Wentz}, som er {2|34 år gammel}, {3|vil} være {4|reserve} {5|for} {6|startspilleren} {7|Jameis} {8|Winston}.",
+          "native": "{1|Wentz}, {2|34}, {3|will} {4|back} {5|up} {6|starter} {7|Jameis} {8|Winston}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|ble} {3|løsrevet} {4|fra Vikings-laget} {5|fordi} {6|de} {7|trengte} å frigjøre {8|plass} {9|i spillerstallen}.",
+          "native": "{1|He} {2|was} {3|let go} {4|by the Vikings} {5|because} {6|they} {7|needed} {8|space} {9|on their roster}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New York Giants} {2|ønsket} {3|en erfaren reserve} {4|som kunne hjelpe} {5|Winston}.",
+          "native": "{1|The Giants} {2|wanted} {3|a veteran backup} {4|to help} {5|Winston}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Trener John Harbaugh} {2|sa} at {3|de} {4|trengte} {5|en sterk reserve} spiller {6|raskt}.",
+          "native": "{1|Coach John Harbaugh} {2|said} {3|they} {4|needed} {5|a strong backup} {6|quickly}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Wentz} {2|kjenner} {3|Giants}' {3|angrepsspill} {4|fordi} {5|han} {6|har jobbet} {7|med Matt Nagy} {8|tidligere}.",
+          "native": "{1|Wentz} {2|knows} {3|the Giants}' {3|offense} {4|because} {5|he} {6|worked} {7|with Matt Nagy} {8|before}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Han} {2|kan være} {3|klar} {4|til å spille} {5|snart}.",
+          "native": "{1|He} {2|could be} {3|ready} {4|to play} {5|soon}.",
+          "notes": []
+        },
+        {
+          "target": "{1|New York Giants} {2|vil betale} {3|Wentz} {4|omtrent} {5|200} {6|000 dollar} {7|for resten av sesongen}.",
+          "native": "{1|The Giants} {2|will pay} {3|Wentz} {4|about} ${5|200},{6|000} {7|for the rest of the season}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T22:00:00+00:00",
+  "id": "2027-01-02-no-b1-giants-get-carson-wentz-send-mccarthy-to-injury-reserve",
+  "date": "2027-01-02",
+  "published": "2027-01-02T02:43:06+00:00",
+  "level": "B1",
+  "target_lang": "no",
+  "native_lang": "en",
+  "source": {
+    "title": "Giants Get Carson Wentz, Send McCarthy to Injury Reserve",
+    "url": "https://www.tsn.ca/nfl/article/report-giants-claim-wentz-off-waivers-from-vikings-n1-50940355/",
+    "publisher": "tsn.ca, si.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/report-giants-claim-wentz-off-waivers-from-vikings-n1-50940355/",
+        "title": "Report: New York Giants claim Carson Wentz off waivers from Minnesota Vikings"
+      },
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/giants/onsi/giants-claim-carson-wentz-waivers-vikings-01mb9j4b6cds",
+        "title": "Giants Claim Carson Wentz Off Waivers, Reuniting Him With Matt Nagy"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "si.com",
+        "url": "https://www.si.com/nfl/giants/onsi/giants-claim-carson-wentz-waivers-vikings-01mb9j4b6cds",
+        "title": "Giants Claim Carson Wentz Off Waivers, Reuniting Him With Matt Nagy"
+      },
+      {
+        "outlet": "tsn.ca",
+        "url": "https://www.tsn.ca/nfl/article/report-giants-claim-wentz-off-waivers-from-vikings-n1-50940355/",
+        "title": "Report: New York Giants claim Carson Wentz off waivers from Minnesota Vikings"
+      }
+    ],
+    "outlets": 2
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

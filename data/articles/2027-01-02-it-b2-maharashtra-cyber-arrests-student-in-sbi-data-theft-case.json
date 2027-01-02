@@ -1,0 +1,116 @@
+{
+  "topic": "technology",
+  "title": {
+    "target": "{1|La polizia informatica} {2|del Maharashtra} {3|ha arrestato} {4|uno studente} {5|nell'ambito} {6|di un'indagine} su {7|un furto} di {8|dati} {9|della SBI} (State Bank of India).",
+    "native": "{2|Maharashtra} {1|Cyber} {3|Arrests} {4|Student} {5|In} {9|SBI} {8|Data} {7|Theft} {6|Case}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|La polizia informatica del Maharashtra} {2|ha arrestato} {3|uno studente di 20 anni}, {4|proveniente da} {5|un istituto tecnico} {6|del Madhya Pradesh}, {6|per} {7|aver condiviso} {8|dati} riservati {9|di clienti}, {10|sottratti} {11|alla State Bank of India}.",
+          "native": "{1|Maharashtra Cyber} {2|has detained} {3|a 20-year-old student} {4|from} {5|a technical college} {6|in Madhya Pradesh for} {7|sharing} {10|stolen} {9|customer} {8|data} from {11|the State Bank of India}.",
+          "notes": []
+        },
+        {
+          "target": "Secondo quanto {1|riferito} {2|dalle autorità}, {3|lo studente} {4|è stato sorpreso} a {5|trasmettere} {6|dati} {7|a criminali informatici}.",
+          "native": "{2|Officials} {1|say} {3|the student} {4|was caught} {5|passing} {6|the data} {7|to cybercriminals}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|L'accusato}, {2|noto} {3|come Anuj Dubey}, {4|era collegato} {5|a un gruppo Telegram} {6|chiamato} \"{7|Scam} {8|Privately}\", {9|dove} {10|condivideva} {11|le informazioni rubate}.",
+          "native": "{1|The accused}, {2|known} {3|as Anuj Dubey}, {4|was connected} {5|to a Telegram group} {6|called} '{7|Scam} {8|Privately}', {9|where} {10|he shared} {11|the stolen information}.",
+          "notes": []
+        },
+        {
+          "target": "{1|La polizia} {2|ha rinvenuto} {3|un telefono e una scheda SIM} {4|che contenevano} {5|prove} {6|del trasferimento di dati}.",
+          "native": "{1|Police} {2|found} {3|a phone and SIM card} {4|with} {5|evidence} {6|of the data being passed around}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Attualmente}, {2|è in corso} {3|un'analisi} {4|digitale} {5|approfondita} {6|per determinare} {7|la quantità} di {8|dati} {9|condivisi} {10|e} {11|chi} {12|ne} sia stato {13|destinatario}.",
+          "native": "A {5|detailed} {4|digital} {3|check} {2|is} {1|now} {2|being done} {6|to see} {7|how much} {8|data} {9|was shared} {10|and} {11|who} {13|received} {12|it}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Il caso} {2|è iniziato} {3|dopo che} {4|la SBI} (State Bank of India) {5|ha denunciato} {6|il furto} {7|di circa} {8|375}.{9|000} {10|dati} relativi {11|a clienti}, {12|nel} mese {13|di ottobre} {14|del 2026}.",
+          "native": "{1|The case} {2|began} {3|after} {4|SBI} {5|reported} {6|the theft} {7|of about} {8|3}.{8|75} {9|lakh} {11|customer} {10|records} {12|in} {13|October} {14|2026}.",
+          "notes": []
+        },
+        {
+          "target": "{1|I dati} {2|sono stati rinvenuti} {3|su un} {4|sito} del {5|dark} {6|web}.",
+          "native": "{1|The data} {2|was found} {3|on a} {5|dark} {6|web} {4|site}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Gli investigatori} {2|stanno} {3|ora} {4|cercando} di {5|capire} {6|da} {7|dove} {8|provengono} {9|i dati} {10|e} {11|chi} {12|altro} {13|è stato coinvolto} {14|nella loro diffusione}.",
+          "native": "{1|Investigators} {2|are} {3|now} {4|looking} {5|for} {7|where} {9|the data} {8|came} {6|from} {10|and} {11|who} {12|else} {13|was involved} {14|in spreading it}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T15:15:00+00:00",
+  "id": "2027-01-02-it-b2-maharashtra-cyber-arrests-student-in-sbi-data-theft-case",
+  "date": "2027-01-02",
+  "published": "2027-01-02T02:17:36+00:00",
+  "level": "B2",
+  "target_lang": "it",
+  "native_lang": "en",
+  "source": {
+    "title": "Maharashtra Cyber Arrests Student In SBI Data Theft Case",
+    "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+    "publisher": "thehindu.com, freepressjournal.in",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+        "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/mumbai/maharashtra-cyber-arrests-another-accused-in-sbi-data-theft-case-involving-375-lakh-customer-records-leaked-on-dark-web",
+        "title": "Maharashtra Cyber Arrests Another Accused In SBI Data Theft Case Involving 3.75 Lakh Customer Records Leaked On Dark Web"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "newindianexpress.com",
+        "url": "https://www.newindianexpress.com/states/maharashtra/2027/Jan/01/sbi-data-breach-maharashtra-cyber-arrests-mp-student",
+        "title": "SBI data breach: Maharashtra Cyber arrests MP student"
+      },
+      {
+        "outlet": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/mumbai/maharashtra-cyber-arrests-another-accused-in-sbi-data-theft-case-involving-375-lakh-customer-records-leaked-on-dark-web",
+        "title": "Maharashtra Cyber Arrests Another Accused In SBI Data Theft Case Involving 3.75 Lakh Customer Records Leaked On Dark Web"
+      },
+      {
+        "outlet": "mid-day.com",
+        "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/article/sbi-data-breach-maharashtra-cyber-arrests-20-year-old-man-for-sharing-customer-records-through-telegram-channel-23666440",
+        "title": "SBI data breach: Maharashtra Cyber arrests 20-year-old man for sharing customer records through Telegram channel"
+      },
+      {
+        "outlet": "thehindu.com",
+        "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+        "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh"
+      }
+    ],
+    "outlets": 4
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}

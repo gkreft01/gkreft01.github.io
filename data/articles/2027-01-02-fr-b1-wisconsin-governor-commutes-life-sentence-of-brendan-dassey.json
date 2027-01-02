@@ -1,0 +1,160 @@
+{
+  "topic": "usa",
+  "title": {
+    "target": "{1|Le gouverneur} {2|du Wisconsin} {3|a commué} {4|la peine} de prison {5|à vie} {6|de Brendan Dassey}.",
+    "native": "{2|Wisconsin} {1|Governor} {3|Commutes} {5|Life} {4|Sentence} {6|of Brendan Dassey}",
+    "notes": []
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "target": "{1|Le gouverneur du Wisconsin}, {1|Tony Evers}, {2|a commué} {3|la peine} de prison {4|à vie} {5|de} {6|Brendan} {5|Dassey}.",
+          "native": "{1|Wisconsin Governor Tony Evers} {2|has reduced} {6|Brendan} {5|Dassey’s} {4|life} {3|sentence}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Dassey}, qui a {2|maintenant} {3|37 ans}, {4|quittera} la {5|prison} {6|en 2036} {7|au lieu de 2048}.",
+          "native": "{1|Dassey}, {2|now} {3|37}, {4|will leave} {5|prison} {6|in 2036} {7|instead of 2048}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Son affaire} {2|a été présentée} {3|dans la série Netflix intitulée} « {4|Making} {5|a Murderer} ».",
+          "native": "{1|His case} {2|was shown} {3|in the Netflix series} '{4|Making} {5|a Murderer}.'",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Dassey} {2|a été reconnu coupable} {3|de viol} {4|et} de {5|meurtre} {6|lorsqu'il} {7|était adolescent}.",
+          "native": "{1|Dassey} {2|was convicted} {3|of rape} {4|and} {5|murder} {6|as} {7|a teenager}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ses avocats} {2|ont déclaré} {3|qu'il} {4|avait été manipulé} {5|et} qu'il {6|souffrait} {7|d'un trouble d'apprentissage}.",
+          "native": "{1|His lawyers} {2|said} {3|he} {4|was manipulated} {5|and} {6|has} {7|a learning disability}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|souhaitaient} {3|un nouveau procès}, {4|mais la} {5|Cour} {6|suprême} {7|des États-Unis} {8|a refusé} {9|d'examiner} {10|son dernier recours}.",
+          "native": "{1|They} {2|wanted} {3|a new trial}, {4|but the} {7|US} {6|Supreme} {5|Court} {8|refused} {9|to hear} {10|his latest appeal}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|La décision d'Evers} {2|a suscité} {3|des critiques} de la part de {4|la famille de la victime} {5|et} {6|des procureurs}.",
+          "native": "{1|Evers}’ {1|decision} {2|faced} {3|criticism} from {4|the victim’s family} {5|and} {6|prosecutors}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Ils} {2|ont dit} que {3|cela} {4|envoie} {5|un mauvais message}.",
+          "native": "{1|They} {2|said} {3|it} {4|sends} {5|the wrong message}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Les avocats de Dassey} {2|ont qualifié} {3|ce changement} {4|d'étape positive}, {5|bien que} {6|les détails} {7|concernant son avenir} {8|restent} {9|inconnus}.",
+          "native": "{1|Dassey’s lawyers} {2|called} {3|the change} {4|a positive step}, {5|though} {6|details} {7|about his future} {8|are still} {9|unknown}.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "target": "{1|Le gouverneur} {2|a déclaré} {3|avoir changé} {4|d'avis} {5|concernant les réductions} de peine, {6|après} {7|avoir rejeté} {8|une demande précédente}.",
+          "native": "{1|The governor} {2|said} he {3|changed} {4|his mind} {5|about commutations} {6|after} {7|rejecting} {8|a previous request}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Son action} {2|se produit} {3|avant} {4|qu'il} {5|ne quitte} {6|ses fonctions}.",
+          "native": "{1|His action} {2|happens} {3|before} {4|he} {5|leaves} {6|office}.",
+          "notes": []
+        },
+        {
+          "target": "{1|Une commutation} {2|réduit} {3|une peine}, {4|mais} {5|ne libère pas} {6|immédiatement} {7|la personne} condamnée.",
+          "native": "{1|A commutation} {2|reduces} {3|a sentence} {4|but} {5|does not free} {7|someone} {6|immediately}.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "first_reported": "2027-01-01T19:15:00+00:00",
+  "id": "2027-01-02-fr-b1-wisconsin-governor-commutes-life-sentence-of-brendan-dassey",
+  "date": "2027-01-02",
+  "published": "2027-01-02T01:48:05+00:00",
+  "level": "B1",
+  "target_lang": "fr",
+  "native_lang": "en",
+  "source": {
+    "title": "Wisconsin Governor Commutes Life Sentence of Brendan Dassey",
+    "url": "https://www.onenewspage.com/story/brendan-dassey-who-was-featured-in-making-a-murderer-gets-commutation-nod-b66030dc/",
+    "publisher": "onenewspage.com, wbay.com",
+    "license": null,
+    "license_url": null,
+    "sources": [
+      {
+        "outlet": "onenewspage.com",
+        "url": "https://www.onenewspage.com/story/brendan-dassey-who-was-featured-in-making-a-murderer-gets-commutation-nod-b66030dc/",
+        "title": "Wisconsin Governor Commutes Brendan Dassey's Life Sentence"
+      },
+      {
+        "outlet": "wbay.com",
+        "url": "https://www.wbay.com:443/2027/01/01/exiting-governor-commutes-life-prison-sentence-making-murderer-subject-brendan-dassey/",
+        "title": "Exiting governor commutes life prison sentence of 'Making a Murderer' subject Brendan Dassey"
+      }
+    ],
+    "found_with": "GDELT",
+    "found_with_url": "https://www.gdeltproject.org/",
+    "coverage": [
+      {
+        "outlet": "kxxv.com",
+        "url": "https://www.kxxv.com/lakeshore/brendan-dasseys-sentence-commuted-nearly-20-years-after-teresa-halbach-murder-conviction",
+        "title": "Brendan Dassey's sentence commuted nearly 20 years after murder conviction"
+      },
+      {
+        "outlet": "thegazette.com",
+        "url": "http://www.thegazette.com/news/national/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/article_4d801f48-0c52-50c0-a470-fa3509499328.html",
+        "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor"
+      },
+      {
+        "outlet": "fox6now.com",
+        "url": "https://www.fox6now.com/news/brendan-dassey-sentence-commuted-wisconsin-gov-tony-evers",
+        "title": "Brendan Dassey's sentence commuted by Wisconsin Gov. Tony Evers"
+      },
+      {
+        "outlet": "wsls.com",
+        "url": "https://www.wsls.com/news/national/2027/01/01/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+        "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor"
+      },
+      {
+        "outlet": "el-balad.com",
+        "url": "https://www.el-balad.com/17082203",
+        "title": "Brendan Dassey release date: Feb. 8, 2036 after sentence commuted"
+      },
+      {
+        "outlet": "mirror.co.uk",
+        "url": "https://www.mirror.co.uk/news/us-news/making-a-murderer-brendan-dassey-38030696",
+        "title": "Making a Murderer's Brendan Dassey has life sentence for murder and rape cut short"
+      },
+      {
+        "outlet": "khqa.com",
+        "url": "https://www.khqa.com/news/nation-world/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/article_58791b92-4e04-5ff3-944b-55a063f12457.html",
+        "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor"
+      },
+      {
+        "outlet": "yahoo.com",
+        "url": "https://www.yahoo.com/news/us/articles/making-murderer-subject-gets-life-185737488.html",
+        "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor"
+      }
+    ],
+    "outlets": 56
+  },
+  "generated_by": "qwen3:8b (English, from GDELT-found sources) + translategemma:12b + omnialign",
+  "sample": false
+}
